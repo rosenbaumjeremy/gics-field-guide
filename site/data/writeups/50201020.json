@@ -1,0 +1,434 @@
+{
+  "code": "50201020",
+  "added": "2026-11-29",
+  "asOf": "2026-11-13",
+  "summary": "Local-TV groups just printed record midterm quarters, but the underlying business is thinner than the headlines. Nexstar's Q3 2026 net revenue rose 78% to $2,133M including Tegna, while Sinclair's core advertising fell 4% and Gray's rose only 1% [2][3]. Retransmission and distribution fees now carry the economics, and the FCC scrapped the 39% national ownership cap in August [6], though Nexstar's Tegna deal remains under an antitrust injunction [7]. Broadcast is 17.5% of US TV time [9].",
+  "metrics": [
+    {
+      "label": "Nexstar Q3 2026 net revenue",
+      "value": "$2,133M (+78%)",
+      "context": "Includes about $765M from Tegna; political ads $317M; net leverage 4.04x total; quarter ended 30 Sep 2026",
+      "source": 1
+    },
+    {
+      "label": "Sinclair core advertising, Q3 2026",
+      "value": "$301M (-4%)",
+      "context": "Political $136M vs $6M a year earlier; 2026 political guide about $455M",
+      "source": 2
+    },
+    {
+      "label": "Gray retransmission revenue, Q3 2026",
+      "value": "$366M (+6%)",
+      "context": "Core advertising $358M, +1%; total net leverage 5.70x",
+      "source": 3
+    },
+    {
+      "label": "Sirius XM free cash flow guide, 2026",
+      "value": "about $1.40B",
+      "context": "Q3 self-pay net adds +5K; net debt/adj. EBITDA 3.3x; raised $25M on each guide",
+      "source": 4
+    },
+    {
+      "label": "Broadcast share of US TV viewing",
+      "value": "17.5%",
+      "context": "Nielsen Gauge, August 2026; streaming 49.6%, cable 18.9%",
+      "source": 9
+    },
+    {
+      "label": "2026 US political ad spend (AdImpact)",
+      "value": "$11.6B",
+      "context": "Broadcast TV forecast $5.6B, 48%; versus $11.2B in 2024 and $8.9B in 2022",
+      "source": 8
+    },
+    {
+      "label": "Broadcasting operating margin (Damodaran)",
+      "value": "13.3%",
+      "context": "24 firms; gross margin 38.1%, net margin 2.1%; data as of Jan 2026",
+      "source": 11
+    },
+    {
+      "label": "S&P 500 forward P/E",
+      "value": "18.3x",
+      "context": "5-yr avg 19.8x, 10-yr avg 19.1x; FactSet, 13 Nov 2026. No sourced Broadcasting-specific forward P/E",
+      "source": 10
+    }
+  ],
+  "watch": [
+    "The Ninth Circuit and the July 2027 trial in the Nexstar-Tegna antitrust case decide whether the largest station group can integrate its stations [1][7].",
+    "Core (non-political) advertising: Gray guides Q4 2026 core advertising down low to mid single digits, and 2027 has no election to cushion it [3].",
+    "With the 39% cap repealed, case-by-case FCC review will test how much station consolidation regulators will allow, and [6].",
+    "Distribution growth is modest: Sinclair's Q3 distribution revenue rose 1% and Gray's retransmission revenue 6% [2][3].",
+    "Leverage: Gray's total net leverage of 5.70x and Sinclair's 5.1x leave little room if 2027's non-election year disappoints [2][3]."
+  ],
+  "bellwethers": [
+    "Nexstar Media Group",
+    "Sinclair",
+    "Gray Media",
+    "Fox Corporation",
+    "Sirius XM",
+    "TEGNA",
+    "Scripps"
+  ],
+  "basics": {
+    "intro": "Broadcasters own the stations and networks that send free over-the-air TV and radio. Local TV groups earn money two ways: advertising, including a surge of political ads in election years, and fees that cable and satellite companies pay to carry their signals (retransmission consent). Networks such as Fox also sell national ads and charge carriage fees for cable channels. GICS also puts satellite radio here, so Sirius XM sits in Broadcasting, while cable operators and streaming services are classified elsewhere.",
+    "products": [
+      {
+        "name": "Local TV stations",
+        "what": "Stations affiliated with ABC, CBS, NBC or Fox that sell local and national spot advertising and negotiate carriage fees with pay-TV distributors.",
+        "examples": "Nexstar, Sinclair, Gray, Tegna stations"
+      },
+      {
+        "name": "Broadcast network and cable programming",
+        "what": "A national network that buys sports and entertainment rights, sells national ads and licenses its signals to distributors.",
+        "examples": "Fox broadcast network, Fox News, Tubi"
+      },
+      {
+        "name": "Political advertising",
+        "what": "Campaign and issue ads bought mainly in even-numbered years, sold at high rates close to elections.",
+        "examples": "Midterm and presidential ad flights on local stations"
+      },
+      {
+        "name": "Satellite and streaming audio",
+        "what": "Paid subscriptions to curated audio in cars and apps, plus ad-supported streaming through Pandora.",
+        "examples": "SiriusXM, Pandora"
+      },
+      {
+        "name": "Digital and other",
+        "what": "Websites, apps and streaming extensions of broadcast brands, plus network affiliation and production services.",
+        "examples": "Station streaming apps, news apps"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Retransmission consent",
+        "meaning": "The fee a cable, satellite or streaming TV distributor pays a station group to carry its channels. It is now a large and steadier part of revenue than advertising."
+      },
+      {
+        "term": "Reverse compensation",
+        "meaning": "The share of retransmission fees that a station passes to its national network (ABC, CBS, NBC, Fox) for the right to air the network's programming."
+      },
+      {
+        "term": "Affiliate",
+        "meaning": "A local station that carries a network's programming under a contract and sells its own local ads around it."
+      },
+      {
+        "term": "Core advertising",
+        "meaning": "Advertising excluding political. It is the best read of underlying demand because election ads distort even years."
+      },
+      {
+        "term": "Political advertising",
+        "meaning": "Election-related ad sales. It is lumpy, high-margin and crowds out some other advertisers in busy weeks."
+      },
+      {
+        "term": "Distribution revenue",
+        "meaning": "Fees from pay-TV and streaming distributors for carrying a station or network, including retransmission and network carriage fees."
+      },
+      {
+        "term": "Duopoly",
+        "meaning": "Owning two stations in one local market so sales, news and costs can be shared. Ownership rules limit when this is allowed."
+      },
+      {
+        "term": "National ownership cap",
+        "meaning": "A former FCC limit on how many US households one station owner could reach. It capped group size and so the leverage over distributors."
+      },
+      {
+        "term": "Adjusted EBITDA",
+        "meaning": "Operating profit before depreciation, amortization and some one-off items. Analysts use it, and the debt covenants usually build on it."
+      },
+      {
+        "term": "Net leverage",
+        "meaning": "Net debt divided by adjusted EBITDA. High ratios make groups sensitive to the two-year political cycle."
+      },
+      {
+        "term": "Self-pay subscriber",
+        "meaning": "A satellite radio customer who pays directly, as opposed to a trial subscriber in a new car. Churn on this base drives subscription revenue."
+      },
+      {
+        "term": "Churn",
+        "meaning": "The share of subscribers who cancel in a month. Small changes matter a lot for a subscription business."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Election cycle",
+        "how": "Political ad spend jumps in even years and falls away in odd years, so reported revenue and EBITDA swing in a two-year pattern."
+      },
+      {
+        "name": "Pay-TV subscriber trends",
+        "how": "Fewer cable and satellite households mean fewer subscribers paying retransmission fees, which pressures volume even as rates per subscriber rise."
+      },
+      {
+        "name": "Retransmission renewals",
+        "how": "When contracts renew, per-subscriber rates rise, but network reverse compensation takes a growing share, so net retransmission matters more than gross."
+      },
+      {
+        "name": "Regulation and deal-making",
+        "how": "FCC ownership rules and antitrust review decide how big a group can get and how much negotiating leverage it has over distributors."
+      },
+      {
+        "name": "Audience migration",
+        "how": "As viewing shifts to streaming and YouTube, linear audiences and national and local ad demand shrink, which pressures core advertising."
+      },
+      {
+        "name": "Leverage and rates",
+        "how": "Station groups carry heavy debt, so interest rates and refinancing terms set how much cash is left for buybacks and dividends."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Broadcasters earn from advertising (local spot, national and political) and from distribution fees. In Q3 2026 Nexstar's distribution revenue was $1,091M against advertising of $1,023M, so fees already match ads [1]. Sirius XM adds subscriptions, with 31.26M self-pay subscribers [4].",
+      "Customers are local and national advertisers, political campaigns, pay-TV and streaming distributors that pay carriage fees, and for satellite radio, consumers and carmakers. Pay-TV distributors such as DirecTV are both customers and adversaries in carriage fights [7].",
+      "The biggest costs are programming (network fees and sports rights), news production, and for station groups interest on debt. Gray's Q3 2026 broadcasting expenses were $596M on revenue of $972M, and its 2026 interest expense is about $450M [3].",
+      "Pricing power rests on must-have live content (sports, news, big events) and on market density. Scale lets a group negotiate harder with distributors, which is why the Tegna deal was challenged [7], while core ad rates are set by an audience that is shrinking [9].",
+      "The main assets are FCC licenses, affiliation agreements, studios and towers; the main liabilities are debt and network reverse-compensation obligations. At 30 Sep 2026 Nexstar had $11,409M of debt, up from $6,333M at end-2025, after Tegna [1]. Sinclair's total debt was $4,035M [2].",
+      "Station groups are moderately capital intensive. Gray guides 2026 capex of $110M to $120M on revenue of about $3.7B [3], and Damodaran's industry data show net capex of -2.3% of sales and capex at 42% of depreciation [15]. Programming and debt are the heavier commitments."
+    ],
+    "overview": [
+      "We found no single sourced market size for US broadcasting. A proxy is political ads: AdImpact projects $11.6B of 2026 political spending, with broadcast TV at about $5.6B [8]. Core advertising is shrinking while fee revenue grows slowly.",
+      "The main segments are local TV station groups, national broadcast and cable networks, and audio (satellite and broadcast radio). Sirius XM reports consolidated revenue near $2.15B a quarter, and Fox $4.57B in its fiscal Q1 2027 [4][5].",
+      "In the value chain, broadcasters buy programming and sports rights from studios and leagues, and sell reach to advertisers and carriage to pay-TV and streaming distributors. Networks and affiliates split the fee stream through reverse compensation [1][3].",
+      "The industry moved from free over-the-air ad-supported TV to a fee-heavy model as cable and satellite distribution matured, and is now adjusting to streaming. Broadcast fell to 17.5% of US TV time in August 2026, versus streaming at 49.6% [9].",
+      "Operations are national but local by licence: stations are tied to US markets, and ownership is limited by FCC rules. The FCC voted 2-1 on 6 Aug 2026 to replace the 39% national audience cap with case-by-case review [6]."
+    ],
+    "competition": [
+      "The industry has a handful of large station groups (Nexstar, Sinclair, Gray, Tegna, Scripps), four national broadcast networks, and Sirius XM in audio. Each local market has only a few stations, so competition is concentrated locally [1][2][3].",
+      "Nexstar is the largest group, with Q3 2026 revenue of $2,133M including Tegna, ahead of Gray ($972M) and Sinclair ($893M) [1][2][3]. We did not find a sourced share table. Sirius XM is the dominant satellite radio provider with about 33M subscribers [4].",
+      "Local broadcasting is consolidated, and more so as deals proceed, while the wider video and audio market is fragmented across YouTube, Netflix, cable and podcasts. Nielsen put YouTube at 15.8% of TV time in August 2026 [9].",
+      "Barriers to entry are FCC licences and affiliation contracts, plus expensive news operations. Repeal of the 39% cap lowers one barrier to expansion for incumbents, though not for new entrants [6].",
+      "Scale economies are real in news production, back-office costs and above all in negotiating carriage fees. A judge found DirecTV and state attorneys general likely to prove that Nexstar-Tegna would let it raise retransmission fees [7].",
+      "Linear programming is differentiated by live sports, news and local identity, while generic entertainment is commodity-like. Satellite radio differentiates through exclusive content, but competes with free streaming and Pandora [4][9].",
+      "Distributors hold bargaining power over general content, but must-have networks and live sports give broadcasters leverage in renewals, which is why blackouts happen. The networks in turn gain leverage over stations through reverse compensation [1][7]."
+    ],
+    "drivers": [
+      "Revenue growth is driven by political cycles, sports and event audiences, carriage-fee rates per subscriber and acquisitions. Nexstar's Q3 revenue growth of 78% included Tegna and a $163M political increase at legacy stations [1]; Fox's 47% ad growth came from the World Cup and political ads [5].",
+      "Operating margins are set by the revenue mix (political ads and fees carry high margins), programming and sports costs, and station-level cost control. Fox's EBITDA rose 54% but sports rights amortization partly offset the gain [5]. Damodaran shows a 13.3% industry operating margin in Jan 2026 [11].",
+      "Key cost variables are network reverse compensation, sports rights, news production and interest expense. Gray's broadcasting expenses rose 10% in Q3 2026 and Gray's interest expense is guided at about $450M for 2026 [3].",
+      "Rates matter through debt: Gray's total net leverage is 5.70x and Sinclair's 5.1x, so refinancing costs drive free cash flow [2][3]. The Fed held at 3.75% to 4.00% on 28 Oct 2026 and most officials expect more hikes [16].",
+      "Sensitivity to GDP and unemployment comes through advertising, which is cyclical. Inflation hits programming and labour costs but also lets fee rates rise. Sinclair's core advertising fell 4% in Q3 while Gray's rose 1% [2][3].",
+      "The industry is a mix: cyclical in advertising, defensive in fees, and in secular decline in audience. Core advertising fell 4% at Sinclair in Q3, while fees and political spending support revenue [2]."
+    ],
+    "financials": [
+      "Growth is lumpy by election cycle. Gray guides 2026 revenue of $3,695M to $3,720M, helped by $630M to $640M of political ads [3]. Core advertising is flat to down; Sinclair's nine-month core ad revenue fell 1% [2].",
+      "Damodaran's Jan 2026 data show Broadcasting (24 firms) with a 38.1% gross margin, 13.3% pre-stock-compensation operating margin and 2.1% net margin [11]. Nexstar's Q3 adjusted EBITDA margin was 35.4% on a record political quarter [1].",
+      "Returns are low: Damodaran shows industry ROE of 4.0% as of Jan 2026 [13]. We did not find an industry ROIC figure in that dataset.",
+      "Leverage is high: Damodaran shows gross debt/EBITDA of 3.9x and 48.2% debt to market capital [14]. Nexstar's total net leverage is 4.04x, Gray's 5.70x and Sinclair's total leverage 5.1x [1][2][3].",
+      "Free cash flow is strongest in election years: Nexstar's Q3 adjusted free cash flow was $443M [1] and Sirius XM's nine-month free cash flow was $1,057M [4]. Sinclair's nine-month free cash flow was about $183M, our calculation from operating cash flow less capex [2].",
+      "Capital spending is modest: Damodaran shows capex at 42% of depreciation and net capex of -2.3% of sales [15], and Gray guides $110M to $120M for 2026 [3]. The cash goes to debt paydown, dividends and buybacks instead.",
+      "Damodaran's Jan 2026 data show a trailing P/E of 6.4x and forward P/E of 17.5x for Broadcasting [12], a gap that reflects depressed earnings. The S&P 500 forward P/E was 18.3x on 13 Nov 2026 [10]."
+    ],
+    "risks": [
+      "Regulation cuts both ways. The FCC repealed the 39% cap on 6 Aug 2026, with one commissioner dissenting [6], while courts and state attorneys general can still block deals, as in Nexstar-Tegna [7].",
+      "AI and technology disruption works through audiences and ad budgets: platforms take most ad growth (WARC puts Alphabet, Amazon and Meta at 59.7% of global ad spend outside China in 2026) [17]. AI is also a cost and content-discovery risk we could not size.",
+      "Demographics matter through cord-cutting: younger households skip pay-TV, shrinking the subscriber base that pays retransmission fees. Sinclair's Q3 distribution revenue grew only 1% [2].",
+      "Consumer behaviour is the main risk. Streaming reached 49.6% of TV time while broadcast fell to 17.5% in August 2026 [9], and live sports and news are the content that still holds linear audiences [5].",
+      "New competitors include YouTube, with 15.8% of TV time, and free ad-supported streaming such as Fox's own Tubi [5][9]. Fox reported Tubi growth as a driver of its digital advertising [5].",
+      "Geopolitical and supply-chain exposure is limited; the nearest equivalents are rate and credit-market risk and, for Sirius XM, equipment sales, which fell slightly in Q3 2026 as total revenue slipped to $2,153M [4].",
+      "Substitutes for local TV are digital video, social platforms and podcasts for advertisers, and streaming for viewers. Sinclair's Q3 core advertising fell 4% [2]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Looser ownership rules after the FCC repealed the 39% cap could let groups scale and bargain harder with distributors [6].",
+        "Political advertising has stepped up: Nexstar booked a record $317M in Q3 alone [1], and AdImpact projects $11.6B of total 2026 spending [8].",
+        "Retransmission and network distribution fees keep growing: Gray's retransmission revenue rose 6% and Fox's distribution revenue 9% in the latest quarter [3][5].",
+        "Sirius XM guides 2026 free cash flow of about $1.40B and plans to accelerate buybacks in 2027 [4]."
+      ],
+      "threats": [
+        "The Nexstar-Tegna injunction could prevent synergies, and a trial is set for 6 July 2027 [1][7].",
+        "Core advertising keeps shrinking as audiences move to streaming and YouTube [2][9].",
+        "A non-election 2027 will remove political revenue while leverage stays at 4x to 6x [1][2][3].",
+        "Platforms continue to take most new ad dollars [17]."
+      ],
+      "assessment": "We think the next three to five years look like a trade of shrinking audiences for bigger and more bargaining-ready station groups. Political advertising and carriage fees are doing the work, while core advertising declines are modest but persistent. The FCC's repeal of the cap and the Tegna outcome set whether scale translates into pricing power or stays contested in court. With leverage of 4x to 6x at the station groups, odd-year earnings and refinancing matter more than record midterm quarters. Sirius XM and Fox look steadier, thanks to subscription cash flow and sports, news and Tubi. We do not see enough evidence in the sources to call a recovery in core advertising."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Broadcasting is a late-cycle beneficiary in 2026: an election year lifts station revenue regardless of the economy, while core advertising tracks the consumer. Fox's advertising revenue rose 47% in its September quarter on the World Cup and political spending [5], but Sinclair's core advertising fell 4% [2].",
+        "Rates are moving against a heavily indebted group. The Fed held the target range at 3.75% to 4.00% on 28 Oct 2026 in a 10-2 vote, with two dissenters wanting a quarter-point hike, and almost all officials expected further hikes. Consumer prices rose 0.4% in October. The next decision is on 9 Dec [16]. We read that as a headwind to refinancing: Gray's total net leverage is 5.70x and Sinclair's 5.1x [2][3]. Gray has already refinanced about $2B of maturities, replacing roughly $1B of 10.5% notes with new 7.5% first-lien notes and a term loan [3].",
+        "Currency matters little for domestic station groups, but the overall ad market is strong: WARC forecasts 2026 global ad spend up 11.9% to $1.34 trillion, though platform advertisers take most of it [17]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Structural demand for linear broadcasting is falling even as the revenue base looks healthy. Nielsen's August 2026 Gauge shows streaming at 49.6% of TV time, cable at 18.9% and broadcast at 17.5%; YouTube alone reached a record 15.8% [9]. Core advertising is the part of the business that follows these audiences.",
+        "Two secular offsets exist. Political advertising has become a larger and more regular spend: AdImpact projects $11.6B for the 2026 cycle, above both 2024 ($11.2B) and 2022 ($8.9B), with broadcast TV forecast at $5.6B or 48% [8]. And fee revenue continues to grow: Gray's retransmission revenue rose 6% to $366M and Fox's distribution revenue 9% [3][5]. Sinclair's distribution revenue rose just 1% [2].",
+        "WARC's forecast says global ad growth will slow to 8.4% in 2027 and 7.9% in 2028, with social, search and retail media taking 66.4% of 2026 spend [17]. Our read is that demand for broadcast reach will be sustained by live events, but that cyclical political spending flatters 2026 and flattens 2027.",
+        "Satellite radio is a separate demand story: Sirius XM added 5,000 self-pay subscribers in Q3 2026, ending with 31.26M, with churn at 1.5% [4]."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Rivalry is intense at the national level, where stations compete with YouTube, Netflix and cable for attention, and concentrated locally, where only a few licensed stations sell into each market [9]. Barriers to entry are high (FCC licences, network affiliations and news infrastructure), while the threat of new entrants comes mainly from digital platforms that need no licence. Substitutes are strong: streaming and social video take both viewers and ad budgets [17].",
+        "Buyer power sits with pay-TV distributors, and supplier power with networks and sports leagues, which take reverse compensation from stations. Scale improves the stations' hand: the preliminary injunction against Nexstar-Tegna rested on a finding that the combined company could raise retransmission fees and that distributors could be forced to comply with its demands [7]. That deal is the largest in the group (Tegna was bought for $6.2B) and it lifted Nexstar's Q3 net revenue to $2,133M [1][7].",
+        "Nexstar is the largest local group, followed by Gray at $972M and Sinclair at $893M of Q3 revenue [1][2][3]. We did not find a sourced market-share table. Moats are local news brands, network affiliation and carriage contracts, but they are eroding with the audience.",
+        "Fox is the distinct national story: its fiscal Q1 2027 revenue reached $4,571M and adjusted EBITDA $1,641M, with Tubi contributing to digital advertising [5]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation is the main swing factor. On 6 Aug 2026 the FCC voted 2-1 to repeal the 39% national television ownership cap and replace it with case-by-case review. It argued that broadcasters need scale to compete with digital platforms and that the cap failed to curb network power over affiliates [6]. Commissioner Gomez dissented.",
+        "Antitrust is a separate and tougher check. A federal judge in Sacramento granted a preliminary injunction on 17 April 2026 blocking the $6.2B Nexstar-Tegna merger until the antitrust suit by eight attorneys general and DirecTV is decided [7]. Nexstar consolidates Tegna's results but cannot integrate it, and trial on the merits is set for 6 July 2027 [1]. Its covenant treatment of synergies runs out on 19 Sep 2027 [1].",
+        "Political and technological factors also matter: platforms take most ad growth [17] and viewing continues to move to streaming [9]. We see AI as a more likely cost and discovery factor than a direct threat to the licensing model, but we have no sourced estimate."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Industry economics are those of a cyclical, fee-heavy, leveraged business. Damodaran's industry data (24 firms, Jan 2026) show a 38.1% gross margin, 13.3% operating margin before stock compensation and 2.1% net margin, with ROE of 4.0% [11][13]. Capex is only 42% of depreciation, so cash conversion is good when earnings are [15].",
+        "Operating leverage is large in election years. Nexstar's Q3 adjusted EBITDA rose 111% to $756M on a 78% rise in revenue, a 35.4% margin [1]. Gray's adjusted EBITDA rose 97% to $319M, and Sinclair's rose 113% to $213M on $136M of political revenue [2][3]. The same leverage works in reverse in odd years: Sinclair's guide puts 2026 adjusted EBITDA at $825M to $835M[2].",
+        "Free cash flow follows the cycle: Nexstar generated adjusted free cash flow of $1,101M in nine months [1], and repaid $786M of debt [1]. Sirius XM's nine-month free cash flow was $1,057M and it guides about $1.40B for the year [4]. Leverage constrains payouts: Nexstar made no buybacks in 2026 [1], and Damodaran shows gross debt/EBITDA of 3.9x [14]. We did not find an industry ROIC figure."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Reported earnings are at a cyclical peak, so forward growth needs care. FactSet says the Communication Services sector is the only sector with a negative aggregate EPS surprise for Q3 2026; its sector-level figures are not broken out for Broadcasting [10]. We found no consensus EPS figures for this sub-industry.",
+        "Company guidance gives the shape. Sinclair raised its 2026 adjusted EBITDA guide to $825M to $835M from $730M to $760M, but its core advertising range is $1,220M to $1,250M, down from the earlier $1,220M to $1,280M [2]. Gray guides Q4 core advertising down low to mid single digits and 2026 revenue of $3,695M to $3,720M [3]. Sirius XM raised its guide by $25M each for revenue (about $8.55B), adjusted EBITDA (about $2.65B) and free cash flow (about $1.40B) [4]. Fox gave no numeric full-year guidance [5].",
+        "Our view differs from the headline: earnings quality is poorer than the record political quarters suggest. Nexstar's Q3 net income was $250M on a record political quarter [1]. Core advertising fell 4% at Sinclair and rose just 1% at Gray [2][3], so 2027 comparisons without political spending will be hard."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "We found no sourced current forward multiple for Broadcasting. The best available industry data are Damodaran's January 2026 figures: a trailing P/E of 6.4x and a forward P/E of 17.5x for 24 firms [12]. The gap shows depressed trailing earnings recovering, but the dataset is almost a year old.",
+        "For context, the S&P 500 forward 12-month P/E was 18.3x on 13 Nov 2026, below its 5-year average of 19.8x and 10-year average of 19.1x [10]. FactSet's sector table, as extracted, gives the highest and lowest sector multiples (Consumer Discretionary 25.1x, Energy 12.2x) but did not list Communication Services [10]. Our read is that station groups trade on enterprise-value-to-EBITDA and free cash flow yield rather than P/E, because leverage is 4x to 6x [1][2][3].",
+        "On cash flow, Sirius XM's guide of about $1.40B of 2026 free cash flow is the clearest anchor in the group [4], and Nexstar's nine-month adjusted free cash flow was $1,101M [1]. We have not computed yields because we did not have verified market capitalisations. The key judgment is that two-year averaged earnings, not the peak 2026 figure, should be capitalised; election-year EBITDA overstates normal earnings."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "We could not find sourced ETF flow, short-interest or relative-performance data for the Broadcasting sub-industry, so we make no claims about positioning in numbers. Analyst sentiment at sector level is documented: FactSet says Communication Services has 72% Buy ratings among S&P 500 constituents and the second-largest implied price upside (+29.2%), though that sector is dominated by internet platforms [10].",
+        "Fundamental momentum is the clearer signal. Revisions at the sector level fell: FactSet notes the Communication Services sector's expected Q3 earnings growth decreased to 18.2% from 51.5% since 30 September after negative surprises from large platform companies, which are not broadcasters [10]. Within broadcasting, Sinclair and Sirius XM both raised guidance in the quarter [2][4].",
+        "Corporate actions are the other positioning cue. Nexstar bought back no shares in 2026 while paying down debt [1], Fox repurchased none in its September quarter after $250M a year earlier [5], and Sirius XM said it would meaningfully accelerate buybacks in 2027 [4]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Nexstar Media Group Reports Record Quarterly Net Revenue of $2.1 Billion (Q3 2026)",
+      "publisher": "Nexstar (via Webull)",
+      "url": "https://www.webull.com/news/15871082127072256",
+      "date": "2026-11-05"
+    },
+    {
+      "n": 2,
+      "title": "Sinclair Reports Third Quarter 2026 Financial Results",
+      "publisher": "Sinclair, Inc. (via Finviz)",
+      "url": "https://finviz.com/news/415768/sinclair-reports-third-quarter-2026-financial-results",
+      "date": "2026-11-04"
+    },
+    {
+      "n": 3,
+      "title": "Gray Media Announces Third Quarter Financial Results",
+      "publisher": "Gray Media (via Finviz)",
+      "url": "https://finviz.com/news/418214/gray-media-announces-third-quarter-financial-results",
+      "date": "2026-11-06"
+    },
+    {
+      "n": 4,
+      "title": "Sirius XM Holdings Form 8-K: third quarter 2026 earnings release",
+      "publisher": "U.S. SEC (Sirius XM)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000908937/000090893726000027/siriq32026earningsrelease.htm",
+      "date": "2026-10-29"
+    },
+    {
+      "n": 5,
+      "title": "Fox Reports First Quarter Fiscal 2027 Revenue of $4.57 Billion",
+      "publisher": "Fox Corporation (via Finviz)",
+      "url": "https://finviz.com/news/413105/fox-reports-first-quarter-fiscal-2027-revenue-of-457-billion-net-income-of-957-million-and-adjusted-ebitda-of-164-billion",
+      "date": "2026-11-02"
+    },
+    {
+      "n": 6,
+      "title": "FCC Report and Order FCC 26-53 on the national television ownership cap (press release)",
+      "publisher": "Federal Communications Commission",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-424076A1.txt",
+      "date": "2026-08-06"
+    },
+    {
+      "n": 7,
+      "title": "Federal judge blocks Nexstar-Tegna merger until antitrust lawsuit is resolved",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/federal-judge-blocks-nexstar-tegna-merger-until-antitrust-lawsuit-is-resolved",
+      "date": "2026-04-18"
+    },
+    {
+      "n": 8,
+      "title": "Political ad spending, broadcast TV, 2026 midterm (AdImpact tracker)",
+      "publisher": "TheDesk.net",
+      "url": "https://thedesk.net/2026/08/political-ad-spending-broadcast-tv-2026-midterm/",
+      "date": "2026-08"
+    },
+    {
+      "n": 9,
+      "title": "TV viewing cools off in Nielsen's August Gauge",
+      "publisher": "Nielsen",
+      "url": "https://www.nielsen.com/news-center/2026/tv-viewing-cools-off-in-nielsens-august-gauge-reports-as-sports-take-a-breather-and-school-resumes/",
+      "date": "2026-10-22"
+    },
+    {
+      "n": 10,
+      "title": "FactSet Earnings Insight, 13 November 2026",
+      "publisher": "FactSet",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf",
+      "date": "2026-11-13"
+    },
+    {
+      "n": 11,
+      "title": "Margins by Sector (US), data as of January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+      "date": "2026-01"
+    },
+    {
+      "n": 12,
+      "title": "PE Ratios by Sector (US), data as of January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html",
+      "date": "2026-01"
+    },
+    {
+      "n": 13,
+      "title": "Return on Equity by Sector (US), data as of January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html",
+      "date": "2026-01"
+    },
+    {
+      "n": 14,
+      "title": "Debt and Leverage by Sector (US), data as of January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html",
+      "date": "2026-01"
+    },
+    {
+      "n": 15,
+      "title": "Capital Expenditures by Sector (US), data as of January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html",
+      "date": "2026-01"
+    },
+    {
+      "n": 16,
+      "title": "Fed minutes, October 2026",
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/fed-minutes-october-2026/",
+      "date": "2026-11-18"
+    },
+    {
+      "n": 17,
+      "title": "WARC global ad spending forecast, Q3 2026 revision",
+      "publisher": "TheDesk.net (WARC)",
+      "url": "https://thedesk.net/2026/10/warc-global-ad-spending-forecast-2026-revised/",
+      "date": "2026-10"
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "code": "50201040",
+  "added": "2026-11-29",
+  "asOf": "2026-11-13",
+  "summary": "Publishing has split in two. Scaled subscription franchises are compounding: the New York Times added about 420,000 digital subscribers in Q3 2026 and grew total revenue 9.7% to $768.5M [1], while News Corp's segment EBITDA rose 19% [2]. Ad-funded local news is shrinking: USA TODAY Co's revenue fell 7.4%, its digital advertising fell 13.9% on weaker search traffic, and it cut guidance [4][17]. Pearson is accelerating, at 6% underlying growth in Q3 [5]. Search disruption and AI licensing are the open questions [7][8].",
+  "metrics": [
+    {
+      "label": "NYT total revenue, Q3 2026",
+      "value": "$768.5M (+9.7%)",
+      "context": "13.22M digital-only subscribers, 420K net adds; adjusted operating margin 19.5%",
+      "source": 1
+    },
+    {
+      "label": "NYT digital-only ARPU",
+      "value": "$9.93 (+1.4%)",
+      "context": "Q3 2026; up from promotional-to-full-price moves and tenured-subscriber price rises",
+      "source": 1
+    },
+    {
+      "label": "News Corp Q1 FY2027 revenue",
+      "value": "$2.281B (+6%)",
+      "context": "Total segment EBITDA $403M, +19%; quarter ended 30 Sep 2026",
+      "source": 2
+    },
+    {
+      "label": "USA TODAY Co Q3 2026 revenue",
+      "value": "$519.2M (-7.4%)",
+      "context": "Digital 48.0% of revenue; adjusted EBITDA $36.6M; first-lien net leverage 2.5x",
+      "source": 4
+    },
+    {
+      "label": "Pearson underlying revenue growth, Q3 2026",
+      "value": "6%",
+      "context": "9M 5%; 2026 adjusted operating profit guide £650M to £675M",
+      "source": 5
+    },
+    {
+      "label": "US publishing revenue, 2025 (AAP)",
+      "value": "$33.4B (+2.5%)",
+      "context": "Trade $21.7B, +2.7%; higher education course materials $4.7B, +8.5%",
+      "source": 6
+    },
+    {
+      "label": "Publishing & Newspapers operating margin (Damodaran)",
+      "value": "11.0%",
+      "context": "19 firms; gross margin 50.4%; ROE 13.8%; data as of Jan 2026",
+      "source": 10
+    },
+    {
+      "label": "Publishing & Newspapers forward P/E (Damodaran)",
+      "value": "13.5x",
+      "context": "Trailing P/E 18.6x; S&P 500 forward P/E was 18.3x on 13 Nov 2026 per FactSet",
+      "source": 11
+    }
+  ],
+  "watch": [
+    "Search and AI referral traffic: USA TODAY Co's indirect digital advertising fell 32% on shifts in search traffic, and a UK trade-body study projects Google referrals to its sample halving by Q3 2027 if the trend holds [17][7].",
+    "AI licensing and litigation: the New York Times is in a consolidated AI copyright case and booked $3.8M of generative AI litigation costs in Q3, while News Corp discloses partners but no licensing values [1][3][8].",
+    "Subscriber pricing: NYT digital-only ARPU grew just 1.4% and was a cent below Q2, so volume must carry growth [1][18].",
+    "The Anthropic book settlement could add one-off income: HarperCollins is a class member, but News Corp has not recognised any gain [3].",
+    "Pearson's four-unit reorganisation from January 2027 and its December investor seminar on Virtual Schools [5]."
+  ],
+  "bellwethers": [
+    "News Corp",
+    "New York Times",
+    "Pearson",
+    "USA TODAY Co",
+    "Scholastic",
+    "Lee Enterprises"
+  ],
+  "basics": {
+    "intro": "Publishers create and sell written content. Newspaper and magazine companies earn from subscriptions and advertising; book publishers sell books and audio to retailers and libraries; education publishers sell textbooks, courses and tests to schools, universities and learners. GICS places newspapers, magazines, books and educational and professional publishing here, but excludes advertising agencies (Advertising) and digital platforms (Interactive Media). Today the profit pool is shifting from print and ads towards digital subscriptions, licensing and learning services.",
+    "products": [
+      {
+        "name": "News subscriptions",
+        "what": "Paid digital access to news, games, cooking and other products, often bundled.",
+        "examples": "New York Times, Wall Street Journal"
+      },
+      {
+        "name": "Advertising",
+        "what": "Display, video and affiliate advertising on publisher sites and in print, increasingly dependent on search and social referral traffic.",
+        "examples": "USA TODAY Network, local newspapers"
+      },
+      {
+        "name": "Book publishing",
+        "what": "Trade books sold through bookstores and online, plus audiobooks and e-books, earning from frontlist releases and a long backlist.",
+        "examples": "HarperCollins"
+      },
+      {
+        "name": "Educational publishing and assessment",
+        "what": "Courses, digital learning platforms, textbooks and qualifications testing sold to schools and learners.",
+        "examples": "Pearson"
+      },
+      {
+        "name": "Licensing and data",
+        "what": "Selling content to technology companies, aggregators and data users, including for AI training and display.",
+        "examples": "News Corp content deals, Wirecutter referral and licensing revenue"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Digital-only subscriber",
+        "meaning": "A reader who pays for online access without print. Subscriber counts and average revenue per user are the main growth metrics for news publishers."
+      },
+      {
+        "term": "ARPU",
+        "meaning": "Average revenue per user: subscription revenue divided by subscribers. It shows pricing power and the effect of discount offers and bundles."
+      },
+      {
+        "term": "Bundle",
+        "meaning": "Selling news, games, cooking or sports under one subscription, which raises retention but can lower revenue per subscriber."
+      },
+      {
+        "term": "Frontlist and backlist",
+        "meaning": "Frontlist is new releases, which drive spending and returns risk; backlist is older titles that sell steadily at higher margins."
+      },
+      {
+        "term": "Same-store revenue",
+        "meaning": "Revenue excluding acquisitions and disposals, so shrinking newspaper groups can show the true underlying trend."
+      },
+      {
+        "term": "Underlying revenue growth",
+        "meaning": "Growth at constant exchange rates and excluding disposals. Pearson and other UK publishers report it."
+      },
+      {
+        "term": "Paywall",
+        "meaning": "A system that requires payment to read most articles. It trades some audience for subscription revenue."
+      },
+      {
+        "term": "Search referral traffic",
+        "meaning": "Readers arriving from search engines. It drives advertising and subscriber acquisition, and is exposed to AI summaries that answer without a click."
+      },
+      {
+        "term": "Content licensing",
+        "meaning": "Fees for allowing others, such as AI developers or aggregators, to use a publisher's content. It is a growing but poorly disclosed revenue line."
+      },
+      {
+        "term": "Adjusted operating profit",
+        "meaning": "Operating profit before one-off items and certain non-cash charges. It is the profit measure publishers guide to."
+      },
+      {
+        "term": "Print decline",
+        "meaning": "The steady fall in printed circulation and print advertising, which funds shrinking cost bases and drives restructuring."
+      },
+      {
+        "term": "Returns",
+        "meaning": "Unsold books sent back by retailers for credit. Higher returns can reduce a book publisher's reported sales and profits."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Subscriber growth and pricing",
+        "how": "More paying readers and price rises lift recurring revenue; bundles and promotions can slow revenue per subscriber."
+      },
+      {
+        "name": "Search and platform traffic",
+        "how": "Changes in search results and AI answers change how many readers arrive, which hits advertising and acquisition costs."
+      },
+      {
+        "name": "Print decline and cost cuts",
+        "how": "Falling print revenue forces cost programmes. Margins hold only if cuts keep pace with revenue."
+      },
+      {
+        "name": "Consumer book demand",
+        "how": "Hit titles and the release calendar swing revenue, while backlist and audio add stable income."
+      },
+      {
+        "name": "Education budgets and tests",
+        "how": "Government and school spending, enrolment and exam demand drive education publishers' revenue and contract wins."
+      },
+      {
+        "name": "AI deals and litigation",
+        "how": "Licensing fees add revenue; legal costs and the risk of free reuse of content reduce the value of archives."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes from subscriptions, advertising, book sales, licensing and, for education publishers, courses and testing. At NYT, Q3 2026 subscription revenue was $547.5M and advertising $142.6M of $768.5M in revenue [1]. Pearson's growth came from assessment, virtual learning and higher education [5].",
+      "Customers are readers, advertisers, retailers and libraries, schools and universities, and technology firms licensing content. News Corp's Dow Jones circulation and licensing revenue rose 8% to $268M in the quarter [3]. USA TODAY Co reported 161 million average monthly unique visitors in Q3 2026 [17].",
+      "Main costs are journalism and editorial staff, printing and distribution, author royalties and inventory, technology and marketing. NYT guides adjusted operating costs up 6% to 8% in Q4 2026 [1]. USA TODAY Co launched a $100M annualised cost reduction programme [4].",
+      "Pricing power depends on content uniqueness. NYT's digital-only ARPU is $9.93, up 1.4%, while USA TODAY Co's digital-only ARPU rose 23% to $10.82 [1][17]. Commodity news has little pricing power; scarce franchises and learning credentials do.",
+      "Key assets are brands, archives, intellectual property and subscriber relationships; liabilities are debt, pensions and unearned subscription revenue. NYT held $1.26B of cash and securities at 30 Sep 2026 [1]; USA TODAY Co had $952.9M of debt principal and $68.2M of cash [4].",
+      "The industry is asset-light compared with most of the economy. Damodaran shows capex at 69% of depreciation and net capex of -0.6% of sales as of Jan 2026 [14]. Print plants and inventory are the physical assets, and the cost pressure is mostly people and technology."
+    ],
+    "overview": [
+      "US publishing of books and course materials was $33.4B in 2025, up 2.5%, per the Association of American Publishers [6]. We did not find a single sourced global total for news and magazine publishing. WARC does not break out publishing in the figures we opened [16].",
+      "Main segments in the AAP data: trade (consumer) books $21.7B, PreK-12 materials $5.2B, higher education course materials $4.7B, professional and scholarly $1.3B and university presses $368M [6]. News publishing is tracked separately by company, from NYT and News Corp to local chains [1][2][4].",
+      "Publishers sit between creators and readers: authors and journalists supply content; retailers, schools, advertisers and platforms are the customers. Platforms such as Google also control the traffic, which makes them the key intermediary [4][7].",
+      "The industry moved from print sales and advertising to digital subscriptions. Digital formats were 14.2% of US book revenue in 2025 and 21.5% of trade [6], and digital revenue was 48.0% of USA TODAY Co's Q3 2026 total [4].",
+      "Production and sales are concentrated in the US and UK, and Pearson is global. We found no sourced regional split, though News Corp's reported growth included a 2% currency benefit [2]."
+    ],
+    "competition": [
+      "There are a small number of scaled global publishers and many regional ones. This brief names News Corp, NYT, Pearson and USA TODAY Co; we did not find a sourced count of firms, though Damodaran's dataset covers 19 US-listed Publishing & Newspapers firms [10].",
+      "Market leaders by franchise are NYT in subscriptions (13.76M total subscribers [1]), and News Corp, whose Dow Jones and HarperCollins span news and books [2][3]. We did not find sourced market-share tables for the industry.",
+      "The industry is fragmented overall but increasingly polarised. Large franchises gain subscribers while local newspapers consolidate and cut costs, as USA TODAY Co's revenue fell 7.4% [1][4].",
+      "Barriers to entry are low for content and high for trusted brands, distribution and scale in subscriptions. Anyone can publish, but audience acquisition depends on search and platform algorithms [7].",
+      "Scale helps with bundles and marketing: NYT can spread content costs over 13.22M digital-only subscribers, and News Corp spreads costs across Dow Jones and book publishing [1][2]. Small local publishers lack that scale [4].",
+      "Content is differentiated at the top (investigative news, financial data, bestselling authors) and commoditised below it. USA TODAY Co's indirect digital advertising fell 32%, which shows how little control commodity content has over traffic [17].",
+      "Platforms and AI developers hold bargaining power over distribution and traffic; readers hold it over subscriptions given abundant free news. News Corp names OpenAI and Meta as licensing partners, but discloses no values, which shows publishers still lack clear pricing power [3]."
+    ],
+    "drivers": [
+      "Revenue growth is driven by subscriber additions and price, digital advertising, book demand, education contracts and licensing. NYT added about 420,000 net digital-only subscribers in Q3, and Pearson's virtual learning grew 13% [1][5].",
+      "Operating margins depend on the print mix, subscriber scale and cost discipline. NYT's adjusted operating margin was 19.5% [1], while USA TODAY Co's adjusted EBITDA margin was about 7.0% on our calculation [4]. Damodaran's industry operating margin is 11.0% [10].",
+      "Key cost variables are staff, paper and printing, marketing to acquire subscribers, royalties and technology. Print and commercial revenue at USA TODAY Co fell 9.4% to $269.9M, so fixed print costs weigh on margins [17].",
+      "Rate sensitivity is moderate: publishers carry less debt than most media. Damodaran shows debt to market capital of 18.9% [13]. The Fed held at 3.75% to 4.00% on 28 Oct 2026, with more hikes expected, which matters most for leveraged local chains [15].",
+      "Sensitivity to GDP and inflation is mainly through advertising and consumer spending. WARC forecasts 2026 global advertising up 11.9%, but platforms take most of it [16]. NYT's print advertising fell 4.3% while digital advertising grew 12% [1][18].",
+      "Mixed. Subscriptions at scale are secular growth businesses, education is steadier, advertising is cyclical, and print is in structural decline. News Corp's real estate arm adds a cyclical housing element [2]."
+    ],
+    "financials": [
+      "Revenue growth varies widely: NYT +9.7%, News Corp +6%, Pearson +6% underlying, USA TODAY Co -7.4% in the latest quarter [1][2][4][5]. We found no sourced consensus EPS growth for the sub-industry.",
+      "Damodaran's Jan 2026 data show a 50.4% gross margin, 11.0% pre-stock-compensation operating margin and 8.2% net margin for 19 Publishing & Newspapers firms [10]. NYT's adjusted operating margin was 19.5% [1].",
+      "Returns are decent: Damodaran shows ROE of 13.8% as of Jan 2026 [12]. We did not find a sourced industry ROIC figure in that dataset.",
+      "Leverage is modest on average: debt to market capital is 18.9% and debt/EBITDA 2.67x in Damodaran's data [13]. USA TODAY Co has first-lien net leverage of 2.5x, while NYT holds $1.26B of cash and securities [1][4].",
+      "Free cash flow is solid at the leaders and thin at the laggards. USA TODAY Co's Q3 free cash flow was $4.3M and it guides full-year free cash flow lower [4]. News Corp said free cash flow is second-half weighted and kept its full-year view [2].",
+      "Capex is light: Damodaran shows net capex of -0.6% of sales and capex at 69% of depreciation [14]. USA TODAY Co had operating cash flow of $16.7M in Q3 [4].",
+      "Damodaran's January 2026 data give Publishing & Newspapers a trailing P/E of 18.6x and forward P/E of 13.5x [11]. The S&P 500 forward P/E was 18.3x on 13 Nov 2026 [9]."
+    ],
+    "risks": [
+      "Regulation and legislation include copyright law and antitrust. NYT and other news organisations are plaintiffs in a consolidated AI copyright case where a judge upheld an order requiring OpenAI to turn over 20 million anonymised ChatGPT logs [8]. USA TODAY Co's Google ad-tech trial is set for 5 April 2027 [4].",
+      "AI and search change are the biggest technology risk. A UK trade-body study of 147 domains found Google referrals falling about 5% a quarter at news publishers and 18% at consumer and B2B publishers, with a simple extrapolation of halving by Q3 2027 [7]. The study's author has a stake in the outcome.",
+      "Demographics matter through reading habits and school enrolment: we did not find sourced figures. Education publishers face funding-driven demand, with PreK-12 materials down 2.5% in 2025 [6].",
+      "Consumer behaviour is shifting to video, audio and social. USA TODAY Co's monthly unique visitors were 161M against 187M a year earlier [17]. NYT's ARPU was a cent below Q2 [18].",
+      "New competitors include AI assistants and creator platforms that answer questions without sending readers back. Pearson's English Language Learning revenue fell 4% in nine months [5].",
+      "Geopolitical and supply-chain risks are limited; News Corp expects free cash flow to be second-half weighted [2].",
+      "Substitutes for print are digital news, newsletters, podcasts and AI summaries; for textbooks, digital courses. Print advertising at NYT fell 4.3% [18]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Scaled subscription bundles can keep adding subscribers: NYT added about 420,000 digital subscribers in Q3 [1].",
+        "Licensing, including AI deals and settlements, could add a new revenue line; the Anthropic book settlement received final approval in July 2026 [3].",
+        "Education and assessment demand is accelerating at Pearson, with Q3 growth of 6% and Assessment & Qualifications up 10% [5].",
+        "Cost programmes such as USA TODAY Co's $100M plan can protect margins as print declines [4]."
+      ],
+      "threats": [
+        "AI answers and search changes could cut referral traffic and weaken advertising and acquisition [4][7].",
+        "Print decline continues: USA TODAY Co's print and commercial revenue fell 9.4% [17].",
+        "Litigation could take years and free reuse of content is not ruled out [8].",
+        "Subscription pricing power may flatten: NYT's ARPU growth was only 1.4% [1]."
+      ],
+      "assessment": "We think publishing's next three to five years will widen the gap between winners and losers. Brands with distinct content and direct relationships (NYT, Dow Jones, HarperCollins, Pearson's testing) are compounding subscribers, pricing or contracts, and can invest in bundles and licensing. Commodity and local publishers depend on search and print, and face falling traffic and revenue, as USA TODAY Co's guidance cut shows. AI is both threat and revenue source, but licensing values are mostly undisclosed, so we cannot size it. The legal outcome in the consolidated AI copyright cases is the key swing factor for archive value. Subscription growth looks durable but is slowing in revenue per user, so volume must keep delivering."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Publishing sits late in the cycle but is less rate-sensitive than most media, because the leaders carry little debt and sell recurring subscriptions. The Fed held at 3.75% to 4.00% on 28 Oct 2026 in a 10-2 vote, with two dissenters wanting a hike, and the minutes show almost all officials expect further increases. October consumer prices rose 0.4% [15]. Higher rates matter most for leveraged local chains: USA TODAY Co has $952.9M of debt and $68.2M of cash [4], while NYT holds $1.26B of cash and securities [1].",
+        "Advertising is the cyclical part. WARC forecasts global ad spend up 11.9% in 2026 to $1.34 trillion, but social, search and retail media take 66.4% of it [16]. At NYT, digital advertising grew 12% yet missed management's August guidance of mid-to-high-teens growth, and print advertising fell 4.3% [18]. USA TODAY Co said same-store revenue will fall in the mid-single digits in 2026 [4]. We read the consumer backdrop as supportive for subscriptions and education but unhelpful for ad-funded local news.",
+        "Currency affects global publishers: News Corp's reported revenue growth of 6% included a currency benefit of $43M [2]. Pearson guides at constant exchange rates of £:$ 1.35 [5]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Structural demand is bifurcated. US publishing of books and course materials reached $33.4B in 2025, up 2.5%, with trade books up 2.7% to $21.7B, higher education materials up 8.5% to $4.7B and PreK-12 down 2.5% [6]. Digital formats were 14.2% of revenue, and audio and e-books grew 5.3% and 3.2% [6]. Demand for books is relatively stable and rarely collapses in downturns.",
+        "News demand is shifting to paid digital. NYT had 13.22M digital-only subscribers and added about 420,000 in Q3, up from about 280,000 in Q2 [18]. By contrast, USA TODAY Co's digital advertising fell 13.9% and its monthly unique visitors fell to 161M from 187M [17].",
+        "Learning is the third pool: Pearson's underlying revenue grew 6% in Q3 2026, with Assessment & Qualifications up 10% and Virtual Learning up 13%, while English Language Learning fell 5% [5].",
+        "We think long-term demand for trusted content is intact, but the revenue model is being rewritten around subscriptions, licensing and learning, while the traffic that supported advertising is eroding [4][7]."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Rivalry is intense among free and paid news sources, and the threat of substitutes is high from video, social media and AI answers. Buyer power is high for readers, who can choose free alternatives, and for advertisers, who can move to platforms. Supplier power is moderate: authors and star journalists matter, and platforms control traffic. Barriers to entry are low for content, but building a trusted subscription brand takes years [7].",
+        "Concentration is low overall but growing at the top. NYT reported 13.76M total subscribers, and News Corp's Dow Jones and HarperCollins give it breadth across news and books [1][2]. We did not find a sourced share table. Local chains such as USA TODAY Co are being squeezed: its Q3 total revenue fell 7.4% and its guidance was cut [4].",
+        "Pricing power follows differentiation. NYT's ARPU rose only 1.4% [1], while USA TODAY Co's rose 23% to $10.82 from a low base [4]. Licensing counterparts show a weak hand: News Corp names OpenAI and Meta as partners, but has not disclosed the values [3].",
+        "Moats are brand, archive, bundle and, in education, accreditation and test contracts. Pearson's Assessment & Qualifications growth of 10% in Q3 reflects new contracts [5]. Platform dependence is the weak point [7]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Technology is the main force. Google's AI features reduce clicks to publishers; the AOP study of eight UK groups across 147 domains found a quarterly decline of about 5% for news publishers and about 18% for consumer and B2B publishers, and extrapolates to a halving of Google referrals by Q3 2027 [7]. The author, the trade body's managing director, has a stake in the argument, and the extrapolation is from one quarter-on-quarter change [7]. USA TODAY Co's indirect digital advertising fell 32%, which it attributed to changes in consumer search and other factors [17].",
+        "Legal and regulatory factors are active. A magistrate judge ordered OpenAI to hand over 20 million anonymised ChatGPT logs in a consolidated copyright case, and a district judge upheld the order in January 2026 [8]. NYT booked $3.8M of generative AI litigation costs in Q3 [1]. The Anthropic $1.5B book settlement received final court approval in July 2026, and HarperCollins is a class member, though News Corp has recognised no gain [3]. USA TODAY Co's ad-tech case against Google goes to trial on 5 April 2027 [4].",
+        "Political and economic factors are less direct: government education budgets affect Pearson, and press freedom and local-news support vary by country. We found no sourced data on public funding for news in this research."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Publishing economics are those of content with high gross margins and variable operating margins. Damodaran's industry data for 19 firms (Jan 2026) show a 50.4% gross margin, 11.0% operating margin and 8.2% net margin, ROE of 13.8% and debt to capital of 18.9% [10][12][13]. NYT's Q3 adjusted operating profit was $149.6M, up 13.9%, at a 19.5% margin [1]. USA TODAY Co's adjusted EBITDA was $36.6M, about 7.0% of revenue on our calculation [4].",
+        "Operating leverage works both ways. When subscribers grow on a fixed content cost base, margins widen: NYT's margin rose about 80 basis points [1], and News Corp's segment EBITDA grew 19% on 6% revenue growth [2]. When print revenue falls, the same fixed costs hurt, which is why USA TODAY Co is cutting $100M of annual costs [4].",
+        "Free cash flow is strong where subscription revenue dominates and weak where print dominates. NYT repurchased about $79.1M of stock in Q3 and has about $146.0M authorised [1]. USA TODAY Co's Q3 free cash flow was $4.3M and it expects full-year free cash flow to fall [4]. Pearson guides 90% to 100% free cash flow conversion [5]. Capital intensity is low: capex is 69% of depreciation [14]. We did not find an industry ROIC figure."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Guidance shows divergence. NYT guides Q4 2026 digital-only subscription revenue up 12% to 15%, total subscription revenue up 9% to 11% and adjusted operating costs up 6% to 8% [1]. Pearson narrowed 2026 adjusted operating profit to £650M to £675M from £640M to £685M, with mid-single-digit underlying revenue growth [5]. USA TODAY Co cut its outlook, now expecting same-store revenue to fall mid-single digits, with adjusted EBITDA and free cash flow lower than 2025, though net income is expected to grow [4].",
+        "News Corp's quarter was strong: revenue rose 6% to $2.281B and segment EBITDA by 19% to $403M, and management expects continued strong revenue performance in digital, Dow Jones and books [2]. News Media EBITDA fell 40% to $18M, showing the drag from print [3].",
+        "FactSet shows Communication Services as a sector reporting revenue growth of 16.0% in Q3 2026, with Media industry revenue up 10%, but it does not break out Publishing, and we found no consensus EPS for the sub-industry [9]. Our view: expectations are least demanding for the local chains and highest for NYT, whose own digital ad miss and slowing ARPU show that even leaders face a deceleration [1]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "We found no sourced current forward multiple for the Publishing sub-industry. The best available industry data are Damodaran's January 2026 figures: trailing P/E of 18.6x and forward P/E of 13.5x for 19 firms [11]. A forward multiple below trailing implies earnings growth expectations, but that is almost a year-old dataset.",
+        "The market as a whole is at 18.3x forward earnings, below its 5-year average of 19.8x and 10-year average of 19.1x on 13 Nov 2026 [9]. If the publishing group's 13.5x were still current, it would be at a discount to the market, which we think reflects the weight of structurally challenged local chains in the data rather than the leaders.",
+        "Cash returns are one anchor. NYT repurchased $79.1M of shares in Q3 and has $1.26B of cash and securities [1], and USA TODAY Co plans to be opportunistic on its $96.9M authorisation [4]. We have not computed yields because we did not have verified market capitalisations. Growth implied by price for NYT is likely to be high relative to peers, but we cannot quantify it with sourced prices."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "We could not find sourced ETF flow, short-interest or relative-performance data for Publishing, so we do not quantify positioning. At the sector level, FactSet says Communication Services has the second-largest upside between analyst target prices and closing prices (+29.2%) and the highest share of Buy ratings (72%), but the sector is dominated by internet platforms rather than publishers [9].",
+        "Company behaviour gives signals. NYT keeps repurchasing shares and holds $1.26B of cash [1]. USA TODAY Co has a $100M cost reduction programme and plans opportunistic buybacks, while cutting its outlook [4]. Pearson narrowed its profit range and announced a reorganisation into four business units, with about £50M of one-off costs [5].",
+        "Momentum in fundamentals is positive at NYT, News Corp and Pearson, negative at USA TODAY Co [1][2][4][5]. Breadth within the industry is therefore narrow: a handful of scaled franchises are growing while the broad group is not."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "New York Times Co Form 8-K: third quarter 2026 results",
+      "publisher": "U.S. SEC (New York Times Company)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000071691/000007169126000039/pressrelease9302026.htm",
+      "date": "2026-11-04"
+    },
+    {
+      "n": 2,
+      "title": "News Corp (NWS) Q1 2027 earnings summary",
+      "publisher": "Quartr",
+      "url": "https://quartr.com/events/news-corporation-nws-q1-2027_3YA3HGiT",
+      "date": "2026-11-05"
+    },
+    {
+      "n": 3,
+      "title": "News Corp's news media profit drops 40% to $18M in a record quarter",
+      "publisher": "PPC Land",
+      "url": "https://ppc.land/news-corps-news-media-profit-drops-40-to-18m-in-a-record-quarter/",
+      "date": "2026-11"
+    },
+    {
+      "n": 4,
+      "title": "USA TODAY Co announces third quarter results, $100 million cost reduction program",
+      "publisher": "USA TODAY Co (via Finviz)",
+      "url": "https://finviz.com/news/416938/usa-today-co-announces-third-quarter-results-100-million-cost-reduction-program-plans-to-opportunistically-repurchase-shares",
+      "date": "2026-11-05"
+    },
+    {
+      "n": 5,
+      "title": "Pearson 2026 nine month trading update (unaudited)",
+      "publisher": "Pearson (via Finviz)",
+      "url": "https://finviz.com/news/406136/pearson-2026-nine-month-trading-update-unaudited",
+      "date": "2026-10-22"
+    },
+    {
+      "n": 6,
+      "title": "AAP StatShot annual report: publishing revenues totaled $33.4 billion for calendar year 2025",
+      "publisher": "Association of American Publishers",
+      "url": "https://publishers.org/news/aap-statshot-annual-report-publishing-revenues-totaled-33-4-billion-for-calendar-year-2025/",
+      "date": "2026-08-10"
+    },
+    {
+      "n": 7,
+      "title": "Google search traffic to leading UK publishers set to halve by Q3 2027",
+      "publisher": "Press Gazette",
+      "url": "https://pressgazette.co.uk/comment-analysis/google-search-traffic-to-leading-uk-publishers-set-to-halve-by-q3-2027/",
+      "date": "2026-07-20"
+    },
+    {
+      "n": 8,
+      "title": "OpenAI must turn over 20 million ChatGPT logs, judge affirms",
+      "publisher": "Bloomberg Law",
+      "url": "https://news.bloomberglaw.com/litigation/openai-must-turn-over-20-million-chatgpt-logs-judge-affirms",
+      "date": "2026-01-05"
+    },
+    {
+      "n": 9,
+      "title": "FactSet Earnings Insight, 13 November 2026",
+      "publisher": "FactSet",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf",
+      "date": "2026-11-13"
+    },
+    {
+      "n": 10,
+      "title": "Margins by Sector (US), data as of January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+      "date": "2026-01"
+    },
+    {
+      "n": 11,
+      "title": "PE Ratios by Sector (US), data as of January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html",
+      "date": "2026-01"
+    },
+    {
+      "n": 12,
+      "title": "Return on Equity by Sector (US), data as of January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html",
+      "date": "2026-01"
+    },
+    {
+      "n": 13,
+      "title": "Debt and Leverage by Sector (US), data as of January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html",
+      "date": "2026-01"
+    },
+    {
+      "n": 14,
+      "title": "Capital Expenditures by Sector (US), data as of January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html",
+      "date": "2026-01"
+    },
+    {
+      "n": 15,
+      "title": "Fed minutes, October 2026",
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/fed-minutes-october-2026/",
+      "date": "2026-11-18"
+    },
+    {
+      "n": 16,
+      "title": "WARC global ad spending forecast, Q3 2026 revision",
+      "publisher": "TheDesk.net (WARC)",
+      "url": "https://thedesk.net/2026/10/warc-global-ad-spending-forecast-2026-revised/",
+      "date": "2026-10"
+    },
+    {
+      "n": 17,
+      "title": "USA TODAY Co cuts $100 million in annual costs after search hits ad sales",
+      "publisher": "PPC Land",
+      "url": "https://ppc.land/usa-today-co-cuts-100-million-in-annual-costs-after-search-hits-ad-sales/",
+      "date": "2026-11-05"
+    },
+    {
+      "n": 18,
+      "title": "New York Times digital ad sales gain 12%, below its own forecast",
+      "publisher": "PPC Land",
+      "url": "https://ppc.land/new-york-times-digital-ad-sales-gain-12-below-its-own-forecast/",
+      "date": "2026-11-04"
+    }
+  ]
+}
