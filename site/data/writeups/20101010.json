@@ -1,0 +1,430 @@
+{
+  "code": "20101010",
+  "added": "2026-11-30",
+  "asOf": "2026-11-27",
+  "summary": "Aerospace & Defense is in a rare double upcycle: record backlogs and rising government budgets on the defense side, and a sold-out commercial aircraft market on the civil side. RTX raised 2026 adjusted EPS guidance to $7.65-$7.75 on a $340B backlog [1], Lockheed's backlog hit a record $292.0B [2], and GE Aerospace raised guidance again [5]. The weak spots are Boeing, which lost $697M in commercial airplanes in Q3 [3], and Airbus's negative nine-month free cash flow [6]. Valuation is rich: Damodaran's US group trades at 45.87x forward earnings [8] and the iShares sector ETF at 34.10x trailing earnings [15], yet is down 3.65% YTD [15].",
+  "metrics": [
+    {
+      "label": "RTX backlog (30 Sep 2026)",
+      "value": "$340B",
+      "context": "$176B commercial, $164B defense; Q3 sales $25.0B, up 11%",
+      "source": 1
+    },
+    {
+      "label": "Lockheed Martin backlog (Q3 2026)",
+      "value": "$292.0B",
+      "context": "Record, up 27% from Q2; segment operating margin 10.8%",
+      "source": 2
+    },
+    {
+      "label": "Boeing total backlog (30 Sep 2026)",
+      "value": "$745B",
+      "context": "Over 6,300 commercial airplanes; commercial airplanes operating margin -6.5% in Q3",
+      "source": 3
+    },
+    {
+      "label": "Airbus commercial backlog (30 Sep 2026)",
+      "value": "9,310 aircraft",
+      "context": "547 deliveries in 9M 2026; guidance of about 870 for the year",
+      "source": 6
+    },
+    {
+      "label": "Global military spending (2025)",
+      "value": "$2,887B",
+      "context": "Up 2.9% real, 2.5% of world GDP; Europe $864B, up 14%",
+      "source": 13
+    },
+    {
+      "label": "Aerospace/Defense operating margin (Damodaran, US)",
+      "value": "8.65%",
+      "context": "Pre-tax unadjusted, 79 firms, as of Jan 2026; net margin 4.99%",
+      "source": 7
+    },
+    {
+      "label": "Aerospace/Defense forward P/E (Damodaran, US)",
+      "value": "45.87x",
+      "context": "79 firms, as of Jan 2026; trailing 92.80x; distorted by depressed earnings at some firms",
+      "source": 8
+    },
+    {
+      "label": "Industrials sector forward P/E (S&P 500)",
+      "value": "22.5x",
+      "context": "Sector, not sub-industry; S&P 500 18.3x; as of 13 Nov 2026",
+      "source": 14
+    }
+  ],
+  "watch": [
+    "Lockheed's F-35 Lot 20 costs now exceed contractual funding while negotiations with the US government continue, which could weigh on results without added funding [2].",
+    "Boeing's 737 is progressing toward a stable 47 per month and the 777X is still targeted for first delivery in 2027; slips would delay cash generation [3].",
+    "US defense spending could reach $1.5 trillion in 2027 only if the latest budget proposal is adopted, according to SIPRI [17].",
+    "Airline profits were forecast to halve to $23.0B in 2026 on fuel costs, which could pressure customers even as aircraft supply stays constrained [16].",
+    "European NATO members are moving toward the 5% of GDP target by 2035, a multi-year order driver for defense suppliers [12]."
+  ],
+  "bellwethers": [
+    "RTX",
+    "Lockheed Martin",
+    "Boeing",
+    "GE Aerospace",
+    "Northrop Grumman",
+    "Airbus",
+    "General Dynamics",
+    "Honeywell Aerospace"
+  ],
+  "basics": {
+    "intro": "Aerospace and defense companies build aircraft, engines, missiles, satellites and the electronics and parts that go into them, and then service them for decades. Customers are governments and militaries on the defense side, and airlines, lessors and aircraft makers on the civil side. Money comes from long contracts to build, and from high-margin spares and maintenance afterwards. GICS places commercial airlines in Passenger Airlines and shipbuilding-heavy or electronics-heavy defense firms can sit elsewhere; pure parts distributors sit in Trading Companies & Distributors.",
+    "products": [
+      {
+        "name": "Commercial aircraft",
+        "what": "Single-aisle and widebody jets sold to airlines and lessors, with multi-year order books and delivery slots.",
+        "examples": "Boeing 737 and 787, Airbus A320 family and A350"
+      },
+      {
+        "name": "Aircraft engines and aftermarket",
+        "what": "Jet engines sold at thin margins, then serviced and supplied with parts for decades, which is where most of the profit sits.",
+        "examples": "GE Aerospace LEAP and GE9X, RTX Pratt & Whitney, CFM"
+      },
+      {
+        "name": "Military aircraft and combat systems",
+        "what": "Fighters, bombers, helicopters and sustainment sold to governments under large, long programs.",
+        "examples": "Lockheed F-35, Northrop B-21, Boeing F-15EX"
+      },
+      {
+        "name": "Missiles, munitions and air defense",
+        "what": "Guided weapons and interceptors produced in volume and replenished after use.",
+        "examples": "Lockheed PAC-3 MSE, RTX Raytheon missiles and radars"
+      },
+      {
+        "name": "Space and satellites",
+        "what": "Launch, satellites and ground systems for governments and commercial customers.",
+        "examples": "Lockheed Space, Northrop Space Systems, Airbus Defence and Space"
+      },
+      {
+        "name": "Aerostructures and components",
+        "what": "Fuselages, wings, landing gear, avionics and interiors supplied to the aircraft and engine makers.",
+        "examples": "Collins Aerospace, Spirit work packages now at Airbus, Honeywell Aerospace"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Backlog",
+        "meaning": "The value of firm orders not yet delivered or recognized as revenue. It shows how many years of work are already contracted."
+      },
+      {
+        "term": "Book-to-bill",
+        "meaning": "New orders divided by revenue in a period. Above 1.0x means the backlog is growing."
+      },
+      {
+        "term": "Prime contractor",
+        "meaning": "The company that holds the main contract with the government and manages the suppliers beneath it."
+      },
+      {
+        "term": "Cost-plus contract",
+        "meaning": "The customer pays costs plus a fee, so the government carries the cost risk. Margins are modest but steady."
+      },
+      {
+        "term": "Fixed-price contract",
+        "meaning": "The supplier agrees a price in advance and carries the overruns. Development programs on fixed price can produce large losses."
+      },
+      {
+        "term": "OEM",
+        "meaning": "Original equipment manufacturer, the company that designs and builds the aircraft or engine."
+      },
+      {
+        "term": "Aftermarket",
+        "meaning": "Spare parts, repair and maintenance sold over an aircraft's life. It is usually far more profitable than the original sale."
+      },
+      {
+        "term": "Shop visit",
+        "meaning": "An engine's scheduled removal for overhaul. Shop-visit revenue is a key driver of engine makers' services growth."
+      },
+      {
+        "term": "Delivery rate",
+        "meaning": "Aircraft built and handed over per month. Revenue and cash are recognized mostly at delivery, so rate matters more than orders."
+      },
+      {
+        "term": "Free cash flow",
+        "meaning": "Operating cash flow minus capital spending. Long programs and customer advances make it lumpy."
+      },
+      {
+        "term": "Appropriations",
+        "meaning": "The annual US laws that actually fund government programs. Defense contract awards depend on them, not just on budget requests."
+      },
+      {
+        "term": "Sustainment",
+        "meaning": "Supporting a fielded military fleet with parts, repair and upgrades, often for decades."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Government budgets",
+        "how": "Defense revenue follows appropriations and multi-year contracts, so higher budgets lift backlog first and revenue and margins later."
+      },
+      {
+        "name": "Airline demand and aircraft supply",
+        "how": "Airlines order more when traffic and profits are strong; supply constraints let makers hold prices and keep order books full."
+      },
+      {
+        "name": "Production rate",
+        "how": "Higher monthly output spreads fixed costs and brings cash, while stoppages or quality problems delay deliveries and strain cash."
+      },
+      {
+        "name": "Aftermarket mix",
+        "how": "A growing installed fleet flying more hours produces more spare parts and repairs, lifting margins above new-build levels."
+      },
+      {
+        "name": "Program execution",
+        "how": "Fixed-price development programs can bring charges when costs overrun, hitting earnings abruptly."
+      },
+      {
+        "name": "Supply chain and tariffs",
+        "how": "Shortages of castings, forgings and labor limit output, and tariffs or their refunds change cost and cash in a quarter."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes from three streams: building new aircraft, engines and weapons under contract; services, spares and repair on the installed base; and development work paid by governments. At GE Aerospace, services drove most of Q3 growth, with services revenue up 17% and a commercial services backlog above $170B [5]. Defense primes such as Lockheed and Northrop earn mostly from long production and sustainment contracts [2][4].",
+      "Customers are concentrated and powerful: the US Department of Defense and allied governments for defense; airlines and lessors for civil aircraft. Lockheed's Aeronautics segment, driven by the F-35, was $8.2B of its $20.7B Q3 sales [2]. Commercial makers sell to a few hundred airlines, though Airbus and Boeing each deal with many large repeat buyers [3][6].",
+      "Principal costs are skilled labor, materials such as titanium, aluminum, composites and castings, purchased components from a deep supplier base, and R&D. Damodaran's data shows cost of goods sold at 82.52% of sales and R&D at 4.02% for US Aerospace/Defense firms as of January 2026 [7].",
+      "Pricing power is split. Defense contracts are negotiated or cost-based, so margins are limited by government rules; sole-source programs such as the F-35 or B-21 are mono-supplier but heavily scrutinized. Civil pricing power sits with the two airframe makers and with engine makers, who earn their return on spares and service after the sale [2][5].",
+      "Key assets are factories, tooling, intellectual property, and large working capital and inventories on long programs. Liabilities include customer advances, pension obligations and debt. Boeing carried consolidated debt of $45.9B against $20.7B of cash and marketable securities at 30 September 2026 [3].",
+      "The business is capital intensive in tooling and development but not as heavy as utilities or airlines. Damodaran shows capex roughly equal to depreciation (95.47%) and net capex of 0.82% of sales for the US group, so the model is cash-generative when programs are stable but demanding during ramp-ups [10]."
+    ],
+    "overview": [
+      "Global military spending reached $2,887B in 2025, up 2.9% in real terms, the eleventh straight annual rise [13]. On the civil side, IATA puts the global airline industry at $1.165 trillion of revenue in 2026 and says aircraft supply remains structurally constrained [16]. We think the sub-industry is best sized by combining both: defense budgets and the aircraft and engine order books, rather than a single market-size number.",
+      "The main segments are commercial aircraft, engines and aftermarket, military aircraft, missiles and munitions, space, and components. RTX shows the mix in one company: Collins sales of $8,382M, Pratt & Whitney $9,231M and Raytheon $8,031M in Q3 2026 [1]. Airbus splits into commercial aircraft, helicopters and defence and space [6].",
+      "In the value chain, raw materials and component suppliers feed tier-one system makers, who supply the airframe and engine OEMs, who sell to airlines, lessors and governments. After delivery, aftermarket and sustainment run for decades. Airbus's divisional split into commercial aircraft, helicopters and defence and space shows the breadth of a single OEM [6].",
+      "The industry has evolved from state-driven programs to a few consolidated primes after 1990s mergers, then through the 2019-2020 civil collapse and recovery, to today's mix of record backlogs. SIPRI notes that military spending in 2025 was 41% higher than in 2016 [13]. NATO reports European Allies and Canada raised defence spending nearly 20% in 2025 compared with 2024 [12].",
+      "Production is concentrated in the US, France, Germany, the UK and increasingly Italy, Japan and Korea, with China and Russia largely separate. The US leads: Lockheed, RTX, Boeing, Northrop and GE supply most Western defense and engine content, while Airbus assembles in France, Germany, Spain and elsewhere [2][6]. SIPRI shows the US alone spent $954B in 2025, a third of the world's total [13]."
+    ],
+    "competition": [
+      "Few companies are truly significant at scale. In the US the six or so primes (Lockheed, RTX, Boeing, Northrop, General Dynamics, plus GE in engines) account for the bulk of large programs; globally Airbus, BAE, Leonardo, Safran, Rolls-Royce and Thales are the main non-US players. Each reports backlogs between roughly $100B and $745B [1][2][3][4].",
+      "Leaders by backlog are Boeing at $745B, RTX at $340B, Lockheed at $292.0B and Northrop at $109.6B [1][2][3][4]. In commercial aircraft, Airbus held 9,310 aircraft in backlog at 30 September 2026 against Boeing's over 6,300 commercial airplanes [3][6]. We could not source consistent single-market-share numbers across segments, so these backlogs are the best like-for-like measure.",
+      "The industry is consolidated at the top and fragmented below. Primes and OEMs are few; the supplier tier includes thousands of companies. Damodaran counts 79 US-listed firms in the Aerospace/Defense group as of January 2026, but most revenue and profit come from a handful of them [7].",
+      "Barriers to entry are very high: certification (FAA, EASA), security clearances, decades of qualification, huge development costs and customer relationships. Boeing's 737-7 got amended FAA type certification only in Q3 2026 and the 737-10 in October, years after launch [3]. New entrants, including newer defense-tech firms, mostly attack niches such as drones and software rather than whole platforms.",
+      "Economies of scale and learning curves are strong. Higher production rates lower unit costs, and the installed base spreads aftermarket support. Boeing is working toward stabilized 737 production of 47 per month, while Airbus targets about 870 deliveries in 2026, showing how scale and rate drive costs and cash [3][6].",
+      "Products are differentiated, not commoditized: aircraft, engines and weapons are certified or specified platforms with high switching costs, and the F-35 and B-21 have no direct substitutes within a given customer. Components are more commoditized, though castings and forgings are scarce [2][4].",
+      "Customers hold power in defense (a single government buyer negotiating terms, as Lockheed's F-35 Lot 20 talks show) and the OEMs hold power over suppliers [2]. In civil, order books are full and supply is tight, which shifts bargaining toward makers and engine suppliers, although large airlines still negotiate hard [16]."
+    ],
+    "drivers": [
+      "Revenue growth follows government budgets and airline traffic and fleet plans. Lockheed's Q3 sales rose 11% and RTX's 11% (12% organic), while GE Aerospace's orders rose 49% [1][2][5]. Growth in defense reflects munitions and missile demand, and in civil it reflects aftermarket and engine deliveries.",
+      "Operating margins depend on mix, program execution and scale. Aftermarket and services lift margins, as Collins earned 21.3% and GE's operating margin was 22.5% in Q3, while Boeing commercial airplanes lost money at -6.5% [1][3][5]. Fixed-price development contracts can compress margins through charges.",
+      "Key cost variables are labor, aluminum, titanium and composite materials, castings and forgings, energy and the cost of supply-chain disruption. We think labor and supplier quality, not raw commodity prices alone, have been the larger swing factors in recent years, as the supply problems at Boeing and Airbus suggest [3][6].",
+      "Interest-rate sensitivity is moderate. Defense revenue is largely insulated, but civil demand depends on airline finance and aircraft leasing. Boeing carries $45.9B of debt, so higher rates matter to its interest cost, while large net cash at Airbus (€7.0B) gives it more cushion [3][6].",
+      "Inflation affects costs on fixed-price contracts and is partly passed through on cost-plus ones. GDP and air traffic drive civil demand: IATA cut its 2026 passenger demand growth forecast to 2.1% and airline net profit to $23.0B because of high fuel costs [16]. Defense is far less sensitive to unemployment and GDP. Commodity prices matter indirectly through airline fuel bills.",
+      "We view the sub-industry as a mix: defense is defensive and now secular-growth on rearmament, while commercial aerospace is cyclical but supported by a long delivery backlog. IATA says the industry backlog of 18,100 aircraft is over 50% of the active fleet [16], and NATO targets 5% of GDP by 2035 [12]."
+    ],
+    "financials": [
+      "Revenue growth is currently strong at large firms: RTX adjusted sales guidance of $97.0-$97.5B implies 10-11% organic growth, and GE Aerospace raised 2026 revenue growth guidance to the low 20s percent in its commercial engine segment [1][5]. Lockheed guides to $80.0-$82.0B of 2026 sales [2]. These are company figures; the Damodaran group data is a snapshot, not a growth rate [7].",
+      "Margins are moderate by industrial standards. Damodaran's US Aerospace/Defense group had a 17.48% gross margin, 8.65% pre-tax unadjusted operating margin and 4.99% net margin as of January 2026 [7]. Lockheed's Q3 segment margin was 10.8%, Northrop's was 12.1%, and RTX's adjusted segment margin was 15.2% [1][2][4].",
+      "Damodaran puts the group's unadjusted ROE at 15.27% and R&D-adjusted ROE at 11.32% as of January 2026 [9]. He also reports sales per unit of invested capital of 2.74 [10]. We take these together as a mid-teens equity return that depends on large buybacks and lean balance sheets at the primes [9][10]. We did not find a comparable group ROIC figure.",
+      "Leverage is meaningful. Damodaran shows book debt to capital of 54.79%, market debt to capital of 13.33%, debt to EBITDA of 4.62 and interest coverage of 3.71 for the group [11]. Boeing is the leveraged outlier at $45.9B of debt, while Airbus holds net cash of €7.0B [3][6].",
+      "Free cash flow is solid at defense and engine firms and lumpy elsewhere. RTX guides to $9.0-$9.2B for 2026, Lockheed $7.8-$8.0B and Northrop $3.1-$3.5B [1][2][4]. Boeing generated $464M in Q3 but a negative $359M in nine months, and Airbus had negative nine-month free cash flow of €1,108M [3][6].",
+      "Capital expenditure needs are moderate and tied to capacity. Damodaran shows capex at 95.47% of depreciation for the group [10]. RTX's Q3 capex was $749M against $2,868M of operating cash flow, and Lockheed's was $439M [1][2].",
+      "Valuation is high: Damodaran's group has a forward P/E of 45.87x, a trailing P/E of 92.80x and a PEG ratio of 1.41 as of January 2026, though depressed earnings at some firms inflate the figures [8]. The iShares U.S. Aerospace & Defense ETF showed a P/E of 34.10 on 25 Nov 2026 [15]."
+    ],
+    "risks": [
+      "Regulatory and legislative risk is high. Appropriations drive defense growth: SIPRI notes the US budget could reach $1.5 trillion in 2027 only if the latest proposal is adopted [17]. Certification by the FAA and EASA gates civil programs; Boeing's 737-10 was certified only in October [3]. Tariff policy matters too, as RTX booked $0.25 of EPS from an IEEPA recovery [1].",
+      "Technological disruption is real but gradual. Autonomous systems, drones, software-defined weapons and space constellations favor new entrants and shift budgets, and AI can speed design and maintenance. We think the primes' installed base and certification moats blunt disruption for large platforms but not for low-cost munitions and drones. Specific sizing was not available in the sources used.",
+      "Demographics matter through workforce and ageing fleets. The industry competes for skilled engineers and machinists; shortages constrain ramp-ups at Boeing, Airbus and suppliers [3][6]. Demographically driven air traffic growth supports long-term demand, although IATA now sees slower 2026 passenger growth of 2.1% [16].",
+      "Changing consumer behavior shows up through airline demand. IATA expects 5.1 billion passengers in 2026, up 2.4%, with profits halved by fuel costs [16]. Sustainability pressure and flight-shame sentiment are slower-moving risks, though we found no sourced figures on them.",
+      "New competitors and business models include defense-tech startups, commercial space firms and Chinese aircraft makers. Our read is that these hit the smaller, more commoditized segments first. Airbus's orders surge (1,174 gross orders in nine months against 610) shows the duopoly still dominates civil orders [6].",
+      "Geopolitical and supply-chain risks cut both ways. Conflict raises defense demand; SIPRI notes Russia spent 7.5% of GDP on the military and Ukraine 40% [13]. It also disrupts supply and fuel, as IATA's June cut shows [16]. Airbus guidance assumes no further disruption to trade, air traffic or supply chains [6].",
+      "Substitutes are limited for aircraft and strike platforms in the near term, but they exist at the edges: cheaper drones and missiles for some roles, rail or video for some trips, and refurbished fleets for new aircraft. The IATA backlog of 18,100 aircraft suggests airlines still prefer new aircraft [16]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "NATO allies targeting 5% of GDP on defence and related spending by 2035 supports multi-year European demand [12].",
+        "Record backlogs, such as RTX's $340B and Lockheed's $292.0B, give years of revenue visibility [1][2].",
+        "The aftermarket should keep growing with the installed fleet: GE Aerospace expects low-double-digit services growth in 2027 [5].",
+        "A possible US defense budget near $1.5 trillion in FY2027 would support munitions, missiles and space programs if adopted [17]."
+      ],
+      "threats": [
+        "Program execution, including F-35 Lot 20 funding and Boeing's 737 and 777X milestones, could trigger charges or delays [2][3].",
+        "Fuel-driven airline stress, with IATA forecasting profit down to $23.0B in 2026, could delay deliveries or orders [16].",
+        "Valuations at 45.87x forward earnings for the group leave little room for disappointment [8].",
+        "Budget politics could cut or slow funding, since SIPRI says US spending depends on proposals not yet adopted [17]."
+      ],
+      "assessment": "Our read is that the next three to five years favor the defense and aftermarket franchises most, because multi-year demand is already visible in backlog and in NATO commitments [1][2][12]. Civil aircraft makers have strong demand but still need to prove stable production and positive free cash flow, which Boeing and Airbus have not yet delivered on a nine-month basis [3][6]. The main uncertainty is whether budgets arrive as proposed and whether supply chains can scale. Valuation is stretched against the group's earnings, so we think delivery of the backlog matters more than new orders [8]."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The sub-industry is partly insulated from the economic cycle because defense is funded by budgets, not demand. SIPRI reports that world military spending rose 2.9% in real terms in 2025 to $2,887B, equal to 2.5% of global GDP, with Europe up 14% to $864B [13]. SIPRI says European NATO members' spending rose faster than at any time since 1953 [17]. NATO allies have committed to 5% of GDP by 2035, including at least 3.5% for core defence [12].",
+        "Civil aerospace is more cyclical and currently faces a fuel shock. IATA's June 2026 forecast cut airline net profit to $23.0B from $45.0B for 2025, with fuel costs of $350B, up nearly 40% [16]. Even so, aircraft supply is described as structurally constrained, which protects manufacturers' backlogs [16]. Airbus's guidance includes current tariffs and assumes no further disruption [6]. We think the cycle is therefore split: late-cycle risk for airlines, but a supply-limited upcycle for makers."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Defense demand is driven by geopolitics and rearmament. SIPRI says the top five spenders account for 58% of the world total, with Germany up 24% and Europe at a record [13]. NATO reports European Allies and Canada raised spending by nearly 20% in 2025, reaching 2.3% of GDP versus 1.4% in 2014 [12]. Munitions are the clearest example: Lockheed's Missiles and Fire Control sales rose 24% in Q3, and its backlog hit a record [2].",
+        "Civil demand rests on air traffic and fleet renewal. IATA expects 5.1 billion passengers in 2026, up 2.4%, with an aircraft backlog of 18,100 that is over 50% of the active fleet [16]. Airbus took 1,174 gross orders in nine months of 2026 against 610 a year earlier [6]. Boeing's backlog stands at $745B [3]. Demand is relatively inelastic to price in the short run because slots are scarce; it is cyclical over longer horizons. We view long-term prospects as favorable on both sides."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces point to a favorable structure for incumbents. Threat of new entrants is low because of certification, clearances and capital needs; Boeing's 737-7 certification arrived only in Q3 2026 [3]. Supplier power is mixed: castings and engine parts are scarce, so OEMs integrate [6]. Buyer power is high for governments, as Lockheed's unresolved F-35 Lot 20 negotiation shows, and moderate for airlines [2]. Substitutes are weak for large platforms. Rivalry is limited among a few primes, though intense in competitive bids.",
+        "Concentration shows in the backlogs: Boeing $745B, RTX $340B, Lockheed $292.0B, Northrop $109.6B and Airbus 9,310 aircraft [1][2][3][4][6]. We could not source single-market share numbers that are comparable across segments. Moats come from installed bases, aftermarket annuities (GE has a commercial services backlog above $170B) and sole-source programs [5]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Government is the central actor. Budgets, export licensing and procurement rules shape demand, and tariffs shape costs. RTX's Q3 adjusted EPS included $0.25 from an IEEPA recovery, which the release does not describe as recurring [1]. Politically, SIPRI says US spending could reach $1.5 trillion in 2027 if the latest budget proposal is adopted [17]. NATO's 5% target includes up to 1.5% for broader security spending, which SIPRI warns could blur reporting [12][13].",
+        "Technologically, the sector is shifting toward munitions at scale, space and missile defense, and software-defined systems, while civil aerospace is focused on engine durability and production quality. GE reported commercial engine deliveries up 8% in Q3, including LEAP up 5% [5]. Environmental rules and sustainability expectations affect long-term airline demand. We found no sourced measure of their effect on orders. Emerging risks include supply shortages and cyber threats."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Economics are strongest where aftermarket and sole-source production meet. In Q3 2026, GE Aerospace's operating margin was 22.5% and its commercial engines and services profit was $2.9B on $10.3B of revenue [5]. RTX's Collins margin was 21.3% and Raytheon's 14.1% [1]. Lockheed's segment margin was 10.8% and Northrop's 12.1% [2][4]. Boeing's commercial airplanes lost $697M, a -6.5% margin, while Global Services earned an 18.3% margin [3].",
+        "Across US-listed firms, Damodaran shows a gross margin of 17.48%, a pre-tax operating margin of 8.65%, ROE of 15.27% and capex roughly equal to depreciation as of January 2026 [7][9][10]. Operating leverage is high when production rates rise because fixed factory costs spread over more units. Free cash flow guidance for 2026 ranges from $9.0B-$9.2B at RTX to $3.1B-$3.5B at Northrop [1][4]. Lockheed's Q3 free cash flow of $2,999M fell from $3,347M [2]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Earnings expectations are rising at leading names. RTX lifted 2026 adjusted EPS guidance to $7.65-$7.75 from $7.10-$7.25 [1]. Lockheed's diluted EPS guidance is $30.35-$30.75 [2], Northrop's MTM-adjusted EPS guidance rose to $29.35-$29.75 [4], and GE Aerospace raised its 2026 guidance, with commercial engines and services profit now guided to $10.5-$10.6B [5]. Airbus kept guidance of about 870 deliveries and about €7.5B of adjusted EBIT [6]. Boeing provides no numeric guidance in its release [3].",
+        "We think quality of earnings matters. RTX's Q3 included a $363M Pratt & Whitney charge for a customer bankruptcy and $0.25 of IEEPA recovery [1]. Lockheed's F-35 Lot 20 costs have exceeded funding authorization [2]. At the market level, FactSet reports the Industrials sector beat estimates by 7.2% in aggregate in Q3 [14]. We could not find consensus growth figures for this sub-industry alone. Our view differs from the bulls mainly on civil cash conversion, where Boeing and Airbus both have negative nine-month free cash flow [3][6]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Valuation is demanding relative to history and the market. Damodaran's US Aerospace/Defense group traded at a 45.87x forward P/E, 92.80x trailing and a PEG of 1.41 as of January 2026 [8]. The iShares U.S. Aerospace & Defense ETF carried a 34.10 P/E and 5.78 P/B on 25 Nov 2026 [15]. For comparison, FactSet reports the S&P 500 forward P/E at 18.3 and the Industrials sector at 22.5 as of 13 Nov 2026 [14]. Damodaran's figures describe the broad group, and the ETF is US-only.",
+        "We read this as a market paying for visible, multi-year growth and for the aftermarket annuity at GE and RTX. At 34x trailing earnings, we think the ETF prices in a sustained run of high-single to low-double-digit growth, which backlogs support but production and budget risks could test. Boeing's commercial airplanes unit lost $697M in Q3, so it is hard to value on current earnings [3]. A free-cash-flow yield for the sub-industry was not available in the sources we used."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Price momentum has cooled this year. The iShares U.S. Aerospace & Defense ETF had a year-to-date NAV total return of -3.65% as of 25 Nov 2026, with net assets of about $11.6B and 50 holdings as of 27 Nov 2026 [15]. By contrast, the S&P 500 sits at 18.3x forward earnings and Industrials at 22.5x [14]. We take this as a sector that has de-rated slightly despite rising guidance, not as evidence of poor fundamentals.",
+        "Capital flows are less clear. ETF flow figures were not available from the fund page we opened. Short-interest and institutional-positioning data were not publicly available in the sources used. Fundamental momentum is positive: multiple primes raised 2026 guidance in October [1][2][4][5]. The main risk to positioning is a gap between high expectations and delivery, as Boeing's -6.5% commercial margin and Airbus's negative free cash flow illustrate [3][6]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "RTX Reports Q3 2026 Results",
+      "publisher": "RTX",
+      "date": "2026-10-20",
+      "url": "https://rtx.com/news/news-center/2026/10/20/rtx-reports-q3-2026-results"
+    },
+    {
+      "n": 2,
+      "title": "Lockheed Martin Reports Third Quarter 2026 Financial Results",
+      "publisher": "Lockheed Martin",
+      "date": "2026-10-22",
+      "url": "https://news.lockheedmartin.com/2026-10-22-Lockheed-Martin-Reports-Third-Quarter-2026-Financial-Results"
+    },
+    {
+      "n": 3,
+      "title": "Boeing Reports Third Quarter Results",
+      "publisher": "Boeing",
+      "date": "2026-10-27",
+      "url": "https://boeing.mediaroom.com/2026-10-27-Boeing-Reports-Third-Quarter-Results"
+    },
+    {
+      "n": 4,
+      "title": "Northrop Grumman Q3 2026 earnings release (Form 8-K)",
+      "publisher": "Northrop Grumman / SEC",
+      "date": "2026-10-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001133421/000113342126000037/noc-09302026xearningsrelea.htm"
+    },
+    {
+      "n": 5,
+      "title": "GE Aerospace Announces Third Quarter 2026 Results",
+      "publisher": "GE Aerospace",
+      "date": "2026-10-20",
+      "url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-announces-third-quarter-2026-results"
+    },
+    {
+      "n": 6,
+      "title": "Airbus reports nine-month (9M) 2026 results",
+      "publisher": "Airbus",
+      "date": "2026-10-28",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2026-10-airbus-reports-nine-month-9m-2026-results"
+    },
+    {
+      "n": 7,
+      "title": "Margins by Sector (US), Aerospace/Defense",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 8,
+      "title": "PE Ratios by Sector (US), Aerospace/Defense",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 9,
+      "title": "Return on Equity by Sector (US)",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 10,
+      "title": "Capital Expenditures by Sector (US)",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html"
+    },
+    {
+      "n": 11,
+      "title": "Debt Fundamentals by Sector (US)",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 12,
+      "title": "Defence expenditures and NATO's 5% commitment",
+      "publisher": "NATO",
+      "date": "2026-06-29",
+      "url": "https://www.nato.int/en/what-we-do/introduction-to-nato/defence-expenditures-and-natos-5-commitment"
+    },
+    {
+      "n": 13,
+      "title": "Trends in World Military Expenditure, 2025",
+      "publisher": "SIPRI",
+      "date": "2026-04-27",
+      "url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025"
+    },
+    {
+      "n": 14,
+      "title": "FactSet Earnings Insight, 13 November 2026",
+      "publisher": "FactSet",
+      "date": "2026-11-13",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+    },
+    {
+      "n": 15,
+      "title": "iShares U.S. Aerospace & Defense ETF (ITA) fund page",
+      "publisher": "BlackRock iShares",
+      "date": "2026-11-27",
+      "url": "https://www.ishares.com/us/products/239502/ishares-us-aerospace-defense-etf"
+    },
+    {
+      "n": 16,
+      "title": "Middle East disruptions and high fuel prices halve airline industry profitability",
+      "publisher": "IATA",
+      "date": "2026-06-07",
+      "url": "https://www.iata.org/en/pressroom/2026-releases/06-07-middle-east-disruptions-high-fuel-prices-halve-airline-industry-profitability/"
+    },
+    {
+      "n": 17,
+      "title": "Global military spending rise continues, European and Asian expenditures surge",
+      "publisher": "SIPRI",
+      "date": "2026-04-27",
+      "url": "https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-asian-expenditures-surge"
+    }
+  ]
+}

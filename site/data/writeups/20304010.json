@@ -1,0 +1,428 @@
+{
+ "code": "20304010",
+ "added": "2026-11-30",
+ "asOf": "2026-11-27",
+ "summary": "US freight railroads are enjoying record revenue and rising volume, but fuel costs are squeezing reported margins and a giant merger hangs over the group. Union Pacific's Q3 2026 operating ratio was 59.1% on revenue up 15% [1], Norfolk Southern's was 67.4% [2] and CSX's operating margin was 39.1% [5]. Canadian peers CPKC and CN reported 64.8% and 63.7% [3][4]. The $85 billion Union Pacific-Norfolk Southern deal is unlikely to be decided before the second half of 2027 [7]. Railroads trade near 20x forward earnings in Damodaran's data [11], close to the 22.5x for the Industrials sector [15].",
+ "metrics": [
+  {
+   "label": "Union Pacific operating ratio (Q3 2026)",
+   "value": "59.1%",
+   "context": "Adjusted 58.8%; revenue $7.2B, up 15%; fuel cost reported OR by 140 bps",
+   "source": 1
+  },
+  {
+   "label": "Norfolk Southern operating ratio (Q3 2026)",
+   "value": "67.4%",
+   "context": "Adjusted 65.4%; revenue $3.5B, up 14%; volume up 3%",
+   "source": 2
+  },
+  {
+   "label": "CSX operating margin (Q3 2026)",
+   "value": "39.1%",
+   "context": "Versus 30.1% a year earlier (adjusted); revenue $4B, up 12%; volume up 5%",
+   "source": 5
+  },
+  {
+   "label": "US rail traffic, year to date (44 weeks)",
+   "value": "+3.9%",
+   "context": "Intermodal +4.9%, carloads +2.7%; coal the only commodity group down (-1.6%); AAR data to week of 7 Nov 2026",
+   "source": 6
+  },
+  {
+   "label": "Railroads operating margin (Damodaran, US)",
+   "value": "37.9%",
+   "context": "Pre-tax, pre-stock compensation; 4 firms; gross margin 50.96%, net margin 24.73%; data as of Jan 2026",
+   "source": 8
+  },
+  {
+   "label": "Railroads pre-tax ROIC (Damodaran, US)",
+   "value": "17.54%",
+   "context": "After-tax 14.56%; 10-year normalized pre-tax 18.19%; 4 firms; as of Jan 2026",
+   "source": 9
+  },
+  {
+   "label": "Railroads forward P/E (Damodaran, US)",
+   "value": "20.47x",
+   "context": "Trailing 21.53x; EV/EBITDA 13.49x; 4 firms; as of Jan 2026",
+   "source": 11
+  },
+  {
+   "label": "Rail weight in iShares Transportation ETF",
+   "value": "32.78%",
+   "context": "Of market value, 25 Nov 2026; fund P/E 19.77, YTD NAV return 10.58%",
+   "source": 14
+  }
+ ],
+ "watch": [
+  "Union Pacific guided Q4 fuel at $4.85 a gallon versus $4.21 in Q3 and said the operating-ratio drag would be greater than Q3's 140 bps if prices hold [1].",
+  "The STB's merger review of Union Pacific-Norfolk Southern has final briefs due 28 May 2027 and a decision likely in the second half of 2027; BNSF and CSX have filed for summary denial [7].",
+  "The Fed held at 3.75%-4.00% on 28 Oct 2026 with two members preferring a hike, so rate-sensitive freight (autos, housing materials) faces a tighter-for-longer path [16].",
+  "Tariffs cut demand for Union Pacific's services in 2025 and the company said the effect may continue in 2026 [13].",
+  "Coal is the only commodity group down year to date (-1.6%), and Union Pacific's 10-K flags Powder River Basin coal as the largest part of its bulk business [6][13]."
+ ],
+ "bellwethers": [
+  "Union Pacific",
+  "CSX",
+  "Norfolk Southern",
+  "Canadian National",
+  "CPKC",
+  "BNSF (Berkshire Hathaway)"
+ ],
+ "basics": {
+  "intro": "Railroads own and run the tracks, locomotives and yards that move freight, mostly bulk goods and containers, over long distances. Customers are manufacturers, utilities, farmers, chemical makers, retailers and importers, who pay per carload or container, plus fuel surcharges. GICS Rail Transportation covers freight and passenger railroads. Trucking and truck leasing sit in Cargo Ground Transportation, and toll roads and track owners in Transportation Infrastructure.",
+  "products": [
+   {
+    "name": "Bulk freight",
+    "what": "Coal, grain, fertilizer, food and renewable fuels moved in unit trains of one commodity. Volumes follow harvests, power demand and export markets.",
+    "examples": "Powder River Basin coal and grain at Union Pacific"
+   },
+   {
+    "name": "Industrial freight",
+    "what": "Chemicals, plastics, metals, construction materials, forest products and petroleum, usually in single carloads that are sorted in yards and delivered to factories and terminals.",
+    "examples": "Chemicals and steel at CSX and Norfolk Southern"
+   },
+   {
+    "name": "Intermodal",
+    "what": "Shipping containers and truck trailers carried on rail cars, competing with long-haul trucking and tied to imports and retail inventories.",
+    "examples": "Union Pacific and CSX intermodal containers"
+   },
+   {
+    "name": "Automotive",
+    "what": "Finished vehicles and parts moved to dealers and assembly plants, sensitive to car production and tariffs.",
+    "examples": "Vehicle shipments across North America"
+   },
+   {
+    "name": "Cross-border and Canadian networks",
+    "what": "Railroads that link Canada, the US and Mexico, carrying grain, potash, energy and containers through ports and border crossings.",
+    "examples": "CN and CPKC"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Operating ratio (OR)",
+    "meaning": "Operating expenses divided by revenue. A 60% OR means 40 cents of each revenue dollar is operating profit. Lower is better, and it is the industry's headline efficiency measure."
+   },
+   {
+    "term": "Class I railroad",
+    "meaning": "The largest freight railroads by revenue. There are six in the US, and they earn most of the industry's revenue."
+   },
+   {
+    "term": "Carload",
+    "meaning": "One rail car of freight. Carload counts are the standard volume measure for non-container freight."
+   },
+   {
+    "term": "Intermodal",
+    "meaning": "Moving containers or trailers on more than one mode, usually rail plus truck. It is lower-margin but fast-growing, and competes with long-haul trucks."
+   },
+   {
+    "term": "Revenue ton-mile (RTM)",
+    "meaning": "One ton of freight moved one mile for revenue. It measures work done and is not distorted by price or fuel surcharges."
+   },
+   {
+    "term": "Fuel surcharge",
+    "meaning": "A fee that passes diesel costs to shippers, usually with a lag. It lifts revenue when fuel rises but can raise the operating ratio because costs rise on both sides."
+   },
+   {
+    "term": "Precision scheduled railroading (PSR)",
+    "meaning": "An operating model of fewer, longer, more tightly scheduled trains and fewer cars and locomotives, aimed at a lower operating ratio."
+   },
+   {
+    "term": "STB",
+    "meaning": "The Surface Transportation Board, the US regulator that reviews rail mergers, can set rates in limited cases and oversees service issues."
+   },
+   {
+    "term": "Pricing above inflation",
+    "meaning": "Railroads aim to raise average prices faster than their own cost inflation. It is the main lever on margins when volumes are flat."
+   },
+   {
+    "term": "Dwell and velocity",
+    "meaning": "Dwell is how long a car sits in a yard, and velocity is train speed. They measure service quality and asset use."
+   },
+   {
+    "term": "Haulage and trackage rights",
+    "meaning": "Agreements that let one railroad run trains or move cars on another's track, used to extend reach or settle competitive access."
+   },
+   {
+    "term": "Route miles",
+    "meaning": "The length of track a railroad owns and runs trains on, a basic measure of network size."
+   }
+  ],
+  "drivers": [
+   {
+    "name": "Volume and operating leverage",
+    "how": "Most costs of track, crews and locomotives are fixed in the short run, so extra volume adds revenue faster than cost and lowers the operating ratio, while a drop does the reverse."
+   },
+   {
+    "name": "Price versus cost inflation",
+    "how": "Contract renewals set price for years. When price rises faster than labor, fuel and materials, margins widen even in a flat economy."
+   },
+   {
+    "name": "Fuel prices",
+    "how": "Diesel is a large cost. Surcharges recover it with a lag and add revenue, so rising fuel lifts revenue and often the operating ratio together."
+   },
+   {
+    "name": "Trucking market",
+    "how": "When truck capacity is tight and rates rise, shippers move freight to rail, helping intermodal and carload volume."
+   },
+   {
+    "name": "Commodity and trade cycles",
+    "how": "Coal, grain, autos, housing materials and imports each follow their own cycles, and tariffs can shift trade flows across the border and through ports."
+   },
+   {
+    "name": "Network efficiency and service",
+    "how": "Faster trains and fewer idle cars let a railroad move more freight with the same assets, which raises margins and can win share from trucks."
+   },
+   {
+    "name": "Regulation and consolidation",
+    "how": "STB rulings on mergers, rates and access shape market structure, and a merger can change who competes for each shipper's business."
+   }
+  ]
+ },
+ "fundamentals": {
+  "business": [
+   "Railroads earn money mostly from freight charges per carload, container or ton-mile, plus fuel surcharges. Union Pacific's 2025 freight revenue of $23.2B split 33% bulk, 37% industrial and 30% premium (autos and intermodal) [13]. The revenue base is broad, so no single commodity dominates.",
+   "Customers are shippers of coal, grain, chemicals, metals, vehicles and containers, from utilities and farmers to retailers and carmakers. Intermodal customers include steamship lines and trucking companies that use rail for long hauls [13]. Class I railroads earn about 93% of industry revenue [12].",
+   "The big costs are crews and benefits, fuel, equipment and track maintenance. About 83% of Union Pacific's workforce is covered by 13 unions [13], and the average Class I pay and benefit package runs from $135,000 to almost $190,000 [12]. Fuel hit Union Pacific's Q3 reported operating ratio by 140 bps [1].",
+   "Pricing power rests on geography. Where only one railroad reaches a customer, price is limited chiefly by the STB's rate rules [13]; where trucks, barges or a second railroad compete, as BNSF does with Union Pacific on many corridors [13], price follows the market. Our read is that bulk shippers with few alternatives have the least bargaining room.",
+   "The assets are track, yards, locomotives and rail cars, backed by large debt. Union Pacific reported total debt of $30.3B at 30 Sep 2026 [1]. Track and right-of-way are expensive to replicate, which gives the asset base its value.",
+   "The business is capital-intensive. Freight railroads reinvest about $25B a year of their own funds [12], and Union Pacific's year-to-date capital spending was $2.83B against $20.3B of revenue [1], about 14% by our calculation. Maintenance of a national network never stops."
+  ],
+  "overview": [
+   "Freight rail carries about 40% of long-distance US ton-miles, more than any other mode [12]. Union Pacific's 2025 freight revenue was $23.2B [13]. Consensus growth figures for the industry were not publicly available to us, but US traffic was up 3.9% year to date by volume in 2026 [6].",
+   "The main segments are bulk (coal, grain), industrial (chemicals, metals, construction materials), and premium (autos, intermodal) [13]. Intermodal has been the fastest-moving line: CSX intermodal revenue rose 20% on volume up 7% in Q3 2026 [5].",
+   "Railroads sit midstream: suppliers include fuel, locomotive and rail-car makers, and customers are shippers who often rely on rail for a plant or mine's only long-haul link. Rail also hands freight to trucks and ships at terminals and ports [12][13].",
+   "The industry consolidated from many railroads into six Class I carriers [12]. A further step is pending: Union Pacific's $85B deal for Norfolk Southern would create a coast-to-coast network, and the STB expects a decision in the second half of 2027 [7].",
+   "Networks are continental. Union Pacific has 32,889 route miles serving the western two-thirds of the US [13], CSX and Norfolk Southern serve the East, and CN and CPKC run across Canada and into the US and Mexico [3][4]. About 134,000 miles of freight network exist in the US [12]."
+  ],
+  "competition": [
+   "There are six Class I railroads in the US, which carry the bulk of revenue [12]. Together with the two Canadian majors, CN and CPKC [3][4], a handful of firms dominates, plus about 630 short lines [12]. Damodaran's US railroad group has only 4 firms [8].",
+   "The leaders are BNSF (owned by Berkshire Hathaway) and Union Pacific in the West, CSX and Norfolk Southern in the East [13][2][5], and CN and CPKC in Canada [3][4]. Market share figures by railroad were not found in the sources we opened.",
+   "The industry is highly consolidated at the top and fragmented only in short lines, which are small [12]. A tie-up of Union Pacific and Norfolk Southern would reduce the number of large systems further [7].",
+   "Barriers to entry are close to prohibitive: new track, rights of way and yards cost vast sums, and Class I systems took more than a century to assemble. Capital reinvestment of about $25B a year shows the scale of the commitment [12].",
+   "Economies of scale are strong. High fixed costs reward density, so each added carload costs little, and longer trains lift efficiency [12]. This is why Union Pacific's operating ratio of 59.1% sits so far below Norfolk Southern's 67.4% on different networks [1][2].",
+   "Rail is largely commodity transport on price and service, but service quality, reach and terminal access differentiate. Railroads compete with trucks, barges and pipelines on modal cost [13].",
+   "Customers hold power where trucks, barges or a second railroad give them options, while suppliers (locomotive and rail-car makers, fuel) have limited sway [13]. Where a shipper is captive to one railroad, power shifts to the railroad, subject to STB rate rules [13]. Union labor is also a lever [13]."
+  ],
+  "drivers": [
+   "Revenue growth comes from volume, price and fuel surcharges. In Q3 2026 Union Pacific revenue rose 15% on carloads up 6% and fuel surcharges [1], and Norfolk Southern's fuel surcharges added eight points to a 14% increase [2].",
+   "Operating margins depend on volume leverage, price above inflation and network efficiency. CSX's margin rose to 39.1% from 30.1% (adjusted) on higher volume and price [5], while fuel pushed Union Pacific's reported ratio up by 140 bps [1].",
+   "The key cost variables are labor, fuel, equipment and maintenance. Fuel is volatile: Union Pacific guided Q4 fuel at $4.85 a gallon versus $4.21 in Q3 [1], while labor is largely unionized [13].",
+   "Rates matter indirectly. Railroads carry debt (Union Pacific's total debt was $30.3B at 30 Sep 2026 [1]) so higher rates raise interest costs and slow housing and auto shipments. The Fed held at 3.75%-4.00% on 28 Oct 2026 [16].",
+   "Inflation raises costs but also lets railroads reprice contracts; Fed language says inflation remains elevated [16]. GDP and industrial output drive volumes, and coal links to fuel prices and power demand [13]. Specific unemployment sensitivity was not quantified in the sources we opened.",
+   "Rail is cyclical in volume but has defensive features: pricing power, long contracts and bulk staples. AAR data show year-to-date 2026 carloads up 2.7% and intermodal up 4.9% [6], while Damodaran's industry margins stay high through cycles [8]. We see it as cyclical with a strong secular cost edge over trucks [12]."
+  ],
+  "financials": [
+   "Growth tracks volume plus price. Union Pacific Q3 revenue rose 15%, year-to-date revenue rose 10% and net income rose 9% [1]; Norfolk Southern's quarterly revenue rose 14% [2]; CN's rose 15% and CPKC's rose 15% [4][3].",
+   "Damodaran's US railroad group shows a gross margin of 50.96% and a pre-tax operating margin of 37.90% (pre-stock compensation) from 4 firms, as of Jan 2026 [8]. Union Pacific's Q3 operating margin was about 41% on our calculation from $2,943M of operating income on $7,197M of revenue [1].",
+   "Damodaran puts the group's pre-tax ROIC at 17.54% and after-tax at 14.56%, with a 10-year normalized pre-tax figure of 18.19% (Jan 2026) [9]. ROE was not published on that page.",
+   "Leverage is moderate to high. Union Pacific's adjusted debt to adjusted EBITDA was 2.4x with total debt of $30.3B [1]. CPKC carried C$23.7B of long-term debt against C$399M of cash [3].",
+   "Free cash flow is solid. Union Pacific's year-to-date free cash flow was $2.36B (up from $1.86B) after $2.48B of dividends [1]. CN generated C$2.92B in nine months, up 25% [4].",
+   "Capex is heavy and fairly steady. Union Pacific planned $3.5B for 2026 [1], CN about C$2.8B net [4], and CPKC's Q3 additions fell to C$613M from C$860M [3].",
+   "Damodaran's railroad group traded at 20.47x forward earnings, 13.49x EV/EBITDA and 17.81x EV/EBIT as of Jan 2026 [10][11]. These are the best-dated multiples available to us; current-day figures may differ."
+  ],
+  "risks": [
+   "The STB governs mergers, rates and service, and Union Pacific's 10-K notes reviews of reciprocal switching and commodity exemptions [13]. The $85B Union Pacific-Norfolk Southern case will be judged under the tougher 2001 rules, with BNSF and CSX seeking summary denial [7].",
+   "Technology is mostly an efficiency story, with software able to improve fuel efficiency by up to 14% [12]. Disruption risk comes from autonomous trucks and AI-driven logistics; we found no sourced quantification, so this is our judgment.",
+   "Demographics barely matter directly. They work through consumer goods, housing and energy demand. Aging and labor supply matter more as crew availability, with 153,000 industry workers in 2023 [12].",
+   "Consumer and trade behavior shifts freight. Intermodal depends on imports and e-commerce stocks; our read is that import-driven container flows are the most exposed to tariffs. Tariffs reduced demand in 2025 and may continue to in 2026 [13].",
+   "New entrants face the entry barriers above, so the larger threat is competitive: trucking capacity, and a merged UP-NS system forcing BNSF and CSX to respond [7]. Short lines and cross-border carriers such as CPKC also compete for reach [3][12].",
+   "Geopolitical risk shows up through tariffs, cross-border trade with Canada and Mexico, and ports. Union Pacific's 10-K says retaliatory tariffs could affect demand [13]. Fuel prices, which hit reported ratios at all of UNP, NSC and CPKC in Q3, are a further geopolitical channel [1][2][3].",
+   "Substitutes are trucks, barges and pipelines [13]. Rail is three to four times more fuel-efficient than trucks and cuts emissions by up to 75% on average [12], but time-sensitive freight and short hauls remain with trucks. Coal faces structural substitution by other power sources [13]."
+  ],
+  "horizon": {
+   "opportunities": [
+    "Rail's three-to-four times fuel advantage over trucks supports share gains if trucking tightens, as Norfolk Southern said demand growth reflected [12][2].",
+    "A Union Pacific-Norfolk Southern merger, if approved, could create single-line service across the country that competes harder with trucks [7].",
+    "Continued price above inflation and network efficiency can keep lifting margins, as CSX's 39.1% operating margin shows [5].",
+    "Intermodal growth: CSX's 20% intermodal revenue gain on volume up 7% shows momentum [5]."
+   ],
+   "threats": [
+    "The STB could reject or heavily condition the merger, with the review stretching into the second half of 2027 [7].",
+    "Fuel and interest-rate increases, with the Fed leaning toward hikes, can squeeze margins and slow rate-sensitive freight [1][16].",
+    "Tariffs and weaker trade could cut container and auto volumes [13].",
+    "Structural decline of coal volumes and the cost of unionized labor could weigh on bulk revenue and margins [13][6]."
+   ],
+   "assessment": "Our view is that the industry's moat is intact: Damodaran's data show a 37.9% operating margin and 17.5% pre-tax ROIC for US railroads [8][9], and traffic is growing [6]. The three-to-five-year question is less about demand than structure and cost. A merger decision in the second half of 2027 [7] would reshape competition, while fuel and rates [1][16] decide near-term margins. Intermodal and price discipline are likely to support earnings; coal and trade policy are the soft spots [6][13]. We see steady, above-GDP earnings growth as plausible if service holds, with operating ratios rising and falling with fuel."
+  }
+ },
+ "sections": [
+  {
+   "id": "macro",
+   "paragraphs": [
+    "Railroad volumes follow the industrial economy, and 2026 has been a decent year. AAR data show US rail traffic up 3.9% in the first 44 weeks, with intermodal up 4.9% and carloads up 2.7% [6]. In the week ended 7 Nov, traffic rose 6.6% year over year [6].",
+    "Monetary policy is the headwind. The Fed held the target range at 3.75%-4.00% on 28 Oct 2026 in a 10-2 vote, with two members preferring another quarter-point hike, and said inflation remains elevated [16]. Higher rates raise the cost of Union Pacific's $30.3B of debt over time and weigh on housing- and auto-related freight [1].",
+    "Fuel is the other macro swing. Union Pacific said higher fuel hurt its reported operating ratio by 140 bps in Q3 and guided Q4 fuel to $4.85 a gallon from $4.21 [1]. Norfolk Southern's fuel surcharges added eight points to revenue growth [2]. Currency matters for CN and CPKC, which report in Canadian dollars [3][4]. Our read is that the cycle is mid-expansion for volumes, with costs rising faster than usual."
+   ]
+  },
+  {
+   "id": "demand",
+   "paragraphs": [
+    "The addressable market is long-haul freight, and rail carries about 40% of US long-distance ton-miles [12]. Railroads haul around 1.5 billion tons in a typical year [12]. Union Pacific's 2025 freight revenue of $23.2B was spread across bulk (33%), industrial (37%) and premium (30%) [13].",
+    "Secular drivers are modal shift from truck to rail, helped by rail being three to four times more fuel-efficient and cutting emissions by up to 75% [12], plus intermodal and industrial output. In Q3 2026 Norfolk Southern linked demand growth to a tighter trucking market [2]; CSX intermodal revenue rose 20% [5].",
+    "Demand is cyclical but varied. Year-to-date grain is up 9.7% and metallic ores 8.8% while coal is down 1.6% [6]. Union Pacific says new tariffs reduced demand in 2025 [13]. Demographics matter little directly. Industry-wide market-size growth forecasts were not found in the sources we opened, so we do not give one."
+   ]
+  },
+  {
+   "id": "structure",
+   "paragraphs": [
+    "Porter's five forces favor the incumbents. Threat of new entrants is very low because networks cost vast sums to build; annual reinvestment of about $25B shows the scale [12]. Concentration is high: six Class I railroads earn about 93% of industry revenue [12], and Damodaran's US group has just 4 firms [8].",
+    "Buyer power is moderate: shippers with a second railroad, trucks or barges have leverage, captive shippers have little beyond STB rate rules [13]. Supplier power is limited for fuel and equipment but real for unionized labor, with about 83% of Union Pacific's workforce covered [13]. Substitutes are trucks, barges and pipelines [13]. Rivalry is mostly regional, such as BNSF versus Union Pacific on parallel western routes [13].",
+    "Moats are geography and density. The operating ratios show it: Union Pacific 59.1% [1], CPKC 64.8% reported and 61.9% core adjusted [3], CN 63.7% and 61.0% adjusted [4] and Norfolk Southern 67.4% [2]. The pending $85B Union Pacific-Norfolk Southern deal would concentrate the industry further, and BNSF and CSX have filed for summary denial [7]. Individual market shares were not available to us."
+   ]
+  },
+  {
+   "id": "environment",
+   "paragraphs": [
+    "Regulation is central. The STB regulates certain rates, service, line abandonment and control acquisitions, and is reviewing reciprocal switching and commodity exemptions [13]. It adopted a schedule on 18 Aug 2026 for the UP-NS merger, with final briefs due 28 May 2027 and a decision within 90 days after the record closes, which would likely fall in the second half of 2027 [7]. The Board said this is the first merger judged under its tougher 2001 rules [7].",
+    "Politics matter through trade. Union Pacific's 10-K says new US tariffs reduced demand for its services in 2025, may continue to in 2026, and that retaliatory tariffs may also hurt [13]. Labor is a political and legal factor too, as about 83% of Union Pacific workers are under Railway Labor Act agreements [13].",
+    "Technology is an efficiency lever: advanced software can improve fuel efficiency by up to 14% and idling-reduction can cut idle time by 50% [12]. Environmentally, rail is a lower-emission mode than trucks [12], though coal exposure remains a long-run drag [13]. Emerging risks include merger conditions and safety events; Norfolk Southern cited costs from the Eastern Ohio incident in Q3 [2]."
+   ]
+  },
+  {
+   "id": "economics",
+   "paragraphs": [
+    "Rail economics combine high margins with heavy capital. Damodaran's US railroad group has a 50.96% gross margin, 37.90% pre-tax operating margin and 24.73% net margin (4 firms, Jan 2026) [8]. Union Pacific's Q3 operating income of $2,943M on revenue of $7,197M implies about 41% by our calculation [1].",
+    "Operating leverage is strong because track and crews are mostly fixed costs: CSX's operating margin rose to 39.1% from 30.1% (adjusted) as volume grew 5% [5], while fuel can push in the other direction, as for Norfolk Southern's 67.4% ratio, up from 64.6% [2].",
+    "Returns are good: pre-tax ROIC of 17.54%, after-tax 14.56%, and 18.19% normalized over ten years (Jan 2026) [9]. Capital intensity is the offset. Union Pacific's year-to-date capital investment was $2.83B and free cash flow $2.36B after $2.48B of dividends paid [1]. CN's nine-month free cash flow was C$2.92B, up 25% [4]. We think this combination of high margins and steady free cash flow is the core of the investment case."
+   ]
+  },
+  {
+   "id": "earnings",
+   "paragraphs": [
+    "Q3 2026 results were mostly ahead of expectations. Union Pacific's adjusted EPS of $3.53 compared with a $3.47 consensus [1], and Norfolk Southern's adjusted EPS of $3.62 beat a $3.47 estimate [2]. CSX diluted EPS was $0.57, up 30% on an adjusted basis [5]. CPKC's core adjusted EPS rose 16% and CN's adjusted EPS rose 18% [3][4].",
+    "Guidance is positive. Union Pacific affirmed high-single-digit EPS growth for 2026 [1]. CN guided to mid-to-high single-digit adjusted EPS growth, tracking toward the upper end, with low single-digit RTM growth [4]. CSX gave no formal guidance [5]. CPKC said it was on track to meet its commitments [3].",
+    "Our view differs from the headline strength in one respect: reported margins are being held back by fuel, which means earnings growth rests on volume and price. Union Pacific warned the Q4 fuel hit could exceed Q3's [1]. We did not find a consensus 2027 industry EPS figure in sources we opened. Market-wide, FactSet shows Industrials earnings reported 7.2% above estimates in Q3 [15]."
+   ]
+  },
+  {
+   "id": "valuation",
+   "paragraphs": [
+    "Railroads are not cheap. Damodaran's US railroad group traded at 20.47x forward earnings, 21.53x trailing, 13.49x EV/EBITDA and 17.81x EV/EBIT (4 firms, Jan 2026) [10][11]. The PEG ratio was 2.72, meaning the price implies more growth than the industry's near-term growth rate [11].",
+    "Against the market, FactSet's forward 12-month P/E for the S&P 500 was 18.3 on 13 Nov 2026, versus 19.8 for the 5-year average, and the Industrials sector was 22.5 [15]. The iShares Transportation ETF, with 32.78% in rail, had a P/E of 19.77 and P/B of 4.16 on 25 Nov 2026 [14]. So rail looks about in line with the ETF and below the sector.",
+    "Normalized earnings and free cash flow yield figures for the group were not available to us, so we do not give a figure. Our read: at about 20x forward, the market is paying for stable margins and merger optionality rather than a sharp earnings rebound, and the January multiples may have moved since, so they are a reference point rather than a current quote."
+   ]
+  },
+  {
+   "id": "positioning",
+   "paragraphs": [
+    "The best available positioning gauge is the iShares U.S. Transportation ETF: net assets of $2.01B and 44 holdings as of 27 Nov 2026, with rail transportation at 32.78% of market value as of 25 Nov and a year-to-date NAV total return of 10.58% [14].",
+    "For market context, FactSet put the S&P 500 at 7,592.40 on 13 Nov 2026, with its forward P/E of 18.3 below the 10-year average of 19.1 [15]. We could not source rail-specific relative strength, flows, short interest or breadth, so we do not state them.",
+    "Operational momentum is firm. Weekly AAR data show traffic up 6.6% in the week to 7 Nov, with seven of ten commodity groups rising [6]. The merger story adds event risk: shares of Union Pacific and Norfolk Southern are exposed to STB milestones in 2027 [7]. We think positioning is neutral to constructive but reliant on volume holding."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "Union Pacific Reports Third Quarter 2026 Results",
+   "publisher": "Union Pacific (via Business Wire)",
+   "date": "2026-10-22",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-10-22-union-pacific-reports-third-quarter-2026-results"
+  },
+  {
+   "n": 2,
+   "title": "Norfolk Southern Q3 2026 earnings release (Form 8-K Ex. 99.1)",
+   "publisher": "Norfolk Southern / SEC",
+   "date": "2026-10-22",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000702165/000119312526428384/nsc-ex99_1.htm"
+  },
+  {
+   "n": 3,
+   "title": "CPKC Q3 2026 Earnings Release (Form 8-K Ex. 99.1)",
+   "publisher": "CPKC / SEC",
+   "date": "2026-10-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000016875/000001687526000031/exhibit991-q32026earningsr.htm"
+  },
+  {
+   "n": 4,
+   "title": "CN Q3 2026 results (Form 6-K)",
+   "publisher": "Canadian National Railway / SEC",
+   "date": "2026-10-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000016868/000001686826000041/a2026q3pressreleasestatssu.htm"
+  },
+  {
+   "n": 5,
+   "title": "CSX reports strong Q3 earnings, expanded operating margin",
+   "publisher": "Progressive Railroading",
+   "date": "2026-10-22",
+   "url": "https://www.progressiverailroading.com/csx_transportation/news/CSX-reports-strong-Q3-earnings-expanded-operating-margin--77996"
+  },
+  {
+   "n": 6,
+   "title": "Intermodal leads U.S. rail traffic up 6.6% from a year ago",
+   "publisher": "FreightWaves (AAR data)",
+   "date": "2026-11-12",
+   "url": "https://www.freightwaves.com/?p=585939"
+  },
+  {
+   "n": 7,
+   "title": "Regulators set schedule for review of UP-NS merger",
+   "publisher": "FreightWaves",
+   "date": "2026-08-19",
+   "url": "https://www.freightwaves.com/news/regulators-set-schedule-for-review-of-up-ns-merger"
+  },
+  {
+   "n": 8,
+   "title": "Margins by Sector (US): Transportation (Railroads)",
+   "publisher": "Damodaran, NYU Stern",
+   "date": "2026-01-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+  },
+  {
+   "n": 9,
+   "title": "Return on Capital by Sector (US)",
+   "publisher": "Damodaran, NYU Stern",
+   "date": "2026-01-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+  },
+  {
+   "n": 10,
+   "title": "EV/EBITDA Multiples by Sector (US)",
+   "publisher": "Damodaran, NYU Stern",
+   "date": "2026-01-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+  },
+  {
+   "n": 11,
+   "title": "PE Ratios by Sector (US)",
+   "publisher": "Damodaran, NYU Stern",
+   "date": "2026-01-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+  },
+  {
+   "n": 12,
+   "title": "Freight Rail Facts & Statistics",
+   "publisher": "Association of American Railroads",
+   "date": "2025-09-01",
+   "url": "https://www.aar.org/?p=39684"
+  },
+  {
+   "n": 13,
+   "title": "Union Pacific Form 10-K for fiscal year 2025",
+   "publisher": "Union Pacific / SEC",
+   "date": "2026-02-06",
+   "url": "https://www.boardroomalpha.com/sec/unp-10-k-2026-02-06-0000100885-26-000037"
+  },
+  {
+   "n": 14,
+   "title": "iShares U.S. Transportation ETF (IYT) product page",
+   "publisher": "BlackRock iShares",
+   "date": "2026-11-27",
+   "url": "https://www.blackrock.com/us/partner/products/239501/ishares-transportation-average-etf"
+  },
+  {
+   "n": 15,
+   "title": "FactSet Earnings Insight",
+   "publisher": "FactSet",
+   "date": "2026-11-13",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+  },
+  {
+   "n": 16,
+   "title": "Federal Reserve issues FOMC statement",
+   "publisher": "Federal Reserve",
+   "date": "2026-10-28",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+  }
+ ]
+}

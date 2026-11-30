@@ -1,0 +1,457 @@
+{
+  "code": "20106020",
+  "added": "2026-11-30",
+  "asOf": "2026-11-25",
+  "summary": "Industrial machinery makers are in an order upswing with rising costs. The ISM Manufacturing PMI was 55.5 in October, the tenth straight month of expansion, with a prices index of 75.2 [13]. Parker's rolling orders rose 13% and its backlog reached a record $13.7B [1]; Ingersoll Rand's Q3 orders rose 21% [3]; Dover said bookings outpaced shipments in all five segments [4]. Margins are high for ITW (27.8%) and Parker (28.6% adjusted) [1][2], but Xylem's revenue fell 3.0% [5]. Damodaran's US machinery group trades at 24.1x forward earnings, as of January 2026 [9]; FactSet puts the Industrials sector at 22.5x [14].",
+  "metrics": [
+    {
+      "label": "ISM Manufacturing PMI (Oct 2026)",
+      "value": "55.5",
+      "context": "10th straight month above 50; new orders 55.5, production 59.0, prices 75.2",
+      "source": 13
+    },
+    {
+      "label": "Parker adjusted segment operating margin (Q1 FY27)",
+      "value": "28.6%",
+      "context": "Up 120 bps; organic sales +11.5%; record backlog $13.7B; quarter ended 30 Sep 2026",
+      "source": 1
+    },
+    {
+      "label": "ITW operating margin (Q3 2026)",
+      "value": "27.8%",
+      "context": "Up 40 bps on 3.8% organic growth; after-tax ROIC 30.3% (annualized)",
+      "source": 2
+    },
+    {
+      "label": "Ingersoll Rand adjusted EBITDA margin excl. tariff refunds (Q3 2026)",
+      "value": "26.7%",
+      "context": "28.3% including refunds; orders +21%; net leverage 1.6x",
+      "source": 3
+    },
+    {
+      "label": "Dover organic revenue growth (Q3 2026)",
+      "value": "+7%",
+      "context": "Adjusted EPS $2.88, up 10%; 2026 adjusted EPS guide $10.60-$10.75",
+      "source": 4
+    },
+    {
+      "label": "Machinery pre-tax operating margin (Damodaran, US)",
+      "value": "16.78%",
+      "context": "105 firms; gross margin 37.47%; net margin 10.58%; data as of Jan 2026",
+      "source": 8
+    },
+    {
+      "label": "Machinery forward P/E (Damodaran, US)",
+      "value": "24.06x",
+      "context": "All US firms 27.66x; data as of Jan 2026",
+      "source": 9
+    },
+    {
+      "label": "Industrials sector forward P/E (FactSet)",
+      "value": "22.5x",
+      "context": "S&P 500 18.3x; S&P 5-yr avg 19.8x, 10-yr avg 19.1x; as of 13 Nov 2026",
+      "source": 14
+    }
+  ],
+  "watch": [
+    "Cost inflation is the main margin risk: the ISM prices index was 75.2 in October, the 25th straight monthly rise, and the Iran war is cited as a driver [13].",
+    "Tariff policy keeps moving: Section 232 metals rules since 6 April 2026 put 25% on steel derivatives including bearings, transmission parts, motors and generators, with a reduced rate on machining centers and robots until the end of 2027 [18].",
+    "Tariff refunds flatter reported results: Ingersoll Rand's Q3 adjusted EBITDA was $584M including them and $552M excluding them [3], and Xylem booked $39M of IEEPA refunds in the quarter [5].",
+    "The Fed held at 3.75% to 4.00% with two members preferring a hike, so lower financing costs for customers are not on the table [15].",
+    "Europe and China remain soft: VDMA expects German machinery output to fall 2% in 2026 before a 3% rise in 2027 [17], and ITW's China organic revenue fell 2.3% in Q3 [6]."
+  ],
+  "bellwethers": [
+    "Parker-Hannifin",
+    "Illinois Tool Works",
+    "Ingersoll Rand",
+    "Dover",
+    "Xylem",
+    "Otis Worldwide",
+    "Fortive",
+    "Snap-on"
+  ],
+  "basics": {
+    "intro": "These companies build the equipment, and the parts inside the equipment, that factories, utilities, buildings and transport systems run on: pumps, compressors, valves, hydraulics, filters, welding gear, fasteners, bearings and tools. Customers are other businesses, so sales follow industrial investment and activity. Money comes from selling machines, then parts, consumables and service over the installed base. GICS puts construction and farm machinery (Caterpillar, Deere) in separate sub-industries, and electrical gear such as motors and switchgear sits in Electrical Equipment.",
+    "products": [
+      {
+        "name": "Motion and flow control",
+        "what": "Hydraulic, pneumatic and electromechanical parts that move and control force in machines, plus pumps and valves that move fluids. They are specified into a customer's equipment and replaced as they wear.",
+        "examples": "Parker Diversified Industrial, Dover pumps and fluid handling"
+      },
+      {
+        "name": "Compressors, blowers and vacuum",
+        "what": "Machines that compress air or gas for factories, labs and process plants. Customers buy the machine once and then service, parts and consumables for years.",
+        "examples": "Ingersoll Rand compressors and blowers"
+      },
+      {
+        "name": "Water and fluid technology",
+        "what": "Pumps, treatment equipment and meters that move, clean and measure water for utilities, buildings and industry.",
+        "examples": "Xylem water infrastructure and metering"
+      },
+      {
+        "name": "Welding, test and measurement",
+        "what": "Welding equipment and consumables, plus instruments that test materials and electronics. Consumables are bought repeatedly, which smooths revenue.",
+        "examples": "ITW Welding and Test & Measurement and Electronics"
+      },
+      {
+        "name": "Engineered components and fasteners",
+        "what": "Specialized plastic and metal components, fasteners and fluids sold in very large volumes to automakers, builders and appliance makers.",
+        "examples": "ITW Automotive OEM, Construction Products and Polymers & Fluids"
+      },
+      {
+        "name": "Tools and service equipment",
+        "what": "Hand and power tools and diagnostic equipment for repair shops and industrial maintenance.",
+        "examples": "Snap-on, Stanley Black & Decker"
+      },
+      {
+        "name": "Aftermarket parts and service",
+        "what": "Replacement parts, repairs and maintenance contracts on equipment already installed. This is usually the most profitable and steadiest piece.",
+        "examples": "Parker, Ingersoll Rand and ITW replacement parts and service"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Organic growth",
+        "meaning": "Revenue growth excluding acquisitions, divestitures and currency. It is the cleanest read on demand and pricing, and the figure most analysts quote."
+      },
+      {
+        "term": "Book-to-bill",
+        "meaning": "Orders received divided by revenue shipped in a period. Above 1.0 means the order backlog is growing, which points to future revenue."
+      },
+      {
+        "term": "Backlog",
+        "meaning": "Orders taken but not yet delivered. A long backlog gives visibility on revenue; a falling one is an early sign of weakness."
+      },
+      {
+        "term": "Installed base",
+        "meaning": "The machines already operating at customers. They generate repeat demand for parts, consumables and service for decades."
+      },
+      {
+        "term": "Aftermarket",
+        "meaning": "Sales of replacement parts and service after the original machine is sold. It is steadier and higher-margin than new equipment."
+      },
+      {
+        "term": "Price/cost",
+        "meaning": "Whether price increases cover higher input costs. Positive price/cost raises margins; negative price/cost compresses them."
+      },
+      {
+        "term": "80/20",
+        "meaning": "A management method, used by ITW, of focusing on the top 20% of products and customers that produce about 80% of profit, and simplifying the rest."
+      },
+      {
+        "term": "Decentralized operating model",
+        "meaning": "Running dozens of small divisions with autonomy rather than one centralized company, so each can stay close to its niche customers."
+      },
+      {
+        "term": "Channel and distribution",
+        "meaning": "Many components reach end users through distributors rather than direct sales. Distributor inventory building or running down can swing a supplier's reported sales."
+      },
+      {
+        "term": "Adjusted EBITDA",
+        "meaning": "Earnings before interest, tax, depreciation and amortization, adjusted for one-time items. Used as a comparable profit measure when acquisitions create heavy amortization."
+      },
+      {
+        "term": "Free cash flow conversion",
+        "meaning": "Free cash flow divided by net income. Near or above 100% means profits are turning into cash that can fund buybacks and acquisitions."
+      },
+      {
+        "term": "Roll-up",
+        "meaning": "Growing by buying many smaller companies and putting them on a common operating system. Common in this industry, and the reason goodwill is large on balance sheets."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Industrial production and capital spending",
+        "how": "When factories run hot and customers invest, orders for new machines and parts rise first and revenue follows. A weak cycle reverses this, usually hitting new equipment before aftermarket."
+      },
+      {
+        "name": "Pricing versus input costs",
+        "how": "Steel, components and freight costs move quickly, price increases lag. Companies with pricing power and strong aftermarket protect margins; others see price/cost turn negative."
+      },
+      {
+        "name": "Installed-base and service revenue",
+        "how": "Parts and service on equipment already in the field are less cyclical than new sales, so a higher aftermarket share smooths earnings and lifts margins."
+      },
+      {
+        "name": "Acquisitions and portfolio changes",
+        "how": "Buying and selling businesses moves revenue and margin separately from demand, so reported growth often differs from organic growth."
+      },
+      {
+        "name": "Tariffs and trade policy",
+        "how": "Tariffs raise costs of imported metals and parts and can pull production toward the customer's own region. Companies that make where they sell are exposed less."
+      },
+      {
+        "name": "Interest rates and financing",
+        "how": "Higher rates raise the cost of financing equipment and delay large projects, though many component sales are driven by maintenance rather than new projects."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes from three streams: new machines and components sold to manufacturers and end users, consumables and replacement parts, and service. ITW describes itself as a diversified maker of industrial products and equipment with 88 divisions in seven segments [6]. Parker splits its sales between Diversified Industrial and Aerospace Systems [1].",
+      "Customers are industrial: automakers, food service and processing, construction, utilities, electronics, energy and aerospace. Parker sells to industrial customers in North America and abroad and to aerospace customers [1]. Ingersoll Rand says more than half its sales and operations are outside the U.S. [7], so customers are global and fragmented rather than a few buyers.",
+      "The main costs are metals and purchased components, labor, and manufacturing overhead, with distribution and selling costs on top. ITW held raw material inventory of $705M at 30 September 2026 [6]. Because steel and metals tariffs now apply to derivative products [18], input cost swings feed directly into gross margin.",
+      "Pricing power comes from being specified into a customer's product, switching costs, and an installed base that needs parts. ITW booked favorable price/cost of 40 bps in Q3 2026, but its Automotive OEM segment ran 100 bps unfavorable because auto customers push back on price [6]. We think aftermarket-heavy lines hold price better than new equipment.",
+      "Assets are plants, inventory and receivables, plus large goodwill and intangibles from acquisitions. Ingersoll Rand carries about $8.6B of goodwill and $4.0B of other intangibles and $4.74B of debt at 30 September 2026 [7]. ITW had $9.37B of total debt against $809M of cash [6].",
+      "Moderately capital-intensive but not heavy. Damodaran's US machinery group shows net capex of 4.14% of sales and capex at 67.86% of depreciation, as of January 2026 [11]. Ingersoll Rand guides capex to about 2% of sales [3] and Parker's FY2027 capex is about $625M against a guided free cash flow of $3.5B to $4.0B [1]. Asset-light relative to utilities or steel, but heavier than software."
+    ],
+    "overview": [
+      "Estimates of global industrial machinery vary by definition. Global Market Insights puts it at $745.6B in 2025 and $790.4B in 2026, growing 5.1% a year to $1.23T by 2035 [16]. That scope includes agricultural and material-handling machinery; GICS counts only the industrial machinery piece here, so the true addressable market for this sub-industry is smaller.",
+      "Main segments cover motion and flow control (hydraulics, pumps, valves), compressors and vacuum, water technology, welding and tools, and engineered components. The big diversified groups span several: Parker has a Diversified Industrial segment and an Aerospace Systems segment [1], Ingersoll Rand has Industrial Technologies and Services and Precision and Science Technologies [7], and ITW has seven segments [6].",
+      "The industry sits in the middle of the value chain: it buys steel, castings, electronics and components from suppliers, and sells to manufacturers, utilities, builders and aerospace and defense customers who then make end products. Many sales go through distributors, so the data lags end demand.",
+      "The industry grew by consolidation and by specialization. Large groups built portfolios through acquisitions: Parker spent $9.1B on acquisitions in its latest quarter, completing its Filtration Group purchase [1], and Ingersoll Rand bought three businesses in 2026 [7]. Xylem is selling units and reshaping its segments; its Q3 revenue fell 3.0% [5].",
+      "Production is concentrated in Asia Pacific, which Global Market Insights puts at about 46% of the broad machinery market, ahead of Europe at about 21% and North America at about 16% [16]. VDMA expects German machinery output to fall 2% in 2026 [17]."
+    ],
+    "competition": [
+      "There are hundreds of significant competitors worldwide across product niches. Damodaran lists 105 US-listed machinery firms [8], and Global Market Insights notes the broad machinery market is led by names such as Deere, Caterpillar and Komatsu [16], which GICS places in neighboring sub-industries.",
+      "In this sub-industry, the leaders by scale are Parker (fiscal 2027 first-quarter sales $5.99B [1]), ITW (Q3 revenue $4.24B [2]), Xylem ($2.20B [5]), Ingersoll Rand ($2.06B [3]) and Dover ($2.2B [4]). Market share data by product niche was not publicly available in the sources we opened, so we do not quote shares.",
+      "Fragmented overall, consolidated by niche. Global Market Insights reports the top five players in broad machinery hold only about 16% [16]. Within a single product such as compressors or hydraulic valves, a handful of firms dominate, and large groups keep adding bolt-on acquisitions.",
+      "Barriers include engineering know-how, qualification by customers, global distribution and service networks, and installed bases that create parts demand. Barriers are lower for commoditized parts, where low-cost Asian makers compete. We think the strongest barrier is the aftermarket: once a machine is in a plant, the customer tends to buy parts from the maker.",
+      "Economies of scale matter in purchasing, manufacturing and distribution, and in spreading engineering cost. ITW's 80/20 method and decentralized structure are an attempt to capture scale benefits without bureaucracy [6]. Parker's 28.6% adjusted segment margin [1] shows what scale and a premium mix can produce.",
+      "Mixed. Standard components such as fasteners, basic pumps and tools are close to commodities and compete on price; engineered products, compressors for life sciences and aerospace motion control are differentiated and carry higher margins. ITW's Automotive OEM, a price-sensitive segment, had negative price/cost of 100 bps in Q3 [6].",
+      "Bargaining power is split. Large customers such as automakers press suppliers on price, as ITW's Automotive OEM segment shows [6]. Suppliers of steel and components have power when supply is tight: the ISM supplier deliveries index was 59.1 and the prices index 75.2 in October 2026 [13]. Makers with distinct products and aftermarket capture can push cost through."
+    ],
+    "drivers": [
+      "Revenue growth is driven by industrial production, capital spending, aftermarket demand, price increases and acquisitions. Parker's latest quarter showed 11.5% organic growth plus 6.9% from acquisitions [1], while ITW grew 3.8% organically [2].",
+      "Operating margins depend on volume leverage, price/cost, product mix, and productivity. Parker's adjusted segment margin rose 120 bps to 28.6% on 11.5% organic growth [1]; ITW's margin rose 40 bps to 27.8% [2] and Ingersoll Rand's margin excluding tariff refunds fell 120 bps to 26.7% [3].",
+      "The key costs are steel and other metals, purchased components, labor, energy, freight and tariffs. The ISM prices index was 75.2 in October 2026, and ISM's chair said prices are in their 25th straight month of increase [13].",
+      "Moderately sensitive. Higher rates raise the cost of financing projects and equipment and the cost of debt: Damodaran shows book debt to capital of 39.33% for US machinery [12]. The Fed held at 3.75% to 4.00% on 28 October 2026 with two members preferring a hike [15]. Component replacement demand is less rate-sensitive than large project spending.",
+      "Cyclical, driven by GDP and industrial output; inflation raises costs but lets firms raise prices. ISM's October reading of 55.5 shows expansion [13]. Commodity prices matter through metals. The unemployment rate matters less than business investment, which the Fed called strong in October [15].",
+      "Cyclical with defensive pockets and secular growth in niches. Cyclical because new machine orders swing with the manufacturing cycle; defensive in aftermarket and consumables; secular in water, life sciences, aerospace and automation. We think the mix of these explains why some peers grew in Q3 (ITW Test & Measurement +15.8% organic) while others fell (Construction Products -0.8%) [2]."
+    ],
+    "financials": [
+      "Growth is modest through the cycle with swings: ITW organic growth was 3.8% in Q3 2026 [2], with 2026 guidance of 3% to 4% [2]. Parker guides FY2027 organic growth of 7.5% to 10.5% [1] and Dover guides 5% to 6% organic for 2026 [4].",
+      "Margins are healthy. Damodaran's US machinery group shows a gross margin of 37.47%, a pre-tax pre-stock-compensation operating margin of 16.78% and EBITDA/sales of 19.62% as of January 2026 [8]. Leading firms are well above that: ITW 27.8% [2], Parker 28.6% adjusted segment margin [1].",
+      "Returns are strong. Damodaran puts US machinery ROE at 16.42% (15.11% R&D-adjusted) as of January 2026 [10]. ITW reports after-tax ROIC of 30.3% for Q3 2026, annualized [2]. We did not find a Damodaran ROIC figure for this group, so ROIC is quoted from the company only.",
+      "Moderate leverage. Damodaran shows book debt to capital of 39.33%, market debt to capital of 12.59% and debt/EBITDA of 2.30 [12]. Ingersoll Rand's net leverage was 1.6x at 30 September 2026 [3]; ITW's total debt was $9.37B [6].",
+      "Free cash flow is strong. ITW generated $851M of free cash flow in Q3, 100% of net income, and guides about 100% conversion for 2026 [2]. Parker guides FY2027 free cash flow of $3.5B to $4.0B [1] and Ingersoll Rand guides 100%-plus conversion including one-off recoveries, about 95% excluding them [3].",
+      "Capex needs are modest: net capex was 4.14% of sales for US machinery as of January 2026 [11]. ITW spent $289M on plant and equipment in the first nine months of 2026 [6] and Ingersoll Rand guides about 2% of sales [3]. That leaves cash for buybacks and acquisitions: ITW bought back about $1.3B of stock year to date [6].",
+      "Valuation multiples run above the market's cheap end. Damodaran shows a forward P/E of 24.06x, trailing 35.76x and a PEG of 1.97 for US machinery, against 27.66x forward for all US firms, as of January 2026 [9]. FactSet's Industrials sector forward P/E was 22.5x on 13 November 2026 [14]."
+    ],
+    "risks": [
+      "Regulation is mostly trade policy. Section 232 metals rules from 6 April 2026 put 25% on steel derivatives such as bearings, transmission parts, motors and generators, with a reduced rate on machining centers and robots through 2027 [18]. The Supreme Court invalidated many IEEPA tariffs in February 2026 and refunds are flowing [6][5].",
+      "AI is more opportunity than threat for equipment makers, though it shifts demand toward cooling, power and fluid-handling gear and raises cyber and operational risk. Ingersoll Rand lists the development and use of artificial intelligence as a risk factor [7]. We think software-driven condition monitoring will favor firms with large installed bases.",
+      "Demographics matter mostly through labor supply and skills in factories rather than demand. Aging workforces in Germany and Japan push customers toward automation, which supports demand for components, though we found no quantified estimate in our sources.",
+      "Customer behavior is shifting toward reshoring and regionalization. ITW says its businesses mostly make products where they sell and expects to recover higher tariff costs through price [6]. ISM said 66% of respondent comments in October were negative, citing inflation and raw material availability [13].",
+      "New entrants are mostly low-cost Asian makers in commodity parts, and new service models such as equipment-as-a-service and digital monitoring. Ingersoll Rand's adjusted EBITDA margin excluding tariff refunds fell 120 bps to 26.7% [3], and ITW's China revenue is falling [6], which we read as competitive and demand pressure there.",
+      "Geopolitics is a large risk: ISM says the Iran war and trade wars worsen inflation and raw material availability [13]. ITW reports China organic revenue down 2.3% in Q3 [6]. Ingersoll Rand has more than half its sales outside the US [7], and Germany's output is forecast down 2% in 2026 [17].",
+      "Substitutes are limited for core equipment, but electric actuation can replace hydraulics, additive manufacturing can replace some tooling and parts, and used or remanufactured equipment can displace new sales. We think these are slow-moving, and no source we opened quantifies them."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Backlogs and orders are rising: Parker's backlog is a record $13.7B [1], Ingersoll Rand's orders rose 21% [3] and Dover's bookings outpaced shipments in all segments [4].",
+        "Aftermarket and service growth on large installed bases lifts margins and smooths the cycle, as ITW's 27.8% and Parker's 28.6% show [1][2].",
+        "Capacity investment in electrification, water, life sciences and aerospace supports demand for pumps, compressors and motion control [3][1].",
+        "Portfolio reshaping, such as Parker's Filtration Group deal and Xylem's divestitures, can raise mix and margins [1][5]."
+      ],
+      "threats": [
+        "Input cost inflation and tariffs: ISM prices are at 75.2 and steel-derivative tariffs apply to many machinery parts [13][18].",
+        "A policy-driven slowdown if higher rates persist, with two Fed members already preferring a hike [15].",
+        "Weakness in Europe and China: German output is forecast down 2% in 2026 and ITW's China revenue fell 2.3% [17][6].",
+        "Acquisition and goodwill risk from a long run of deals, with $8.6B of goodwill at Ingersoll Rand alone [7]."
+      ],
+      "assessment": "We think the next three to five years favor the large, aftermarket-rich groups. Orders and backlogs are growing, price/cost is mostly positive, and the best operators earn margins near 28% with strong cash conversion [1][2][3]. The risks are about timing: cost inflation, tariff changes, a possible rate rise and a sharp pullback in order intake could stall earnings even if the structural story holds. Europe's expected return to 3% growth in 2027 [17] and the conversion of record backlogs into revenue are the key tests. We would watch organic growth, not acquired growth, as the cleanest signal."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Industrial machinery is late in a strong order upswing, with rates and costs moving the wrong way for margins. The ISM Manufacturing PMI was 55.5 in October 2026, the tenth month of expansion, with production at 59.0 and new orders at 55.5. The prices index was 75.2 and ISM's chair said prices are in their 25th straight month of increase, partly because of the Iran war [13]. S&P Global's US manufacturing PMI was 54.9 [13].",
+        "The Fed held the target range at 3.75% to 4.00% on 28 October 2026 on a 10-2 vote. The two dissenters wanted a quarter-point increase, the statement called inflation elevated and activity strong, and it described productivity and capital investment as strong [15]. We read that as no help from lower rates and some risk of further tightening, which hurts financed equipment purchases at the margin but, so far, not component demand.",
+        "Overseas the picture is weaker. VDMA forecasts German machinery production down 2% in 2026, a fourth straight decline, then up 3% in 2027; orders rose 5% in real terms in the first seven months while production fell 4.1% [17]. Currency effects are small for Parker, where currency and other was a 0.5% drag in the latest quarter [1]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Estimates of the global industrial machinery market range widely. Global Market Insights puts it at $790.4B in 2026, growing 5.1% a year to $1.23T by 2035, with Asia Pacific about 46% of the 2025 total, Europe about 21% and North America about 16% [16]. That scope includes farm and material-handling machinery, so we treat it as an upper bound for this sub-industry.",
+        "Near-term demand looks strong in order books. Parker reported rolling 12-month orders up 13% and a record $13.7B backlog; Asia Pacific organic growth was 23% and EMEA 4% [1]. Ingersoll Rand's Q3 orders rose 21% reported and 18.2% organic [3]. Dover said bookings rose in all five segments and outpaced shipments, with a significant portion of backlog to ship in 2027 [4].",
+        "Demand is uneven by end market. ITW's Test & Measurement and Electronics organic revenue rose 15.8% while Automotive OEM fell 2.1% and Construction Products fell 0.8% [2]. Xylem's revenue fell 3.0% [5]. Demand is cyclical for new machines and steadier for parts and service. Demographics matter little, except through labor shortages that favor automation. Long-term prospects rest on reshoring, electrification, water infrastructure and life sciences, which we think are real but hard to size from public data."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces point to an attractive but uneven industry. Rivalry is intense in commodity parts and muted in engineered niches. The threat of new entrants is low for qualified, specified products and higher for standard components, where Asian makers compete. Buyer power is high at automakers, as ITW's 100 bps of negative price/cost in Automotive OEM shows [6]. Supplier power rises when metals are tight; ISM's supplier deliveries index was 59.1 and prices 75.2 [13]. Substitutes are limited.",
+        "Concentration is low overall. Global Market Insights puts the top five of the broad machinery market at about 16% [16], and Damodaran lists 105 US machinery firms [8]. Leaders by scale in this sub-industry are Parker, ITW, Xylem, Ingersoll Rand and Dover, with latest-quarter sales of $5.99B, $4.24B, $2.20B, $2.06B and $2.2B [1][2][5][3][4].",
+        "Moats come from installed bases that need parts and service, customer qualification, distribution and engineering depth. ITW runs 88 divisions on an 80/20 and decentralized model [6]. We think this lets leaders sustain margins near 28% [1][2] against a group pre-tax operating margin of 16.78% [8]. Pricing power is strongest in the aftermarket and weakest in auto-related and construction volume lines."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Trade policy is the biggest political and regulatory factor. Section 232 rules effective 6 April 2026 put 50% on steel, aluminum and copper mill products and 25% on derivatives, applied to the full value of the article when metal is at least 15% of its weight. They cover bearings and transmission parts, motors and generators, with reduced rates on machining centers and industrial robots through 2027 and exemptions for semiconductor equipment [18].",
+        "The Supreme Court ruled in February 2026 that many IEEPA tariffs were unlawful, and refunds are being processed; about $120B of principal duties were covered by enrolled importers at the end of March [6][18]. The refunds help reported results: Xylem booked $39M in Q3 [5], Ingersoll Rand's Q3 adjusted EBITDA was $584M including refunds and $552M excluding them [3], and Parker's currency and other line includes tariff returns [1]. ITW says it mostly makes where it sells and expects to recover tariff costs through price [6].",
+        "Other PESTEL factors: the Iran war and trade disputes add inflation and supply constraints [13]; the Fed is on hold with a hawkish tilt [15]; technology risk comes from AI and automation, which Ingersoll Rand names as a risk factor [7]. Emerging risks we see include further tariff changes and a refund unwind."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Industry economics are good. Damodaran's US machinery group (105 firms, January 2026 data) has a gross margin of 37.47%, EBITDA/sales of 19.62%, a pre-tax pre-stock-compensation operating margin of 16.78% and a net margin of 10.58% [8]. ROE is 16.42% [10]. Net capex is 4.14% of sales, and debt/EBITDA is 2.30 [11][12].",
+        "The leaders do better. ITW's operating margin was 27.8% in Q3 2026 and its annualized after-tax ROIC was 30.3%, with free cash flow equal to 100% of net income [2]. Parker's adjusted segment margin was 28.6%, up 120 bps on 11.5% organic growth, which shows operating leverage; it guides FY2027 free cash flow of $3.5B to $4.0B after about $625M of capex [1]. Ingersoll Rand's adjusted EBITDA margin was 26.7% excluding tariff refunds, down 120 bps year on year, with capex about 2% of sales [3].",
+        "Not everyone participates. Xylem's Q3 revenue fell to $2,201M from $2,268M and operating income was $385M, a 17.5% margin by our arithmetic against 14.7% a year earlier [5]. The spread between 28% and 17% operating margins is a reminder that the group is mixed, not uniform."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Guidance is mostly up. Parker raised FY2027 adjusted EPS guidance to $36.45-$37.25 and organic growth to 7.5%-10.5%, with about 9% from acquisitions [1]. ITW raised 2026 EPS guidance by $0.05 at the midpoint to $11.45-$11.55 and kept organic growth at 3% to 4% [2]. Dover guides 2026 adjusted EPS of $10.60-$10.75 on 5% to 6% organic growth [4]. Ingersoll Rand guides adjusted EBITDA of $2.13B-$2.19B excluding tariff refunds [3].",
+        "Estimate data for the machinery group alone was not publicly available in what we opened. FactSet says the Industrials sector reported a 7.2% aggregate EPS surprise for Q3 2026, the fourth-largest of any sector; the S&P 500 as a whole is growing earnings 31.9% in Q3, with 33.3% projected for 2026 and 16.2% for 2027 [14]. Those are index figures, not machinery figures.",
+        "Our view: the bar is higher than the headline suggests. Part of Q3's profit is tariff refunds ($32M of Ingersoll Rand's EBITDA by our subtraction [3]), and Parker's growth leans on acquisitions [1]. Where we differ from the optimism is in cost inflation, since ISM prices at 75.2 [13] could squeeze price/cost if demand slows. If orders keep converting into shipments in 2027, consensus is fair."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Machinery trades at a premium to the market's recent lows but a discount to the broad market on Damodaran's data. His US machinery group had a forward P/E of 24.06x, trailing 35.76x and a PEG of 1.97 as of January 2026, against 27.66x forward for all US firms [9]. That data is almost a year old, so we use it for relative position only.",
+        "More recent figures from FactSet put the Industrials sector at a 22.5x forward P/E on 13 November 2026, one of the three highest sectors, while the S&P 500 was at 18.3x, below its 5-year average of 19.8x and 10-year average of 19.1x [14]. The Industrial Select Sector SPDR (XLI) showed a forward P/E of 23.27x on 25 November 2026 [19]. A comparable figure for the sector's own 10-year range was not in the sources we opened.",
+        "Our read: industrial names are priced for the order upturn to turn into durable, high-margin growth. At 22x to 24x forward earnings, the market is paying for margins near 28% to persist and for backlogs to convert. Free cash flow yield estimates for the group were not available to us; Parker's guided free cash flow of $3.5B to $4.0B and ITW's roughly 100% conversion [1][2] suggest earnings are cash-backed."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "The best public gauge of institutional positioning is the Industrial Select Sector SPDR (XLI), with $29.78B of assets on 25 November 2026 and 83 holdings. Its Machinery industry weight is 18.78%, though that GICS industry also contains Caterpillar and Deere, which belong to neighboring sub-industries [19]. The top holdings are GE, RTX and Caterpillar at 6.35%, 5.11% and 4.83% [19].",
+        "Momentum has been positive: XLI returned 8.82% year to date and 21.06% over one year to 31 October 2026 on a net asset value basis [19]. That is the whole sector, not just machinery. We did not find short interest, fund flow or breadth data specific to industrial machinery in the sources we opened.",
+        "Company behavior is another signal. ITW repurchased about $1.3B of stock in the first nine months of 2026 and plans about $1.5B for the year [6][2]; Dover bought back over $330M in Q3 [4]; Parker spent $9.1B on acquisitions in its latest quarter [1]. We think management teams are signaling confidence in cash flows and are still using deals to add exposure to higher-growth niches."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Parker Reports Fiscal 2027 First Quarter Results (Form 8-K Exhibit 99.1)",
+      "publisher": "Parker-Hannifin / SEC",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000076334/000007633426000170/exhibit991q1fy27.htm"
+    },
+    {
+      "n": 2,
+      "title": "ITW Reports Third Quarter 2026 Results (Form 8-K Exhibit 99.1)",
+      "publisher": "Illinois Tool Works / SEC",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000049826/000004982626000057/a20260930-3q26ex991pressre.htm"
+    },
+    {
+      "n": 3,
+      "title": "Ingersoll Rand Reports Third Quarter 2026 Results (Form 8-K Exhibit 99.1)",
+      "publisher": "Ingersoll Rand / SEC",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001699150/000162828026068260/ir2026q3ex991.htm"
+    },
+    {
+      "n": 4,
+      "title": "Dover Reports Third Quarter 2026 Results",
+      "publisher": "Dover / Ariva",
+      "date": "2026-10-22",
+      "url": "https://www.ariva.de/news/dover-reports-third-quarter-2026-results-5859531"
+    },
+    {
+      "n": 5,
+      "title": "Xylem Inc. Form 10-Q for the quarter ended 30 September 2026",
+      "publisher": "Xylem / SEC",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001524472/000152447226000148/xyl-20260930.htm"
+    },
+    {
+      "n": 6,
+      "title": "Illinois Tool Works Form 10-Q for the quarter ended 30 September 2026",
+      "publisher": "Illinois Tool Works / SEC",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000049826/000004982626000060/itw-20260930.htm"
+    },
+    {
+      "n": 7,
+      "title": "Ingersoll Rand Form 10-Q for the quarter ended 30 September 2026",
+      "publisher": "Ingersoll Rand / SEC",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001699150/000162828026068577/iri-20260930.htm"
+    },
+    {
+      "n": 8,
+      "title": "Margins by Sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 9,
+      "title": "PE Ratios by Sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 10,
+      "title": "Return on Equity by Sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 11,
+      "title": "Capital Expenditures by Sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html"
+    },
+    {
+      "n": 12,
+      "title": "Debt Fundamentals by Sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 13,
+      "title": "Manufacturing expands for 10th month as Iran war weighs heavily (October 2026 ISM Manufacturing PMI)",
+      "publisher": "Manufacturing Dive",
+      "date": "2026-11-02",
+      "url": "https://www.manufacturingdive.com/news/manufacturing-expands-10th-month-iran-war-weighs-heavily-inflation-PMI/873418/"
+    },
+    {
+      "n": 14,
+      "title": "Earnings Insight, 13 November 2026",
+      "publisher": "FactSet",
+      "date": "2026-11-13",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+    },
+    {
+      "n": 15,
+      "title": "Federal Reserve issues FOMC statement, 28 October 2026",
+      "publisher": "Federal Reserve Board",
+      "date": "2026-10-28",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+    },
+    {
+      "n": 16,
+      "title": "Industrial Machinery Market Size and Forecast",
+      "publisher": "Global Market Insights",
+      "date": "2026",
+      "url": "https://www.gminsights.com/industry-analysis/industrial-machinery-market"
+    },
+    {
+      "n": 17,
+      "title": "Germany machinery sector to see fourth year of decline in 2026, VDMA says",
+      "publisher": "Reuters via Euronext",
+      "date": "2026-09-17",
+      "url": "https://live.euronext.com/en/financial-news/germany-machinery-sector-see-fourth-year-decline-2026-vdma-says"
+    },
+    {
+      "n": 18,
+      "title": "Updates for Importers on IEEPA Refunds and Section 232 Metals",
+      "publisher": "Greenberg Traurig",
+      "date": "2026-04",
+      "url": "https://www.gtlaw.com/en/insights/2026/4/updates-for-importers-on-ieepa-refunds-and-section-232-metals"
+    },
+    {
+      "n": 19,
+      "title": "State Street Industrial Select Sector SPDR ETF (XLI)",
+      "publisher": "State Street Global Advisors",
+      "date": "2026-11-25",
+      "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-industrial-select-sector-fund-xli"
+    }
+  ]
+}
