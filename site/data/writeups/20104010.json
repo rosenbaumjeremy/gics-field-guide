@@ -1,0 +1,407 @@
+{
+  "code": "20104010",
+  "added": "2026-12-01",
+  "asOf": "2026-11-27",
+  "summary": "Electrical Components & Equipment is riding an AI data-center and grid build-out. Eaton's Q3 sales rose 28% with a record 25.3% segment margin [1], Vertiv's rose 61% on more than 100% organic order growth [2], and Hubbell raised guidance [3]. Demand is real: the IEA sees data-center power use roughly doubling by 2030 [4] while transformers are short [5]. But the group is priced for it, with Damodaran's electrical equipment forward P/E at 29.6x against 18.3x for the S&P 500 [7][12], and the Fed is leaning toward higher rates [13].",
+  "metrics": [
+    {
+      "label": "Eaton Q3 2026 sales growth",
+      "value": "+28%",
+      "context": "$8,947M; 19% organic; record segment margin 25.3%; quarter ended 30 Sep 2026",
+      "source": 1
+    },
+    {
+      "label": "Vertiv Q3 2026 organic sales growth",
+      "value": "+55%",
+      "context": "Net sales $4,313M; organic orders up more than 100%; adjusted operating margin 25.2%",
+      "source": 2
+    },
+    {
+      "label": "Hubbell Q3 2026 organic growth",
+      "value": "+11.3%",
+      "context": "Electrical Solutions organic +22.0%; adjusted operating margin 25.5%; FY adjusted EPS guide $20.40-$20.60",
+      "source": 3
+    },
+    {
+      "label": "Data-center electricity use by 2030 (IEA)",
+      "value": "up to ~1,000 TWh",
+      "context": "Could double from today under the IEA Stated Policies Scenario; reported 19 Nov 2026",
+      "source": 4
+    },
+    {
+      "label": "US power transformer shortfall, 2026",
+      "value": "~15%",
+      "context": "Wood Mackenzie estimate; substations ~8% short; published 31 Aug 2026",
+      "source": 5
+    },
+    {
+      "label": "Electrical equipment forward P/E (Damodaran)",
+      "value": "29.6x",
+      "context": "112 firms, Jan 2026 data; S&P 500 forward P/E was 18.3x on 13 Nov 2026",
+      "source": 7
+    },
+    {
+      "label": "Electrical equipment pre-tax operating margin",
+      "value": "10.9%",
+      "context": "Gross margin 31.8%; Damodaran, Jan 2026",
+      "source": 6
+    },
+    {
+      "label": "Debt to EBITDA (industry)",
+      "value": "3.88x",
+      "context": "Book debt to capital 43.1%; Damodaran, Jan 2026",
+      "source": 10
+    }
+  ],
+  "watch": [
+    "Whether the AI data-center build-out keeps accelerating: Vertiv guides 2026 organic growth of 37-39% and Eaton 13-15% [1][2].",
+    "Transformer and switchgear supply: Wood Mackenzie sees a 15% power transformer shortfall in 2026 and a rule limiting Chinese bulk power equipment pending at the US Department of Energy [5].",
+    "Rates: the Fed held at 3.75-4.00% on 28 Oct 2026 with two members preferring a hike, which matters for utility and project financing and for long-duration valuations [13].",
+    "Leverage after acquisitions: Hubbell's net debt to capital reached 51% after its Q3 deals and Eaton's debt is about $20B [1][3].",
+    "Valuation risk if growth merely meets, rather than beats, estimates, with the group at 29.6x forward earnings [7]."
+  ],
+  "bellwethers": [
+    "Eaton",
+    "Vertiv",
+    "Hubbell",
+    "Emerson Electric",
+    "Rockwell Automation",
+    "AMETEK",
+    "Schneider Electric",
+    "ABB"
+  ],
+  "basics": {
+    "intro": "These companies make the hardware that carries, controls and protects electricity: switchgear, circuit breakers, wiring devices, power distribution, cooling and backup power for data centers, motors, drives and batteries. Customers are utilities, data-center builders, factories, contractors and electrical wholesalers. Revenue comes from product sales, long-lived installed-base replacement and service. GICS puts the big generating equipment (turbines, large transformers) in Heavy Electrical Equipment, a neighbouring sub-industry, and puts electrical wholesalers such as WESCO in Trading Companies & Distributors [1][2][3].",
+    "products": [
+      {
+        "name": "Power distribution and switchgear",
+        "what": "Equipment that takes power from the grid and splits it safely to buildings and machines: switchgear, breakers, busways, panels. Data centers and factories buy it in large project orders.",
+        "examples": "Eaton Electrical Americas, Hubbell Electrical Solutions"
+      },
+      {
+        "name": "Data-center power and thermal",
+        "what": "Uninterruptible power supplies, power distribution units and liquid or air cooling that keep servers running and cool.",
+        "examples": "Vertiv, Eaton Boyd Thermal"
+      },
+      {
+        "name": "Utility grid components",
+        "what": "Poles, connectors, insulators, meters and automation gear that utilities install to build and modernise networks.",
+        "examples": "Hubbell Utility Solutions"
+      },
+      {
+        "name": "Automation, motors and drives",
+        "what": "Controls and motors that run factory machinery and process plants, often sold with software and service.",
+        "examples": "Rockwell Automation, Emerson, AMETEK"
+      },
+      {
+        "name": "Wiring devices, lighting and enclosures",
+        "what": "Switches, outlets, fittings and lighting sold through electrical wholesalers to contractors for new and renovated buildings.",
+        "examples": "Hubbell Electrical Solutions"
+      },
+      {
+        "name": "Batteries and energy storage",
+        "what": "Battery cells and packs for backup power, vehicles and grid storage.",
+        "examples": "Battery and storage makers"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Backlog",
+        "meaning": "Orders received but not yet delivered. For long-lead equipment it shows how much revenue is already contracted."
+      },
+      {
+        "term": "Book-to-bill",
+        "meaning": "Orders divided by sales. Above 1.0 means the order book is growing; Eaton reports a rolling twelve-month ratio of 1.2 in Electrical [1]."
+      },
+      {
+        "term": "Organic growth",
+        "meaning": "Sales growth excluding acquisitions, disposals and currency. It shows underlying demand and is the number managements guide to."
+      },
+      {
+        "term": "Segment margin",
+        "meaning": "Operating profit of the business segments before corporate costs and special items, as a share of sales."
+      },
+      {
+        "term": "Switchgear",
+        "meaning": "Cabinets of breakers and switches that route and protect high-power circuits in buildings and substations."
+      },
+      {
+        "term": "UPS",
+        "meaning": "Uninterruptible power supply: batteries and electronics that bridge a grid outage until generators start. Core to data centers."
+      },
+      {
+        "term": "Channel",
+        "meaning": "The wholesalers and distributors through which many electrical products reach contractors. Channel stocking can exaggerate swings in manufacturers' sales."
+      },
+      {
+        "term": "Book debt to capital",
+        "meaning": "Debt as a share of debt plus book equity. It shows balance-sheet leverage; acquisitive companies carry more of it."
+      },
+      {
+        "term": "Lead time",
+        "meaning": "Weeks between placing an order and delivery. Long lead times give suppliers pricing power but also expose them to supply chains."
+      },
+      {
+        "term": "Installed base",
+        "meaning": "Equipment already in customers' sites. It produces repeat revenue from service, spares and replacement."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Data-center capital spending",
+        "how": "Hyperscalers and colocation firms order power and cooling gear early in a project. Orders and backlog rise first, then sales and margin follow as capacity is shipped."
+      },
+      {
+        "name": "Utility and grid investment",
+        "how": "Utilities replace aging lines and add transmission to serve new load. Multi-year rate-base budgets make this steadier than industrial demand."
+      },
+      {
+        "name": "Non-residential construction and factory activity",
+        "how": "Building starts and manufacturing output set demand for wiring, panels, motors and controls, and move with the economic cycle."
+      },
+      {
+        "name": "Input costs and tariffs",
+        "how": "Copper, steel and aluminum are major inputs. Cost rises hit margin until price increases catch up; suppliers with long lead times can pass them through faster."
+      },
+      {
+        "name": "Supply capacity",
+        "how": "Factory capacity for transformers, breakers and switchgear is limited. When demand outruns it, lead times stretch and suppliers gain pricing power."
+      },
+      {
+        "name": "Acquisitions and portfolio mix",
+        "how": "Companies buy faster-growing or higher-margin product lines, lifting growth and margin but adding debt and integration cost."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes from selling electrical equipment and systems (switchgear, power distribution, UPS, cooling, wiring devices and grid components), plus service and replacement. Eaton's four segments in Q3 were Electrical Americas ($4,172M), Electrical Global ($2,727M), Aerospace ($1,196M) and Mobility ($852M) [1]. Hubbell splits into Utility Solutions ($1,028M) and Electrical Solutions ($845M) [3].",
+      "Customers are utilities, data-center operators, industrial and commercial builders, contractors and distributors. Data-center demand is now material: Vertiv's Americas sales rose 74.5% in Q3, and Eaton's Boyd Thermal data-center cooling business supplied 31% of Electrical Global's sales growth [1][2]. Utilities supply a steadier base, with Hubbell's Utility Solutions backlog up more than $500M this year [3].",
+      "Principal costs are raw materials (copper, steel, aluminum), components, labour and freight, plus research and acquisition-related amortisation. Gross margins in Damodaran's electrical equipment group average 31.8% and the pre-tax operating margin is 10.9% before stock compensation [6]. Leaders sit well above that: Eaton's segment margin is 25.3% and Vertiv's adjusted operating margin 25.2% [1][2].",
+      "Pricing power rests on lead times, safety certification, brand and being specified into a design. In a shortage, suppliers with capacity can raise prices: Hubbell's Electrical Solutions organic growth was 22% and Eaton's Electrical Americas segment margin reached 29.8% [1][3]. Commodity wiring and lighting sold through distributors have less pricing power.",
+      "Major assets are plants, inventory, receivables and, for acquirers, goodwill and intangibles. Liabilities are mainly debt and customer deposits. Eaton carried about $20B of debt at 30 Sep 2026 (our sum of the balance sheet) and Hubbell had net debt of $4.7B, 51% of total capital, after acquisitions [1][3]. Vertiv held net cash of about $0.8B on our calculation from its balance sheet [2].",
+      "Moderately capital-intensive. Damodaran's electrical equipment group shows capex at 111% of depreciation and net capex of 3.1% of sales [9]. Capex is cheaper than in utilities or semiconductors: Hubbell spent $42M on $1.87B of Q3 sales and Eaton $275M on $8.9B [1][3]. Capacity expansion for transformers and switchgear is the exception."
+    ],
+    "overview": [
+      "The industry has no single size figure. Instead, Q3 2026 sales of the listed bellwethers show scale: Eaton $8.9B, Vertiv $4.3B, Hubbell $1.9B in one quarter [1][2][3]. Growth is unusually high: Eaton guides 2026 organic growth of 13-15% and Vertiv 37-39% [1][2]. We could not find a single industry-wide market-size estimate we could open and cite.",
+      "Main segments are power distribution and protection, data-center power and cooling, utility grid components, automation and drives, wiring devices and lighting, and batteries. Eaton's Electrical Americas and Global, Vertiv's Americas, APAC and EMEA, and Hubbell's Utility and Electrical Solutions illustrate the mix [1][2][3].",
+      "These companies sit in the middle of the value chain. Upstream are metals, steel, semiconductors and components; downstream are utilities, data-center and building developers, contractors and wholesalers such as WESCO. Equipment makers depend on grid connection timelines: IEA says transformers, cables and copper for data centres are already in short supply [4].",
+      "The industry evolved from commodity products to engineered systems and software-enabled power management, and consolidated through acquisitions. Eaton's Boyd Thermal and Hubbell's acquisitions added 8% and 13.2% to Q3 sales growth respectively [1][3]. Electrification of vehicles, buildings and industry, and now AI data centers, shifted demand toward higher-voltage, higher-density equipment.",
+      "Demand is concentrated in North America, where Vertiv's Americas segment produced $2,989M of its $4,313M Q3 sales and Eaton's Electrical Americas has the highest margin [1][2]. Production is more global, with substantial manufacturing in Mexico, Europe and Asia. Transformer supply is import-heavy, and China supplied almost all US bulk power imports since 2025 [5]."
+    ],
+    "competition": [
+      "A handful of large global players (Eaton, Schneider Electric, ABB, Siemens, Vertiv, Hubbell, Emerson, Rockwell) plus thousands of small regional makers. The listed US names alone span $1.9B to $8.9B of quarterly sales [1][2][3]. We did not find a cited count of competitors.",
+      "Leaders vary by niche: Eaton in power distribution and breakers, Vertiv in data-center power and thermal, Hubbell in utility connectors and wiring devices. We could not open a sourced market-share table, so we do not give shares; the segment sizes in company filings are the best guide [1][2][3].",
+      "Mixed: highly concentrated in specialised, safety-certified products (switchgear, UPS, large breakers) and fragmented in commodity wiring, lighting and enclosures. The market has been consolidating through acquisitions, as shown by Eaton's 8% and Hubbell's 13% acquisition contribution to Q3 growth [1][3].",
+      "Barriers are product certification and safety standards, long utility and data-center qualification cycles, brand and specification, distribution relationships and factory capacity. Transformer capacity cannot be added quickly: Wood Mackenzie notes the above-10-MVA market has grown nearly 300% since 2020 while supply stays short [5].",
+      "Scale matters in purchasing metals, factory utilisation, R&D and service networks. The best-run large groups earn segment margins in the mid-20s, such as Eaton's 25.3% and Hubbell's 25.5% adjusted operating margin, versus a 10.9% industry average in Damodaran's data [1][3][6].",
+      "Both. Wiring, lighting and basic panels are close to commodities and sold through wholesalers. Switchgear, UPS, liquid cooling and grid automation are differentiated by reliability, engineering and integration. The data-center boom has pushed the mix toward differentiated products: Vertiv's adjusted margin rose 2.9 points in a year [2].",
+      "Bargaining power is balanced to favourable for suppliers at present. Customers are large (hyperscalers, utilities) but are supply-constrained, which gives makers leverage: Eaton reports record orders and backlog and Vertiv's organic orders grew more than 100% [1][2]. Suppliers of copper and steel hold power on inputs, and tariffs add cost [5]."
+    ],
+    "drivers": [
+      "Revenue growth is driven by data-center capital spending, utility grid investment, industrial and commercial construction and the replacement cycle. The IEA expects data-centre electricity use to roughly double to as much as 1,000 TWh a year by 2030, and grid spending to rise 75% over the next decade [4]. That is why Eaton's rolling orders are up 39% to 51% in its Electrical segments [1].",
+      "Operating margin depends on pricing versus input costs, volume leverage on fixed factories, mix toward higher-spec products and acquisitions. Eaton's segment margin hit a record 25.3% and Vertiv's rose 290 basis points as volume grew [1][2]. Hubbell's Electrical Solutions margin was 24.8% adjusted [3].",
+      "Key cost variables are copper, steel and aluminum, semiconductors and electronic components, labour, freight and tariffs. Wood Mackenzie links the copper tariff to higher transformer costs and notes tariffs lengthen lead times [5]. Management teams guide margin ranges narrowly, for example Eaton's 24.1-24.5% for 2026 [1].",
+      "Moderate to high. Higher rates raise financing costs for project developers and utilities and affect the valuation of long-growth names; the Fed held at 3.75-4.00% on 28 Oct 2026, with two members voting for a hike [13]. Acquirers with heavy debt, like Hubbell at 55% debt to capital, feel interest costs most [3].",
+      "Inflation raises input costs but also lets suppliers raise prices. Construction and factory activity follow GDP and employment, while commodity prices drive costs. In an economy the Fed calls strong and with elevated inflation, demand is solid but cost pressure persists [13].",
+      "A mix. Data-center and grid demand is secular growth, with Eaton and Vertiv guiding double-digit growth [1][2]. Industrial, residential and commercial segments are cyclical. Damodaran's industry beta of 1.25 shows above-market sensitivity [11]."
+    ],
+    "financials": [
+      "Growth is exceptionally strong now: Eaton's sales rose 28% in Q3 (19% organic), Vertiv's 61% and Hubbell's 25% [1][2][3]. Over a full cycle, growth is mid-single-digit; the present is above normal, and Damodaran's PEG ratio of 2.5 shows investors already pay for growth [7].",
+      "Damodaran's January 2026 data shows an average gross margin of 31.8% and pre-tax operating margin of 10.9% [6]. Leaders earn far more: Hubbell's adjusted operating margin was 25.5% and Vertiv's 25.2% in Q3 2026 [2][3]. The 0.94% net margin in the same dataset likely reflects loss-making smaller firms [6].",
+      "Damodaran's electrical equipment ROE is just 1.5% in January 2026, dragged by weak firms [8]. Leading companies do far better; we did not find a consistent ROIC for the bellwethers, so we do not quote one. The group's cost of capital is 8.99% [11].",
+      "Debt to EBITDA averages 3.88x and book debt to capital 43.1%, while market debt to capital is only 10.4% [10]. Eaton had about $20B of debt, Hubbell $5.1B (51% net debt to capital) and Vertiv a net cash position [1][2][3].",
+      "Strong. Eaton generated Q3 free cash flow of $1,034M [1], Hubbell $280M with nine-month free cash flow of $539M [3] and Vertiv adjusted free cash flow of $652M, up 50% [2]. Hubbell expects free cash flow of about 90% of adjusted net income [3].",
+      "Modest capital needs: net capex is 3.1% of sales and capex is 111% of depreciation in the Damodaran data [9]. Eaton's Q3 capex was $275M against $8,947M of sales, about 3% [1]. Capacity additions for transformers and cooling are rising.",
+      "Damodaran's electrical equipment group trades at 29.6x forward earnings and 76.4x current earnings, with a PEG of 2.5 [7]. For comparison, the S&P 500 forward P/E was 18.3x on 13 Nov 2026 and the Industrials sector 22.5x [12]. Eaton's guided adjusted EPS of $13.70-$13.80 gives a reference point for earnings [1]."
+    ],
+    "risks": [
+      "Tariffs on steel, aluminum and copper, trade restrictions and permitting rules matter. A US executive order restricts Chinese bulk power equipment for transactions after 26 Aug 2026, with Department of Energy rules due within 120 days; Wood Mackenzie says it could worsen the transformer shortage [5]. Utility rate cases also shape grid spending.",
+      "AI is both the main demand driver and the main risk: if hyperscaler capital spending slows, orders could reverse. Chip-level efficiency gains could reduce power needs per unit of compute. Liquid cooling and higher rack power density are technology shifts that favour some suppliers [1][2].",
+      "Aging infrastructure and workforce constraints matter more than headcount demographics. The IEA says about 16 million km of existing lines need replacement or refurbishment by 2035 [4]. Population change itself barely moves demand for these products; electrification and data growth do.",
+      "Customers are shifting toward integrated, prefabricated power modules and long-term supply agreements, and electrification of heat, transport and industry raises load. We think distributors and contractors are also consolidating, though we found no sourced figure. Changing consumer behaviour matters little directly for most products, other than electrified buildings and vehicles.",
+      "New entrants include Asian manufacturers, large power-electronics firms moving into data centers and equipment from low-cost producers. Eaton and Hubbell are buying capacity and technology rather than building it [1][3]. Export restrictions on Chinese equipment reduce the threat in the US but increase prices [5].",
+      "Supply chains are concentrated: China supplied almost all US bulk power equipment imports since early 2025, and critical inputs for some technologies depend on a few producers [4][5]. Transformer imports rely on a few countries and 100+ MVA units are the most exposed [5].",
+      "Substitutes are limited for core grid hardware. Onsite generation and storage can reduce grid purchases but add their own electrical equipment. Higher-efficiency chips, edge computing or a slowdown in AI would reduce load growth. Solid-state transformers could eventually replace conventional designs, though we found no sourced estimate."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Data-center electricity demand could double to as much as 1,000 TWh by 2030, and grid spending is projected to rise 75% over the next decade [4].",
+        "Record backlogs give visibility: Eaton's Electrical backlog is up 46%, and Hubbell's Utility Solutions backlog is up more than $500M this year [1][3].",
+        "Pricing power persists while transformers and switchgear stay short, with Wood Mackenzie estimating a 15% power transformer shortfall in 2026 [5]."
+      ],
+      "threats": [
+        "A cut in hyperscaler spending or efficiency gains could reverse order growth that has put the group at 29.6x forward earnings [7].",
+        "Tariffs, copper costs and trade restrictions could raise costs and lengthen lead times [5].",
+        "Higher rates and greater leverage after acquisitions, with the Fed leaning to higher rates [3][13]."
+      ],
+      "assessment": "Over the next three to five years, we think the structural case is strong: the IEA's electricity and grid numbers point to a long build-out, and today's backlogs cover at least the next several quarters [1][3][4]. The weaker part is the starting point. The group trades at 29.6x forward earnings against a 10-year S&P 500 average of 19.1x [7][12], so results need to keep beating. Our read is that grid and power-distribution suppliers have steadier demand than companies tied only to AI capital spending, and that capacity additions in 2027 and 2028 could narrow today's shortage and the pricing power that comes with it [5]."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The US economy is running hot. The Federal Reserve held the federal funds rate at 3.75-4.00% on 28 Oct 2026 in a 10-2 vote, with Lisa Cook and Beth Hammack preferring a quarter-point increase. The statement calls economic activity strong and inflation elevated [13]. For electrical equipment makers, that means solid demand but a policy path that is leaning up rather than down.",
+        "S&P 500 earnings are growing fast, with Q3 2026 blended earnings growth at 31.9% and revenue growth at 14.4% on 13 Nov 2026 [12]. Inside that, Industrials posted an aggregate positive earnings surprise of 7.2% [12]. The sub-industry's cycle is therefore partly the economy and partly its own: Eaton, Vertiv and Hubbell reported double-digit organic growth that is well above what industrial output alone would give [1][2][3].",
+        "Rates matter in two ways. They raise financing costs for utilities and data-center developers, and they lower the value of long-duration growth stocks. Acquisitive companies with leverage, such as Hubbell at 55% debt to capital, are more exposed [3]. We did not find a cited currency effect of note; Eaton's Q3 had a 1% currency contribution [1]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "The structural demand story is electrification. The IEA's outlook, reported on 19 Nov 2026, says data-centre electricity use could double by 2030 to as much as 1,000 TWh a year, peak electricity demand could rise 40-50% by 2035 and grid spending could rise 75% over the next decade [4]. Roughly 26 million km of new lines and 16 million km of replaced lines are needed by 2035 [4].",
+        "Company data confirms it. Eaton's rolling twelve-month organic orders rose 39% in Electrical Americas and 51% in Electrical Global, with a book-to-bill of 1.2 [1]. Vertiv's organic orders grew more than 100% [2]. Hubbell's Electrical Solutions organic sales grew 22% [3].",
+        "Cyclicality remains. Wiring, lighting and industrial controls follow construction and factory activity and are more cyclical than utility equipment. Population growth barely matters; load growth from computing, electrified transport and industry does. Our read is that the multi-year grid and data-center cycle is real but lumpy, because projects are ordered in large blocks and a pause by a few buyers would show up quickly in orders."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces are favourable at present. Rivalry is moderate: a few global leaders dominate specialised equipment, while commodity products are fragmented. Barriers to entry are high for certified switchgear and large transformers, where Wood Mackenzie notes the market above 10 MVA has grown nearly 300% since 2020 and supply remains short [5].",
+        "Buyer power is tempered by shortages. Hyperscalers and utilities are large, but record backlogs show they are competing for capacity: Eaton's Electrical backlog is up 46% [1]. Supplier power sits with metal producers and a few component sources, and tariffs add cost [5]. The threat of substitutes is low for core grid hardware. The threat of new entrants is rising from power-electronics firms and overseas makers.",
+        "Moats are brand, certification, installed base and service. Pricing power shows in margins: Eaton's 25.3% segment margin, Vertiv's 25.2% adjusted operating margin and Hubbell's 25.5% compare with a 10.9% average operating margin in Damodaran's industry data [1][2][3][6]. We could not find a sourced market-share table, so we do not give shares."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Policy cuts both ways. Tariffs on steel, aluminum and copper raise costs; Wood Mackenzie links the copper tariff to higher transformer prices and longer lead times [5]. A US executive order restricts Chinese-built bulk power equipment in transactions after 26 Aug 2026, with Department of Energy implementing rules due about 120 days later [5]. More than $22B of imports since 2025 could be affected [5].",
+        "Regulation of grid connections and utility rate cases sets the pace of spending. The IEA says projects waiting to connect strain planning and regulatory systems and that supplies of copper, transformers and cables are already short [4]. Social factors matter too: communities and utilities are scrutinising data-center power use.",
+        "Technology is the main disruptor. Liquid cooling, higher rack power density and new power architectures are changing product mix, with Eaton's Boyd Thermal and Vertiv's cooling lines positioned for it [1][2]. The environmental angle is mostly positive for demand, as electrification and efficiency requirements raise equipment content per building, but carbon rules also favour lower-loss equipment."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Margins are expanding on volume. Eaton's Q3 segment margin was a record 25.3%, 30 basis points above a year earlier [1]. Vertiv's adjusted operating margin was 25.2%, up 2.9 points, on 55% organic growth [2]. Hubbell's adjusted operating margin was 25.5%, up 160 basis points [3]. Operating leverage is therefore high when volume jumps.",
+        "The wider dataset is less flattering. Damodaran's January 2026 data shows electrical equipment gross margin of 31.8%, pre-tax operating margin of 10.9%, net margin of 0.9% and ROE of 1.5% [6][8]. Our reading is that these averages are pulled down by smaller and loss-making firms; the large listed leaders earn far more.",
+        "Capital intensity is modest: net capex is 3.1% of sales and capex is 111% of depreciation [9]. Free cash flow is strong: Eaton $1,034M, Vertiv $652M adjusted and Hubbell $280M in Q3 [1][2][3]. Leverage varies: average debt to EBITDA is 3.88x [10], Hubbell has net debt of $4.7B, and Vertiv has net cash [2][3]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Guidance has been raised across the group. Eaton raised 2026 organic growth to 13-15% and guides adjusted EPS of $13.70-$13.80, with Q4 segment margin of 25.4-25.8% [1]. Vertiv raised net sales guidance to $14,450-$14,850M, with 37-39% organic growth and adjusted EPS of $7.10-$7.20 [2]. Hubbell raised adjusted EPS to $20.40-$20.60 [3].",
+        "Market-wide, FactSet reported on 13 Nov 2026 that S&P 500 Q3 blended earnings growth was 31.9%, up from 29.1% expected on 30 Sep, with CY2026 growth of 33.3% and CY2027 growth of 16.2% expected [12]. We could not read sector-level growth for Industrials from the report we opened, so we do not quote it.",
+        "Where we differ from a simple extrapolation: orders are running ahead of sales, so near-term revenue should keep growing, but margins at 25% are already near record levels and further expansion is harder. Vertiv's 2026 guidance of 37-39% organic growth [2] is a pace that cannot compound. We would watch book-to-bill and the mix between data-center and other demand."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Damodaran's January 2026 data puts the electrical equipment group at 29.6x forward earnings, 80.0x trailing and a PEG of 2.5 [7]. The S&P 500 forward P/E was 18.3x on 13 Nov 2026, below its 10-year average of 19.1x, while the Industrials sector stood at 22.5x [12]. The group therefore trades at a large premium to both.",
+        "SPDR's Industrials ETF (XLI) was valued at 23.6x forward earnings on 27 Nov 2026, with Eaton as a 2.41% holding [14]. Eaton's guided adjusted EPS of $13.70-$13.80 and Hubbell's $20.40-$20.60 give a base for company-level multiples [1][3].",
+        "Our read is that the price already assumes the build-out continues for years. A 29.6x multiple with a PEG of 2.5 implies growth well above the long-run mid-single-digit norm. We did not find a sourced free-cash-flow yield for the group. The cost of capital of 8.99% in Damodaran's data means the valuation has little room for a growth disappointment [11]."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Momentum has been strong in the leaders but we did not find a sourced figure for this sub-industry's year-to-date relative performance. The broad Industrials sector ETF, XLI, returned 8.82% year to date and 21.06% over one year to 31 Oct 2026, with assets of about $30.0B on 27 Nov 2026 [14].",
+        "Within XLI, Eaton is the tenth-largest holding at 2.41%, behind General Electric at 6.39%, RTX at 5.09%, Caterpillar at 4.91% and GE Vernova at 3.73% [14]. That shows how much of the sector's weight sits in aerospace and heavy electrical rather than in electrical components.",
+        "Equity analysts' expectations are high. The Industrials sector has the third-highest forward P/E among S&P 500 sectors at 22.5x [12]. We did not find sourced short-interest or fund-flow data for the sub-industry, so we make no claim on positioning beyond valuation; the valuation premium in [7] shows how much good news is already in expectations."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Eaton reports record third quarter 2026 results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Eaton / SEC",
+      "date": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm"
+    },
+    {
+      "n": 2,
+      "title": "Vertiv third quarter 2026 results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Vertiv / SEC",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001674101/000162828026067707/q32026exhibit991vrt10282026.htm"
+    },
+    {
+      "n": 3,
+      "title": "Hubbell reports third quarter 2026 results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Hubbell / SEC",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000048898/000162828026067421/exhibit991_10272026.htm"
+    },
+    {
+      "n": 4,
+      "title": "Data centre energy consumption could double by 2030, straining grids, IEA warns",
+      "publisher": "Euronews (reporting IEA)",
+      "date": "2026-11-19",
+      "url": "https://www.euronews.com/2026/11/19/data-centre-energy-consumption-could-double-by-2030-straining-grids-iea-warns"
+    },
+    {
+      "n": 5,
+      "title": "US executive order banning Chinese bulk power equipment set to worsen critical transformer shortage",
+      "publisher": "Wood Mackenzie",
+      "date": "2026-08-31",
+      "url": "https://www.woodmac.com/press-releases/us-executive-order-banning-chinese-bulk-power-equipment-set-to-worsen-critical-transformer-shortage/"
+    },
+    {
+      "n": 6,
+      "title": "Margins by sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 7,
+      "title": "PE ratios by sector",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 8,
+      "title": "Return on equity by sector",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 9,
+      "title": "Capital expenditures by sector",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html"
+    },
+    {
+      "n": 10,
+      "title": "Debt fundamentals by sector",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 11,
+      "title": "Cost of capital by sector",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html"
+    },
+    {
+      "n": 12,
+      "title": "Earnings Insight (13 Nov 2026)",
+      "publisher": "FactSet",
+      "date": "2026-11-13",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+    },
+    {
+      "n": 13,
+      "title": "Federal Reserve issues FOMC statement",
+      "publisher": "Federal Reserve",
+      "date": "2026-10-28",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+    },
+    {
+      "n": 14,
+      "title": "Industrial Select Sector SPDR Fund (XLI)",
+      "publisher": "State Street Global Advisors",
+      "date": "2026-11-27",
+      "url": "https://www.ssga.com/us/en/intermediary/etfs/the-industrial-select-sector-spdr-fund-xli"
+    }
+  ]
+}

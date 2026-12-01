@@ -1,0 +1,406 @@
+{
+  "code": "20107010",
+  "added": "2026-12-01",
+  "asOf": "2026-11-27",
+  "summary": "Trading Companies & Distributors is in a strong upcycle. Fastenal's daily sales rose 17.1% in October [2], Grainger raised 2026 guidance after 14.9% organic daily growth in Q3 [3], and WESCO reported record sales of $7.2B with backlog up about 80% [4]. Japan's trading houses are also lifting profit targets, with Mitsubishi targeting ¥1.2 trillion [5]. The catch is expectations: Damodaran's closest distributor group trades at 43.8x forward earnings, though that proxy is noisy [7], and the Fed leans toward higher rates [13].",
+  "metrics": [
+    {
+      "label": "Fastenal October 2026 daily sales growth",
+      "value": "+17.1%",
+      "context": "Net sales $863.5M, up 12.0% on one fewer business day; US +16.5%",
+      "source": 2
+    },
+    {
+      "label": "Fastenal Q3 2026 operating margin",
+      "value": "21.5%",
+      "context": "Up from 20.7%; sales $2,463M, up 15.5%; gross margin 44.8%",
+      "source": 1
+    },
+    {
+      "label": "Grainger Q3 2026 daily organic growth",
+      "value": "+14.9%",
+      "context": "Sales $5,181M; adjusted operating margin 16.1%; 2026 EPS guide $47.00-$48.00",
+      "source": 3
+    },
+    {
+      "label": "WESCO Q3 2026 sales",
+      "value": "$7,226M",
+      "context": "Up 16.6% organic; adjusted EBITDA margin 7.8%; backlog up about 80%",
+      "source": 4
+    },
+    {
+      "label": "WESCO leverage",
+      "value": "2.8x",
+      "context": "Net debt to trailing adjusted EBITDA; 3.4x at end-2025",
+      "source": 4
+    },
+    {
+      "label": "Mitsubishi Corp FY2026 profit forecast",
+      "value": "¥1.2 trillion",
+      "context": "Raised 9%; April-September profit up 74% to ¥619.7B; buyback up to ¥1T",
+      "source": 5
+    },
+    {
+      "label": "Distributors pre-tax operating margin (Damodaran)",
+      "value": "10.6%",
+      "context": "62-firm 'Retail (Distributors)' proxy, Jan 2026; gross margin 30.6%",
+      "source": 6
+    },
+    {
+      "label": "Industrials sector forward P/E (FactSet)",
+      "value": "22.5x",
+      "context": "13 Nov 2026; S&P 500 18.3x",
+      "source": 12
+    }
+  ],
+  "watch": [
+    "Whether Fastenal's double-digit growth continues: October daily sales rose 17.1% on a base that is getting tougher [2].",
+    "Data-center exposure at WESCO: data-center sales were about $1.8B in Q3, up roughly 55%, so a slowdown would show quickly [4].",
+    "Price versus volume: Grainger said High-Touch growth came from double-digit volume and continued price inflation, and tariff pass-through can reverse [3].",
+    "Fed policy: it held at 3.75-4.00% on 28 Oct 2026 and two members wanted a hike, which matters for inventory financing and construction [13].",
+    "Japanese trading houses' capital returns and commodity prices, after Mitsubishi announced a buyback of up to ¥1 trillion [5]."
+  ],
+  "bellwethers": [
+    "Fastenal",
+    "W.W. Grainger",
+    "WESCO",
+    "United Rentals",
+    "Ferguson",
+    "Mitsubishi Corporation",
+    "Mitsui & Co."
+  ],
+  "basics": {
+    "intro": "These companies sit between manufacturers and the businesses that use industrial goods. Distributors such as Fastenal, Grainger and WESCO stock fasteners, safety gear, tools and electrical products and deliver them to factories, contractors and maintenance teams. They earn the gap between purchase and selling price, plus service. GICS also puts Japan's sogo shosha trading houses and some equipment-rental firms here, which are very different businesses [1][3][4][5].",
+    "products": [
+      {
+        "name": "MRO distribution",
+        "what": "Maintenance, repair and operations supplies: fasteners, safety equipment, tools and cleaning products that plants and contractors buy repeatedly and urgently.",
+        "examples": "Grainger High-Touch Solutions, Fastenal"
+      },
+      {
+        "name": "Vending and onsite supply",
+        "what": "Vending machines and supply points installed in a customer's plant, which lock in the supplier and cut stock-outs.",
+        "examples": "Fastenal FASTBin and FASTVend, onsite locations"
+      },
+      {
+        "name": "Electrical and data-center supply",
+        "what": "Wire, cable, switchgear and project logistics for electricians, utilities and data-center builders.",
+        "examples": "WESCO EES and CSS segments"
+      },
+      {
+        "name": "Online catalog distribution",
+        "what": "Broad online assortments and marketplaces for small buyers who want one supplier for many items.",
+        "examples": "Grainger Endless Assortment, MonotaRO, Zoro"
+      },
+      {
+        "name": "General trading houses",
+        "what": "Japanese conglomerate-like traders that deal in commodities and also own stakes in energy, mining, infrastructure and retail.",
+        "examples": "Mitsubishi Corporation, Mitsui & Co."
+      },
+      {
+        "name": "Equipment rental",
+        "what": "Companies that rent construction and industrial equipment instead of selling it.",
+        "examples": "United Rentals"
+      }
+    ],
+    "terms": [
+      {
+        "term": "MRO",
+        "meaning": "Maintenance, repair and operations: items a business needs to keep running that are not part of the product it sells."
+      },
+      {
+        "term": "Daily sales",
+        "meaning": "Sales divided by business days, used because months have different numbers of working days. Fastenal reports it monthly [2]."
+      },
+      {
+        "term": "Gross margin",
+        "meaning": "Sales minus the cost of goods, as a share of sales. Fastenal earned 44.8% in Q3; WESCO 21.7% [1][4]."
+      },
+      {
+        "term": "Onsite",
+        "meaning": "A Fastenal location inside a customer's facility, with its own staff and inventory."
+      },
+      {
+        "term": "Contract customers",
+        "meaning": "Buyers on negotiated, usually national, agreements. They grew 20.0% at Fastenal in October versus 10.0% for non-contract buyers [2]."
+      },
+      {
+        "term": "Backlog",
+        "meaning": "Orders accepted but not yet delivered. WESCO's was up about 80% year over year [4]."
+      },
+      {
+        "term": "Adjusted EBITDA margin",
+        "meaning": "Earnings before interest, tax, depreciation and amortisation, adjusted for one-offs, as a share of sales. WESCO uses it as its main profit measure [4]."
+      },
+      {
+        "term": "Net leverage",
+        "meaning": "Net debt divided by adjusted EBITDA. It shows how many years of earnings it would take to repay debt."
+      },
+      {
+        "term": "Pass-through pricing",
+        "meaning": "Raising selling prices to cover supplier price increases or tariffs. It protects margin dollars but can flatter reported sales growth."
+      },
+      {
+        "term": "Sogo shosha",
+        "meaning": "Japanese general trading companies that trade goods, finance projects and own stakes across industries, with profit mainly from equity investments."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Industrial activity",
+        "how": "Manufacturing output and construction determine how much customers consume and replace; Fastenal's heavy manufacturing sales grew 22.8% in October [2]."
+      },
+      {
+        "name": "Pricing and inflation",
+        "how": "Suppliers raise prices, and distributors pass them through, lifting revenue; Grainger cited continued price inflation [3]."
+      },
+      {
+        "name": "Customer lock-in",
+        "how": "Vending, onsites and contracts raise switching costs and give steady volume. Fastenal's customer sites with $50k or more of monthly sales rose to 3,288 from 2,771 [1]."
+      },
+      {
+        "name": "Operating leverage",
+        "how": "Branches and logistics are mostly fixed, so extra sales raise margin: Grainger's adjusted operating margin rose 90 basis points on 14.9% organic growth [3]."
+      },
+      {
+        "name": "Mix toward projects",
+        "how": "Large data-center and utility projects lift sales but carry lower margins and more working capital, as WESCO's 21.7% gross margin shows [4]."
+      },
+      {
+        "name": "Commodity and energy prices (trading houses)",
+        "how": "Sogo shosha earn from energy, metals and LNG assets, so commodity swings and yen moves change profit materially [5]."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Distributors earn revenue from product sales at a mark-up and from services such as vending, inventory management and logistics. Fastenal's Q3 sales were $2,463M and Grainger's $5,181M [1][3]. WESCO sells through electrical, communications and utility segments ($2,772M, $2,934M and $1,521M in Q3) [4]. Trading houses also earn profit from equity-accounted investments [5].",
+      "Customers are factories, contractors, utilities, governments and data-center builders. Fastenal's October sales were 44.9% heavy manufacturing, 31.7% other manufacturing and 8.5% non-residential construction, and 40.1% were production-related materials [2]. WESCO's data-center sales were about $1.8B in Q3 [4].",
+      "The main cost is the goods sold; then branches, drivers, sales staff, inventory financing and technology. Fastenal's gross margin was 44.8% and operating margin 21.5% [1]; Grainger's gross margin was 38.8% [3]; WESCO's was 21.7% and adjusted EBITDA margin 7.8% [4]. Fastenal employed about 15,445 sales staff in October [2].",
+      "Pricing power comes from convenience, availability and breadth, not from the product. Cutting stock-outs matters more to a plant than a small price difference. Grainger raised prices to pass on supplier increases [3]. Fastenal's contract customers grew 20% versus 10% for non-contract, showing the value of embedded relationships [2]. Large project buyers negotiate harder, which is why WESCO's gross margin is lower [4].",
+      "Major assets are inventory, receivables, branches and distribution centres. Fastenal held $1,777M of inventory and only $100M of debt, 2.4% of capital [1]. WESCO's net debt was $5.2B, or 2.8x adjusted EBITDA [4]. Trading houses hold large equity stakes and project assets, which we did not quantify [5].",
+      "Mostly asset-light compared with manufacturing but working-capital heavy. Fastenal's capex was 2.9% of sales and it guides $310-330M for 2026 [1]; Grainger's Q3 capex was $115M on $5,181M of sales [3]. Damodaran's closest group shows net capex of 11.6% of sales, but that proxy is dominated by store-based retail [9]."
+    ],
+    "overview": [
+      "No single market size is available in a source we could open. Scale is shown by the leaders: Grainger guides 2026 sales of $19.8B-$20.0B and WESCO's Q3 sales alone were $7.2B [3][4]. Growth is currently strong, at 15.5% for Fastenal's Q3 and 16.6% for WESCO [1][4], above the mid-single-digit long-run norm we would assume.",
+      "Main segments are MRO and industrial supplies (Fastenal, Grainger), electrical and data-center supply (WESCO), online and marketplace models (Grainger's Endless Assortment grew 19.3% daily organic in Q3 [3]), specialised distribution such as building products and HVAC, equipment rental, and Japanese trading houses [5].",
+      "Distributors sit between thousands of manufacturers and millions of buyers. Upstream are manufacturers who benefit from reaching small customers cheaply; downstream are factories, builders and utilities. Fastenal also manufactures some products, with 1,012 manufacturing staff in October [2]. Trading houses also sit upstream as owners of commodity and energy assets [5].",
+      "Distribution has moved from branch counters to vending, onsite service, e-commerce and data-driven inventory. Fastenal's FASTBin and FASTVend devices produced $827M of sales, 33.0% of Q3 revenue, and onsite-type sites rose to 3,288 [1]. We think consolidation continues through acquisitions, though we found no sourced deal data.",
+      "The big US distributors sell mostly domestically: 82.9% of Fastenal's October sales were in the US, 13.8% in Canada and Mexico and 3.3% elsewhere [2]. Grainger's Endless Assortment includes Japan's MonotaRO [3]. Trading-house activity is global, centred on Japan [5]."
+    ],
+    "competition": [
+      "Hundreds of significant distributors exist in the US, with thousands of small local ones. The listed leaders include Fastenal, Grainger, WESCO, Ferguson, Watsco and United Rentals. We did not find a cited count.",
+      "In MRO, Grainger and Fastenal lead; their Q3 sales were $5.2B and $2.5B [1][3]. In electrical distribution WESCO is a leader with $7.2B of Q3 sales [4]. We could not open a sourced share table, so we give no market shares.",
+      "Fragmented overall, consolidating at the top. The largest players take share from small independents, and acquisitions continue. WESCO, Fastenal and Grainger all grew faster than we would assume the market grew, though we have no sourced market-growth figure [1][3][4].",
+      "Barriers are moderate: capital for inventory, supplier relationships, logistics density and customer integration. Product access is open, but scale networks take years: Fastenal's installed vending and onsite base is 33.0% of sales [1]. Trading houses face high barriers from capital and relationships.",
+      "Scale lowers purchase prices, spreads logistics and technology costs and supports vending networks. Fastenal's operating margin of 21.5% and Grainger's 16.1% are far above WESCO's 7.8% EBITDA margin, partly because of mix [1][3][4]. Damodaran's Distributors proxy shows a 10.6% operating margin [6].",
+      "Mostly commoditised in product terms, differentiated in service. Customers buy the same bolts from many sellers, but value availability and integration. Fastenal's gross margin has slipped to 44.8% from 45.3% [1], which we read as price competition and mix.",
+      "Customers have moderate power in large contracts; Fastenal's contract customers grew 20% in October [2], so large buyers do buy from scale suppliers. Manufacturers have power over product supply and can sell direct. Data-center demand is giving suppliers pricing leverage, with WESCO's backlog up about 80% [4]."
+    ],
+    "drivers": [
+      "Revenue growth follows industrial production, construction, inflation and share gains. Fastenal's October daily sales rose 17.1%, led by heavy manufacturing (+22.8%) and non-residential construction (+18.3%) [2]. Grainger's High-Touch growth came from double-digit volume and continued price inflation [3]. WESCO's growth was boosted by data centers [4].",
+      "Margin depends on gross margin (price and mix), expense control and operating leverage. Grainger's adjusted operating margin rose 90 basis points on sales leverage [3]; Fastenal's rose to 21.5% from 20.7% even as gross margin fell 50 basis points [1]. WESCO's EBITDA margin rose 100 basis points to 7.8% [4].",
+      "Key costs are product cost (including tariffs and freight), labour, vehicles and facilities. Grainger cited unfavourable freight expense and mix in High-Touch gross margin, which fell 30 basis points to 40.8% [3]. Fastenal employed 15,445 sales staff and 3,220 distribution staff in October [2].",
+      "Moderate. Inventory and receivables are financed with debt, so higher rates raise costs, but Fastenal has almost no debt ($100M) [1] while WESCO has 2.8x net leverage [4]. The Fed held at 3.75-4.00% on 28 Oct 2026, with two members voting to hike [13]. Rates also hit construction demand.",
+      "Sensitive to GDP and industrial production: the Fed described activity as expanding at a strong pace and inflation as elevated [13]. Inflation raises nominal sales, as price increases are passed on [3]. Employment of factory and construction workers drives consumption of supplies. Commodity prices matter mainly for trading houses [5].",
+      "Mostly cyclical, with defensive features because MRO products are consumed regularly. Fastenal says 59.9% of its October sales were MRO-related indirect materials and 40.1% were production-related [2]. Damodaran's beta of 0.95 for distributors is near the market's [11]."
+    ],
+    "financials": [
+      "Currently high growth: Fastenal's Q3 sales rose 15.5%, WESCO's 16.6% and Grainger's 11.3% (14.9% daily organic) [1][3][4]. Grainger's 2026 EPS guidance is $47.00-$48.00, up from $45.50-$47.25 [3]. Over a cycle, growth tracks industrial output plus price and share gains.",
+      "Margins differ by model: Fastenal's gross margin is 44.8% and operating margin 21.5%, Grainger's 38.8% and 16.1%, WESCO's 21.7% and 7.8% EBITDA [1][3][4]. Damodaran's 62-firm 'Retail (Distributors)' proxy shows a 30.6% gross margin and 10.6% operating margin [6], a rough guide because it is not an industrial-distribution dataset.",
+      "Damodaran's distributor proxy shows ROE of 18.3% [8]; we did not find company ROIC figures to quote. The proxy's cost of capital is 7.22% [11]. Fastenal's low debt and high margin imply strong returns, but we do not quantify them.",
+      "Leverage varies: Fastenal's debt is $100M, 2.4% of capital [1]; WESCO's net leverage is 2.8x, down from 3.4x at end-2025 [4]. Damodaran's proxy has debt to EBITDA of 3.76x and book debt to capital of 55.5% [10].",
+      "Good cash conversion in an upcycle despite inventory build: Fastenal's Q3 operating cash flow was $422M or 105% of net income [1]; Grainger's free cash flow was $546M [3]; WESCO's was $184M, $430M year to date [4]. Rapid growth consumes working capital, so cash conversion can fall.",
+      "Low capital needs: Fastenal's capex was 2.9% of sales [1] and Grainger's $115M for the quarter [3]. Damodaran's proxy shows net capex of 11.6% of sales [9], which reflects store-based retail and should not be applied to industrial distributors.",
+      "Damodaran's January 2026 proxy shows a forward P/E of 43.8x, trailing 28.8x and PEG of 2.4, but a 103.6x current P/E that signals distorted earnings [7]. FactSet put the Industrials sector at 22.5x forward and the S&P 500 at 18.3x on 13 Nov 2026 [12]. Grainger's guided EPS of $47-$48 is a company-level reference [3]."
+    ],
+    "risks": [
+      "Tariffs and trade policy affect costs and pass-through; Grainger's release lists tariffs among forward-looking risks without quantifying them [3]. Trading houses face resource and energy policy risk. Regulatory change can also affect product standards and government contracts.",
+      "Online marketplaces and AI-driven procurement lower search costs and weaken branch-based advantage. Grainger's Endless Assortment grew 19.3% daily organic in Q3, showing the online shift [3]. Vending and automation raise the bar. AI demand also helps: WESCO's data-center sales rose about 55% [4].",
+      "Ageing workforces and skills shortages push factories toward automation and outsourced supply, which tends to favour onsite distributors. We did not find sourced demographic data for the group.",
+      "Customers are moving toward fewer suppliers, vendor-managed inventory and digital ordering. Fastenal's eBusiness daily sales grew 15% in October and contract customers 20% [2]. Smaller buyers are shifting to online catalogs [3].",
+      "New competitors include marketplaces, manufacturers selling direct and private-equity-backed roll-ups. We found no sourced figure. Equipment makers can bypass distributors, and large customers can in-source procurement.",
+      "Distributors depend on suppliers in Asia and Mexico; tariffs and shipping disruption affect cost and availability. Grainger cited freight costs as a gross margin drag [3]. Trading houses are exposed to energy-market and Japan-yen swings [5].",
+      "Direct sales from manufacturers, customers' own inventory systems, and 3D printing in niche parts are possible substitutes, though we found no sourced estimate. For trading houses, the substitute is investment funds and private equity owning the same assets."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Data-center and electrification projects: WESCO's data-center sales were about $1.8B in Q3, up roughly 55%, with backlog up about 80% [4].",
+        "Share gains through vending, onsites and contracts: Fastenal's customer sites with $50k+ monthly sales rose to 3,288 from 2,771 [1].",
+        "Operating leverage and pricing, with Grainger raising its 2026 operating margin guidance to 16.0-16.2% and EPS to $47.00-$48.00 [3]."
+      ],
+      "threats": [
+        "A cyclical downturn or end of price inflation would slow sales: Fastenal's growth rates are being compared against stronger bases [2].",
+        "Online and direct competition erodes distributor margins, as price transparency rises [3].",
+        "Higher interest rates and leverage, with the Fed leaning toward hikes and WESCO at 2.8x net leverage [4][13]."
+      ],
+      "assessment": "Over three to five years we think distributors can keep growing faster than industrial output through share gains, vending and onsite programmes and project work in data centers and electrification [1][2][4]. The risks are cyclical: today's 15% growth rates include price pass-through and a strong factory economy [3][13], and margins at Fastenal and Grainger are already high. Online catalogs and direct selling are slow-moving threats rather than near-term ones. For trading houses, results depend on energy and commodity prices and on how much capital they return, with Mitsubishi planning a buyback of up to ¥1 trillion [5]."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The setting is supportive but inflationary. The Fed held the federal funds rate at 3.75-4.00% on 28 Oct 2026, with Lisa Cook and Beth Hammack voting for a quarter-point hike, and described economic activity as expanding at a strong pace with elevated inflation [13]. Strong activity helps distributors; higher rates raise inventory financing costs.",
+        "Fastenal's monthly data is a useful gauge. October daily sales rose 17.1%, with heavy manufacturing up 22.8% and non-residential construction up 18.3% [2]. Grainger's Q3 daily organic growth was 14.9%, with volume and price both contributing [3]. S&P 500 Q3 earnings growth was 31.9% per FactSet on 13 Nov 2026 [12].",
+        "Inflation is a double-edged tailwind: price increases passed on by distributors raise sales, but are not volume. Currency matters little for US-centred distributors (Fastenal's currency effect was minus 0.1% in October [2]); we think it matters more for trading houses, which report in yen [5]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Demand follows manufacturing, construction and maintenance spending, with secular support from electrification and data centers. WESCO's data-center sales were about $1.8B in Q3, up roughly 55%, and non-data-center sales rose 7% [4]. Fastenal's production-related sales grew 19.1% in October versus 16.0% for MRO-related sales [2].",
+        "Structural drivers include outsourcing of supply to distributors, vending and onsite programmes, and online buying. Fastenal's onsite-type sites rose to 3,288 and its vending products were 33.0% of sales [1]. Grainger's Endless Assortment segment grew 19.3% on a daily organic basis [3].",
+        "Cyclicality is moderate: MRO purchases are repetitive, but capital projects and production supplies swing with the cycle. We think the present growth, 15% or more, is above trend and includes price. We did not find a sourced long-run market growth estimate for industrial distribution."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces: rivalry among distributors is intense but the leaders take share. Supplier power is moderate: manufacturers need reach but can sell direct. Buyer power is meaningful for large contracts. Threat of new entrants is low-to-moderate, since online marketplaces enter easily but scale networks take years. Threat of substitutes is limited to direct sales and customer in-sourcing.",
+        "Barriers and moats are inventory depth, logistics density, vending and onsite integration, and customer data. Fastenal's FASTBin and FASTVend sales were $827M, 33.0% of Q3 sales [1]. Contract customers grew 20% against 10% for non-contract in October [2].",
+        "Concentration is low overall, but WESCO ($7.2B), Grainger ($5.2B) and Fastenal ($2.5B) are among the largest in a single quarter [1][3][4]. We found no sourced share table. Pricing power shows in margins: 21.5% operating at Fastenal, 16.1% at Grainger and 7.8% EBITDA at WESCO [1][3][4]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Policy matters through tariffs, trade and government procurement. Grainger's release lists tariffs as a risk but gives no figure [3]. Product and safety standards add compliance cost. For trading houses, energy and resource policy matter more [5].",
+        "Technology is reshaping distribution: e-commerce, vending, automation and AI-assisted procurement. Grainger's online Endless Assortment segment grew 11.9% reported and 19.3% on a daily organic basis [3]. Fastenal's eBusiness sales grew 15% in October [2].",
+        "Social and environmental factors include safety rules, energy-transition demand (electrical supply) and supplier sustainability requirements. Pricing pass-through is itself a policy-linked factor: Grainger said continued price inflation helped High-Touch growth as cost increases were passed on, and we think that tailwind fades if tariffs are rolled back [3]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Margins are strong and expanding on volume. Fastenal's Q3 operating margin was 21.5% (20.7% a year earlier), though gross margin slipped to 44.8% from 45.3% [1]. Grainger's adjusted operating margin was 16.1%, up 90 basis points [3]. WESCO's adjusted EBITDA margin was 7.8%, up 100 basis points, on 16.6% growth [4].",
+        "Capital intensity is low. Fastenal's capex was $72M on $2,463M of sales and its debt is $100M [1]. Free cash flow was $546M at Grainger and $184M at WESCO in Q3 [3][4]. WESCO's net leverage fell to 2.8x from 3.4x at end-2025 [4].",
+        "Damodaran's distributor proxy shows ROE of 18.3% and an operating margin of 10.6% [6][8], but its capex and valuation figures reflect store-based retail and should be treated with caution [7][9]. Operating leverage is high because branches and logistics are largely fixed."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Guidance has been raised. Grainger now guides 2026 sales of $19.8B-$20.0B, daily organic growth of 13.0-14.5%, operating margin of 16.0-16.2% and adjusted EPS of $47.00-$48.00 [3]. It expects Q4 sales above $4.9B and notes integration costs of 10-15 basis points on margin [3].",
+        "Fastenal's growth has accelerated through the year: October's 17.1% daily growth compares with a 15.5% Q3 [1][2]. WESCO's release said it was raising its 2026 outlook but the exact figures were not in the document we opened, so we do not quote them [4]. Mitsubishi lifted its FY2026 net profit forecast 9% to ¥1.2 trillion and Mitsui lifted its forecast 14% to ¥1.05 trillion [5].",
+        "S&P 500 earnings growth of 33.3% for CY2026 and 16.2% for CY2027 is the market backdrop [12]. Our view: distributors are likely to see growth slow as price effects annualise and tougher comparisons arrive, even if absolute volumes stay healthy. We did not find sourced consensus estimates for the group."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "We could not open a clean valuation for the sub-industry. Damodaran's January 2026 'Retail (Distributors)' proxy shows a 43.8x forward P/E, 28.8x trailing and a PEG of 2.4, with a current P/E of 103.6x that points to distorted earnings [7]. FactSet puts the Industrials sector at 22.5x and the S&P 500 at 18.3x on 13 Nov 2026 [12].",
+        "Company-level references: Grainger's 2026 EPS guidance of $47.00-$48.00 [3] and Fastenal's $0.35 Q3 EPS [1] can be set against share prices, which we did not retrieve, so we do not state multiples. SPDR's Industrials ETF traded at 23.6x forward earnings on 27 Nov 2026 [14].",
+        "Our read: distributors have been priced as quality compounders at a premium to industrials generally, so the earnings upgrade cycle matters. We did not find a sourced free-cash-flow yield. Mitsubishi's announced buyback of up to ¥1 trillion shows trading houses returning capital [5]."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "We did not find sourced figures for short interest, flows or relative strength specific to this sub-industry. The Industrials sector ETF (XLI) returned 8.82% year to date and 21.06% over one year to 31 Oct 2026, with $30.0B of assets on 27 Nov 2026 [14].",
+        "XLI's top ten holdings, led by General Electric (6.39%), RTX, Caterpillar and GE Vernova, include no distributor [14]. Distribution is a small part of the index, and its pricing is set by smaller specialist holders. FactSet shows Industrials with the third-highest forward P/E among S&P 500 sectors [12].",
+        "Breadth within distribution has been good: In October, 71.0% of Fastenal's top 100 national accounts and 67.3% of its in-market locations were growing [2]. In Japan, Mitsubishi's buyback of up to ¥1 trillion is a supportive flow [5]. Our read is that positioning is constructive but not stretched by sourced measures."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Fastenal Company reports 2026 third quarter earnings",
+      "publisher": "Fastenal (via Finviz)",
+      "date": "2026-10",
+      "url": "https://finviz.com/news/402232/fastenal-company-reports-2026-third-quarter-earnings"
+    },
+    {
+      "n": 2,
+      "title": "Fastenal October 2026 information web release",
+      "publisher": "Fastenal",
+      "date": "2026-11-05",
+      "url": "https://s25.q4cdn.com/185498701/files/doc_news/2026/10/10-2026-sales-numbers-F.pdf"
+    },
+    {
+      "n": 3,
+      "title": "Grainger reports results for the third quarter 2026 (Form 8-K, Exhibit 99.1)",
+      "publisher": "W.W. Grainger / SEC",
+      "date": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000277135/000027713526000088/gww8kex991q32026.htm"
+    },
+    {
+      "n": 4,
+      "title": "WESCO International reports record third quarter 2026 results (Form 8-K)",
+      "publisher": "WESCO / SEC",
+      "date": "2026-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000929008/000092900826000029/wcc-3q2026earnings.htm"
+    },
+    {
+      "n": 5,
+      "title": "Mitsubishi and Mitsui lift profit targets to records",
+      "publisher": "Finimize",
+      "date": "2026-11",
+      "url": "https://finimize.com/content/mitsubishi-and-mitsui-lift-profit-targets-to-records"
+    },
+    {
+      "n": 6,
+      "title": "Margins by sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 7,
+      "title": "PE ratios by sector",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 8,
+      "title": "Return on equity by sector",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 9,
+      "title": "Capital expenditures by sector",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html"
+    },
+    {
+      "n": 10,
+      "title": "Debt fundamentals by sector",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 11,
+      "title": "Cost of capital by sector",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html"
+    },
+    {
+      "n": 12,
+      "title": "Earnings Insight (13 Nov 2026)",
+      "publisher": "FactSet",
+      "date": "2026-11-13",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+    },
+    {
+      "n": 13,
+      "title": "Federal Reserve issues FOMC statement",
+      "publisher": "Federal Reserve",
+      "date": "2026-10-28",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+    },
+    {
+      "n": 14,
+      "title": "Industrial Select Sector SPDR Fund (XLI)",
+      "publisher": "State Street Global Advisors",
+      "date": "2026-11-27",
+      "url": "https://www.ssga.com/us/en/intermediary/etfs/the-industrial-select-sector-spdr-fund-xli"
+    }
+  ]
+}
