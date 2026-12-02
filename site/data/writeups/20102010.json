@@ -1,0 +1,429 @@
+{
+  "code": "20102010",
+  "added": "2026-12-02",
+  "asOf": "2026-11-25",
+  "summary": "Building products is two businesses under one label. Commercial HVAC makers are in a data-center-led upcycle: Trane's backlog is $12.5 billion, up 73% [1], Carrier's data center orders rose about 300% [2] and Johnson Controls' backlog is $23.0 billion [3]. Housing-linked products are weak: Owens Corning sales fell 7% with a $476 million doors impairment [4], and Masco is holding margins on cost savings and price rather than volume [5]. Mortgage rates near 7% [13] and a Fed that is holding, with two dissenters wanting a hike [15], cap the residential side. Our read: results depend more on the HVAC mix than on housing.",
+  "metrics": [
+    {
+      "label": "Trane backlog (Q3 2026)",
+      "value": "$12.5B, +73%",
+      "context": "Bookings $7.25B, book-to-bill 107%; as of 30 Sep 2026",
+      "source": 1
+    },
+    {
+      "label": "Johnson Controls backlog (FQ4 2026)",
+      "value": "$23.0B, +43% organic",
+      "context": "Orders +44% organically; as of 30 Sep 2026",
+      "source": 3
+    },
+    {
+      "label": "Carrier data center orders (Q3 2026)",
+      "value": "about +300%",
+      "context": "Commercial HVAC orders about +60%; Carrier backlog above $8.5B",
+      "source": 2
+    },
+    {
+      "label": "Owens Corning adjusted EBITDA margin (Q3 2026)",
+      "value": "20%",
+      "context": "24% a year earlier; Q4 guided to 10-12%",
+      "source": 4
+    },
+    {
+      "label": "Forward P/E, Damodaran Building Materials (41 firms)",
+      "value": "18.39x",
+      "context": "Current P/E 21.06x; data as of Jan 2026; US-listed peer group, not the GICS sub-industry",
+      "source": 10
+    },
+    {
+      "label": "Operating margin, Damodaran Building Materials",
+      "value": "13.28%",
+      "context": "Gross margin 30.94%; as of Jan 2026",
+      "source": 8
+    },
+    {
+      "label": "US single-family housing starts (Oct 2026)",
+      "value": "864,000 annualized",
+      "context": "-3.2% on a year earlier; single-family permits 772,000, lowest since Jan 2023",
+      "source": 12
+    },
+    {
+      "label": "30-year fixed mortgage rate",
+      "value": "7.21%",
+      "context": "Freddie Mac, 25 Nov 2026",
+      "source": 13
+    }
+  ],
+  "watch": [
+    "Whether data center orders at Trane, Carrier and Johnson Controls keep turning into revenue as backlog converts into revenue; Johnson Controls guides fiscal 2027 organic growth of 11-12% [3].",
+    "Residential HVAC recovery: Lennox cut its 2026 adjusted EPS guidance to $21.00-$21.50 from $23.00-$24.00 on competition and inflation, and says end-markets are only beginning to stabilize [6].",
+    "Housing demand: single-family permits fell to their lowest since January 2023 and mortgage rates are about 7.2% [12][13].",
+    "Input-cost and tariff inflation: Owens Corning guided Q4 adjusted EBITDA margin to 10-12% on input and transport costs [4], and several companies booked one-time tariff refunds [2][7].",
+    "Fed path: the October 2026 FOMC held at 3.75-4.00% with two dissenters who preferred a hike [15]."
+  ],
+  "bellwethers": [
+    "Trane Technologies",
+    "Carrier Global",
+    "Johnson Controls",
+    "Masco",
+    "Owens Corning",
+    "Lennox",
+    "Allegion",
+    "Fortune Brands"
+  ],
+  "basics": {
+    "intro": "These companies make the physical products that go into buildings: heating, cooling and ventilation equipment, plumbing fixtures, doors, locks, roofing, insulation and windows. Customers are builders, contractors and distributors, plus owners replacing worn-out products. Revenue comes from selling equipment, parts and, for the larger HVAC groups, service and controls. Lumber, cement and glass sit in Materials, and the retailers and distributors that sell these products sit elsewhere in Industrials or Consumer Discretionary.",
+    "products": [
+      {
+        "name": "Commercial HVAC",
+        "what": "Large chillers, rooftop units, air handlers and controls for offices, hospitals, factories and data centers. Sold through project bids and often backed by long-term service contracts.",
+        "examples": "Trane, Carrier, Johnson Controls"
+      },
+      {
+        "name": "Residential HVAC",
+        "what": "Air conditioners, furnaces and heat pumps for homes. Most sales are replacements when equipment fails, sold through distributors and installing contractors.",
+        "examples": "Carrier, Trane, Lennox"
+      },
+      {
+        "name": "Plumbing and decorative products",
+        "what": "Faucets, showers, paint and cabinetry sold to homeowners and builders, largely through home-improvement retail and wholesale channels.",
+        "examples": "Masco (Delta, Behr), Fortune Brands"
+      },
+      {
+        "name": "Roofing and insulation",
+        "what": "Shingles and thermal insulation, with demand tied to new construction, remodeling and storm damage.",
+        "examples": "Owens Corning"
+      },
+      {
+        "name": "Security and access",
+        "what": "Locks, door hardware and electronic access control for homes and commercial buildings.",
+        "examples": "Allegion"
+      },
+      {
+        "name": "Controls and services",
+        "what": "Building automation, fire and security systems and maintenance contracts that give equipment makers recurring revenue.",
+        "examples": "Johnson Controls, Trane services"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Backlog",
+        "meaning": "Orders received but not yet shipped. For project-based commercial HVAC it shows revenue visibility months or years ahead."
+      },
+      {
+        "term": "Book-to-bill",
+        "meaning": "Orders divided by revenue in a period. Above 100% means the backlog is growing."
+      },
+      {
+        "term": "Organic growth",
+        "meaning": "Sales growth excluding acquisitions, divestitures and currency, the cleanest read on underlying demand."
+      },
+      {
+        "term": "Repair and remodel (R&R)",
+        "meaning": "Spending by owners on existing buildings. It is less volatile than new construction but sensitive to home sales and rates."
+      },
+      {
+        "term": "Replacement cycle",
+        "meaning": "Equipment is replaced when it wears out, which gives a base of demand that does not depend on new building."
+      },
+      {
+        "term": "Channel destocking",
+        "meaning": "Distributors cut their own inventory and order less than end demand, so manufacturer sales fall faster than real usage."
+      },
+      {
+        "term": "Price/cost",
+        "meaning": "Selling price increases against input cost inflation. Positive price/cost expands margins."
+      },
+      {
+        "term": "Refrigerant transition",
+        "meaning": "Regulation shifting cooling equipment to lower-warming-potential refrigerants, which forces product redesign and can drive pre-buying."
+      },
+      {
+        "term": "Data center cooling",
+        "meaning": "Chillers, air handlers and liquid cooling that remove heat from computing equipment, now a large growth segment for commercial HVAC."
+      },
+      {
+        "term": "Operating leverage",
+        "meaning": "Extra volume brings extra profit at a higher rate than average margin because many costs are fixed."
+      },
+      {
+        "term": "Aftermarket and service",
+        "meaning": "Parts, maintenance and upgrades sold after the equipment is installed, usually steadier and higher margin than new equipment."
+      },
+      {
+        "term": "Tariff refund",
+        "meaning": "Repayment of previously paid import duties, which can lift reported profit as a one-time item."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Housing activity and rates",
+        "how": "Starts, home sales and mortgage rates set demand for windows, doors, fixtures and roofing, so volumes move with the housing cycle."
+      },
+      {
+        "name": "Data center and commercial investment",
+        "how": "Large projects add orders and backlog for commercial HVAC, with revenue recognized as units ship over later quarters."
+      },
+      {
+        "name": "Weather and storms",
+        "how": "Hot summers lift cooling replacements and hail or hurricanes lift roofing; quiet years leave distributors holding stock."
+      },
+      {
+        "name": "Input costs and tariffs",
+        "how": "Steel, copper, aluminum, resins and freight set unit costs; margins hold only if price rises keep pace."
+      },
+      {
+        "name": "Regulation of refrigerants and efficiency",
+        "how": "New standards force redesign and can pull demand forward or leave old inventory stranded."
+      },
+      {
+        "name": "Service and aftermarket mix",
+        "how": "A larger recurring-revenue share smooths earnings across the construction cycle."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes mainly from selling equipment and components, with services and controls adding a recurring stream at the larger HVAC groups. Trane's 2025 revenue of about $21.3 billion was $17.2 billion Americas, $2.8 billion EMEA and $1.35 billion Asia Pacific [16].",
+      "Customers are builders, mechanical and general contractors, distributors, retailers and building owners. Large commercial HVAC is project-bid; residential and plumbing products usually go through distributors or home-improvement channels, so demand reaches manufacturers with a lag [16].",
+      "Principal costs are materials (Trane names steel, copper and aluminum) [16], plus labor, freight and service. Owens Corning's Q4 margin guidance of 10-12% points to how quickly input and transport inflation can bite [4].",
+      "Pricing power depends on brand, installed base and contractor loyalty. Masco's adjusted operating margin rose to 17.9% from 16.3% [5], while Lennox says competitive pressure forced targeted price cuts that cut residential margin by 490 basis points [6].",
+      "Major assets are plants, working capital (inventory and receivables) and goodwill from acquisitions; liabilities include debt, warranty and pension obligations. Carrier's $3.1 billion goodwill impairment on its European climate unit shows the goodwill risk [2].",
+      "Capital intensity is moderate and varies. Carrier spent $139 million on capex on $6.3 billion of quarterly sales [2], while insulation, roofing and glass-adjacent makers carry heavier plant footprints and fixed costs."
+    ],
+    "overview": [
+      "One market-research estimate puts the global HVAC system market at $299.28 billion in 2025, reaching $407.77 billion by 2030, a 6.4% compound growth rate [14]. Estimates differ by scope, so treat this as indicative; the GICS sub-industry is wider than HVAC and includes plumbing, doors and insulation.",
+      "Main segments are HVAC (commercial and residential), plumbing and decorative products, roofing and insulation, and security hardware. The large listed HVAC groups are Trane, Carrier, Johnson Controls and Lennox [1][2][3][6].",
+      "In the value chain, makers buy metals, resins and components from suppliers and sell through distributors, contractors and retailers to builders and owners. Distributor inventory is a buffer that can amplify swings in manufacturer sales [4].",
+      "The industry has shifted from housing-driven volumes toward commercial and data center projects, with data-center cooling the newest growth pool. Carrier reports data center orders up about 300% in Q3 2026 [2], and one forecast cites AI and cloud workloads as a growth driver for data center cooling [14].",
+      "Sales are concentrated in North America for the large groups. About 75% of Trane's revenue comes from inside the US [16]. Europe and Asia Pacific are smaller, and Carrier's European unit has weakened enough to require a $3.1 billion impairment [2]."
+    ],
+    "competition": [
+      "There are a handful of large global leaders plus many regional and specialized competitors. Trane's 10-K describes a wide range of competitors from regional specialists to larger US and non-US companies [16].",
+      "Leaders in listed HVAC include Trane, Carrier, Johnson Controls and Lennox [1][2][3][6]; Masco and Fortune Brands lead in plumbing and decorative products [5]; Owens Corning leads in roofing and insulation [4]; Allegion in locks and access [7]. We did not find a sourced market-share table.",
+      "The industry is concentrated at the top in commercial HVAC and fragmented across plumbing, windows and doors, where regional brands and private label compete.",
+      "Barriers to entry are brand and contractor relationships, distribution, certification and regulatory testing, and installed-base service networks. Newer refrigerants and efficiency rules add engineering cost [16].",
+      "Scale helps with purchasing, plant utilization and service coverage, which supports the large HVAC groups' margins; Trane's adjusted operating margin of 20.2% shows the scale advantage in commercial markets [1].",
+      "Products are mixed. Commercial HVAC is differentiated by efficiency, controls and service, while residential equipment and some commodity-like products such as shingles or fiberglass insulation face price competition [4][6].",
+      "Bargaining power is split. Distributors and big retailers hold power over residential suppliers, and large data center customers can push on commercial prices, but suppliers of copper, steel and aluminum matter in inflation periods [16]."
+    ],
+    "drivers": [
+      "Revenue growth is driven by construction and renovation activity, replacement of aging equipment, and commercial capital projects. Trane's bookings rose 21% against 16% organic revenue growth in Q3 2026 [1].",
+      "Operating margins depend on volume, price/cost, mix and productivity. Carrier's adjusted margin rose 260 basis points to 17.4% on volume and price despite tariffs and input costs [2].",
+      "Key cost variables are steel, copper, aluminum, resins, freight and labor [16]. Owens Corning cites sharp input and transportation cost inflation in its Q4 outlook [4].",
+      "Interest rates matter mostly through housing and project financing. Mortgage rates of 7.21% in late November 2026 [13] keep home sales and new starts subdued, and the Fed held rates at 3.75-4.00% with two members preferring a hike [15].",
+      "Inflation lifts input costs but also supports price. GDP and employment drive commercial construction, and the Fed describes activity as expanding at a strong pace [15]. Commodity prices flow directly into unit costs [16].",
+      "The group is cyclical overall, but mixed. Replacement demand and service are defensive, new construction and remodeling are cyclical, and data center cooling is a secular growth driver [3][14]."
+    ],
+    "financials": [
+      "Revenue growth is split: Johnson Controls' fiscal 2026 sales rose 8% organically and it guides 11-12% organic growth for fiscal 2027 [3], while Owens Corning sales fell 7% in Q3 2026 [4].",
+      "Margins: Damodaran's Building Materials group (41 firms, January 2026) shows gross margin 30.94%, operating margin 13.28% and net margin 7.42% [8]. Top-tier names run higher: Trane 20.2% adjusted operating margin [1], Allegion 24.7% [7].",
+      "Returns on equity: Damodaran puts Building Materials ROE at 16.00% (unadjusted) in January 2026 [9]. His table does not give ROIC for this group, and we did not find a sourced ROIC figure.",
+      "Leverage is moderate: Damodaran shows book debt to capital of 46.45%, market debt to capital of 19.35% and debt to EBITDA of 2.52 [11]. The Building Materials group is a US-listed peer set, not the GICS sub-industry.",
+      "Free cash flow is solid at the HVAC leaders: Trane generated $2.8 billion year to date through Q3 2026, up about 60% [1], and Johnson Controls had fiscal 2026 free cash flow of $3.4 billion [3]. Lennox guides $700-750 million [6].",
+      "Capital expenditure is modest relative to sales for most; Carrier spent $139 million on $6.3 billion of quarterly revenue [2]. Companies return most free cash flow, for example Masco's $852 million of buybacks in nine months [5].",
+      "Multiples: Damodaran shows Building Materials at 18.39x forward earnings and 21.06x current earnings in January 2026 [10]. We did not find a sourced current multiple for the GICS sub-industry itself."
+    ],
+    "risks": [
+      "Regulation: refrigerant rules can force costly product changes and may make existing products obsolete; Trane aims for a full next-generation line by 2030 [16]. Trade policy matters too, as tariffs and their refunds moved reported profit in Q3 2026 [2][7].",
+      "Technology and AI: AI is a demand driver for cooling rather than a threat, as data center orders show [2][3]. Disruption risk comes from heat pumps, liquid cooling and smarter controls shifting value among suppliers [14].",
+      "Demographics: household formation, an aging housing stock and a shortage of skilled labor matter. Labor shortages and cost inflation are named as constraints on builders [12] and on HVAC installation [14].",
+      "Consumer behavior: homeowners delay remodeling and moves when rates are high. Owens Corning expects existing home sales and discretionary remodeling to stay weak [4], and Masco expects a challenged near-term environment [5].",
+      "New competitors: price competition in residential HVAC compressed Lennox's margin [6], and large data-center buyers may favor integrated thermal suppliers over traditional building-products vendors [14].",
+      "Geopolitical and supply-chain risks include tariffs, metals supply and component shortages; Trane flags tariffs and limited availability of some components [16].",
+      "Substitutes include heat pumps for furnaces, engineered or composite materials for traditional ones, and software-driven efficiency in place of equipment [14]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Data center and commercial cooling should convert today's record backlogs into revenue through 2027, with Johnson Controls guiding 11-12% organic growth for fiscal 2027 [3].",
+        "Replacement of aging equipment and a refrigerant-driven product upgrade cycle support the residential base as housing stabilizes [6][16].",
+        "Service and aftermarket growth can lift recurring revenue and smooth the cycle [3][16]."
+      ],
+      "threats": [
+        "Rates near 7% and weak single-family permits could keep housing-linked volumes low for longer [12][13].",
+        "Input cost and tariff inflation could compress margins where price increases lag [4][16].",
+        "Competition and an air-pocket after backlog conversion could hurt commercial HVAC margins and growth, and Lennox shows residential pricing can fall quickly [6]."
+      ],
+      "assessment": "Over three to five years we expect the sub-industry to be defined by two speeds. Commercial HVAC and controls, backed by record backlogs at Trane and Johnson Controls [1][3], should grow well above the housing cycle, though results then depend on data center capital spending staying strong. Housing-linked product lines depend on rates, which the Fed has not yet cut [15], and on a recovery in existing home sales [4][5]. Our read is that mix, not housing, decides which companies outperform: groups with service revenue and commercial exposure carry the most earnings visibility."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The sub-industry sits late in a long cycle with a split picture. Commercial and data center spending is strong, while housing is weak. The Federal Reserve held its target range at 3.75-4.00% on 28 October 2026 by a 10-2 vote; the two dissenters preferred a quarter-point increase, and the statement says inflation remains elevated and activity is expanding at a strong pace [15].",
+        "That policy stance feeds straight into housing. Freddie Mac's 30-year fixed mortgage rate was 7.21% on 25 November 2026 and the 15-year rate 6.54% [13]. October single-family starts were 864,000 annualized, down 3.2% on a year earlier and down 4.6% year to date, while single-family permits fell to 772,000, the lowest since January 2023 [12]. Total starts rose 9.9% in the month to 1.31 million, but that was driven by a 23.6% jump in multifamily starts [12].",
+        "We think this is why management teams sound so different. Owens Corning describes housing and remodeling as under pressure [4], while Trane and Johnson Controls point to project demand that is largely independent of mortgage rates [1][3]. Currency and tariffs are secondary but real: several companies booked one-time tariff refunds in Q3 2026 [2][7]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Structural demand comes from three sources: new construction, replacement of aging equipment, and a newer pool, data center cooling. One market-research estimate puts the global HVAC system market at $299.28 billion in 2025, growing to $407.77 billion by 2030, a 6.4% compound rate, with commercial the largest and fastest-growing end user and data centers cited as a driver [14]. Estimates of market size vary widely with scope, so the figure is indicative.",
+        "Company data confirm the shift. Carrier's Q3 2026 orders rose about 35%, commercial HVAC orders about 60% and data center orders about 300%; backlog exceeded $8.5 billion, up 60% [2]. Johnson Controls' orders rose 44% organically and backlog reached $23.0 billion [3]. Trane's backlog is $12.5 billion, with bookings of $7.25 billion against revenue of $6.8 billion [1].",
+        "Residential demand is cyclical and rate-sensitive. Lennox says residential end-markets have only begun to stabilize [6], and Owens Corning expects existing home sales, remodeling and new construction all to stay weak [4]. Masco, for its part, says the long-term fundamentals of repair and remodel remain strong [5]. We read that as demand deferred rather than lost, but the timing depends on rates."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Rivalry is intense in residential HVAC and plumbing products and more rational in commercial HVAC. Trane's 10-K describes competition on price, quality, delivery, service and technology from regional specialists and large global companies [16]. Lennox reported that heightened competitive pressure and targeted price adjustments cut its residential segment margin by 490 basis points to 18.7% [6].",
+        "Barriers to entry are significant: brand, contractor and distributor relationships, installed-base service, certification and refrigerant compliance. Buyer power is high at big retailers, distributors and hyperscale data center customers; supplier power comes from metals and components, which Trane notes can face limited availability [16]. Substitutes, such as heat pumps replacing furnaces, change product mix more than they threaten the group [14].",
+        "Moats show in margins. Trane's adjusted operating margin was 20.2% in Q3 2026 [1] and Allegion's 24.7% [7], against Damodaran's Building Materials average of 13.28% [8]. Concentration differs by line; we did not find a sourced market-share table for the sub-industry, so we do not quote shares."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation and trade policy are the main non-economic forces. Refrigerant rules can force costly product changes and make existing products obsolete; Trane says it expects a full next-generation low-global-warming-potential line by 2030 [16].",
+        "Trade policy has been volatile. Trane's 10-K warns that the US has imposed tariffs on imports and others have retaliated, and that more could follow [16]. In Q3 2026, Carrier booked about $130 million of IEEPA tariff refunds in operating profit [2], and Allegion booked $19.9 million [7]; these are one-time and flatter reported results.",
+        "Technology matters on both sides. AI and cloud computing are creating demand for higher-density cooling and liquid cooling [14], and building controls and energy efficiency are tied to the green-building push and energy policy [14]. Skilled-labor shortages for installers and builders are a recurring constraint [12][14]. Weather is a further factor: Owens Corning attributes its roofing weakness to a second straight year of weak storm activity [4]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Margins are high for the HVAC leaders and moderate for the rest. Damodaran's Building Materials group (41 firms, January 2026) averages a 30.94% gross margin, 13.28% operating margin and 7.42% net margin [8], with ROE of 16.00% [9]. Trane's adjusted operating margin was 20.2% in Q3 2026, down 40 basis points [1]; Carrier's was 17.4%, up 260 basis points [2]; Masco's 17.9% [5].",
+        "Operating leverage is strong. Johnson Controls guides operating leverage of 30% or more in fiscal 2027 [3], and Owens Corning shows the downside: Q3 sales fell 7% yet adjusted EBITDA margin dropped four points to 20%, and the Q4 guide is 10-12% [4]. Capital intensity is low to moderate; Carrier spent $139 million on capex against $674 million of quarterly free cash flow [2].",
+        "Free cash flow is healthy: Trane's was $2.8 billion year to date [1], Johnson Controls' fiscal 2026 was $3.4 billion [3], and Masco repurchased $852 million of stock in nine months [5]. Leverage is moderate, with Damodaran's Building Materials debt to EBITDA at 2.52 and book debt to capital at 46.45% [11]. We did not find a sourced ROIC for the group."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Third-quarter 2026 earnings were strong for commercial HVAC and mixed elsewhere. Trane's adjusted EPS rose 25% to $4.86 and it reaffirmed full-year adjusted EPS of $15.20-$15.30 [1]. Carrier's adjusted EPS rose 30% to $0.87 and it guides $2.85-$2.90, though its GAAP result was a loss on the $3.1 billion Europe impairment [2]. Johnson Controls earned $5.16 adjusted for fiscal 2026 against $3.76 and guides $6.15-$6.30 for fiscal 2027 [3]. Masco raised its adjusted EPS range to $4.65-$4.75 [5], and Allegion raised organic growth guidance to 5-6% [7].",
+        "Residential and housing-linked names are weaker. Lennox cut its 2026 adjusted EPS guidance to $21.00-$21.50 from $23.00-$24.00 [6], and Owens Corning's adjusted EPS fell to $2.44 from $3.67 [4].",
+        "We did not find consensus revision data for this sub-industry in a source we could open. Our read is that commercial HVAC guidance looks well supported by backlog [1][3], while residential guidance depends on housing and pricing, and that one-time tariff refunds inflate some 2026 comparisons [2][7]. Carrier's management still targets double-digit EPS growth in 2027 [2]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "We could not find a sourced current forward multiple for the GICS Building Products sub-industry, so we use Damodaran's Building Materials group (41 US-listed firms, as of January 2026) as a proxy, noting it is not the same set. It shows a current P/E of 21.06x and a forward P/E of 18.39x, with a PEG ratio of 1.68 [10].",
+        "For the individual companies, the guidance numbers are enough to frame what is priced in. We do not quote share prices because we did not open a price source, so no company-level multiples are stated. The earnings power implied by guidance is visible: Trane's full-year adjusted EPS guide is $15.20-$15.30 [1], Johnson Controls' fiscal 2027 range is $6.15-$6.30 [3], and Masco's is $4.65-$4.75 [5].",
+        "Free cash flow supports the story. Trane's year-to-date free cash flow is $2.8 billion [1], and Johnson Controls expects about 95% free cash flow conversion in fiscal 2027 [3]. Our read is that the group is priced for commercial HVAC strength to persist, and housing-linked names offer a mix of depressed earnings and upside if rates fall; both views depend on up-to-date prices that we did not source."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "We did not find publicly available, sourced data on ETF flows, short interest or sub-industry price momentum for building products, and we do not estimate them. What we can report is operating evidence that investors will be watching.",
+        "Capital return is heavy: Carrier plans about $2.3 billion of shareowner returns in 2026 and returned about $600 million in Q3 [2]; Masco repurchased $852 million in nine months [5]; Allegion bought back about $120 million of stock in Q3 [7]; Owens Corning returned $337 million and reduced debt by $299 million [4]. These point to confidence in cash flow, not weak balance sheets.",
+        "Breadth within the group is narrow. HVAC leaders with commercial and data center exposure show rising backlog and guidance [1][2][3], while housing-linked names show falling sales and impairments, including Owens Corning's $476 million doors charge [4]. Lennox's guidance cut shows the risk in residential HVAC [6]. We think the most useful positioning signals are order books and guidance revisions rather than headline sub-industry data."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Trane Technologies Q3 2026 earnings release (Form 8-K Exhibit 99.1)",
+      "publisher": "Trane Technologies / SEC EDGAR",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000146625826000001/exhibit991-q32026earningsr.htm"
+    },
+    {
+      "n": 2,
+      "title": "Carrier Q3 2026 earnings release (Form 8-K Exhibit 99.1)",
+      "publisher": "Carrier Global / SEC EDGAR",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001783180/000178318026000035/a99-q32026earningsexhibit.htm"
+    },
+    {
+      "n": 3,
+      "title": "Johnson Controls fiscal Q4 and FY2026 earnings release (Form 8-K)",
+      "publisher": "Johnson Controls / SEC EDGAR",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000833444/000083344426000101/q4exh991xq4fy26earningsrel.htm"
+    },
+    {
+      "n": 4,
+      "title": "Owens Corning Q3 2026 earnings release (Form 8-K Exhibit 99.1)",
+      "publisher": "Owens Corning / SEC EDGAR",
+      "date": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001370946/000137094626000223/q32026exh-991pressrelease.htm"
+    },
+    {
+      "n": 5,
+      "title": "Masco Corporation Q3 2026 earnings release (Form 8-K Exhibit 99.1)",
+      "publisher": "Masco / SEC EDGAR",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000062996/000006299626000032/a930268-kex99.htm"
+    },
+    {
+      "n": 6,
+      "title": "Lennox Q3 2026 earnings release (Form 8-K Exhibit 99.1)",
+      "publisher": "Lennox International / SEC EDGAR",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001069202/000106920226000094/lii-20260930xexx991pressre.htm"
+    },
+    {
+      "n": 7,
+      "title": "Allegion reports Q3 2026 financial results",
+      "publisher": "Allegion / Finviz",
+      "date": "2026-10-28",
+      "url": "https://finviz.com/news/406163/allegion-nyse-alle-reports-q3-2026-financial-results"
+    },
+    {
+      "n": 8,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 9,
+      "title": "Return on equity by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 10,
+      "title": "PE ratios by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 11,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 12,
+      "title": "Single-family starts post modest monthly rebound amid challenging conditions",
+      "publisher": "NAHB Eye on Housing",
+      "date": "2026-11",
+      "url": "https://eyeonhousing.org/2026/11/single-family-starts-post-modest-monthly-rebound-amid-challenging-conditions/"
+    },
+    {
+      "n": 13,
+      "title": "Primary Mortgage Market Survey",
+      "publisher": "Freddie Mac",
+      "date": "2026-11-25",
+      "url": "https://www.freddiemac.com/pmms"
+    },
+    {
+      "n": 14,
+      "title": "HVAC System Market Outlook",
+      "publisher": "MarketsandMarkets",
+      "date": "2026",
+      "url": "https://www.marketsandmarkets.com/ResearchInsight/hvac-system-market-outlook-data-centers-industrial.asp"
+    },
+    {
+      "n": 15,
+      "title": "Federal Reserve issues FOMC statement",
+      "publisher": "Federal Reserve Board",
+      "date": "2026-10-28",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+    },
+    {
+      "n": 16,
+      "title": "Trane Technologies plc Form 10-K for fiscal 2025",
+      "publisher": "Trane Technologies / SEC filing (via Boardroom Alpha)",
+      "date": "2026-02-05",
+      "url": "https://www.boardroomalpha.com/sec/tt-10-k-2026-02-05-0001628280-26-005731"
+    }
+  ]
+}

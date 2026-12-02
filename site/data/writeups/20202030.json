@@ -1,0 +1,415 @@
+{
+ "code": "20202030",
+ "added": "2026-12-02",
+ "asOf": "2026-11-30",
+ "summary": "Data Processing & Outsourced Services bundles two different businesses: payroll and HR processors (ADP, Paychex, Paycom) and labor-heavy outsourcers (Genpact, Concentrix, Teleperformance, EXL). The payroll side is steady: ADP guides fiscal 2027 revenue growth to about 6% with U.S. pays per control up about 1% [1], and Paychex guides 5% to 6% [4], both helped by interest earned on client funds. The outsourcers diverge sharply: EXL guides 16% to 17% growth [7], Genpact at least 7% [3], while Teleperformance cut to a 1.5% to 2.5% like-for-like decline [8] and Concentrix guides a fourth-quarter decline [5]. AI is sorting winners from losers.",
+ "metrics": [
+  {
+   "label": "ADP fiscal 2027 revenue growth outlook",
+   "value": "about 6%",
+   "context": "Q1 FY27 revenue $5,490.7M, up 6%; adjusted EBIT margin 26.8%; quarter ended 30 Sep 2026",
+   "source": 1
+  },
+  {
+   "label": "ADP FY27 client-funds interest outlook",
+   "value": "$1,590M-$1,610M",
+   "context": "Average yield about 3.8%; raised from $1,540M-$1,560M on 28 Oct 2026",
+   "source": 1
+  },
+  {
+   "label": "Paychex Q1 FY27 adjusted operating margin",
+   "value": "42.0%",
+   "context": "Up from 40.7%; FY27 revenue growth guided 5% to 6%; quarter ended 31 Aug 2026",
+   "source": 4
+  },
+  {
+   "label": "Genpact Q3 2026 Advanced Technology Solutions revenue",
+   "value": "$405M, +30.3%",
+   "context": "Core Business Services $980M, flat; total $1.385B, up 7.3%",
+   "source": 3
+  },
+  {
+   "label": "EXL 2026 revenue guidance",
+   "value": "$2.430B-$2.440B",
+   "context": "16% to 17% reported growth; Q3 revenue $634.0M, up 19.7%",
+   "source": 7
+  },
+  {
+   "label": "Teleperformance 2026 like-for-like revenue guidance",
+   "value": "-1.5% to -2.5%",
+   "context": "Cut on 5 Nov 2026; Q3 like-for-like -1.2%, +2.0% excluding Trust & Safety",
+   "source": 8
+  },
+  {
+   "label": "Concentrix net debt (Q3 FY26)",
+   "value": "$4.119B",
+   "context": "Total debt $4.375B; $1.05B non-cash goodwill impairment in the quarter; target below $3.3B in FY27",
+   "source": 5
+  },
+  {
+   "label": "Forward P/E, US Business & Consumer Services (Damodaran)",
+   "value": "18.70x",
+   "context": "Broad proxy, 155 firms, Jan 2026; total US market 27.66x",
+   "source": 10
+  }
+ ],
+ "watch": [
+  "The Fed held at 3-3/4 to 4 percent on 28 Oct 2026 with two dissents in favor of a hike [14], while ADP expects client-funds interest of $1,590M-$1,610M this fiscal year [1], so the rate path matters directly for payroll earnings.",
+  "U.S. payroll growth was 165,000 in October with unemployment at 4.1%, but the 12-month average gain was only 48,000 [13]; ADP guides pays per control to about 1% [1].",
+  "Concentrix says two hyperscale clients are stopping support for certain customer sets, hurting Q4 and part of the first half of 2027 [5].",
+  "Teleperformance cited a stronger-than-expected decline in Trust & Safety when it lowered 2026 guidance [8]; whether AI-led revenue offsets shrinking human-handled volume is the sector's central question.",
+  "Paycom's long-term debt rose to $750.0M from zero at the end of 2025 while cash fell to $193.9M [6]; how it is used is worth watching."
+ ],
+ "bellwethers": [
+  "ADP",
+  "Paychex",
+  "Paycom",
+  "Genpact",
+  "Concentrix",
+  "Teleperformance",
+  "EXL"
+ ],
+ "basics": {
+  "intro": "These companies run routine business tasks for other companies. Payroll and HR processors such as ADP and Paychex pay employees, file payroll taxes and run benefits for employers, charging a fee per employee per pay run and earning interest on client money in transit. Outsourcers such as Genpact, Concentrix and EXL staff customer-support centres, finance back offices and data operations, billing by headcount, transaction or outcome. GICS moved this group from Information Technology to Industrials in 2023. Pure software vendors and payment networks sit in other sub-industries.",
+  "products": [
+   {
+    "name": "Payroll and HR processing",
+    "what": "Calculates pay, withholds and files taxes, pays employees and keeps compliance records. Sold per employee per pay period, often with time, benefits and HR modules attached.",
+    "examples": "ADP Workforce Now, Paychex Flex, Paycom, Paylocity"
+   },
+   {
+    "name": "Professional employer organization (PEO)",
+    "what": "The provider becomes co-employer of a client's staff and runs payroll, benefits and insurance for them, pooling small employers to buy benefits at scale.",
+    "examples": "ADP and Paychex PEO businesses"
+   },
+   {
+    "name": "Customer experience outsourcing",
+    "what": "Runs phone, chat and email support, sales and content moderation for client brands from large contact centres, increasingly with AI tools alongside human agents.",
+    "examples": "Concentrix, Teleperformance, TaskUs"
+   },
+   {
+    "name": "Finance, operations and process outsourcing",
+    "what": "Takes over back-office work such as accounts payable, claims processing and onboarding, usually from lower-cost delivery centres.",
+    "examples": "Genpact, EXL"
+   },
+   {
+    "name": "Data, analytics and AI services",
+    "what": "Builds data pipelines, analytics and AI models and labels data for clients, a faster-growing add-on to traditional outsourcing.",
+    "examples": "EXL data and AI services, Genpact Advanced Technology Solutions"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Pays per control",
+    "meaning": "ADP's measure of how many employees are on its clients' payrolls, same-store. It tracks employment at the clients and drives per-employee fee revenue."
+   },
+   {
+    "term": "Client funds (float)",
+    "meaning": "Payroll and tax money collected from clients and held briefly before it is paid out. The interest earned is high-margin and rises and falls with short-term rates."
+   },
+   {
+    "term": "PEO",
+    "meaning": "Professional employer organization: co-employs a client's workers and bundles payroll, benefits and insurance. Revenue is large but much of it is pass-through."
+   },
+   {
+    "term": "Zero-margin pass-through",
+    "meaning": "Benefits and insurance costs billed to clients at cost. They inflate PEO revenue without adding profit, so analysts look at revenue excluding them."
+   },
+   {
+    "term": "Worksite employee",
+    "meaning": "A client's employee paid through a PEO. The count of average worksite employees is the PEO's volume measure."
+   },
+   {
+    "term": "BPO",
+    "meaning": "Business process outsourcing: handing a function such as support or finance operations to a specialist, usually priced per seat, transaction or outcome."
+   },
+   {
+    "term": "Like-for-like growth",
+    "meaning": "Revenue growth excluding currency effects, acquisitions and disposals, used by companies such as Teleperformance to show underlying demand."
+   },
+   {
+    "term": "Client revenue retention",
+    "meaning": "The share of last year's recurring revenue still billed this year. High retention reflects switching costs and is central to payroll valuations."
+   },
+   {
+    "term": "Offshoring",
+    "meaning": "Delivering work from lower-wage countries. It lowers cost per task and is the core of outsourcers' value proposition and pricing pressure."
+   },
+   {
+    "term": "Seat-based vs outcome-based pricing",
+    "meaning": "Seat pricing bills per human agent. Outcome pricing bills per resolved case or result, which AI automation pushes toward and which cuts revenue per task."
+   },
+   {
+    "term": "Trust & Safety",
+    "meaning": "Content moderation and platform policing done for internet companies. It is a volatile outsourcing niche tied to a few large tech clients."
+   },
+   {
+    "term": "Agentic AI",
+    "meaning": "Software agents that carry out multi-step tasks rather than just answer questions. For outsourcers it is both a new service line and a threat to human-staffed work."
+   }
+  ],
+  "drivers": [
+   {
+    "name": "Employment levels",
+    "how": "Payroll fees scale with employees on client payrolls, so hiring and layoffs feed directly into per-employee revenue and PEO volumes."
+   },
+   {
+    "name": "Short-term interest rates",
+    "how": "Client-funds balances earn interest at the market rate, so higher yields lift revenue and profit with little added cost, and falling rates reverse it."
+   },
+   {
+    "name": "Pricing and retention",
+    "how": "Annual price increases and high client retention compound recurring revenue; lost clients or discounting show up immediately in growth."
+   },
+   {
+    "name": "AI substitution of human work",
+    "how": "Where AI resolves contacts or processes documents, billable human hours fall; outsourcers must replace them with software, data or outcome-based revenue."
+   },
+   {
+    "name": "Labor cost and offshoring mix",
+    "how": "Wages are the main cost for outsourcers. Shifting work to cheaper locations protects margins but also lowers prices clients will pay."
+   },
+   {
+    "name": "Client concentration",
+    "how": "A few large clients, such as technology platforms, can account for a big share of an outsourcer's revenue, so one decision can move quarterly results."
+   }
+  ]
+ },
+ "fundamentals": {
+  "business": [
+   "Payroll processors earn recurring per-employee fees, PEO fees and interest on client funds. ADP's fiscal 2026 revenue was $21,947.4M: Employer Services $14,831.4M, PEO Services $7,128.1M, including $1,354.8M of interest on funds held for clients [2]. Outsourcers bill for people and projects; Genpact's Q3 split was $405M Advanced Technology Solutions and $980M Core Business Services [3].",
+   "Payroll customers are employers of every size: ADP serves more than 1.1 million clients with none above 2% of revenue [2], and Paychex has about 840,000 customers paying 1 in 11 U.S. private-sector workers [4]. Outsourcing customers are large corporates and can be concentrated; Concentrix named two hyperscale clients whose decisions hit its Q4 [5].",
+   "Payroll's main cost is service and technology staff, ADP having about 67,000 associates [2]. For outsourcers labor dominates: Genpact's Q3 gross margin was 38.0% [3], and Damodaran's broader US Business & Consumer Services group has a 33.38% gross margin [9], meaning roughly two-thirds of revenue goes to direct costs.",
+   "Payroll has real pricing power: ADP cites pricing as a contributor to fiscal 2026 growth and reports 92.1% client revenue retention [2]. Outsourcers have less, because buyers run procurement processes and AI lets them cut volume; Teleperformance's guided 2026 like-for-like decline shows the pressure [8].",
+   "Payroll providers hold large client-funds assets matched by obligations to pay clients' employees and tax authorities; ADP moved more than $3.5 trillion in fiscal 2026 and carried $4,964.1M of long-term debt [2]. Outsourcers carry acquisition goodwill and debt: Concentrix booked a $1.05B impairment and has $4.375B of total debt [5].",
+   "Mostly asset-light. ADP's fiscal 2026 capital spending was $195.7M against $21.9B of revenue [2]. Outsourcers need offices and technology but rent much of it; their real capital commitment is acquisitions and working capital, as Concentrix's debt shows [5]."
+  ],
+  "overview": [
+   "We did not find a single freely available, verified market-size figure for this exact sub-industry, and third-party estimates for outsourcing vary widely, so we give none. Company growth shows the range: ADP about 6% [1], EXL 16% to 17% [7] and Teleperformance down 1.5% to 2.5% like-for-like [8]. Damodaran counts 155 US-listed firms in the broader Business & Consumer Services group [9].",
+   "Main segments are payroll and HCM software-plus-service, PEO, customer experience outsourcing, finance and operations outsourcing, and data and AI services. EXL reports four segments by client industry (insurance, healthcare and life sciences, banking and capital markets, international growth markets) [7], while Genpact splits between technology-led and core services [3].",
+   "These firms sit between employers or corporations (customers) and suppliers of cloud technology, telecom, labor and banking and tax connections. ADP stresses direct integration with tens of thousands of government entities, tax authorities and banks, a 'final mile' that is hard to replicate [2].",
+   "The industry grew by taking over functions firms once ran in-house, first through offshore labor and now through software and AI. Teleperformance says more than 35% of its client portfolio uses its AI solutions [8], and Concentrix says over half its revenue comes from businesses created or significantly transformed in three years [5]. GICS moved the group from IT to Industrials in 2023.",
+   "Payroll is concentrated in the US and Europe: Paychex pays 1 in 11 U.S. private-sector workers [4], and ADP operates in more than 140 countries [2]. Outsourcing delivery is concentrated in lower-cost countries, which our read is reflected in offshoring comments such as Teleperformance's faster offshoring [8]; companies rarely give clean delivery-location splits."
+  ],
+  "competition": [
+   "Dozens of significant competitors, plus a long tail. Damodaran's data list 155 US firms in Business & Consumer Services and 64 in Computer Services, both broad proxies for this sub-industry [9]. ADP lists business outsourcers, ERP vendors, cloud HCM providers, financial institutions and in-house systems as rivals [2].",
+   "In payroll, ADP calls itself one of the largest HCM providers in the world [2] and Paychex serves about 840,000 customers [4]; we did not find sourced market shares. In outsourcing, Concentrix guides fiscal 2026 revenue of $9.827B-$9.877B [5], Teleperformance had nine-month 2026 revenue of EUR 7,415m [8] and Genpact had Q3 revenue of $1.385B [3].",
+   "Payroll is concentrated at the top with a tail of smaller providers, and leaders keep adding scale, as Paychex's Paycor acquisition costs of $65.5M in the quarter show [4]. Outsourcing is more fragmented, with many regional specialists; in our read consolidation continues through acquisitions, though we did not tabulate recent deals.",
+   "Barriers are higher in payroll: tax and labor compliance, integrations with banks and agencies, and trust. ADP says its client trust and trust bank protect client funds in ways most competitors cannot, and its government connections are hard to replicate [2]. Outsourcing barriers are lower, since contact-centre capacity can be copied.",
+   "Scale matters in payroll: ADP processed more than 79 million year-end tax statements and moved more than $3.5 trillion in client funds in fiscal 2026 on only $195.7M of capex [2]. In outsourcing, scale helps with purchasing and global coverage but does not stop clients bidding work out.",
+   "Payroll is differentiated by compliance, data and service; voice support is more commoditized and exposed to AI. Teleperformance's Trust & Safety decline and excluding-T&S growth of 2.0% against a group decline of 1.2% show how uneven that is [8].",
+   "In payroll, vendors hold more power because of switching costs, shown by ADP's 92.1% retention [2]. In outsourcing, customers hold more: Concentrix said decisions by two hyperscale clients alone cut its Q4 [5], and suppliers (labor) have little power."
+  ],
+  "drivers": [
+   "Payroll revenue grows with employees on client payrolls, price increases, retention and new bookings. ADP guides fiscal 2027 pays per control to about 1%, bookings growth of 4% to 7% and retention down 10 to 30 bps from 92.1% [1]. Outsourcing grows with client volumes, wins and AI-led services; EXL says data and AI-led revenue grew 36% [7].",
+   "Operating margins depend on interest on client funds, pricing and labor efficiency. ADP's adjusted EBIT margin was 26.8% in Q1 and is guided up 70 to 90 bps for the year [1]; Paycom's adjusted EBITDA margin was 49.3% [6], while Genpact's adjusted operating margin was 17.8% [3] and Concentrix's non-GAAP margin 12.6% [5].",
+   "Key costs are wages and benefits for service and technology staff, plus technology and acquisition amortization. U.S. average hourly earnings rose 3.1% over the 12 months to October 2026 [13], which feeds wage pressure; Paychex still carries $65.5M of Paycor-related acquisition costs in one quarter [4].",
+   "Rates matter more for payroll than for outsourcers because client-funds interest is almost pure profit. ADP expects $1,590M-$1,610M of such revenue at a roughly 3.8% yield [1]; Paychex expects $200M-$210M [4]. The Fed held at 3-3/4 to 4 percent on 28 Oct 2026 [14].",
+   "Employment is the main macro variable: October payrolls rose 165,000, unemployment was 4.1% and the 12-month average gain was 48,000 [13], so ADP guides pays per control to about 1% [1]. GDP matters through hiring; commodity prices matter little, except through inflation that lifts wages.",
+   "Payroll is defensive with a cyclical tail through employment and rates. Outsourcing was historically secular but is now disrupted: EXL guided up 16% to 17% [7] and Teleperformance down [8], so the cycle is secondary to the AI technology cycle."
+  ],
+  "financials": [
+   "Payroll leaders grow revenue at mid-to-high single digits: ADP's fiscal 2026 revenue grew 7% (6% organic constant currency) and net earnings rose 8% to $4,413.5M [2]. Outsourcers range widely: Genpact guides at least 7% [3], EXL 16% to 17% [7], and Concentrix a constant-currency decline of 0.8% to 0.3% for fiscal 2026 [5].",
+   "Damodaran's US Business & Consumer Services group (155 firms, Jan 2026) shows a 33.38% gross margin, 12.27% operating margin and 7.03% net margin [9]. Payroll leaders sit far above: ADP's adjusted EBIT margin was 26.8% [1], Paychex's adjusted operating margin 42.0% [4]; outsourcers are lower, such as Genpact's gross margin of 38.0% [3].",
+   "Damodaran puts ROE at 18.20% for Business & Consumer Services and 18.25% for Computer Services (Jan 2026); the table does not provide ROIC [12]. Our read is that payroll leaders earn higher returns on capital because of the client-funds float and light capex, but we did not find a sourced ROIC.",
+   "Leverage varies. ADP had $4,964.1M of long-term debt against $4,413.5M of annual net earnings [2]. Concentrix has $4.119B of net debt and aims for about 2.2x adjusted EBITDA by fiscal 2027 [5]. Paycom took on $750.0M of long-term debt from zero at the end of 2025 [6].",
+   "Free cash flow is strong for payroll leaders: ADP's operating cash flow was $5,441.2M and capex $195.7M in fiscal 2026 [2], about $5.2B by our arithmetic. Concentrix guides adjusted free cash flow of $630M-$650M [5]; Genpact's nine-month operating cash flow was $142.0M [3], and Paychex's quarter was $413.5M versus $718.4M a year earlier [4].",
+   "Capex is low: ADP spent $195.7M in fiscal 2026, under 1% of revenue by our arithmetic [2]. The larger uses of cash are dividends, buybacks and acquisitions: ADP paid $2,626.3M of dividends in fiscal 2026 [2] and Paychex paid $424.1M in one quarter [4].",
+   "Damodaran's US Business & Consumer Services group trades at 18.70x forward earnings, 36.40x trailing and 14.26x EV/EBITDA on positive-EBITDA firms, as of Jan 2026 [10][11]. The total US market is at 27.66x forward [10]. Company-specific multiples were not computed because we did not open current share prices."
+  ],
+  "risks": [
+   "ADP's 10-K flags rules on tax withholding and remittance timing, which could shrink client-funds balances and interest, PEO co-employment law and health-plan rules, and the EU Artificial Intelligence Act [2]. A change in tax-credit laws could also hit ADP's Tax Credit Services business [2].",
+   "AI is the largest disruption risk for human-staffed outsourcing. Concentrix has two hyperscale clients ending support for certain customer sets [5], Teleperformance reports a stronger-than-expected Trust & Safety decline [8], and Genpact's Core Business Services were flat while Advanced Technology Solutions grew 30.3% [3].",
+   "Demographics work through labor supply and hiring more than demand. The Fed described job gains as matching workforce growth [14], and the 12-month average payroll gain was only 48,000 [13], which caps growth in employees on payrolls and therefore in pays per control.",
+   "Buyers are shifting to self-service, automation and platforms, cutting human-handled contacts. Concentrix said over half its revenue comes from businesses created or significantly transformed in the past three years [5], and Teleperformance reports that more than 35% of its client portfolio uses its AI solutions [8].",
+   "New competitors include cloud-native HCM vendors, ERP vendors and AI-native service firms; ADP's 10-K names cloud HCM providers and in-house functions [2]. Paycom's adjusted EBITDA margin of 49.3% [6] shows how profitable a focused software-led rival can be.",
+   "Geopolitical risk centres on delivery locations and compliance across jurisdictions. ADP operates in more than 140 countries [2], and Teleperformance cited faster offshoring and macro pressure in cutting guidance [8]. Offshore delivery concentrated in a few countries would be exposed to policy or disruption.",
+   "The main substitutes are in-house payroll functions, which ADP names as ongoing competition [2], and AI agents replacing human service staff. Teleperformance had about 1,400 AI projects at the end of September 2026, more than double a year earlier [8], showing the substitution is under way."
+  ],
+  "horizon": {
+   "opportunities": [
+    "Rising client-funds balances and yields support payroll earnings, with ADP guiding average balances up 4% to 5% and a yield of about 3.8% [1].",
+    "AI and data services are growing quickly at the outsourcers best positioned for them, such as EXL's data and AI-led revenue up 36% [7] and Genpact's Advanced Technology Solutions up 30.3% [3].",
+    "Payroll vendors can keep raising prices and adding modules to a sticky base, with ADP's retention at 92.1% [2] and PEO revenue guided up 7% to 8% at Paychex [4]."
+   ],
+   "threats": [
+    "Slowing job growth would limit pays per control and PEO volumes; the 12-month average payroll gain is only 48,000 [13].",
+    "AI automation could shrink the human-handled work that Concentrix and Teleperformance bill for, and client decisions can hit quarterly revenue quickly [5][8].",
+    "Lower rates would trim client-funds income that now supports payroll margins [1][14]."
+   ],
+   "assessment": "We expect the group to split further over the next three to five years. Payroll processors should keep compounding mid-single-digit revenue growth with high margins, with employment and interest rates deciding the pace, since interest on client funds is about 6% of ADP's revenue by our arithmetic [1][2]. Human-staffed outsourcing faces a harder shift: those that turn AI into new revenue, as EXL and Genpact's technology unit are doing [3][7], should outgrow those with large exposure to voice and moderation volumes [5][8]. Valuation dispersion may widen as investors price that difference."
+  }
+ },
+ "sections": [
+  {
+   "id": "macro",
+   "paragraphs": [
+    "The US labor market is soft but not weak, which is the key macro input for payroll. October payrolls rose 165,000 and unemployment was 4.1%, but the 12-month average gain was just 48,000; average hourly earnings were up 3.1% over the year [13]. Professional and business services added 70,000 jobs in October, and the sector has gained 269,000 since an October 2025 low [13].",
+    "Monetary policy is a tailwind for the payroll processors' float. The Fed raised its target range by a quarter point on 16 Sep 2026 to 3-3/4 to 4 percent and held on 28 Oct with two members voting to raise again, saying inflation remains elevated [14]. ADP lifted its fiscal 2027 client-funds interest outlook to $1,590M-$1,610M at a yield of about 3.8% [1], and Paychex raised its to $200M-$210M [4]. Our read is that rates are close to a plateau, so float income growth should slow from here, and any later cuts would reverse the benefit. Outsourcers are less rate-sensitive but carry debt: Concentrix has $4.375B of total debt [5]."
+   ]
+  },
+  {
+   "id": "demand",
+   "paragraphs": [
+    "Demand for payroll is structural because every employer must pay staff and file taxes, and compliance keeps getting harder. ADP processed more than 79 million year-end tax statements and moved more than $3.5 trillion in client funds in fiscal 2026 [2]. Paychex says its customers pay 1 in 11 U.S. private-sector workers [4]. Volumes are tied to employment, though: ADP guides pays per control to about 1% in fiscal 2027 [1].",
+    "Outsourcing demand is shifting. We did not find a verified, current market-size estimate for this sub-industry, so we give none. Company data show the split: EXL guides 2026 revenue up 16% to 17% with data and AI-led revenue up 36% [7], Genpact's technology unit grew 30.3% while core services were flat [3], and Teleperformance expects a like-for-like decline of 1.5% to 2.5% [8]. Concentrix expects Q4 revenue down 3% to 5% in constant currency [5]. Cyclicality is modest, but the long-term question is how much human-handled work remains."
+   ]
+  },
+  {
+   "id": "structure",
+   "paragraphs": [
+    "Using Porter's five forces: rivalry is intense in outsourcing and moderate in payroll; the threat of new entrants is low in payroll because of tax compliance and bank and agency integrations, which ADP calls a hard-to-replicate final mile [2], and higher in outsourcing; buyer power is high in outsourcing, where Concentrix says two hyperscale clients drove a larger-than-expected Q4 impact [5], and lower in payroll given 92.1% retention at ADP [2]; supplier power is limited, though labor is the main input.",
+    "The threat of substitutes is the main change. ADP names in-house systems and cloud HCM providers as competition [2], and AI agents threaten voice work: Teleperformance had about 1,400 AI projects at the end of September 2026 [8]. Concentration: ADP serves more than 1.1 million clients [2] and Paychex about 840,000 [4]; we did not find sourced market shares. Moats are strongest in payroll, where float, data and compliance reinforce each other, and weakest in commodity voice support."
+   ]
+  },
+  {
+   "id": "environment",
+   "paragraphs": [
+    "Regulation shapes payroll economics. ADP's 10-K says changes to tax withholding or remittance timing could reduce client-funds balances and interest income, changes to PEO co-employment and health-plan rules could force changes to that business, and the EU Artificial Intelligence Act imposes requirements on providers of certain AI systems [2]. It also says that as AI accelerates regulatory fragmentation, its compliance infrastructure becomes more valuable [2]. Data privacy and cybersecurity are persistent risks because the firms hold sensitive pay and tax data [2].",
+    "Technologically, AI is both a product and a threat. ADP says it is embedding AI agents across its platform [2]. Teleperformance reports more than 300 new production-grade AI deployments in Q3 and that over 35% of its clients use its AI solutions [8], and Concentrix expects about $120M of annual recurring software licensing revenue by the end of fiscal 2026 [5]. Politically, offshoring is a sensitivity for outsourcers; Teleperformance cited faster offshoring as a drag on its revenue [8]."
+   ]
+  },
+  {
+   "id": "economics",
+   "paragraphs": [
+    "Economics differ sharply by model. ADP's fiscal 2026 revenue was $21,947.4M with net earnings of $4,413.5M, operating cash flow of $5,441.2M and capex of only $195.7M [2]; its adjusted EBIT margin was 26.8% in Q1 fiscal 2027 [1]. Paychex's adjusted operating margin was 42.0% [4] and Paycom's adjusted EBITDA margin 49.3% [6]. Interest on client funds adds profit with almost no cost: it was $1,354.8M of ADP's fiscal 2026 revenue [2].",
+    "Outsourcers earn lower margins and carry more leverage: Genpact had a 38.0% gross margin and 17.8% adjusted operating margin [3], EXL a 19.3% adjusted operating margin [7], and Concentrix a 12.6% non-GAAP operating margin with net debt of $4.119B [5]. Damodaran's broader US Business & Consumer Services group shows a 12.27% operating margin and 18.20% ROE as of Jan 2026 [9][12]. Operating leverage is high in payroll, where added employees cost little to process, and lower in outsourcing, where revenue tracks headcount."
+   ]
+  },
+  {
+   "id": "earnings",
+   "paragraphs": [
+    "Guidance is mostly rising for payroll and for AI-exposed outsourcers. ADP raised fiscal 2027 adjusted EPS growth to 10% to 12% [1], Paychex kept 7% to 9% adjusted EPS growth while raising PEO growth to 7% to 8% [4], and Paycom guides 2026 revenue to $2.213B-$2.218B [6]. Genpact guides at least 13% adjusted EPS growth [3] and EXL $2.34-$2.36 adjusted EPS, up 20% to 21% [7].",
+    "Weaker names are cutting or guiding down: Teleperformance lowered 2026 revenue guidance [8] and Concentrix guides non-GAAP EPS of $10.97-$11.09 for fiscal 2026 on a revenue decline [5]. For context, FactSet shows S&P 500 Q3 2026 blended earnings growth of 31.9% and calendar-2027 growth of 16.2% expected [15], a high bar; sector-specific consensus for this sub-industry was not publicly available to us. Our view is that consensus for payroll leaders looks fairly set by guidance, while the larger dispersion risk is in outsourcing, where clients' AI decisions can change a quarter quickly."
+   ]
+  },
+  {
+   "id": "valuation",
+   "paragraphs": [
+    "No clean sub-industry multiple is published, so we use proxies. Damodaran's US Business & Consumer Services group (155 firms) trades at 18.70x forward earnings and 36.40x trailing, and at 14.26x EV/EBITDA on positive-EBITDA firms, as of Jan 2026; the Computer Services group sits at 56.54x forward on depressed earnings [10][11]. The total US market is at 27.66x forward [10].",
+    "At sector level, FactSet shows Industrials at 22.5x forward earnings against 18.3x for the S&P 500 on 13 Nov 2026, with the S&P 500 below its 5-year average of 19.8 and 10-year average of 19.1 [15]. The iShares U.S. Industrials ETF had a 29.57 P/E as of 30 Nov 2026 [16]. These are sector numbers, not this sub-industry. We did not compute company multiples as we did not open current share prices. Our read is that payroll leaders' steady growth, float income and cash conversion explain a premium to the proxy group, while a decline in human-staffed volume argues for a discount at the weaker outsourcers."
+   ]
+  },
+  {
+   "id": "positioning",
+   "paragraphs": [
+    "We did not find sub-industry flow, short-interest or breadth data. The only sector-level positioning we opened is the iShares U.S. Industrials ETF, with net assets of $1.85B, 214 holdings and a 0.37% expense ratio as of 30 Nov 2026, and a year-to-date NAV total return of 5.29% as of 25 Nov 2026 [16]. It describes the broad Industrials sector, not this group.",
+    "At the company level, momentum is mixed because fundamentals are: Paychex and ADP are guiding to growth with steady margin gains [1][4], Teleperformance cut guidance [8], and Concentrix took a $1.05B goodwill impairment it said was triggered by its share price trading range [5]. Capital return also differs: ADP repurchased $758.8M of stock and paid $677.0M of dividends in Q1 [1], while Concentrix made no buybacks to prioritize debt reduction [5], and Paychex made none in its Q1 [4]. We did not obtain relative-strength data for individual names."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "ADP Reports First Quarter Fiscal 2027 Results (Form 8-K exhibit 99)",
+   "publisher": "Automatic Data Processing / SEC",
+   "date": "2026-10-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000008670/000000867026000033/q1fy27exhibit99.htm"
+  },
+  {
+   "n": 2,
+   "title": "ADP Form 10-K for the fiscal year ended 30 June 2026",
+   "publisher": "Automatic Data Processing",
+   "date": "2026-08",
+   "url": "https://s205.q4cdn.com/887941133/files/content_files/Q4-FY26-Form-10K.pdf"
+  },
+  {
+   "n": 3,
+   "title": "Genpact Reports Third Quarter 2026 Results (Form 8-K exhibit 99.1)",
+   "publisher": "Genpact / SEC",
+   "date": "2026-11-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001398659/000139865926000017/genpactltdexhibit991q326.htm"
+  },
+  {
+   "n": 4,
+   "title": "Paychex Reports First Quarter Fiscal 2027 Results",
+   "publisher": "Paychex via FinancialContent",
+   "date": "2026-09-23",
+   "url": "https://www.financialcontent.com/article/gnwcq-2026-9-23-paychex-reports-first-quarter-fiscal-2027-results"
+  },
+  {
+   "n": 5,
+   "title": "Transcript: Concentrix Q3 Earnings Call Highlights",
+   "publisher": "MarketBeat",
+   "date": "2026-09-29",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-concentrix-q3-earnings-call-highlights-2026-09-29/"
+  },
+  {
+   "n": 6,
+   "title": "Paycom Software, Inc. Reports Third Quarter 2026 Results",
+   "publisher": "Paycom via Seeking Alpha",
+   "date": "2026-11-04",
+   "url": "https://seekingalpha.com/pr/20713770"
+  },
+  {
+   "n": 7,
+   "title": "EXL Reports 2026 Third Quarter Results (Form 8-K)",
+   "publisher": "ExlService Holdings / SEC",
+   "date": "2026-10-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001297989/000129798926000028/exlq326pressrelease.htm"
+  },
+  {
+   "n": 8,
+   "title": "Teleperformance Q3 2026 revenue: resilient performance and continued strategic momentum",
+   "publisher": "TP via FinanzNachrichten",
+   "date": "2026-11-05",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70049409-teleperformance-tp-q3-2026-revenue-004.htm"
+  },
+  {
+   "n": 9,
+   "title": "Margins by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+  },
+  {
+   "n": 10,
+   "title": "PE Ratios by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+  },
+  {
+   "n": 11,
+   "title": "EV/EBITDA Multiples by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+  },
+  {
+   "n": 12,
+   "title": "Return on Equity by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+  },
+  {
+   "n": 13,
+   "title": "The Employment Situation: October 2026",
+   "publisher": "US Bureau of Labor Statistics",
+   "date": "2026-11-06",
+   "url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm"
+  },
+  {
+   "n": 14,
+   "title": "Federal Reserve issues FOMC statement",
+   "publisher": "Federal Reserve Board",
+   "date": "2026-10-28",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+  },
+  {
+   "n": 15,
+   "title": "Earnings Insight",
+   "publisher": "FactSet",
+   "date": "2026-11-13",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+  },
+  {
+   "n": 16,
+   "title": "iShares U.S. Industrials ETF (IYJ)",
+   "publisher": "BlackRock iShares",
+   "date": "2026-11-30",
+   "url": "https://www.blackrock.com/us/partner/products/239514/ishares-us-industrials-etf"
+  }
+ ]
+}
