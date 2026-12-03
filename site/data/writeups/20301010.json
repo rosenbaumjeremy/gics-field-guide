@@ -1,0 +1,464 @@
+{
+ "code": "20301010",
+ "added": "2026-12-03",
+ "asOf": "2026-12-01",
+ "summary": "Air freight and logistics is having a strong but uneven 2026. Fuel and AI-related air cargo are lifting revenue, while margins split by business model. UPS's Q3 adjusted operating margin fell to 9.0% from 10.0% as it sheds Amazon volume [1], FedEx earned 5.3% [2], and DHL Group lifted its EBIT margin to 7.6% and raised 2026 EBIT guidance to above €7.0 billion [3]. Asset-light Expeditors grew operating income 55% on 13% more air tonnage [4]. IATA put September air cargo demand up 7.7%, but jet fuel was 103.4% higher than a year earlier and yields lagged [5].",
+ "metrics": [
+  {
+   "label": "UPS adjusted operating margin (Q3 2026)",
+   "value": "9.0%",
+   "context": "Versus 10.0% in Q3 2025; revenue $22.9B, up 6.7%; adjusted EPS $1.69 versus $1.74",
+   "source": 1
+  },
+  {
+   "label": "FedEx adjusted operating margin (Q3 2026)",
+   "value": "5.3%",
+   "context": "Versus 5.1% a year earlier; adjusted operating income $1,197M on revenue of $22.9B; quarter ended 30 Sep 2026",
+   "source": 2
+  },
+  {
+   "label": "DHL Group EBIT margin (Q3 2026)",
+   "value": "7.6%",
+   "context": "Versus 7.3%; revenue EUR 22.7B, up 12.6%; 2026 EBIT guidance raised to above EUR 7.0B",
+   "source": 3
+  },
+  {
+   "label": "Expeditors operating income (Q3 2026)",
+   "value": "$445.4M",
+   "context": "Up 55% on revenue of $4.11B, up 42%; air tonnage up 13%, ocean volume up 7%",
+   "source": 4
+  },
+  {
+   "label": "Global air cargo demand (Sep 2026, IATA)",
+   "value": "+7.7%",
+   "context": "Capacity up 2.7%; load factor 47.9%; jet fuel up 103.4% year on year",
+   "source": 5
+  },
+  {
+   "label": "Global freight forwarding market (2025)",
+   "value": "EUR 208.1B",
+   "context": "Up 4.4% in 2025; Transport Intelligence forecasts 2.5% growth in 2026 and 2.3% a year to 2030",
+   "source": 6
+  },
+  {
+   "label": "Transportation forward P/E (Damodaran, US)",
+   "value": "19.76x",
+   "context": "19 firms; PEG 0.84; Air Transport group 11.37x; closest available proxies, as of Jan 2026",
+   "source": 7
+  },
+  {
+   "label": "Air Freight & Logistics weight in iShares Transportation ETF",
+   "value": "16.58%",
+   "context": "Of market value, 1 Dec 2026; fund P/E 20.30, YTD NAV return 10.58% to 25 Nov 2026",
+   "source": 8
+  }
+ ],
+ "watch": [
+  "FedEx guided calendar-2026 adjusted EPS to $18.00-$18.60 but flagged about $130M of extra outsourced linehaul cost and about $80M more aircraft maintenance in Q4 [2][9].",
+  "UPS finished its planned Amazon volume cut in Q2 2026 and now has to show that its $3B-a-year cost program, not volume, drives margin recovery [1][10].",
+  "Jet fuel was 103.4% above a year earlier in September and IATA says yields have not kept pace, so surcharge catch-up is a swing factor for every air carrier and forwarder [5].",
+  "DSV's Road division EBIT fell 35.1% in Q3 during the Schenker integration, and some synergies slipped into 2027 [11].",
+  "US postal de minimis duty-free entry was indefinitely suspended from 24 Jul 2026, which reshapes cross-border e-commerce parcel flows [12]."
+ ],
+ "bellwethers": [
+  "UPS",
+  "FedEx",
+  "DHL Group",
+  "DSV",
+  "Expeditors",
+  "C.H. Robinson",
+  "GXO"
+ ],
+ "basics": {
+  "intro": "These companies move parcels, documents and freight, mostly by air and truck, and organise the moving for others. Integrators such as UPS and FedEx own aircraft, trucks, hubs and drivers and charge per package or shipment. Forwarders and brokers such as Expeditors and C.H. Robinson buy space from airlines, shipping lines and truckers and resell it with customs and paperwork, so they own few assets. GICS puts passenger airlines in a separate sub-industry, and truckload carriers and ocean shipping sit in other neighbouring sub-industries.",
+  "products": [
+   {
+    "name": "Express and ground parcels",
+    "what": "Time-definite delivery of packages to businesses and homes, billed per piece with fuel surcharges. It runs on hub-and-spoke networks of aircraft, sorting centres and delivery vehicles.",
+    "examples": "UPS Ground and Next Day Air, FedEx Express and Ground, DHL Express"
+   },
+   {
+    "name": "International air and ocean forwarding",
+    "what": "Arranging and booking cargo across borders on third-party aircraft and ships, and earning the gap between what customers pay and what carriers charge.",
+    "examples": "DSV, Expeditors, DHL Global Forwarding, UPS and FedEx forwarding"
+   },
+   {
+    "name": "Customs brokerage and trade services",
+    "what": "Filing import and export declarations, paying duties and handling compliance. It needs little capital and grows when trade rules get more complex.",
+    "examples": "Expeditors customs brokerage, DHL and DSV customs services"
+   },
+   {
+    "name": "Contract logistics",
+    "what": "Running customers' warehouses and fulfilment on multi-year contracts, using the customer's inventory and the provider's labour and automation.",
+    "examples": "GXO, DHL Supply Chain, DSV Contract Logistics"
+   },
+   {
+    "name": "Freight brokerage",
+    "what": "Matching shippers with truckers and taking a margin per load, without owning trucks.",
+    "examples": "C.H. Robinson North American Surface Transportation"
+   },
+   {
+    "name": "Logistics for high-value and sensitive freight",
+    "what": "Specialised handling for healthcare, technology and data-centre equipment that needs speed, temperature control or tracking.",
+    "examples": "FedEx and UPS healthcare services, Expeditors air freight for technology shippers"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Integrator",
+    "meaning": "A carrier that owns the whole chain from pickup, line-haul air and ground, to delivery. It earns scale benefits but carries heavy fixed costs."
+   },
+   {
+    "term": "Freight forwarder",
+    "meaning": "A company that arranges transport on other carriers' capacity. It earns net revenue, not the gross freight bill, and needs little capital."
+   },
+   {
+    "term": "Gross profit (net revenue)",
+    "meaning": "For forwarders and brokers, revenue less the purchased transportation cost. It is the better measure of size and is the base for conversion ratios."
+   },
+   {
+    "term": "Conversion ratio",
+    "meaning": "Operating income divided by gross profit. It shows how much of each dollar of net revenue a forwarder keeps after overhead."
+   },
+   {
+    "term": "Average daily volume (ADV)",
+    "meaning": "Packages handled per working day. It is the main volume gauge for parcel carriers and is compared year on year."
+   },
+   {
+    "term": "Revenue per piece",
+    "meaning": "Revenue divided by packages. It rises with price, fuel surcharges and heavier or faster mix, and is a gauge of pricing and package quality."
+   },
+   {
+    "term": "Fuel surcharge",
+    "meaning": "A variable charge that passes fuel costs to customers, usually with a lag. It lifts revenue when fuel rises but may not fully recover costs."
+   },
+   {
+    "term": "Chargeable weight",
+    "meaning": "The weight an air carrier bills on, based on the greater of actual or volumetric weight. Air tonnage is quoted on it."
+   },
+   {
+    "term": "Customs brokerage",
+    "meaning": "Clearing goods through customs on a customer's behalf. Fees are steady and rise with trade complexity and tariffs."
+   },
+   {
+    "term": "Contract logistics",
+    "meaning": "Outsourced warehousing and fulfilment on multi-year contracts. Revenue is sticky and tied to customers' volumes and wins."
+   },
+   {
+    "term": "De minimis",
+    "meaning": "A rule that lets low-value imports enter duty-free. Its removal changes cross-border e-commerce parcel volumes and customs work."
+   },
+   {
+    "term": "Network density",
+    "meaning": "How many packages move per route and stop. Higher density lowers cost per piece, which is why carriers cut volume carefully."
+   },
+   {
+    "term": "Load factor",
+    "meaning": "Share of available cargo capacity actually used. High load factors let air carriers and forwarders push rates up."
+   },
+   {
+    "term": "Surface transportation (NAST)",
+    "meaning": "Road freight in North America, mostly truckload and less-than-truckload, brokered by firms such as C.H. Robinson."
+   }
+  ],
+  "drivers": [
+   {
+    "name": "Parcel volume and density",
+    "how": "Fixed hub and route costs spread over more packages. Falling volume raises cost per piece unless the network is resized, and growing volume lowers it."
+   },
+   {
+    "name": "Pricing and revenue quality",
+    "how": "Rate increases, fuel surcharges and a richer mix of B2B, premium and heavier shipments raise revenue per piece faster than cost."
+   },
+   {
+    "name": "Air cargo capacity and rates",
+    "how": "Forwarders earn more when air capacity is tight and rates rise, and margins squeeze when capacity returns and rates fall."
+   },
+   {
+    "name": "Trade policy and tariffs",
+    "how": "Tariffs and customs rules move trade lanes, front-load shipments and add paperwork, which lifts brokerage work while shifting or depressing volumes."
+   },
+   {
+    "name": "Fuel prices",
+    "how": "Jet fuel and diesel are major costs. Surcharges recover them with a lag, so sharp rises compress margins first."
+   },
+   {
+    "name": "Labour costs and contracts",
+    "how": "Unionised drivers and pilots set wage steps for years, so wage deals move costs more than volumes do."
+   },
+   {
+    "name": "Freight cycle and e-commerce",
+    "how": "Industrial output, retail inventories and online shopping drive shipments and the balance of truck supply and demand."
+   }
+  ]
+ },
+ "fundamentals": {
+  "business": [
+   "Integrators earn revenue per package or shipment, plus fuel surcharges and accessorials. UPS's 2025 revenue was $88.7B [10], and FedEx's calendar Q3 2026 revenue was $22.9B [2]. Forwarders earn the spread between customer rates and carrier costs, so their gross profit is far below revenue: C.H. Robinson's Q3 revenue was $5.36B but adjusted gross profit was $808.4M [13].",
+   "Customers range from small shippers and online sellers to retailers and manufacturers. UPS served 1.6 million shipping customers and 10.7 million delivery recipients a day in 2025, and Amazon was about 10.6% of revenue [10]. FedEx said B2B was about 60% of revenue and AI and data-centre work was its fastest-growing vertical [9].",
+   "The big costs are labour, transportation purchased from others, fuel and aircraft and vehicle upkeep. UPS had about 460,000 employees [10]. For forwarders, buying capacity from airlines and carriers is the main cost, and C.H. Robinson cut average headcount to 11,253 from 12,559 in a year [13].",
+   "Pricing power comes from network density, service quality and customers' switching costs. FedEx's average parcel rate increase is 5.9% from 4 Jan 2027 [2]. Forwarders have less power because carriers set capacity prices; their conversion ratios vary, with DSV's Air & Sea at 45.8% [11].",
+   "Integrators own aircraft, trucks, hubs and sorting equipment, funded partly by debt and pensions. UPS operated 295 aircraft and used 221 more through charters and leases at end-2025 [10]. Forwarders carry small asset bases: Expeditors and C.H. Robinson hold mostly receivables and cash, and C.H. Robinson had $193.1M of cash and about $1.87B of debt [13].",
+   "The sub-industry is split. Integrators are capital-intensive: FedEx plans $3.9B of capex for calendar 2026 and UPS about $3.0B [2][1]. Forwarders, brokers and customs businesses are asset-light, with Expeditors' $445.4M of operating income earned on $4.11B of revenue and little fixed investment [4]. Contract logistics sits between the two."
+  ],
+  "overview": [
+   "Transport Intelligence sized global freight forwarding at EUR 208.1B in 2025, up 4.4%, and forecasts 2.5% growth in 2026 and a 2.3% annual rate to EUR 233B in 2030 [6]. Parcel and contract logistics markets are separate and we did not find a comparable sourced total for them.",
+   "The main segments are express and ground parcels, international air and sea forwarding, customs and trade services, contract logistics and North American road brokerage. UPS reports US Domestic, International and Supply Chain Solutions [1]. DHL runs Express, Global Forwarding, Supply Chain, eCommerce and Post & Parcel Germany [3].",
+   "The group sits between shippers and the carriers and infrastructure that move goods. Suppliers are airlines, shipping lines, truckers, aircraft makers and fuel producers. Customers are retailers, manufacturers, healthcare and technology firms. Forwarders and integrators also sell to each other and to airlines needing cargo volume [11][4].",
+   "The industry has moved from simple carriage to integrated supply chains and e-commerce. Parcel volumes boomed with online shopping, then UPS chose to cut Amazon volume by more than 50% by June 2026 from 2024 levels [10]. FedEx separated FedEx Freight on 1 June 2026 [14], and DSV is integrating Schenker [11].",
+   "Activity concentrates on trade corridors and consumer markets. IATA's September 2026 data showed the strongest growth on Asia-North America lanes at 17.0%, with North America the fastest-growing region at 11.8% [5]. DHL and DSV are European, UPS, FedEx, Expeditors and C.H. Robinson are US-based [3][11][1]."
+  ],
+  "competition": [
+   "A few global names dominate: UPS, FedEx and DHL Group among integrators, DSV and DHL Global Forwarding among forwarders, plus Expeditors, C.H. Robinson and GXO in the US [1][2][3][11][4][13][15]. Below them are thousands of small forwarders and brokers; we did not find a count in the sources we opened.",
+   "Leaders by revenue in the latest quarter were UPS at $22.9B, FedEx at $22.9B, DHL Group at EUR 22.7B, DSV at $12.11B, C.H. Robinson at $5.36B, Expeditors at $4.11B and GXO at $3.59B [1][2][3][11][13][4][15]. Market-share figures by company were not available to us.",
+   "Parcels are consolidated among a few integrators and postal operators. Forwarding is more fragmented: Ti's EUR 208.1B market includes many mid-sized players [6]. Our read is that consolidation continues, as in DSV's Schenker deal and FedEx's Supply Chain sale to CMA CGM for about $1.4B [11][2].",
+   "Barriers differ. Building a global parcel network of aircraft, hubs and delivery routes takes enormous capital and years, as UPS's 295 aircraft and 460,000 employees show [10]. Entering forwarding or brokerage needs little capital but needs carrier relationships, customs licences and technology.",
+   "Scale economies are strong in parcels, because density cuts cost per piece. UPS's actions to resize its network as Amazon volume falls show the other side: lost density strands cost [10][1]. In forwarding, scale gives buying power on air and ocean capacity and spreads technology cost.",
+   "Basic transport is commoditised, but service, reach, customs expertise and technology differentiate. Integrators charge for speed and reliability, and forwarders for managing complexity. Expeditors says customs, distribution and order management each grew revenue by double digits for a third straight quarter [4].",
+   "Large shippers hold buying power, especially in contract logistics and brokerage, where contracts are bid. Suppliers have power when capacity is tight: IATA reported air cargo load factors of 47.9% and fuel up 103.4%, so carriers had cost pressure [5]. Unions are a further force: the UPS Teamsters agreement runs to 31 Jul 2028 [10]."
+  ],
+  "drivers": [
+   "Revenue growth comes from volume, price and fuel surcharges, with trade activity behind them. FedEx said about a quarter of its Q3 revenue growth came from fuel surcharges [9]. IATA recorded global manufacturing PMI of 53.8 and trade growth of 3.6% in August [5]. Forwarders add customs fees and capacity rates.",
+   "Margins depend on density, pricing above cost inflation, labour productivity and, for forwarders, buy-sell rate spreads. UPS's adjusted margin fell to 9.0% from 10.0% with lower volume [1], while DSV Air & Sea's conversion ratio rose to 45.8% from 38.6% [11].",
+   "Key cost variables are labour, fuel, purchased transportation and aircraft upkeep. FedEx flagged about $100M a quarter of extra pilot wage inflation through 2027 and $130M of extra outsourced linehaul cost in Q4 [9]. UPS adjusted for $1.2B of costs tied to its Driver Choice Program in 2026 [1].",
+   "Interest rates matter through debt, pensions and customers' investment. The Fed held at 3.75%-4.00% on 28 Oct 2026, with two members favouring a hike [16]. GXO carries net debt of $2,480M at 2.7x leverage, so financing cost matters more than for asset-light peers [15].",
+   "Inflation lifts wages and fuel, partly passed through by surcharges and rate increases. The Fed says inflation remains elevated [16]. GDP, industrial production and consumer spending drive volumes: IATA's PMI of 53.8 matched a five-year high [5]. Unemployment affects consumer parcel demand; we found no sourced sensitivity.",
+   "Volumes are cyclical and tied to trade and consumption, but contract logistics and customs are steadier and e-commerce adds structural growth. Damodaran's Jan 2026 data show a pre-tax operating margin of 5.32% for Air Transport and 7.57% for Transportation, which is modest and cyclical [17]. Our read is mixed: cyclical overall, with defensive pieces."
+  ],
+  "financials": [
+   "Growth is uneven. UPS revenue grew 6.7% in Q3 2026 while adjusted EPS fell to $1.69 from $1.74 [1]. FedEx revenue rose from $20.4B to $22.9B with adjusted EPS of $3.74 versus $2.93 [2]. Expeditors' EPS rose 62% on revenue growth of 42% [4].",
+   "Margins are thin to moderate. Damodaran's Jan 2026 data show Air Transport at a 24.79% gross margin and 5.32% pre-tax operating margin, and Transportation at 24.10% and 7.57% (23 and 19 US firms) [17]. UPS's Q3 adjusted operating margin was 9.0% [1], and GXO's operating margin was 2.7% [15]. Damodaran has no separate row for parcel and forwarding companies in the table we opened.",
+   "Damodaran puts Transportation's unadjusted pre-tax ROIC at 18.96% and 10-year normalized ROIC at 16.94%, against 12.63% and 11.01% for Air Transport (Jan 2026) [18]. We do not know which group holds each company, so treat these as proxies. ROE was not on the page.",
+   "Leverage varies. GXO's net debt was $2,480M, 2.7x [15]. Net debt figures for DHL and DSV were not in the sources we opened. C.H. Robinson held $193.1M of cash against about $1.87B of debt [13].",
+   "Free cash flow is solid at the integrators. UPS guides to about $6.1B of adjusted free cash flow for 2026 against about $5.4B of dividends [1]. DHL guides to more than EUR 3.2B [3]. GXO's Q3 free cash flow fell to $85M from $187M [15].",
+   "Capex is heavy for integrators and light for forwarders. UPS plans about $3.0B [1], FedEx $3.9B [2] and DHL about EUR 3.6B [3]. C.H. Robinson targets just $65M-$75M for 2026 [13].",
+   "Valuation is moderate against the market. Damodaran's Jan 2026 forward P/E was 19.76x for Transportation and 11.37x for Air Transport [7]. The iShares Transportation ETF, which holds air freight and logistics names, had a P/E of 20.30 on 1 Dec 2026 [8]. FactSet's S&P 500 forward P/E was 18.3 on 13 Nov [19]."
+  ],
+  "risks": [
+   "Regulation and trade rules matter. CBP indefinitely suspended de minimis for postal shipments from 24 Jul 2026 [12], and FedEx holds about $2.7B of IEEPA tariff refunds for customers [2]. Aviation safety rules, emissions limits and labour law add cost: UPS retired its MD-11 fleet in Q4 2025 [10].",
+   "AI helps and threatens. AI and data-centre shipments were the fastest-growing vertical at FedEx and drove Expeditors' air demand [9][4]. Automation can cut forwarders' headcount, as C.H. Robinson's fell to 11,253 from 12,559 [13]. Whether AI agents erode brokerage margins is our judgment, not a sourced figure.",
+   "Demographics matter through labour supply and ageing workforces, and through urban delivery demand. UPS's 460,000 staff and the Teamsters contract to 2028 show how labour-heavy the model is [10]. We did not find a sourced figure on driver shortages.",
+   "Shopper behaviour shifts volume. Online shopping lifted parcel growth, and low-yield cross-border parcels are now falling: FedEx said low-yield US exports fell 11% [9]. De minimis changes could cut cheap cross-border parcel flows [12].",
+   "New competitors include retailers' own logistics, regional carriers and digital forwarders. Amazon was 10.6% of UPS's 2025 revenue yet UPS is deliberately cutting that volume [10]. DSV's Schenker integration shows incumbents can also stumble: Road EBIT fell 35.1% [11].",
+   "Geopolitics and supply chains drive risk. Tariffs shift trade lanes and front-load orders; IATA noted the Europe-Middle East lane fell 18.0% [5]. Fuel is exposed to the same shocks, with jet fuel 103.4% higher year on year [5].",
+   "Substitutes include ocean freight for slower cargo, rail and trucking for domestic parcels, and customers' own fleets. Air freight is the premium option, so cost spikes push goods to ocean. Ti expects air forwarding to grow only 2.5% in 2026 [6]."
+  ],
+  "horizon": {
+   "opportunities": [
+    "AI-infrastructure and healthcare shipping is growing fast: FedEx cited AI and data centres as its fastest-growing vertical and Expeditors saw air tonnage up 13% [9][4].",
+    "Network 2.0 aims for $1B of recurring FedEx savings by end-2026 and $2B by end-2027 [9].",
+    "UPS's cost program targets nearly $3B of 2026 benefits as the Amazon glide-down ends [1].",
+    "Customs and trade-compliance work grows as rules get more complex, with Expeditors reporting double-digit revenue growth in customs for a third quarter [4].",
+    "GXO's record $3.1B pipeline and $630M of expected 2027 incremental revenue support contract logistics [15]."
+   ],
+   "threats": [
+    "Fuel costs: jet fuel was 103.4% higher year on year and yields have lagged [5].",
+    "A trade or tariff reversal could stall the air cargo rebound, with Ti forecasting forwarding growth of just 2.5% in 2026 [6].",
+    "Labour costs and integration risk, including FedEx's pilot contract and DSV's Road problems [9][11].",
+    "Rates that stay higher for longer, with the Fed at 3.75%-4.00% and two dissenters favouring a hike [16]."
+   ],
+   "assessment": "Our view is that 2026 looks like a cyclical upturn lifted by AI-related air cargo, tariff-driven customs work and fuel surcharges, not a clean volume recovery. Forwarders and customs businesses have captured most of the upside, as Expeditors' 55% profit rise and DSV's higher conversion ratio show [4][11]. Integrators are repairing margins through cost cuts and network redesign [1][9]. Over three to five years, forwarding growth near 2.3% a year [6] means gains depend on share, pricing and cost control more than on market growth. Fuel, trade policy and execution on large restructurings are the main swing factors."
+  }
+ },
+ "sections": [
+  {
+   "id": "macro",
+   "paragraphs": [
+    "The sub-industry is in the middle of a trade-led upturn with expensive fuel. IATA reported that global manufacturing PMI reached 53.8 and new export orders 51.9, both five-year highs, while world trade grew 3.6% year on year in August [5]. Air cargo demand rose 7.7% in September against 2.7% capacity growth [5].",
+    "Rates are a headwind. The Fed held at 3.75%-4.00% on 28 Oct 2026 in a 10-2 vote, with two members preferring a quarter-point increase, and said inflation remains elevated [16]. That matters most for debt-funded, capital-heavy firms: GXO had $2,480M of net debt at 2.7x leverage [15], and UPS plans about $5.4B of dividends in 2026 [1].",
+    "Fuel and currency complete the picture. Jet fuel was 103.4% higher than a year earlier, and IATA said yields had not kept pace [5]. FedEx said about a quarter of its Q3 revenue growth came from fuel surcharges [9]. DHL and DSV report in euros and Danish kroner, so US-dollar results swing with exchange rates [3][11]. Our read is that the cycle is early-to-mid upswing in volumes, but cost inflation is eating into incremental margin for carriers that cannot reprice quickly."
+   ]
+  },
+  {
+   "id": "demand",
+   "paragraphs": [
+    "Transport Intelligence put the global freight forwarding market at EUR 208.1B in 2025, up 4.4%, with air forwarding up 4.1% [6]. It forecasts 2.5% growth in 2026 and a 2.3% compound rate to EUR 233B by 2030 [6]. That is a steady, GDP-like market and we think investors should not extrapolate this year's growth.",
+    "Structural drivers are cross-border e-commerce, technology and healthcare supply chains, and customs complexity. FedEx said AI and data-centre shipments were its fastest-growing vertical and healthcare grew double digits [9]. Expeditors said air tonnage rose 13% and ocean container volume 7% [4]. IATA pointed to AI-related shipments driving double-digit growth across the Pacific [5].",
+    "Demand is elastic to trade and consumption. The US postal de minimis suspension from 24 Jul 2026 changes the economics of low-value cross-border parcels [12], and FedEx said low-yield US exports fell 11% [9]. Demographics matter little for demand and more for labour supply. We did not find a sourced long-term parcel market size, so we do not state one."
+   ]
+  },
+  {
+   "id": "structure",
+   "paragraphs": [
+    "Porter's five forces split the group. Threat of new entrants is low in parcels, where UPS runs 295 aircraft plus 221 chartered, with about 460,000 employees [10], and moderate in forwarding and brokerage, where capital needs are small. Buyer power is high for large shippers bidding contract logistics and brokerage; supplier power belongs to airlines, shipping lines and unions, with the UPS Teamsters agreement running to 31 Jul 2028 [10]. Substitutes include ocean, rail and truck. Rivalry is intense and regional.",
+    "Concentration is high at the top. The latest-quarter revenues were UPS $22.9B [1], FedEx $22.9B [2], DHL Group EUR 22.7B [3], DSV $12.11B [11], C.H. Robinson $5.36B [13], Expeditors $4.11B [4] and GXO $3.59B [15]. Share figures by company were not found in the sources we opened.",
+    "Moats are density, global reach, customs licences and customer integration. They are real but not uniform: DSV's Road EBIT fell 35.1% while Schenker integrates [11], and UPS is deliberately shedding its largest customer, which was 10.6% of 2025 revenue [10]. Pricing power is best at integrators on premium services, as FedEx's 5.9% average rate increase from January shows [2]."
+   ]
+  },
+  {
+   "id": "environment",
+   "paragraphs": [
+    "Regulation and trade policy dominate. CBP published an interim final rule on 24 Jun 2026 that indefinitely suspends the de minimis exemption for postal shipments and sets a postal informal entry process for shipments up to $2,500, effective 24 Jul 2026 [12]. Customs brokers and logistics providers are among the affected parties [12]. FedEx held about $2.7B of IEEPA tariff refunds on behalf of customers at 30 Sep 2026 [2].",
+    "Safety, labour and environmental rules add cost. UPS's 10-K notes that the FAA regulates its aircraft operations and that emissions rules could raise fuel and equipment costs; its fleet retired the MD-11 in Q4 2025 [10]. Labour law is a political factor: UPS's Teamsters contract expires 31 Jul 2028 and it has pilot and mechanic contracts expiring at other dates [10].",
+    "Technology is a lever and a risk. Network automation and AI-led demand help, but they also let rivals copy services. C.H. Robinson's headcount fell 10.4% by our calculation (11,253 from 12,559) while adjusted operating margin rose [13]. Emerging risks are tariff-driven volatility and fuel-cost spikes, and UPS's 10-K notes that fuel and energy costs have a significant impact on its operations [10]."
+   ]
+  },
+  {
+   "id": "economics",
+   "paragraphs": [
+    "Economics differ by model. Integrators are capital-intensive and high-margin when dense: UPS's Q3 adjusted operating margin was 9.0%, with International at 14.9%, U.S. Domestic at 7.0% and Supply Chain Solutions at 9.2% [1]. FedEx's was 5.3%, with Domestic at 6.6% and International at 3.9% [2]. DHL's EBIT margin was 7.6% [3].",
+    "Asset-light models earn thin margins on revenue but high margins on net revenue. By our calculation Expeditors' operating margin on revenue was 10.8% ($445.4M on $4.11B) [4], and C.H. Robinson's adjusted operating income of $290.8M on $5.36B of revenue is about 5.4%, versus 33.6% of adjusted gross profit [13]. DSV's Air & Sea conversion ratio was 45.8% [11]. GXO's operating margin was 2.7% [15].",
+    "Returns are moderate. Damodaran's Jan 2026 unadjusted pre-tax ROIC was 18.96% for Transportation and 12.63% for Air Transport; the 10-year normalized figures were 16.94% and 11.01% [18]. Free cash flow is strong at the integrators: UPS has $4.22B for nine months and guides to about $6.1B for 2026 [1]. Operating leverage is high: UPS's adjusted margin fell a full point year on year while revenue grew [1]."
+   ]
+  },
+  {
+   "id": "earnings",
+   "paragraphs": [
+    "Q3 2026 results were strong at the global players. DHL Group EBIT rose 16.2% to EUR 1.7B and 2026 guidance was raised for the second time to above EUR 7.0B [3]. UPS raised guidance to about $8.75B of adjusted operating profit and $7.28 of adjusted EPS [1]. FedEx raised calendar-2026 adjusted EPS to $18.00-$18.60 [2]. DSV narrowed EBIT guidance to $3.6B-$3.75B [11].",
+    "Dispersion is wide. Expeditors' EPS rose 62% to $2.65 [4] and C.H. Robinson's adjusted EPS rose 28.6% to $1.80 [13], while UPS's adjusted EPS fell to $1.69 from $1.74 [1] and GXO held adjusted EBITDA flat at $251M and reaffirmed $945M-$965M for 2026 [15].",
+    "We think consensus has probably taken too little account of Q4 cost pressure. FedEx flagged about $130M of extra outsourced linehaul cost, $100M a quarter of pilot wage inflation through 2027 and $80M of higher aircraft maintenance [9]. UPS guides to Q4 adjusted operating profit of about $3.3B [1]. Consensus estimates for the sub-industry were not publicly available to us, so we cannot say where we differ numerically."
+   ]
+  },
+  {
+   "id": "valuation",
+   "paragraphs": [
+    "Reliable sub-industry multiples are scarce. Damodaran's January 2026 data have no row for parcel and forwarding companies, so we show proxies: forward P/E of 19.76x for Transportation (19 firms, PEG 0.84), 11.37x for Air Transport (23 firms) and 46.17x for Trucking [7]. These are from January and may have moved.",
+    "Against the market, FactSet's S&P 500 forward 12-month P/E was 18.3 on 13 Nov 2026, below its 5-year average of 19.8 and 10-year average of 19.1, and the Industrials sector was 22.5 [19]. The iShares Transportation ETF, which holds the large air freight and logistics names, had a P/E of 20.30 and P/B of 4.24 on 1 Dec 2026 [8].",
+    "Our read is that the group is not obviously cheap or expensive: priced roughly in line with the market, below Industrials, with earnings that are cyclical and cost-sensitive. We could not source normalized earnings or free cash flow yields for the group, but UPS's guidance of about $6.1B of free cash flow against $5.4B of dividends shows how much of its cash goes to the payout [1]."
+   ]
+  },
+  {
+   "id": "positioning",
+   "paragraphs": [
+    "The iShares U.S. Transportation ETF is the only positioning gauge we could source. It had net assets of $2,028M and 44 holdings on 1 Dec 2026, with Air Freight & Logistics at 16.58% of market value and a year-to-date NAV total return of 10.58% to 25 Nov [8].",
+    "Company buybacks are a flow signal. FedEx completed $2.0B of repurchases from June to September and has $4.3B left on its authorisation [2]. Expeditors returned $946M through dividends and buybacks in nine months [4], and C.H. Robinson repurchased $214.3M in Q3 [13]. DSV started a $225M buyback to run to 1 Feb 2027 [11].",
+    "We could not source relative strength, short interest or fund-flow data for the sub-industry, so we do not state them. Fundamentals are strong at forwarders and DHL, mixed at UPS and GXO, and Q4 peak-season costs are the near-term test [9]. For context, FactSet showed Industrials reporting earnings 7.2% above estimates in Q3 [19]."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "UPS Releases 3Q 2026 Earnings (Form 8-K Ex. 99.1)",
+   "publisher": "UPS / SEC",
+   "date": "2026-10-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001090727/000162828026067381/exhibit991-earningspressre.htm"
+  },
+  {
+   "n": 2,
+   "title": "FedEx Reports Strong Third Quarter Results (quarter ended 30 Sep 2026)",
+   "publisher": "FedEx / Business Wire",
+   "date": "2026-10-28",
+   "url": "https://finviz.com/news/410648/fedex-reports-strong-third-quarter-results"
+  },
+  {
+   "n": 3,
+   "title": "DHL Group upgrades 2026 outlook as Q3 EBIT hits EUR 1.7bn",
+   "publisher": "STAT Times (DHL Group results)",
+   "date": "2026-11-05",
+   "url": "https://www.stattimes.com/financial/dhl-group-upgrades-2026-outlook-as-q3-ebit-hits-17bn-1361217"
+  },
+  {
+   "n": 4,
+   "title": "Expeditors Reports 55% Q3 Profit Growth as Revenue Rises 42%",
+   "publisher": "EconoTimes",
+   "date": "2026-11-03",
+   "url": "https://econotimes.com/Expeditors-Reports-55-Q3-Profit-Growth-as-Revenue-Rises-42-1770271"
+  },
+  {
+   "n": 5,
+   "title": "Air cargo demand accelerates in September",
+   "publisher": "IATA",
+   "date": "2026-10-29",
+   "url": "https://www.iata.org/en/pressroom/2026-releases/10-29-air-cargo-demand-accelerates-september/"
+  },
+  {
+   "n": 6,
+   "title": "Global freight forwarding market up 4.4% in 2025",
+   "publisher": "Transport Intelligence (via PortCalls)",
+   "date": "2026-06-01",
+   "url": "https://portcalls.com/global-freight-forwarding-market-up-4-4-in-2025/"
+  },
+  {
+   "n": 7,
+   "title": "PE Ratios by Sector (US)",
+   "publisher": "Damodaran, NYU Stern",
+   "date": "2026-01-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+  },
+  {
+   "n": 8,
+   "title": "iShares U.S. Transportation ETF (IYT) product page",
+   "publisher": "BlackRock iShares",
+   "date": "2026-12-01",
+   "url": "https://www.blackrock.com/us/partner/products/239501/ishares-transportation-average-etf"
+  },
+  {
+   "n": 9,
+   "title": "FedEx cashes in on premium logistics services, fuel surcharges",
+   "publisher": "FreightWaves",
+   "date": "2026-10-29",
+   "url": "https://www.freightwaves.com/news/fedex-cashes-in-on-premium-logistics-services-fuel-surcharges"
+  },
+  {
+   "n": 10,
+   "title": "United Parcel Service Form 10-K for fiscal year 2025",
+   "publisher": "UPS / SEC",
+   "date": "2026-02-17",
+   "url": "https://investors.ups.com/sec-filings/all-sec-filings/content/0001628280-26-008432/0001628280-26-008432.pdf"
+  },
+  {
+   "n": 11,
+   "title": "DSV 3Q profit rises 19.5% as Schenker integration lifts earnings",
+   "publisher": "FreightWaves",
+   "date": "2026-10-26",
+   "url": "https://www.freightwaves.com/news/dsv-3q-profit-rises-19-5-as-schenker-integration-lifts-earnings"
+  },
+  {
+   "n": 12,
+   "title": "CBP suspends de minimis for mail shipments and new postal entry process",
+   "publisher": "Thomson Reuters ONESOURCE",
+   "date": "2026-07-01",
+   "url": "https://www.thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2026/july-1st/cbp-suspends-de-minimis-mail-postal-entry.html"
+  },
+  {
+   "n": 13,
+   "title": "C.H. Robinson Q3 2026 earnings release (Form 8-K Ex. 99.1)",
+   "publisher": "C.H. Robinson / SEC",
+   "date": "2026-10-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001043277/000104327726000039/ex991earningsreleaseq30930.htm"
+  },
+  {
+   "n": 14,
+   "title": "FedEx Completes Spin-Off of FedEx Freight (Form 8-K Ex. 99.1)",
+   "publisher": "FedEx / SEC",
+   "date": "2026-06-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001048911/000110465926068519/tm2616055d2_ex99-1.htm"
+  },
+  {
+   "n": 15,
+   "title": "GXO Reports Third Quarter 2026 Results (Form 8-K)",
+   "publisher": "GXO Logistics / SEC",
+   "date": "2026-11-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001852244/000185224426000053/gxothirdquarter2026resul.htm"
+  },
+  {
+   "n": 16,
+   "title": "Federal Reserve issues FOMC statement",
+   "publisher": "Federal Reserve",
+   "date": "2026-10-28",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+  },
+  {
+   "n": 17,
+   "title": "Margins by Sector (US)",
+   "publisher": "Damodaran, NYU Stern",
+   "date": "2026-01-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+  },
+  {
+   "n": 18,
+   "title": "Return on Capital by Sector (US)",
+   "publisher": "Damodaran, NYU Stern",
+   "date": "2026-01-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+  },
+  {
+   "n": 19,
+   "title": "FactSet Earnings Insight",
+   "publisher": "FactSet",
+   "date": "2026-11-13",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+  }
+ ]
+}

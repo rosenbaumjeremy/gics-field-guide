@@ -1,0 +1,476 @@
+{
+  "code": "20106010",
+  "added": "2026-12-03",
+  "asOf": "2026-12-01",
+  "summary": "Heavy-equipment and truck makers are in a profitable upswing, led by power generation, infrastructure and a North American truck rebound. Caterpillar's Q3 2026 sales rose 17% to $20.7B with a 20.6% adjusted operating margin [1]; PACCAR delivered 40,100 trucks, up from 31,900 [2]; Cummins posted a record 18.9% EBITDA margin [3]; Wabtec's backlog reached $31.4B [4]. Oshkosh cut guidance again [5], and Trinity calls 2026 the cyclical low for railcar deliveries [6]. FactSet puts the Industrials sector at 21.3x forward earnings against 17.1x for the S&P 500 [7].",
+  "metrics": [
+    {
+      "label": "Caterpillar adjusted operating margin (Q3 2026)",
+      "value": "20.6%",
+      "context": "17.5% a year earlier; sales $20.7B, up 17%; adjusted EPS $7.20 vs $4.95",
+      "source": 1
+    },
+    {
+      "label": "Caterpillar firm backlog (31 Dec 2025)",
+      "value": "$51.2B",
+      "context": "$30.0B a year earlier; $19.3B not expected to ship in 2026",
+      "source": 8
+    },
+    {
+      "label": "Cummins EBITDA margin (Q3 2026)",
+      "value": "18.9%",
+      "context": "Record; 14.3% a year earlier; Power Systems EBITDA margin 25.4%",
+      "source": 3
+    },
+    {
+      "label": "Wabtec total backlog (30 Sep 2026)",
+      "value": "$31.4B",
+      "context": "Up 22.9%; 12-month backlog $9.0B, up 8.8%",
+      "source": 4
+    },
+    {
+      "label": "PACCAR truck deliveries (Q3 2026)",
+      "value": "40,100",
+      "context": "31,900 a year earlier; PACCAR sees 2026 US and Canada Class 8 retail sales of 240,000-260,000",
+      "source": 2
+    },
+    {
+      "label": "China excavator sales (Jan-Oct 2026)",
+      "value": "234,499 units",
+      "context": "Up 22.0%; exports 120,468, up 28.4%; as published 9 Nov 2026",
+      "source": 9
+    },
+    {
+      "label": "Machinery ROE (Damodaran, US)",
+      "value": "16.42%",
+      "context": "105 firms; Auto & Truck 3.16%; data as of Jan 2026",
+      "source": 10
+    },
+    {
+      "label": "Industrials sector forward P/E (FactSet)",
+      "value": "21.3x",
+      "context": "S&P 500 17.1x; S&P 5-yr avg 19.8x, 10-yr avg 19.1x; report dated 20 Nov 2026",
+      "source": 7
+    }
+  ],
+  "watch": [
+    "Heavy-truck demand in North America is the swing factor: PACCAR guides 2026 US and Canada Class 8 retail sales of 240,000-260,000 and 240,000-280,000 for 2027 [2].",
+    "Tariff costs and refunds distort margins: Caterpillar's Q3 operating profit included $128M of IEEPA tariff recoveries, while its Resource Industries costs rose on material costs including tariffs [1].",
+    "Execution risk is visible at Oshkosh, whose adjusted EPS guidance was cut by $1.50 to $2.50 to $8.50-$9.50, with fire-truck production the main problem [5].",
+    "Railcars are at a low point: Trinity expects 2026 industry deliveries below 25,000 and calls it the cyclical low, though its Q3 orders rose to 2,190 from 350 [6].",
+    "Inflation and rates leave little room for relief: the Fed held at 3.75%-4.00% on 28 Oct 2026 with two members wanting a hike, and the ISM prices index was 75.2 [11][12]."
+  ],
+  "bellwethers": [
+    "Caterpillar",
+    "PACCAR",
+    "Cummins",
+    "Wabtec",
+    "Komatsu",
+    "Volvo Group",
+    "Daimler Truck",
+    "Oshkosh"
+  ],
+  "basics": {
+    "intro": "These companies make the machines that dig, haul, build and move freight: excavators, bulldozers and mining trucks, heavy trucks, the engines inside them, locomotives, railcars and specialty vehicles such as fire trucks and access platforms. Customers are contractors, miners, trucking fleets, railroads and governments. Money comes from selling machines, mostly through dealers, then parts, service and financing over a working life of many years. Farm machinery (Deere) sits in its own sub-industry, factory equipment is in Industrial Machinery, and passenger cars are in Consumer Discretionary.",
+    "products": [
+      {
+        "name": "Construction equipment",
+        "what": "Excavators, loaders, dozers, graders and compact machines used to build roads, buildings and utilities. Sold to contractors, rental companies and municipalities, mainly through dealers.",
+        "examples": "Caterpillar Construction Industries, Komatsu, Volvo CE, Hitachi, Sany, XCMG"
+      },
+      {
+        "name": "Mining and quarry equipment",
+        "what": "Very large haul trucks, shovels, drills and underground machines for mines and aggregates. Orders follow mine investment and commodity prices and come with long service contracts.",
+        "examples": "Caterpillar Resource Industries, Komatsu, Epiroc, Sandvik, Liebherr"
+      },
+      {
+        "name": "Heavy and medium trucks",
+        "what": "Long-haul and delivery trucks bought by fleets and owner-operators. Sales swing with freight conditions and fleet profits.",
+        "examples": "PACCAR (Kenworth, Peterbilt, DAF), Daimler Truck (Freightliner, Mercedes-Benz), Volvo Trucks"
+      },
+      {
+        "name": "Engines and power generation",
+        "what": "Diesel and gas engines for trucks, construction machines, ships and generator sets, including backup and prime power for data centers.",
+        "examples": "Cummins, Caterpillar Power & Energy"
+      },
+      {
+        "name": "Rail equipment",
+        "what": "Locomotives, braking and signalling systems, freight and transit parts, plus railcars built and leased to shippers.",
+        "examples": "Wabtec, Trinity Industries, Greenbrier"
+      },
+      {
+        "name": "Specialty vehicles",
+        "what": "Purpose-built vehicles such as fire trucks, military trucks, refuse trucks, mail vehicles and aerial work platforms, often sold under government contracts or to rental fleets.",
+        "examples": "Oshkosh (JLG, Pierce, Oshkosh Defense)"
+      },
+      {
+        "name": "Parts, service and financing",
+        "what": "Replacement parts, repairs, service agreements and customer loans or leases. This is steadier and usually higher-margin than new machine sales.",
+        "examples": "PACCAR Parts and Financial Services, Cat Financial"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Dealer network",
+        "meaning": "Independent dealers buy machines, stock parts and service customers. Dealers' purchasing decisions affect the maker's reported sales."
+      },
+      {
+        "term": "Dealer inventory",
+        "meaning": "Machines dealers hold unsold. When dealers cut inventory, manufacturer sales fall below end-customer demand; when they rebuild it, sales exceed demand."
+      },
+      {
+        "term": "Backlog",
+        "meaning": "Orders accepted but not yet delivered. It gives visibility on future revenue, though some orders can be cancelled or delayed."
+      },
+      {
+        "term": "Order intake",
+        "meaning": "New orders received in a period. It leads revenue, so analysts watch it for turning points."
+      },
+      {
+        "term": "Class 8",
+        "meaning": "The heaviest US truck weight class, mainly long-haul tractors. Class 8 orders and build rates are the standard gauge of North American truck demand."
+      },
+      {
+        "term": "Installed base",
+        "meaning": "Machines already working in the field. They generate parts and service demand for decades and cushion the cycle."
+      },
+      {
+        "term": "Aftermarket",
+        "meaning": "Parts and service sold after the original machine. It is less cyclical and carries better margins than new equipment."
+      },
+      {
+        "term": "Price realization",
+        "meaning": "How much of a list price increase actually shows up in revenue after discounts and mix. It matters when costs rise."
+      },
+      {
+        "term": "Captive finance",
+        "meaning": "A lending arm owned by the manufacturer that finances customers and dealers. It supports sales but adds credit risk and debt."
+      },
+      {
+        "term": "Adjusted EBITDA margin",
+        "meaning": "Earnings before interest, tax, depreciation and amortization, adjusted for one-offs, divided by sales. Used by engine and rail companies to compare profitability."
+      },
+      {
+        "term": "Prime power versus backup power",
+        "meaning": "Prime power runs continuously as the main source; backup power runs only in outages. Data centers increasingly want on-site prime power, which is a larger, longer-running market for engines and turbines."
+      },
+      {
+        "term": "Pre-buy",
+        "meaning": "Fleets rush to buy trucks ahead of a new emissions rule or tariff that raises prices, pulling demand forward and leaving a hole afterward."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Construction, infrastructure and mining investment",
+        "how": "Orders for earthmoving and mining machines follow public works, housing and commercial projects and mine capital spending. Strong activity lifts volume, and fixed-cost leverage lifts margins."
+      },
+      {
+        "name": "Freight and fleet profitability",
+        "how": "Trucking fleets buy when freight rates and profits are good and defer when they are not, so truck orders and deliveries swing much more than freight volumes."
+      },
+      {
+        "name": "Power demand and data centers",
+        "how": "Engines, turbines and generator sets are bought to supply electricity, including for data centers. This adds a growth line to a historically cyclical business."
+      },
+      {
+        "name": "Dealer inventory and replacement cycles",
+        "how": "Restocking or destocking by dealers and the age of customers' fleets move sales independently of current demand."
+      },
+      {
+        "name": "Pricing versus input costs and tariffs",
+        "how": "Steel, components, freight and tariffs raise costs; price increases lag. Positive price realization protects margins, negative erodes them."
+      },
+      {
+        "name": "Interest rates and credit",
+        "how": "Machines and trucks are financed. Higher rates raise monthly payments and delay purchases, while manufacturers' finance arms carry the credit risk."
+      },
+      {
+        "name": "Currency",
+        "how": "Companies reporting in yen, kronor or euros see revenue and profit move with exchange rates, as a weaker yen lifted Komatsu's sales."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes from new machines, trucks, engines and rolling stock, parts and service, and financing. Caterpillar's 2025 sales were $67.6B, split among Construction Industries ($25.1B), Resource Industries ($12.5B) and Power & Energy ($32.2B) [8]. PACCAR reports Truck, Parts and Financial Services, with record Q3 parts revenue of $1.78B [2].",
+      "Customers are contractors, miners, utilities, trucking fleets, railroads, governments and, increasingly, data center developers. Caterpillar sells mainly through 41 US and 109 non-US dealers [8]. Cummins says global demand for power generation equipment is exceptionally strong because of data center build-out [3].",
+      "Main costs are steel and other commodities, purchased components, labor and freight. Caterpillar calls itself a significant user of steel, and its Q3 Construction Industries costs rose $252M, including freight, while Resource Industries costs rose $208M on materials including tariffs [8][1].",
+      "Pricing power rests on brand, dealer reach, uptime and the parts and service tail. Caterpillar's price realization added $663M to Q3 sales [1]. We think pricing is strongest in mining and power and weakest in commodity-like trucks and compact machines, where Chinese competitors bid on price.",
+      "Major assets are plants, inventory, receivables and, for captive finance arms and railcar lessors, large portfolios of loans and leases funded with debt. Trinity's lease fleet was 97.0% utilized [6]. Caterpillar's manufacturing capex was $2.79B in 2025 and its machinery debt rose $2.21B [8].",
+      "Capital-intensive but less so than utilities or rail operators. Damodaran's US machinery group shows net capex of 4.14% of sales as of January 2026 [13]. Lessors such as Trinity are heavier: its 2026 net fleet investment is guided to $300M-$350M [6], and captive finance adds balance-sheet leverage."
+    ],
+    "overview": [
+      "Global Market Insights sizes construction equipment at $167B in 2025 and $169.6B in 2026, growing 6.1% a year to $289.5B by 2035 [14]. That excludes heavy trucks, engines and rail. Estimates differ by research firm and definition, so treat the figure as indicative. PACCAR sees US and Canada Class 8 retail sales of 240,000-260,000 trucks in 2026 [2].",
+      "Main segments are earthmoving and road building (about 56% of construction equipment [14]), mining, heavy and medium trucks, engines and generators, rail equipment and specialty vehicles. Caterpillar names Komatsu, Volvo CE, Hitachi, Sany and XCMG in construction and Epiroc, Sandvik and Liebherr in mining [8].",
+      "The industry buys steel, castings, electronics and engines from suppliers and sells to contractors, miners, fleets and railroads, usually through dealers. Customers' own earnings, rental fleet needs and project timing drive order flow. Cummins sells engines to truck makers, which makes it both a supplier to and a competitor of integrated players [3][8].",
+      "The industry evolved from regional equipment makers into global groups with finance arms, service networks and, lately, power and electrification businesses. Chinese makers have grown quickly: China's excavator sales were 234,499 units in January-October 2026, with exports up 28.4% [9]. Caterpillar's 10-K names Sany and XCMG as competitors [8].",
+      "Asia Pacific is the largest region, and China produced about half of Asia Pacific construction equipment sales in 2025 ($38.7B) [14]. Heavy trucks are regionally split: PACCAR estimates 300,000-320,000 above-16-tonne registrations in Europe against 240,000-260,000 US and Canada Class 8 sales for 2026 [2]."
+    ],
+    "competition": [
+      "A small number of global leaders and many regional firms. Caterpillar names Komatsu, Volvo CE, Hitachi, Doosan Bobcat, Sany, XCMG, CASE and Deere in construction, and in power Cummins, Rolls-Royce Power Systems, Siemens Energy and Wabtec [8]. The truck market is led by PACCAR, Daimler Truck and Volvo [2][15][16].",
+      "Global Market Insights credits Caterpillar with more than 16% of construction equipment in 2025 and says the top five (Caterpillar, Deere, Komatsu, Liebherr and XCMG) held about 40% [14]. We did not find sourced shares for heavy trucks, locomotives or railcars.",
+      "Moderately consolidated at the top in each niche, fragmented overall, especially in compact machines and China. The top five holding about 40% of construction equipment [14] leaves a long tail of regional brands.",
+      "Barriers are high at the top end: engineering depth, dealer and service coverage, finance, brand trust and qualification with miners and railroads. Caterpillar's network is 150 dealers [8]. Barriers are lower in compact machines and standard excavators, where Chinese brands are expanding [9].",
+      "Scale matters in purchasing, engine and component platforms, R&D and parts distribution. Cummins' Power Systems EBITDA margin of 25.4% and Wabtec's 22.9% adjusted operating margin show what scale and aftermarket can produce [3][4], against Oshkosh at 7.6% [5].",
+      "Mixed. Mining machines, locomotives and power generation are engineered and differentiated; standard excavators and trucks are closer to commodities where price and total cost of ownership compete. The margin spread, from Caterpillar's 20.6% adjusted operating margin in Q3 to Komatsu's 14.5% in April-June [1][17], reflects this.",
+      "Customers hold power in trucking and rental, where fleets are large and price-aware; miners and utilities hold it in big tenders. Suppliers have power when steel, engines or chips are short, as Caterpillar's 10-K warns [8]. Dealers can terminate on 90 days' notice, which also gives them leverage [8]."
+    ],
+    "drivers": [
+      "Revenue growth follows construction and mining capital spending, freight conditions, power demand and price. Caterpillar's Q3 2026 growth of 17% came from $2.2B of volume and $663M of price [1]; Daimler Truck's unit sales rose 26% as North America recovered [15].",
+      "Operating margins depend on volume leverage, price against costs, mix toward parts and power, and tariffs. Caterpillar's adjusted margin rose from 17.5% to 20.6% in Q3 [1]; Komatsu's Q1 margin fell 0.9 points to 14.5% [17]; Oshkosh's fell to 7.6% on production problems [5].",
+      "Key costs are steel and commodities, purchased components and engines, labor, freight, tariffs and warranty. Caterpillar's Q3 included $128M of tariff recoveries [1], and Komatsu said US tariff impact had eased after rate changes [17].",
+      "Sensitive. Equipment is financed, so higher rates raise ownership cost; the Fed held at 3.75%-4.00% on 28 Oct 2026 with two dissenters preferring a hike [11]. Damodaran's US machinery group has 2.30x debt/EBITDA and 7.76x interest coverage as of January 2026 [18], so balance sheets are not stretched.",
+      "Highly sensitive to GDP, industrial activity and commodity prices; the ISM PMI was 55.5 in October with a prices index of 75.2 [12]. Inflation raises costs, but strong demand has let price realization offset it. Employment matters mostly through fleet profitability and housing.",
+      "Cyclical, with defensive and growth layers. New machines and trucks swing with the cycle, parts and service are steadier, and power generation has a secular driver in data centers. Caterpillar's backlog rose to $51.2B from $30.0B in a year [8], showing how much the power layer has changed the mix."
+    ],
+    "financials": [
+      "Growth is cyclical and uneven. Q3 2026 sales rose 17% at Caterpillar [1], 13% at Cummins [3], 19% at PACCAR [2], 8.1% at Wabtec [4], 8% at Volvo Group [16] and 5.7% at Oshkosh [5]. These are single-quarter, year-on-year numbers for individual companies, not sub-industry totals.",
+      "Margins vary widely. Damodaran's US Machinery group shows a 37.47% gross margin and a 16.78% adjusted operating margin, against 10.41% and 3.16% for Auto & Truck, as of January 2026 [19]. Caterpillar's adjusted Q3 operating margin was 20.6% [1], while Volvo's adjusted margin was 12.3% [16].",
+      "Returns are good at the top. Damodaran's US Machinery ROE is 16.42% against 3.16% for Auto & Truck, as of January 2026 [10]. Volvo's industrial operations ROCE was 27.5% in Q3 2026 [16]. We did not find a Damodaran ROIC figure for these groups.",
+      "Leverage is moderate outside finance arms. Damodaran's US machinery group shows 39.33% book debt to capital and 2.30x debt/EBITDA [18]. Caterpillar's machinery debt rose $2.21B in 2025 as it funded capex and $5.19B of buybacks [8].",
+      "Cash generation is good in upswings. Caterpillar generated $4.4B of enterprise operating cash flow in Q3 and returned $2.0B through buybacks and dividends [1]. Wabtec's operating cash conversion was 82% in Q3 and 69% year to date [4]; Volvo's industrial operating cash flow was SEK 7.2B [16].",
+      "Capex needs are moderate. Damodaran shows net capex at 4.14% of sales and capex at 67.86% of depreciation for US machinery [13]. Caterpillar's 2025 capex was $2.79B, up from $1.99B [8], as it adds capacity for power products.",
+      "Multiples are mid-to-high. Damodaran's US Machinery group had a 24.06x forward P/E and Auto & Truck 49.04x on depressed earnings, against 27.66x for all US firms, as of January 2026 [20]. FactSet put the Industrials sector at 21.3x in its 20 Nov 2026 report [7]."
+    ],
+    "risks": [
+      "Regulatory risk is mainly trade policy and emissions rules. Caterpillar's 10-K names new tariffs and quotas as a risk [8], and Q3 results include $128M of IEEPA tariff recoveries that may not repeat [1]. The sources we opened did not give detail on emissions rule changes.",
+      "Technology risk includes electrification and autonomy, which change who captures value in trucks and mines. Cummins sold its low-pressure fuel cell business in Q1 2026, which we read as a retreat from some hydrogen bets [3]. AI also creates a demand boost through data center power [3].",
+      "Demographics matter through skilled labor and the age of fleets, not end demand. Caterpillar's 10-K lists about 118,000 employees, 7,972 of them US hourly workers under union contracts [8]. We found no sourced estimate of the demographic effect.",
+      "Customer behavior is shifting toward rentals, used equipment, leasing and uptime contracts, and toward on-site power for data centers. Cummins' Power Systems growth of 15% reflects the latter [3]. Fleets remain cautious on capital: dealer and fleet inventory decisions drive Caterpillar's results [8].",
+      "Chinese makers are the main new competitors, with China's excavator exports up 28.4% in January-October 2026 [9]. Caterpillar names Sany and XCMG in its 10-K [8]. Newer business models include equipment-as-a-service and fleet telematics, though sources did not quantify them.",
+      "Geopolitics and supply chains matter: ISM's chair tied inflation and raw material shortages to the Iran war and trade wars [12], and Komatsu noted regional demand declines linked to the Middle East situation [17]. Caterpillar's 10-K flags supplier and semiconductor supply risk [8].",
+      "Substitutes are limited for heavy lifting and long-haul freight, but rail can take freight from trucks, battery or hydrogen power can substitute for diesel, and used or rebuilt machines can substitute for new. Diesel still powered about 92.6% of construction equipment in 2025 [14]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Power generation and data center build-out are lifting orders at Caterpillar and Cummins, and Caterpillar's backlog stood at $51.2B at the end of 2025 [8][3].",
+        "Wabtec's multi-year backlog of $31.4B, up 22.9%, supports years of locomotive and service revenue [4].",
+        "A North American truck recovery: PACCAR guides 2027 US and Canada Class 8 retail sales of 240,000-280,000 [2].",
+        "Railcar demand could recover from a low: Trinity's Q3 orders rose to 2,190 from 350 [6]."
+      ],
+      "threats": [
+        "Tariff and cost swings, including the loss of refunds, could compress margins that are at record levels at Caterpillar and Cummins [1][3].",
+        "Chinese competitors are gaining share in excavators, with exports up 28.4% in January-October 2026 [9].",
+        "Higher-for-longer rates, with two Fed members already preferring a hike, would weigh on financed equipment purchases [11].",
+        "Execution problems, as Oshkosh shows with two guidance cuts, and a cyclical low in railcars [5][6]."
+      ],
+      "assessment": "We think the next three to five years favor companies with power, mining and aftermarket exposure over those tied to one vehicle program or one regional truck cycle. Caterpillar's record backlog and 20.6% adjusted margin, Cummins' 18.9% EBITDA margin and Wabtec's $31.4B backlog show a structurally better mix than in prior cycles [1][8][3][4]. The risks are timing and cost: a truck cycle that stalls, tariff changes and a rate rise could slow earnings even if the power story holds. The test is whether margins hold when tariff recoveries and backlog conversion fade, and whether China's exporters take more of the lower end."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The group is in a strong manufacturing and capital-spending upswing, with cost inflation as the main drag. The ISM Manufacturing PMI was 55.5 in October 2026, the tenth straight month of expansion, with new orders at 55.5, production at 59.0 and prices at 75.2. Transportation Equipment and Machinery were both among the industries that expanded, and ISM's chair tied inflation and raw material shortages to the Iran war and trade wars [12].",
+        "The Fed held its target range at 3.75% to 4.00% on 28 October 2026, 10-2, with Lisa Cook and Beth Hammack preferring a quarter-point increase. The statement said activity is expanding at a strong pace, inflation remains elevated and capital investment is robust [11]. We read this as no relief from lower financing costs for equipment buyers, though demand has so far held.",
+        "Currency matters for non-US reporters. Komatsu's Q1 results (April to June 2026) benefited from a weaker yen and it assumes 150 yen to the dollar for the rest of the year [17]; Volvo's Q3 operating income included a SEK 970M currency gain [16]. FactSet reported Q3 2026 blended S&P 500 earnings growth of 32.9% [7], showing a strong corporate backdrop, though that is an index figure."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Global Market Insights sizes construction equipment at $169.6B in 2026, growing 6.1% a year to $289.5B in 2035, with earthmoving and road building about 56% of the market and diesel 92.6% of propulsion [14]. Other research houses give different totals depending on scope, so we treat it as an order of magnitude. It excludes trucks, engines and rail.",
+        "Demand is strongest in power, mining, infrastructure and rail service. Caterpillar's firm backlog was $51.2B at year-end 2025, up from $30.0B, with $19.3B not expected to ship in 2026 [8]. Cummins says data center demand in the US, China and Asia Pacific drove Power Systems sales up 15% [3]. Wabtec's 12-month backlog was $8.99B [4].",
+        "Cyclical pockets are weaker or recovering. PACCAR expects 2026 US and Canada Class 8 retail sales of 240,000-260,000 and 2027 sales of 240,000-280,000 [2]; Daimler Truck's order intake rose 10% to 71,168 units in Q3 [15]. Trinity expects 2026 industry railcar deliveries below 25,000 and calls it the cyclical low [6]. China's excavator sales were up 22.0% through October, with exports up 28.4% and domestic up 15.9% [9].",
+        "Demographics matter little for demand; urbanization, electrification and grid investment matter more, though public data to size them was limited in the sources we opened."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces point to a profitable but uneven structure. Rivalry is intense in standard excavators and trucks and muted in mining machines, locomotives and power systems. The threat of new entrants is low at the top end because of engineering and service networks but rising from Chinese makers; China's excavator exports grew 28.4% in January-October 2026 [9]. Buyer power is high at large fleets and rental firms. Supplier power rises when steel and chips are scarce [8]. Substitutes are limited, though rail competes with trucks for freight.",
+        "Concentration is moderate. Global Market Insights credits Caterpillar with over 16% of construction equipment in 2025 and the top five with about 40% [14]. In trucks PACCAR, Daimler Truck and Volvo are the global leaders; PACCAR delivered 40,100 trucks in Q3 2026 [2], Daimler Truck sold 91,260 vehicles [15]. We found no sourced truck shares.",
+        "Moats come from dealer networks (Caterpillar has 150 dealers [8]), installed bases, finance arms and brand. Pricing power is visible in Caterpillar's $663M of Q3 price realization [1], and in the margin spread between Cummins Power Systems (25.4% EBITDA) and Oshkosh (7.6% adjusted operating margin) [3][5]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Trade policy is the dominant political factor. Caterpillar's Q3 operating profit included $128M of IEEPA tariff recoveries, and Resource Industries' higher costs reflected material costs including tariffs [1]. Komatsu said the impact of US tariffs was lower after changes to certain rates [17]. Caterpillar's 10-K lists new tariffs and quotas as a risk [8]. Oshkosh lists trade wars and tariffs as a generic risk [5].",
+        "Government spending is also a demand factor: Oshkosh's low-end guidance assumes no follow-on order for the postal delivery vehicle program (NGDV) in 2026, worth up to $0.50 a share [5]. Infrastructure budgets drive construction demand, though the sources we opened gave no figure for US or EU infrastructure programs.",
+        "Technological change runs along power, electrification and automation. Cummins attributes its growth to power generation for data centers and sold its low-pressure fuel cell business [3], which we read as a shift from hydrogen toward power. Caterpillar's 10-K flags semiconductor supply and cybersecurity risks [8]. We did not open sources on emissions regulation, so we make no claim on it."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Industry economics are good at the top and thin at the bottom. Damodaran's US Machinery group (105 firms, January 2026) has a 37.47% gross margin, 16.78% adjusted operating margin, 10.58% net margin and 16.42% ROE; Auto & Truck (33 firms) has 10.41%, 3.16%, 1.29% and 3.16% [19][10]. That is a broad machinery group, not the GICS sub-industry.",
+        "Leaders do better. Caterpillar's adjusted operating margin was 20.6% in Q3 2026, with Construction Industries profit up 33% to $1.83B and Power & Energy up 31% to $2.14B [1]. Cummins reported an 18.9% EBITDA margin [3], Wabtec a 22.9% adjusted operating margin [4], Volvo Group 12.3% and industrial ROCE of 27.5% [16], and Komatsu 14.5% [17].",
+        "Operating leverage is high: Caterpillar's $2.2B of volume and $663M of price turned a 17% sales rise into a 3.1-point margin gain [1]. Capital intensity is moderate (net capex 4.14% of sales [13]), and free cash flow is strong in upswings: Caterpillar's Q3 operating cash flow was $4.4B [1]. Weak spots show the downside: PACCAR's truck pretax margin was about 8.1% by our arithmetic [2], and Oshkosh's fell to 7.6% [5]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Guidance is mixed, mostly positive. Wabtec raised 2026 adjusted EPS guidance to $10.85-$11.05 and revenue to $12.30B-$12.60B [4]. Cummins trimmed 2026 revenue growth to about 10% but held EBITDA margin at about 18.2% and expects a record Q4 [3]. Daimler Truck confirmed 7%-9% adjusted industrial return on sales after 7.1% in nine months [15]. Trinity kept EPS guidance of $2.20-$2.40 [6].",
+        "The disappointment is Oshkosh, which cut adjusted EPS guidance to $8.50-$9.50 on fire-truck production problems, with sales of about $11.0B [5]. Komatsu raised its full-year forecast after Q1 [17]. Caterpillar gave no numeric guidance in the release, saying only that results position it for a strong year [1].",
+        "Consensus estimates for this group were not available in the sources we opened. FactSet says the S&P 500's blended Q3 earnings growth was 32.9% and that Industrials reported a 7.2% aggregate surprise, the fourth largest of any sector [7]; those are sector and index figures. Our view: part of Q3 profit is non-recurring tariff recoveries ($128M at Caterpillar [1]) and one-off cash (Daimler's free cash flow included proceeds from selling part of ARCHION [15]), so the bar for 2027 is higher than the headlines suggest."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Valuation data for this exact sub-industry was not available in the sources we opened, so we use proxies. FactSet puts the Industrials sector at 21.3x forward earnings in its 20 November 2026 report, the third highest sector, against 17.1x for the S&P 500, whose 5-year average is 19.8x and 10-year average 19.1x [7]. XLI showed a forward P/E of 24.28 on 1 December 2026 [21]; the two measures differ in method and date.",
+        "Damodaran's January 2026 data shows a US Machinery forward P/E of 24.06x and a PEG of 1.97, with Auto & Truck at 49.04x because earnings were depressed, against 27.66x for all US firms [20]. That data is almost a year old, so we use it for relative position only.",
+        "Our read: the sector is priced for continued strong orders and elevated margins, at a premium to the market's recent range. We could not compute a free cash flow yield for the group from the sources we opened. The cash generation is real, with Caterpillar returning $2.0B in Q3 alone [1], but a premium multiple leaves little room for a truck-cycle stall or margin slippage."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "The most visible gauge of institutional exposure is the Industrial Select Sector SPDR (XLI), with $30.97B of assets and 83 holdings on 1 December 2026. Caterpillar is a 5.03% holding and Deere 3.04%; the Machinery industry, which also holds Caterpillar and Deere, is 18.84% of the fund [21]. XLI is a sector fund, so it is a broad proxy only.",
+        "Momentum at the sector level has been modest: XLI returned 8.82% year to date and 9.23% over one year to 31 October 2026 on a NAV basis [21]. Company-specific moves have been sharp in both directions, such as Oshkosh's guidance cuts [5]; we did not find price-move data for Caterpillar, PACCAR or Cummins in the sources we opened.",
+        "We did not find short interest, fund flow or breadth data specific to this group. Company behavior is a signal: Caterpillar spent $1.2B on buybacks and $0.7B on dividends in Q3 and $5.19B on buybacks in 2025 [1][8], and Trinity bought back $42.0M in nine months [6]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Caterpillar Reports Third-Quarter 2026 Results",
+      "publisher": "Caterpillar Inc.",
+      "date": "2026-10-29",
+      "url": "https://www.ariva.de/news/caterpillar-reports-third-quarter-2026-results-12186664"
+    },
+    {
+      "n": 2,
+      "title": "PACCAR Reports Third Quarter 2026 Results (Form 8-K Exhibit 99.1)",
+      "publisher": "PACCAR / SEC",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000075362/000119312526432729/pcar-ex99_1.htm"
+    },
+    {
+      "n": 3,
+      "title": "Cummins Reports Strong Third Quarter 2026 Results (Form 8-K Exhibit 99.1)",
+      "publisher": "Cummins Inc. / SEC",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000026172/000002617226000035/cmi2026q38-kex99.htm"
+    },
+    {
+      "n": 4,
+      "title": "Wabtec Reports Third Quarter 2026 Results (Form 8-K)",
+      "publisher": "Westinghouse Air Brake Technologies / SEC",
+      "date": "2026-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000943452/000094345226000017/a3q26pressreleaseword.htm"
+    },
+    {
+      "n": 5,
+      "title": "Oshkosh Corporation Reports 2026 Third Quarter Results",
+      "publisher": "Oshkosh Corporation",
+      "date": "2026-10-29",
+      "url": "https://finviz.com/news/411303/oshkosh-corporation-reports-2026-third-quarter-results"
+    },
+    {
+      "n": 6,
+      "title": "Trinity Industries Announces Third Quarter 2026 Results (Form 8-K Exhibit 99.1)",
+      "publisher": "Trinity Industries / SEC",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000099780/000009978026000135/exh991pressrelease9302026.htm"
+    },
+    {
+      "n": 7,
+      "title": "Earnings Insight, 20 November 2026",
+      "publisher": "FactSet",
+      "date": "2026-11-20",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+    },
+    {
+      "n": 8,
+      "title": "Caterpillar Inc. Form 10-K for the year ended 31 December 2025",
+      "publisher": "Caterpillar Inc. / SEC",
+      "date": "2026-02-13",
+      "url": "https://www.boardroomalpha.com/sec/cat-10-k-2026-02-13-0000018230-26-000008"
+    },
+    {
+      "n": 9,
+      "title": "China's excavator sales increase by 22 percent in January-October 2026",
+      "publisher": "SteelOrbis",
+      "date": "2026-11-09",
+      "url": "https://www.steelorbis.com/steel-news/latest-news/chinas-excavator-sales-increase-by-22-percent-in-january-october-2026-1489138.htm"
+    },
+    {
+      "n": 10,
+      "title": "Return on Equity by Sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 11,
+      "title": "Federal Reserve issues FOMC statement, 28 October 2026",
+      "publisher": "Federal Reserve Board",
+      "date": "2026-10-28",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+    },
+    {
+      "n": 12,
+      "title": "Manufacturing expands for 10th month as Iran war weighs heavily (October 2026 ISM Manufacturing PMI)",
+      "publisher": "Manufacturing Dive",
+      "date": "2026-11-02",
+      "url": "https://www.manufacturingdive.com/news/manufacturing-expands-10th-month-iran-war-weighs-heavily-inflation-PMI/873418/"
+    },
+    {
+      "n": 13,
+      "title": "Capital Expenditures by Sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html"
+    },
+    {
+      "n": 14,
+      "title": "Construction Equipment Market Size and Forecast",
+      "publisher": "Global Market Insights",
+      "date": "2026",
+      "url": "https://gminsights.com/industry-analysis/construction-equipment-market"
+    },
+    {
+      "n": 15,
+      "title": "Daimler Truck verbessert im dritten Quartal Ergebnis und Cashflow deutlich (Q3 2026)",
+      "publisher": "MBPassion",
+      "date": "2026-11-10",
+      "url": "https://mbpassion.de/2026/11/daimler-truck-verbessert-im-dritten-quartal-ergebnis-und-cashflow-deutlich/"
+    },
+    {
+      "n": 16,
+      "title": "Volvo Group - the third quarter 2026",
+      "publisher": "AB Volvo",
+      "date": "2026-10-23",
+      "url": "https://www.volvogroup.com/en/news-and-media/news/2026/oct/volvo-group--the-third-quarter-2026.html"
+    },
+    {
+      "n": 17,
+      "title": "Consolidated business results for three months of the fiscal year ending March 31, 2027 (U.S. GAAP)",
+      "publisher": "Komatsu Ltd.",
+      "date": "2026-07-29",
+      "url": "https://www.komatsu.jp/en/newsroom/2026/20260729"
+    },
+    {
+      "n": 18,
+      "title": "Debt Fundamentals by Sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 19,
+      "title": "Margins by Sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 20,
+      "title": "PE Ratios by Sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 21,
+      "title": "State Street Industrial Select Sector SPDR ETF (XLI)",
+      "publisher": "State Street Global Advisors",
+      "date": "2026-12-01",
+      "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-industrial-select-sector-fund-xli"
+    }
+  ]
+}
