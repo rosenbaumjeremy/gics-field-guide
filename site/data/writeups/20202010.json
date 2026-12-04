@@ -1,0 +1,443 @@
+{
+ "code": "20202010",
+ "added": "2026-12-04",
+ "asOf": "2026-11-06",
+ "summary": "Staffing and HR services are emerging from a three-year downturn. Robert Half's contract talent revenue grew for the first time since 2022 [1], ManpowerGroup, Randstad and Adecco reported organic growth of 5.2%, 3.9% and 3.7% [3][5][7], and SIA forecasts US staffing growth of 2.4% in 2026 [12]. Profits are recovering faster than sales, but gross margins slipped at the big groups [3][6][7], and the stocks have swung hard on results and AI fears [2][3][17].",
+ "metrics": [
+  {
+   "label": "US staffing market 2026 (SIA forecast)",
+   "value": "$183.1bn, +2.4%",
+   "context": "2027 forecast +2.2%; September 2026 update",
+   "source": 12
+  },
+  {
+   "label": "Robert Half Q3 revenue",
+   "value": "$1,359M, about flat",
+   "context": "Talent solutions +1.6% adjusted, first rise since 2022; quarter to 30 Sep 2026",
+   "source": 1
+  },
+  {
+   "label": "Robert Half operating margin",
+   "value": "5.5%",
+   "context": "Gross margin 39.1% vs 37.2% a year earlier",
+   "source": 1
+  },
+  {
+   "label": "Randstad Q3 organic growth",
+   "value": "3.9%",
+   "context": "Underlying EBITA margin 3.5%; quarter to 30 Sep 2026",
+   "source": 5
+  },
+  {
+   "label": "Adecco adjusted EBITA margin",
+   "value": "3.6%",
+   "context": "Net debt/EBITDA 2.5x; quarter to 30 Sep 2026",
+   "source": 7
+  },
+  {
+   "label": "ManpowerGroup gross margin",
+   "value": "15.9%",
+   "context": "Down from 16.6%; revenue $4.84bn, +5.2% constant currency",
+   "source": 3
+  },
+  {
+   "label": "US temp help jobs, October 2026",
+   "value": "+18,600",
+   "context": "Total payrolls +165,000; unemployment 4.1%",
+   "source": 11
+  },
+  {
+   "label": "EV/EBITDA, Business & Consumer Services (proxy)",
+   "value": "14.3x",
+   "context": "Total US market 19.7x; Damodaran, January 2026",
+   "source": 14
+  }
+ ],
+ "watch": [
+  "Q4 results and 2027 guidance from Robert Half, ManpowerGroup and Randstad, which will show if the recovery holds [1][3][6].",
+  "Gross-margin trends: all three big groups reported slippage in Q3 [3][6][7].",
+  "Incoming ManpowerGroup CEO transition after the October results [3].",
+  "European regulation: Dutch licensing from 1 January 2027 and pay transparency transposition [18].",
+  "Evidence that AI is either cutting recruiting volume or lowering agencies' cost to serve [5][17]."
+ ],
+ "bellwethers": [
+  "Randstad",
+  "Adecco",
+  "ManpowerGroup",
+  "Robert Half",
+  "Korn Ferry",
+  "Insperity",
+  "Kelly Services"
+ ],
+ "basics": {
+  "intro": "These companies connect employers with workers and run parts of the HR function for them. Most make money by billing clients for temporary workers they employ on payroll, keeping a thin spread over pay, or by charging a fee for placing a permanent hire. Others sell executive search, outsourced recruiting, outplacement or professional employer organization (PEO) services. Payroll processing sits in Data Processing & Outsourced Services instead, and online job boards sit in other groups.",
+  "products": [
+   {
+    "name": "Temporary and contract staffing",
+    "what": "The agency employs the worker and bills the client by the hour. It covers factory and warehouse work, office support, IT and finance contractors.",
+    "examples": "Manpower, Randstad, Adecco, Robert Half contract talent"
+   },
+   {
+    "name": "Permanent placement",
+    "what": "The agency finds a full-time hire and charges a fee, usually a share of first-year pay. It is high margin but very cyclical.",
+    "examples": "Robert Half permanent placement, Hays, Adecco recruitment"
+   },
+   {
+    "name": "Executive search and leadership advisory",
+    "what": "Retained searches for senior roles plus assessment, pay and leadership consulting.",
+    "examples": "Korn Ferry, Heidrick & Struggles"
+   },
+   {
+    "name": "Outsourced recruiting and managed services",
+    "what": "RPO runs a client's recruiting; MSP manages all of its contingent labour suppliers.",
+    "examples": "ManpowerGroup Talent Solutions, Korn Ferry Workforce Solutions"
+   },
+   {
+    "name": "PEO and HR outsourcing",
+    "what": "A PEO becomes co-employer of a client's staff and handles payroll, benefits and compliance.",
+    "examples": "Insperity"
+   },
+   {
+    "name": "Outplacement and career transition",
+    "what": "Services to staff leaving a company, paid by the employer.",
+    "examples": "Right Management, LHH"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Bill rate and pay rate",
+    "meaning": "The hourly price charged to the client and the wage paid to the worker. The gap is the gross profit."
+   },
+   {
+    "term": "Gross margin",
+    "meaning": "Share of revenue left after paying temporary workers. It is low in volume staffing and high in permanent placement."
+   },
+   {
+    "term": "Permanent placement (perm)",
+    "meaning": "A fee-based hire into a full-time job. Near 100% gross margin, but volumes fall fast in downturns."
+   },
+   {
+    "term": "Contingent worker",
+    "meaning": "A temporary, contract or freelance worker rather than a regular employee."
+   },
+   {
+    "term": "RPO",
+    "meaning": "Recruitment process outsourcing: an agency runs part or all of a client's hiring."
+   },
+   {
+    "term": "MSP",
+    "meaning": "Managed service provider: a firm that manages a client's staffing suppliers and bills for the whole spend."
+   },
+   {
+    "term": "PEO",
+    "meaning": "Professional employer organization. It co-employs a client's staff and handles payroll, benefits and compliance."
+   },
+   {
+    "term": "Worksite employee",
+    "meaning": "A client's employee who is co-employed through a PEO; the PEO's volume measure."
+   },
+   {
+    "term": "Organic growth",
+    "meaning": "Revenue growth excluding currency and acquisitions, often adjusted for working days."
+   },
+   {
+    "term": "Drop-down ratio",
+    "meaning": "How much of each extra gross-profit dollar reaches operating profit. It shows operating leverage."
+   },
+   {
+    "term": "Working capital",
+    "meaning": "Cash tied up between paying workers weekly and being paid by clients later. Growth consumes cash."
+   },
+   {
+    "term": "Vendor management system",
+    "meaning": "A client software platform that routes jobs to agencies and pushes down mark-ups."
+   }
+  ],
+  "drivers": [
+   {
+    "name": "Employment and hiring confidence",
+    "how": "Clients add temporary staff first in recoveries and cut them first in downturns, so revenue swings more than overall payrolls."
+   },
+   {
+    "name": "Gross spread",
+    "how": "Pay inflation, client pressure on mark-ups and the mix of temp versus permanent change gross margin, which flows almost directly to profit."
+   },
+   {
+    "name": "Operating leverage",
+    "how": "Recruiter and branch costs are semi-fixed, so a small change in gross profit becomes a large change in operating profit."
+   },
+   {
+    "name": "Skill mix",
+    "how": "Specialist and executive work carries higher margins than light industrial work, so mix shifts change profitability."
+   },
+   {
+    "name": "Regulation",
+    "how": "Equal-pay rules, licensing and limits on assignment length change the cost and legality of flexible labour."
+   },
+   {
+    "name": "Technology and AI",
+    "how": "Automation can cut recruiters' cost to serve, but may also reduce white-collar hiring volume or let clients hire directly."
+   }
+  ]
+ },
+ "fundamentals": {
+  "business": [
+   "The main revenue streams are temporary and contract staffing, billed hourly at cost plus a mark-up; permanent placement, with fees on a candidate's first-year pay; and outsourced services such as RPO, vendor management, outplacement, executive search and PEO. At Robert Half, contract talent was $758.8 million and permanent placement $116.9 million of Q3 revenue [1].",
+   "Customers are employers of every size, from small firms to multinationals; at ManpowerGroup, large national and multinational clients were about 60% of 2025 revenue [4]. Public-sector and education buyers matter too, as at Kelly [8].",
+   "The largest cost is the pay and payroll taxes of temporary workers, booked as cost of services, so gross margin is a thin spread: 15.9% at ManpowerGroup [3], 17.8% at Randstad [6]. The rest is recruiters, branches and technology.",
+   "Pricing power rests on scarcity of skills. Specialist, high-skill and permanent work earns far higher margins: permanent placement ran at a 99.8% gross margin at Robert Half, against 24.2% in its consulting arm [1]. Commodity labour is priced at near cost-plus.",
+   "Main assets are receivables (ManpowerGroup's collection period was 55 days at end-2025 [4]), cash, goodwill from acquisitions and brands. Main liabilities are accrued payroll, debt and leases.",
+   "The model is asset-light. Robert Half's nine-month capex was only $46.9 million [1]. Capital is tied up in working capital rather than plant."
+  ],
+  "overview": [
+   "SIA estimates the US staffing market at $183.1 billion in 2026, growing 2.4%, with 2.2% expected in 2027 [12]. We did not open a sourced global estimate. The category is broader than GICS's Human Resource & Employment Services, which also includes PEOs and executive search.",
+   "Segments are light industrial and clerical staffing, professional and IT staffing, permanent placement, executive search and leadership advisory, outsourced HR (RPO, MSP) and PEO services. Insperity, for example, reported 307,265 average worksite employees in Q3 [9].",
+   "Staffing sits between workers (supply) and employers (demand). Suppliers are the labour pool and job boards; customers are companies. It sits upstream of production, since it is a way of buying labour flexibility.",
+   "The industry grew through consolidation and the shift to flexible work. ManpowerGroup now operates about 2,100 offices in roughly 70 countries and territories [4]; Korn Ferry bought AMS on 1 September 2026 to expand its workforce solutions business [10]. Online platforms and AI are the latest change.",
+   "Revenue is concentrated in the US, Japan and Western Europe. ManpowerGroup's US sales were $728.8 million in Q3 and France, its largest market, $1.13 billion [3]. Randstad's North America grew 9% in Q3 [6]."
+  ],
+  "competition": [
+   "There are many significant competitors globally, from the three large listed groups (Randstad, Adecco, ManpowerGroup) to thousands of local agencies. ManpowerGroup describes the industry as large and fragmented [4].",
+   "The market leaders by revenue among the companies we opened are Randstad (EUR 6,115 million in Q3) [5], and ManpowerGroup ($4.84 billion) [3], with Adecco close behind (we did not open a sourced revenue total for it). Robert Half's $1.36 billion quarter [1] puts it a clear tier below. We did not find sourced market shares.",
+   "The industry is fragmented, though the top names hold meaningful shares in some countries; consolidation continues through acquisitions such as Korn Ferry's purchase of AMS [10].",
+   "Barriers to entry are low in local staffing and higher in licensed or specialist niches. The Netherlands will require agency licensing from 1 January 2027 [18], showing how regulation can create barriers.",
+   "Economies of scale exist in back office, technology and national client coverage; large clients prefer firms with big office networks [4]. They are modest, however, as most recruiting is local.",
+   "The core service is largely commoditized in light industrial and clerical work, and differentiated in specialist and executive work, where relationships and expertise matter.",
+   "Customers hold more bargaining power because they can multi-source and push down mark-ups [4]. Workers hold power in scarce skills, which pushes up pay costs."
+  ],
+  "drivers": [
+   "Revenue growth follows employment, hours worked and wage inflation, plus structural outsourcing. US payrolls rose 165,000 in October 2026 [11], and temp help added 18,600 jobs in that month [11]. Mix between temp and permanent matters too.",
+   "Operating margins depend on the gross spread between bill and pay rates, and on how much overhead can be spread over volume. Adecco's 64% drop-down ratio [7] shows the leverage.",
+   "Key cost variables are worker pay, payroll taxes and benefit costs (for PEOs, health claims: Insperity's gross profit per worksite employee rose 8% to $225 on pricing [9]) and recruiter headcount.",
+   "Interest rates matter less directly than for capital-heavy sectors, but they act through hiring: the Fed's 3-3/4 to 4 percent range [16] affects employer confidence. Debt-laden firms also feel financing costs; Adecco's leverage was 2.5x [7].",
+   "Staffing is highly sensitive to GDP and unemployment, because temporary workers are hired and shed first. Inflation pushes up pay and bill rates, a partly positive effect on revenue, but squeezes margins if clients resist. Commodity prices matter indirectly through industrial clients.",
+   "It is cyclical with a secular overlay. Kelly's second quarter shows the downside, with an underlying decline of 0.6% [8], while the recovery is now visible at the larger groups [1][3][5]."
+  ],
+  "financials": [
+   "Growth is low single digit through the cycle, with sharp swings: Randstad's organic growth was 3.9% [5], Adecco's 3.7% [7] and ManpowerGroup's 5.2% in constant currency [3] in Q3 2026, after a multi-year decline.",
+   "Gross margins are 15.9% to 18.9% for the large staffing groups [3][6][7], and 39.1% at Robert Half given its mix [1]. Operating margins are around 3.5% to 5.5% [1][5][7]. Damodaran's broader Business & Consumer Services group shows 33.38% gross and 13.66% operating margins [13], a proxy that is not staffing.",
+   "ROE for the broad Business & Consumer Services group was 18.20%, against 17.21% for all US firms, in January 2026 data [15]. We found no staffing-specific ROIC dataset, so we do not quote one.",
+   "Leverage varies. Adecco ran net debt to EBITDA of 2.5x and targets 1.5x [7]; Kelly had long-term debt of $78.1 million, 7.4% of capital [8]; Insperity had $420 million outstanding on its credit facility [9]; Korn Ferry held $800.9 million in cash [10].",
+   "Free cash flow is cyclical, because working capital releases in downturns and absorbs cash in recoveries. Kelly's year-to-date free cash flow was $21.2 million against $114.8 million a year earlier [8]; Adecco's operating cash flow was EUR 213 million, with 84% cash conversion over twelve months [7].",
+   "Capex is light. Robert Half's nine-month capex was $46.9 million [1], and Insperity's $26 million [9].",
+   "Valuation multiples: Damodaran's January 2026 EV/EBITDA for Business & Consumer Services was 14.26x (positive-EBITDA firms) against 19.73x for the total market [14]. Staffing-specific multiples were not available from a source we opened."
+  ],
+  "risks": [
+   "Regulation is the largest structural risk, especially in Europe: pay transparency rules, the Dutch licensing regime from January 2027 and the AI Act's high-risk treatment of recruitment AI [18]. ManpowerGroup also cites Mexico's ban on traditional temp staffing and equal-pay rules [4].",
+   "AI could automate sourcing, screening and matching, and may reduce white-collar hiring volume. Investors sold staffing stocks in March 2026 on this fear [17]. Robert Half reports growing client demand for AI skills [2], and Randstad and Adecco are deploying agentic AI [5][7].",
+   "Demographic ageing tightens labour supply, which raises demand for flexible and skilled staffing but also raises pay costs. We have no sourced figure on this.",
+   "Changing worker preferences for flexible, gig and remote work, plus employer caution about permanent hires, shift demand between temporary and permanent models.",
+   "New competitors include online marketplaces and job platforms: ZipRecruiter and Recruit Holdings' Indeed rebounded sharply in 2026 [17]. They compete for the same recruiting spend.",
+   "Geopolitics and trade policy affect industrial clients and cross-border labour supply. Kelly lost volume tied to US federal contractors, showing exposure to government policy [8]. Supply-chain risk is otherwise limited, since the product is labour.",
+   "Substitutes are in-house recruiting, internal talent marketplaces, automation and offshoring. Each can reduce outsourced demand."
+  ],
+  "horizon": {
+   "opportunities": [
+    "A cyclical recovery in hiring is visible, with US staffing expected to grow 2.4% in 2026 and 2.2% in 2027 [12].",
+    "Recovery in permanent placement, with Robert Half's up 5.6% [2] and Adecco reporting a return to growth [7].",
+    "Cost savings and AI-assisted productivity could raise margins; Adecco targets another EUR 75 million of savings [7].",
+    "Rising compliance complexity could favour large, well-resourced groups over small agencies [18]."
+   ],
+   "threats": [
+    "AI could automate recruiting and back-office roles, shrinking placement volume [17].",
+    "Gross margins are under pressure at the major groups [3][6][7].",
+    "Regulation in Europe could raise costs and restrict flexible staffing [4][18].",
+    "Inflation remains elevated and the Fed has dissenters favouring a hike, so a policy shock could hit hiring [16]."
+   ],
+   "assessment": "Over the next three to five years we expect the sector to grow at low single digits, in line with the SIA forecast [12], with earnings recovering faster than revenue as cost programmes and operating leverage work through [7]. The balance of risks depends mainly on AI and regulation. If AI augments recruiters and the cost of serving clients falls, as Randstad argues [5], margins can improve; if clients automate hiring, volume could be lost in precisely the white-collar niches that earn the best margins [1]. Regulation in Europe is likely to raise costs but also favour scale [18]. We think specialist, permanent and outsourced services will outgrow commodity temp work, but that is a judgment, and a US downturn would reverse the recovery quickly."
+  }
+ },
+ "sections": [
+  {
+   "id": "macro",
+   "paragraphs": [
+    "Staffing is the most cyclical corner of the labour market, because clients flex temporary headcount before they touch permanent staff. The US cycle looks like a slow recovery rather than a boom. Payrolls rose 165,000 in October 2026 against a prior 12-month average of 48,000, unemployment was 4.1% and temporary help services added 18,600 jobs [11]. Robert Half's contract talent revenue returned to adjusted year-over-year growth for the first time since 2022 [1], and ManpowerGroup's CEO called 2026 an inflection point [3]. SIA now expects the US staffing market to grow 2.4% in 2026 to $183.1 billion, with 2.2% more in 2027 [12].",
+    "Rates are no longer the main drag, but they are not a tailwind either. The Fed held its target range at 3-3/4 to 4 percent on 28 October 2026 on a 10-2 vote, with both dissenters preferring a hike, and said inflation remains elevated [16]. Wage inflation matters here because bill rates track pay: average hourly earnings were up 3.1% over twelve months [11]. Currency translation affects the European groups: ManpowerGroup's reported growth of 4.4% trailed its 5.2% constant-currency figure [3]. Europe is weaker than America; France fell 3% at Randstad and 1.9% at ManpowerGroup [3][6]."
+   ]
+  },
+  {
+   "id": "demand",
+   "paragraphs": [
+    "Staffing is a mature, low-growth market that expands roughly with employment and wages, plus a slow rise in the share of work supplied by agencies. SIA's US estimate of $183.1 billion for 2026 and 2.2% growth in 2027 illustrates the pace [12]. Demand is also cyclical: Kelly's second-quarter revenue fell 5.8%, though about 5.2 points came from lost federal-contractor and three large-customer volumes, leaving an underlying decline of roughly 0.6% [8].",
+    "Growth is uneven by niche. Korn Ferry's fee revenue rose 7% to $756.5 million in the quarter to 31 July 2026, led by the Americas at 9% [10], and Robert Half's permanent placement revenue rose 5.6% on an adjusted basis [2]. Randstad's North American organic growth was 9%, while Belgium, France and Canada shrank [6]. Adecco says permanent placement has returned to growth and flexible placement shows momentum [7]. Employers' hesitation to commit to permanent hires still favours temporary labour, which is the structural argument for the sector. Demographic ageing and skills shortages support demand for specialist talent, but we see no source here that quantifies them, so we treat them as judgment, not data.",
+    "Our read is that long-run demand grows low single digits with a sharp cyclical overlay, and that the real structural debate is whether AI shrinks white-collar hiring volume (see environment)."
+   ]
+  },
+  {
+   "id": "structure",
+   "paragraphs": [
+    "Using Porter's five forces, rivalry is intense and barriers to entry are low. ManpowerGroup calls the industry large and fragmented, names Adecco and Randstad as the largest public rivals, and says large national and multinational clients, about 60% of 2025 revenue, often use several non-exclusive suppliers, which favours firms with big office networks [4]. New entrants are easy in local staffing, since the main requirements are recruiters, a client list and working capital. ManpowerGroup's days sales outstanding were 55 days at end-2025 [4], so growth ties up cash.",
+    "Buyer power is high: clients can switch agencies, and large buyers use vendor-management systems to push down mark-ups. That shows in gross margins. Randstad's underlying gross margin was 17.8% (18.4% a year earlier) [6], Adecco's 18.9% (down 30 basis points) [7] and ManpowerGroup's 15.9% (16.6%) [3]. Supplier power sits with the workers, who are scarce in specialist fields. Substitutes are job boards, LinkedIn-style platforms, in-house recruiting and now AI tools.",
+    "Moats are narrow: client relationships, compliance know-how, brand and scale in payroll and screening. Pricing power is greatest in specialist niches, such as Robert Half's 39.1% gross margin, lifted by high-margin permanent placement [1]. It is weakest in commodity light-industrial work."
+   ]
+  },
+  {
+   "id": "environment",
+   "paragraphs": [
+    "Regulation is a central issue, particularly in Europe. The EU AI Act classes recruitment AI (CV screening, scoring, interview analysis) as high-risk, and agencies using third-party tools remain deployers with duties; the high-risk deadline for product-embedded systems moved to August 2028 but recruitment's classification is unchanged [18]. The Pay Transparency Directive's 7 June 2026 transposition deadline was missed by most states, with only Italy and Slovakia fully compliant, and the Netherlands proposes counting agency workers in the host employer's pay data [18]. The Netherlands also starts a licensing regime on 1 January 2027 covering temp, secondment and payroll arrangements [18].",
+    "Elsewhere, ManpowerGroup's 10-K notes that Mexico's 2021 law broadly prohibits traditional temporary staffing, and that countries such as the Netherlands and Japan require equal pay for temporary and fixed-term workers [4]. Possible limits on assignment length are a further risk [4].",
+    "On technology, investors sold staffing stocks in March 2026 amid an AI-driven software selloff, fearing AI could replicate recruiting functions [17]. Since then ManpowerGroup rose 120% from its March low and Robert Half 94% from its February low [17]. Randstad credits digital marketplaces and agentic AI with cutting the cost of serving clients [5], and Adecco is deploying agentic AI at scale [7]. Our judgment: AI is as likely to cut recruiters' costs as to take their clients, but the outcome is unproven."
+   ]
+  },
+  {
+   "id": "economics",
+   "paragraphs": [
+    "Staffing is a high-volume, thin-margin business. Operating margins are low: Robert Half earned 5.5% on revenue of $1,359 million [1], Randstad's underlying EBITA margin was 3.5% [5] and Adecco's adjusted EBITA margin 3.6% [7]. Korn Ferry, with a more advisory mix, posted a 17.0% adjusted EBITDA margin [10]. For perspective, Damodaran's US Business & Consumer Services group, a broad proxy rather than staffing proper, has a 13.66% operating margin, 7.03% net margin and 33.38% gross margin [13].",
+    "Operating leverage is high because gross profit moves with volume while overheads are semi-fixed. Adecco's organic drop-down ratio was 64%, and it expects another EUR 75 million of run-rate savings by Q3 2027 on top of EUR 200 million achieved [7]. Randstad's EBITA rose 11% on revenue up 5% [5][6].",
+    "Capital intensity is low; Robert Half spent about $47 million on capex in nine months [1]. The real constraint is working capital and leverage. Adecco's net debt to EBITDA was 2.5x against a 1.5x target for end-2027 [7]; Kelly's long-term debt was $78.1 million, 7.4% of capital [8]; Korn Ferry held $800.9 million cash against $398.8 million debt [10]. Broad-proxy ROE was 18.20% against 17.21% for the whole market [15]; we found no staffing-specific ROIC series."
+   ]
+  },
+  {
+   "id": "earnings",
+   "paragraphs": [
+    "Earnings are recovering from a low base, helped by cost cuts. Robert Half's EPS rose to $0.49 from $0.43 on flat revenue [1]. ManpowerGroup's net earnings nearly doubled to $34.1 million from $18.0 million [3]. Randstad's net income rose 33% to EUR 110 million [6] and Adecco's operating income rose 14% [7]. Insperity's adjusted EBITDA reached $31 million, and it guided full-year adjusted EBITDA to $194-214 million [9].",
+    "Guidance points to continuing, modest top-line growth. Robert Half guides Q4 revenue of $1.29-1.39 billion, about 3% adjusted growth at the midpoint [1][2]. ManpowerGroup guides Q4 revenue up 3-7%, 4-8% organic in constant currency [3]. Randstad expects a broadly stable sequential gross margin with slightly higher operating expenses [6]. Kelly expects Q4 growth of mid-to-upper single digits, though an extra fiscal week adds about 4 points [8]. Korn Ferry guides Q2 fee revenue of $860-878 million including two months of the newly acquired AMS [10].",
+    "Consensus figures for the group were not publicly available to us, so we cannot say how revisions are trending. The market's reaction suggests expectations were stretched in places: Robert Half jumped 20.7% on the print [2], while ManpowerGroup fell about 15% after revenue missed the $4.92 billion consensus and a CEO change was announced [3]. Our view is that gross-margin pressure, visible at all three European and US majors, is the key risk to the earnings recovery."
+   ]
+  },
+  {
+   "id": "valuation",
+   "paragraphs": [
+    "We could not obtain a consistent set of forward P/E figures from an opened source, so we avoid quoting them. What we can say is based on Damodaran's January 2026 data: the broad US Business & Consumer Services group (155 firms, a proxy and not staffing alone) traded at 14.3x EV/EBITDA, against 19.7x for the total US market [14]. Staffing multiples at the time of writing are likely to differ from that earlier dataset.",
+    "Price action is a better guide. After the March selloff, ManpowerGroup had risen 120% from its low and Robert Half 94% from its February low by 18 August 2026, with ManpowerGroup about 1.5% below the average analyst price target and Robert Half more than 20% above it, per Bloomberg data cited by SIA [17]. Robert Half then rose another 20.7% on its Q3 print to $45.49, close to a 52-week high of $46.70 [2]. ManpowerGroup, in contrast, was still up more than 45% for 2026 even after falling about 15% on results day [3].",
+    "Our read is that Robert Half's price already embeds a recovery that has barely shown in revenue, which was flat in Q3 [1], while ManpowerGroup looks less demanding relative to targets [17]. For any staffing company, valuation on normalised earnings carries more weight than on current earnings, because profits swing so much over the cycle"
+   ]
+  },
+  {
+   "id": "positioning",
+   "paragraphs": [
+    "Momentum has been strongly positive since the spring lows. SIA, citing Bloomberg, reported on 18 August 2026 that ManpowerGroup was up 120% from its March low and heading for its best year since 2013, while Robert Half was up 94% from its February low but had not had an annual gain since 2023; a professional services index had risen 44% since April [17]. ZipRecruiter and Recruit Holdings, owner of Indeed, rose by even more [17].",
+    "Since then the stocks have diverged on results. Robert Half rose 20.7% on 23 October [2], and ManpowerGroup fell about 15% on 15 October though it was still up over 45% year to date [3].",
+    "We did not find sourced data on ETF flows, short interest or institutional positioning for this sub-industry, so we cannot comment on them. The pattern of violent two-way moves on earnings suggests crowded sentiment around a recovery narrative, but that is judgment. Breadth within the group is improving, with Robert Half, Randstad, Adecco and Korn Ferry all reporting growth [1][5][7][10], while Kelly and Insperity remain in turnaround mode [8][9]."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "Robert Half Q3 2026 results (Form 8-K exhibit 99.1)",
+   "publisher": "Robert Half / SEC",
+   "date": "2026-10-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000315213/000031521326000049/rhiq32026ex991.htm"
+  },
+  {
+   "n": 2,
+   "title": "Robert Half staffing revenue up in Q3 for first time since 2022",
+   "publisher": "Staffing Industry Analysts",
+   "date": "2026-10-23",
+   "url": "https://www.staffingindustry.com/news/global-daily-news/robert-half-staffing-revenue-up-in-q3-for-first-time-since-2022"
+  },
+  {
+   "n": 3,
+   "title": "ManpowerGroup cites improving demand, inflection point in Q3",
+   "publisher": "Staffing Industry Analysts",
+   "date": "2026-10-15",
+   "url": "https://www.staffingindustry.com/news/global-daily-news/manpowergroup-cites-improving-demand-inflection-point-in-q3"
+  },
+  {
+   "n": 4,
+   "title": "ManpowerGroup Form 10-K for fiscal year 2025",
+   "publisher": "ManpowerGroup / SEC",
+   "date": "2026-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/871763/000119312526064113/man-20251231.htm"
+  },
+  {
+   "n": 5,
+   "title": "Randstad Q3 2026: continued top line momentum drives double digit profit growth",
+   "publisher": "Randstad",
+   "date": "2026-10-21",
+   "url": "https://www.randstad.com/press/2026/q3-2026-continued-top-line-momentum-drives-double-digit-profit-growth/"
+  },
+  {
+   "n": 6,
+   "title": "Randstad Q3 revenue rises 3.9% amid growth in North America",
+   "publisher": "Staffing Industry Analysts",
+   "date": "2026-10-21",
+   "url": "https://www.staffingindustry.com/news/global-daily-news/randstad-q3-revenue-rises-39-amid-growth-in-north-america"
+  },
+  {
+   "n": 7,
+   "title": "The Adecco Group Q3 2026 results",
+   "publisher": "Adecco Group (via Finanznachrichten)",
+   "date": "2026-11-12",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70106205-the-adecco-group-q3-2026-results-008.htm"
+  },
+  {
+   "n": 8,
+   "title": "Kelly reports second quarter 2026 earnings",
+   "publisher": "Kelly Services (via Finviz)",
+   "date": "2026-08-06",
+   "url": "https://finviz.com/news/378494/kelly-reports-second-quarter-2026-earnings"
+  },
+  {
+   "n": 9,
+   "title": "Insperity announces third quarter results",
+   "publisher": "Insperity (via Finviz)",
+   "date": "2026-10-29",
+   "url": "https://finviz.com/news/411461/insperity-announces-third-quarter-results"
+  },
+  {
+   "n": 10,
+   "title": "Korn Ferry first quarter fiscal 2027 results (Form 8-K exhibit 99.1)",
+   "publisher": "Korn Ferry / SEC",
+   "date": "2026-09-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000056679/000005667926000029/kfy-20260731xex991q1fy27.htm"
+  },
+  {
+   "n": 11,
+   "title": "The Employment Situation, October 2026",
+   "publisher": "US Bureau of Labor Statistics",
+   "date": "2026-11-06",
+   "url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm"
+  },
+  {
+   "n": 12,
+   "title": "US Staffing Industry Forecast: September 2026 Update",
+   "publisher": "Staffing Industry Analysts",
+   "date": "2026-09",
+   "url": "https://www.staffingindustry.com/research/research-reports/americas/us-staffing-industry-forecast-september-2026-update"
+  },
+  {
+   "n": 13,
+   "title": "Margins by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+  },
+  {
+   "n": 14,
+   "title": "Enterprise Value Multiples by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+  },
+  {
+   "n": 15,
+   "title": "Return on Equity by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+  },
+  {
+   "n": 16,
+   "title": "Federal Reserve FOMC statement, 28 October 2026",
+   "publisher": "Federal Reserve Board",
+   "date": "2026-10-28",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+  },
+  {
+   "n": 17,
+   "title": "Staffing stocks defy gravity despite AI concerns",
+   "publisher": "Staffing Industry Analysts (citing Bloomberg)",
+   "date": "2026-08-18",
+   "url": "https://www.staffingindustry.com/news/global-daily-news/staffing-stocks-defy-gravity-despite-ai-concerns"
+  },
+  {
+   "n": 18,
+   "title": "Europe's staffing sector faces a compliance crunch",
+   "publisher": "Staffing Industry Review",
+   "date": "2026",
+   "url": "https://www.staffingindustry.com/editorial/staffing-industry-review/europe-s-staffing-sector-faces-a-compliance-crunch"
+  }
+ ]
+}

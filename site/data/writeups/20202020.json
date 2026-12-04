@@ -1,0 +1,439 @@
+{
+ "code": "20202020",
+ "added": "2026-12-04",
+ "asOf": "2026-12-03",
+ "summary": "Research & Consulting Services is a mixed group: data-and-analytics franchises (Verisk, Equifax, TransUnion) sit beside people-based consultancies (FTI Consulting, Booz Allen). Only Equifax and Verisk are S&P 500 members in this sub-industry [1]. Subscription data businesses are growing 5% to 10% with 33% to 57% EBITDA margins [2][3], while Equifax cut 2026 guidance on a weak mortgage market [3] and Booz Allen's revenue fell 3.9% on civil-government softness [4]. Verisk is down 7.6% in 2026 against +11.0% for the industrials ETF [5]. We think dispersion, not a common cycle, is the story.",
+ "metrics": [
+  {
+   "label": "Equifax Q3 2026 revenue growth",
+   "value": "+10%",
+   "context": "$1,692.5M; adj. EBITDA margin 33.1%; quarter to 30 Sep 2026",
+   "source": 3
+  },
+  {
+   "label": "Verisk Q3 2026 revenue growth",
+   "value": "+5.3% (7.4% organic)",
+   "context": "$809M; adj. EBITDA margin 56.7%; 5 Nov 2026",
+   "source": 2
+  },
+  {
+   "label": "TransUnion 2026 organic constant-currency growth guide",
+   "value": "8% to 9%",
+   "context": "Net leverage 2.5x at 30 Sep 2026",
+   "source": 6
+  },
+  {
+   "label": "FTI Consulting Q3 2026 adjusted EBITDA margin",
+   "value": "15.2%",
+   "context": "Q3 revenue $1,012.6M, up 5.9%; 13.7% a year earlier",
+   "source": 7
+  },
+  {
+   "label": "Booz Allen FY27 revenue growth guide",
+   "value": "1% to 3%",
+   "context": "Q2 FY27 revenue down 3.9%; net leverage 3.3x; 23 Oct 2026",
+   "source": 4
+  },
+  {
+   "label": "Verisk P/E on 2026 and 2027 consensus EPS",
+   "value": "26.5x / 23.4x",
+   "context": "Stock -7.6% year to date as of 30 Nov 2026",
+   "source": 5
+  },
+  {
+   "label": "Damodaran operating margin, Information Services",
+   "value": "11.9%",
+   "context": "15 US firms; Business & Consumer Services 12.3% (155 firms); Jan 2026",
+   "source": 8
+  },
+  {
+   "label": "S&P 500 forward 12-month P/E",
+   "value": "17.7x",
+   "context": "5-yr average 19.8x, 10-yr 19.1x; as of 5 Nov 2026",
+   "source": 9
+  }
+ ],
+ "watch": [
+  "Mortgage volumes: Equifax expects the weaker U.S. mortgage market it saw late in Q3 to last through 2026 [3], and the Fed held at 3.75% to 4% with two members wanting a hike [10].",
+  "Credit-score competition: FHFA opened VantageScore 4.0 to all approved lenders on 9 September 2026, and FICO 10T is still not deliverable [11].",
+  "Government consulting: Booz Allen expects its Civil business to fall by a low double-digit percentage in FY27 [4].",
+  "Verisk's concentration: about 70% of 2025 revenue came from U.S. property and casualty primary insurers [12].",
+  "AI: both Verisk and Equifax list AI-built substitutes and AI regulation among their risk factors [12][13]."
+ ],
+ "bellwethers": [
+  "Verisk Analytics",
+  "Equifax",
+  "TransUnion",
+  "FTI Consulting",
+  "Booz Allen Hamilton"
+ ],
+ "basics": {
+  "intro": "These companies sell information and advice to businesses and governments. One half owns proprietary data and turns it into analytics, such as insurance risk models, credit files and employment records, usually under subscriptions. The other half sells expert time: consultants, economists, forensic accountants and government contractors billed by the hour or project. GICS also places testing and inspection here. Payroll processors sit in Data Processing & Outsourced Services, and staffing firms in Human Resource & Employment Services.",
+  "products": [
+   {
+    "name": "Insurance analytics",
+    "what": "Standard policy forms, loss costs, property data and claims tools that insurers use to price and settle policies.",
+    "examples": "Verisk underwriting and claims solutions"
+   },
+   {
+    "name": "Credit and identity data",
+    "what": "Files on consumers and businesses that lenders use to decide who gets credit, plus fraud and marketing tools.",
+    "examples": "Equifax, TransUnion"
+   },
+   {
+    "name": "Employment and income verification",
+    "what": "Databases that confirm a person's job and pay for lenders, landlords and agencies.",
+    "examples": "Equifax The Work Number"
+   },
+   {
+    "name": "Advisory and forensic consulting",
+    "what": "Expert teams advising on restructuring, disputes, investigations, economics and communications.",
+    "examples": "FTI Consulting"
+   },
+   {
+    "name": "Government technology consulting",
+    "what": "Contracted analytics, engineering and cyber work for defense, intelligence and civil agencies.",
+    "examples": "Booz Allen Hamilton"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Subscription revenue",
+    "meaning": "Fees paid up front for access to data or software over a year or more. It is predictable, so investors pay more for it."
+   },
+   {
+    "term": "Transactional revenue",
+    "meaning": "Fees per report, score or verification. It moves with customer volumes, such as mortgage applications."
+   },
+   {
+    "term": "Organic constant currency",
+    "meaning": "Growth excluding acquisitions, disposals and currency swings. It shows the underlying trend."
+   },
+   {
+    "term": "Adjusted EBITDA margin",
+    "meaning": "Profit before interest, tax, depreciation and one-offs, as a share of revenue. Companies define the adjustments themselves."
+   },
+   {
+    "term": "Utilization",
+    "meaning": "The share of consultants' available hours that is billed. Higher utilization means higher margins at a consultancy."
+   },
+   {
+    "term": "Backlog and book-to-bill",
+    "meaning": "Backlog is contracted work not yet delivered. Book-to-bill compares new orders with revenue; above 1.0x means the backlog is growing."
+   },
+   {
+    "term": "Credit bureau",
+    "meaning": "A company that collects consumer payment histories from lenders and sells reports and scores. Equifax, Experian and TransUnion are the big three."
+   },
+   {
+    "term": "Tri-merge",
+    "meaning": "A mortgage credit report that merges files from all three bureaus. It guarantees each bureau a sale on every mortgage."
+   },
+   {
+    "term": "Net leverage",
+    "meaning": "Net debt divided by adjusted EBITDA. It shows how many years of earnings it would take to repay debt."
+   },
+   {
+    "term": "Data network effect",
+    "meaning": "A database grows more valuable as more contributors add records, because each customer needs the fullest picture."
+   }
+  ],
+  "drivers": [
+   {
+    "name": "Mortgage and credit volumes",
+    "how": "Bureaus charge per inquiry, so rate moves change application counts and revenue within a quarter."
+   },
+   {
+    "name": "Pricing and mix",
+    "how": "Annual price increases on subscriptions and a shift to higher-value products lift revenue faster than volumes."
+   },
+   {
+    "name": "Insurance premiums",
+    "how": "Some Verisk fees are tied partly to U.S. property and casualty premiums, so industry premium growth feeds revenue."
+   },
+   {
+    "name": "Consultant demand and utilization",
+    "how": "Restructuring, disputes and regulatory work raise billable hours. Slack demand lowers utilization and margins."
+   },
+   {
+    "name": "Government budgets",
+    "how": "Contractors depend on agency spending and procurement timing, which can delay program starts and revenue."
+   },
+   {
+    "name": "Regulation of scores and data",
+    "how": "Rules on which credit scores lenders may use change pricing power and who captures the fee."
+   },
+   {
+    "name": "AI",
+    "how": "AI can speed up analysis and let firms sell new products, but it can also let customers build their own substitutes or shrink billable hours."
+   }
+  ]
+ },
+ "fundamentals": {
+  "business": [
+   "Equifax earns fees for credit reports, scores, employment and income verification, and marketing and fraud tools. Workforce Solutions was 43% of 2025 operating revenue [13]. Verisk is mainly subscriptions: hosted subscriptions were 83% of 2025 revenue and transactional and advisory work 17% [12]. FTI and Booz Allen bill for professional time.",
+   "Lenders, insurers, employers, governments and corporate clients. Verisk drew about 70% of 2025 revenue from U.S. property and casualty primary insurers [12]. Equifax's customers include lenders, government agencies and employers who contribute data [13]. Booz Allen's revenue splits between National Security ($2.08B in its September quarter) and Civil and Commercial ($0.70B) [4].",
+   "People are the main cost at consultancies and at Verisk, where personnel expenses were about 55% of operating expenses in 2025 [12]. Data businesses also pay for data acquisition, technology and cloud. Equifax spent $480M on capital expenditure in 2025, much of it software development [13].",
+   "Pricing power rests on data that rivals cannot copy and on products embedded in workflows. Verisk's standardized coverage language and claims fraud database are bought as annual subscriptions [12]. Consultancies price on expertise and reputation. Equifax says Verification Services and Employer Services face low barriers to entry [13], so power varies by product.",
+   "Assets are mostly intangible: databases, software, brands and acquired goodwill. Equifax carried long-term debt of $5.05B against equity of $4.49B at 30 Sep 2026 [3]. Booz Allen's net debt was $4.08B [4]. Customer prepayments of subscriptions create deferred revenue, which Verisk says makes cash flow higher in the first quarter [12].",
+   "Asset-light in physical terms, but data firms invest steadily in technology. Equifax's capex was $480M on $6.07B of 2025 revenue, about 8% [13]. TransUnion's nine-month capex was about 5% of revenue [6]. Consultancies need little capital beyond people and offices."
+  ],
+  "overview": [
+   "The listed group is a small part of the economy: only Equifax and Verisk are S&P 500 members in this sub-industry [1]. For consulting, Source Global put the U.S. consulting market near $110B and growth at 2.9% in 2024, with 6% projected for 2025 [14].",
+   "Credit and verification data, insurance analytics, advisory and forensic consulting, and government technology consulting. Verisk's 2025 revenue split was underwriting $2.18B and claims $0.89B [12]. FTI reports five segments: corporate finance, forensic and litigation, economic consulting, technology and strategic communications [7]. GICS also puts testing and inspection here, which this brief does not cover.",
+   "Data firms sit between data contributors (lenders, employers, insurers) and decision-makers who pay for the result. Verisk's data suppliers sign short agreements and some are also competitors [12]. Equifax says employers contribute to The Work Number because the service relieves them of handling verification requests [13].",
+   "The data side has grown by acquiring datasets and moving to cloud analytics, and the regulatory frame has shifted from bureau-only scoring toward competing score models [11]. Consulting grew slowly in 2024 and was expected to recover as clients sought help with AI investments [14].",
+   "Both Verisk and Equifax are U.S.-centered. Verisk employs 57% of its people in the U.S. [12]. Equifax's International segment was $399.5M of $1,692.5M in Q3 2026, with Asia Pacific growing 20% and Europe 3% [3]. TransUnion's international arm grew 30%, helped by an acquisition in Mexico [6]."
+  ],
+  "competition": [
+   "Dozens at the product level, few at scale. Equifax names global consumer credit reporting firms, identity-protection providers, fraud and decisioning vendors and software firms as competitors [13]. Verisk lists other statistical agents, InsurTechs, in-house insurer teams and consulting firms [12].",
+   "In credit, the big three bureaus are Equifax, Experian and TransUnion, which jointly supply the merged mortgage report [13]. Verisk sells standardized coverage language and rating data to insurers [12]. We did not find a published market share figure for any of these segments, so none is quoted.",
+   "Mixed. Credit bureaus are an oligopoly, but verification, employer services and consulting are described by Equifax itself as highly competitive with low barriers to entry [13]. Consulting is fragmented: Verisk notes competition from specialty technology and management consulting firms [12].",
+   "For bureau and insurance data, the main barriers are accumulated data, contributor relationships and regulatory standing. Verisk says its suppliers are on short agreements, so exclusivity is not locked in [12]. For consulting, barriers are reputation and talent, which are portable. Booz Allen's headcount fell to about 31,000 from 32,500 in a year [4].",
+   "Scale matters in data. A bigger database gives better scores and fraud models, and fixed technology spend is spread across more customers. Verisk's Q3 adjusted EBITDA margin of 56.7% [2] and Equifax's 33.1% [3] compare with FTI's 15.2% [7] and Booz Allen's 11.3% [4], showing how much more scalable data is than hours.",
+   "Both. Core credit scores and insurance forms are standardized and sold at list-like prices, while analytics, fraud tools and expert advice are differentiated. FHFA's decision to treat Classic FICO and VantageScore 4.0 as interchangeable choices [11] shows scores can be treated as a swappable input.",
+   "Large lenders and insurers hold power through volume and the option to build in-house, which Verisk lists as a competitor [12]. Data suppliers can raise prices, since Verisk says some are competitors [12]. Regulators also hold power: FHFA can choose which score models count [11]. Government clients hold power over contractors through procurement timing [4]."
+  ],
+  "drivers": [
+   "For data firms, growth comes from price, new products and volumes. Verisk's Q3 subscription revenue grew 8.2% against 3.2% for transactional [2]. Equifax's 2026 guide is 9.4% to 9.9% reported growth, with Diversified Markets at high single digits [3]. Consultancies grow with headcount, utilization and rates.",
+   "Mix, price and scale. Verisk's adjusted EBITDA margin rose to 56.7% from 55.8% in a year [2]. Equifax's Workforce Solutions margin was 51.4% against 30.9% for International [3], so mix moves the group margin. At consultancies, utilization is the lever: FTI's Corporate Finance fell to 58% from 63% [7].",
+   "People and data. Personnel were about 55% of Verisk's operating expenses [12]. Other swing costs are cloud and technology spend, acquisitions' amortization and litigation. FTI took $46.0M of special charges in Q3 for cost actions it expects to save about $80M a year [7].",
+   "Rates matter mainly through mortgage and credit activity and through debt costs. The Fed held at 3.75% to 4% on 28 Oct 2026, with two dissenters preferring a rise [10]. Equifax tied its guidance cut to higher rates hurting mortgage volumes [3], and TransUnion cited rising rates in its outlook [6].",
+   "Unemployment drives credit demand, collections and verification volumes; the Fed says job gains kept pace with the workforce [10]. Inflation lifts pricing but also wages, the key cost. Mortgage volumes are the most visible macro link for Equifax [3]. Commodity prices matter little, except through insurer catastrophe losses that Verisk says are outside its control [12].",
+   "A blend. Subscription data with embedded workflows is secular and defensive: Verisk reaffirmed 2026 guidance even in a quarter with lower profit [2]. Credit-bureau transaction revenue is cyclical with housing [3]. Advisory work is partly countercyclical, as restructuring and disputes rise in downturns, and government contracting follows budgets [4]."
+  ],
+  "financials": [
+   "5% to 7% for the two S&P 500 data names: Verisk's 2025 revenue grew 6.6% to $3,072.7M [12], Equifax's grew 7% to $6,074.5M [13], and TransUnion guides 12% to 13% reported growth for 2026 including acquisitions [6]. Consultancies are lumpier: Booz Allen's FY27 guide is 1% to 3% [4].",
+   "Damodaran's January 2026 U.S. data show Information Services (15 firms) with a 34.1% gross margin and 11.9% operating margin, and Business & Consumer Services (155 firms) at 33.4% and 12.3% [8]. Verisk and Equifax run far above those averages on adjusted EBITDA margin: 56.7% [2] and 33.1% [3]. Equifax's 2025 GAAP operating margin was 18.0% [13].",
+   "Damodaran puts unadjusted ROE at 14.95% for Information Services and 18.20% for Business & Consumer Services [15]. His ROE table does not carry ROIC, and we did not find one for this group. We think returns on capital are high for data franchises but are held down by acquisition goodwill.",
+   "Leverage is moderate to high. TransUnion's net debt was $4.57B, 2.5x trailing EBITDA, at 30 Sep 2026 [6]. Booz Allen's was 3.3x, up from 2.5x a year earlier [4]. FTI's net debt was about $764M, up from $364M a year earlier [7]. Verisk bought back about $1.9B of stock in nine months [2].",
+   "Strong for data firms. Equifax's 2025 cash from operations was $1,615.7M against $480.2M of capex [13]. Verisk's nine-month free cash flow was $824M, down 10.0% [2]. Booz Allen guides $850M to $925M for FY27 [4]. Consultancies' cash flow is seasonal: FTI's nine-month operating cash flow was just $32.7M [7].",
+   "Modest. Equifax spent $480M in 2025, down from $586M in 2023, on software and technology [13]. TransUnion's nine-month capex was $201M, or 5% of revenue, down from 7% [6]. Consultancies' capex is minor, though acquisitions and technology are important for data firms.",
+   "Damodaran's January 2026 enterprise-value multiples were 11.5x EBITDA for Information Services (firms with positive EBITDA) and 14.3x for Business & Consumer Services [16], with forward P/E of 13.2x and 18.7x [17]. Verisk traded at 26.5x 2026 consensus EPS [5], so listed leaders carry premium multiples to those group averages."
+  ],
+  "risks": [
+   "Credit scoring is the live case. FHFA now lets lenders choose Classic FICO or VantageScore 4.0, opened VantageScore to all approved lenders on 9 Sep 2026, and kept tri-merge reporting for now [11]. TransUnion flags uncertainty about FICO's direct licensing and possible government action on mortgage credit reporting [6]. Data privacy and consumer-reporting laws also bind Equifax [13].",
+   "Verisk warns that AI-enhanced generic data or customer-built tools could compete with its products [12]. Equifax lists AI regulation among its legal risks [13]. For consultancies, AI can reduce billable hours; Source Global found clients expected to spend more on consulting for AI in 2025 [14], but that could reverse.",
+   "Hardly a direct factor. Neither Verisk nor Equifax discloses a quantified demographic sensitivity [12][13], though household formation feeds mortgage and insurance demand. The more concrete workforce issue is competing for skilled staff, which Verisk lists as a risk [12].",
+   "Consumers and lenders are moving toward alternative scores and direct data access. Equifax notes that third parties may seek verifications directly from employees using their credentials [13]. TransUnion flags FICO's Mortgage Direct License Program as a source of uncertainty [6]. Clients are also bringing analytics in-house, as Verisk's filing notes [12].",
+   "InsurTechs and regional property data providers challenge Verisk in niches [12]. Equifax names hundreds of smaller competitors in employer services [13]. In government consulting, Booz Allen's Civil and Commercial revenue fell to $702M from $827M in a year, a sign that agencies are rethinking contractors [4].",
+   "Verisk and Equifax are U.S.-centered, so tariffs and supply chains matter little directly. Verisk has 11% of its staff in India and 11% in the UK [12]. Booz Allen depends on U.S. procurement timing, which it blamed for a slower start to programs [4]. Equifax's International segment adds currency exposure [3].",
+   "For credit scores, VantageScore and FICO 10T are the main alternatives to Classic FICO [11]. For verification, employer-direct and bank-data routes substitute for The Work Number [13]. For consulting, in-house teams and AI tools substitute for outside advice, and Verisk lists in-house insurer teams as competitors [12]."
+  ],
+  "horizon": {
+   "opportunities": [
+    "Subscription and analytics growth: Verisk's Q3 subscription revenue grew 8.2% and its margin is rising [2].",
+    "International and verification expansion at Equifax: Asia Pacific revenue grew 20% in Q3 and verification services grew 9% [3].",
+    "Corporate demand for AI-related consulting, which Source Global saw lifting 2025 growth [14].",
+    "Cost actions: FTI expects about $80M of annualized savings [7]."
+   ],
+   "threats": [
+    "Score competition and regulation reshaping mortgage pricing [11].",
+    "A prolonged mortgage downturn, which Equifax expects to last through 2026 [3].",
+    "AI-built substitutes for data products, as Verisk's filing warns [12].",
+    "Government spending cuts and delays for contractors [4]."
+   ],
+   "assessment": "We think the next three to five years favor businesses that own hard-to-replicate data and sell it on subscription, and penalize those that sell hours. Verisk and Equifax keep 5% to 10% growth and high margins [2][3], but the credit-score system is being opened up, and AI makes substitution a real risk rather than a theory [11][12]. Consultancies carry more cyclical and policy risk: Booz Allen's guide of 1% to 3% growth shows how fast a government franchise can slow [4]. We expect dispersion between subscription and hourly models to widen."
+  }
+ },
+ "sections": [
+  {
+   "id": "macro",
+   "paragraphs": [
+    "The cycle matters most through housing credit. The Federal Reserve held its target range at 3.75% to 4% on 28 October 2026, said inflation remains elevated, and two members dissented in favor of a quarter-point rise [10]. Equifax said the U.S. mortgage market weakened in the second half of the third quarter as rates rose, and it expects that to persist through the rest of 2026 [3]. TransUnion described balancing momentum against rising interest rates and market uncertainty [6].",
+    "The wider backdrop is strong on earnings: FactSet showed S&P 500 blended third-quarter earnings growth of 31.4% as of 6 November, with 84% of companies beating estimates [9]. Our read is that the data companies are less exposed to the broader cycle than to housing, while consultancies follow corporate and government budgets. We think a hawkish Fed would be the main macro threat to mortgage-linked revenue, and we do not see a recession signal in the cited data."
+   ]
+  },
+  {
+   "id": "demand",
+   "paragraphs": [
+    "Demand rests on decisions that need trusted information: lending, underwriting insurance, hiring and settling claims. Verisk's insurance revenue grew 6.6% in 2025 to $3,072.7M, led by underwriting up 7.7% [12]. Equifax's 2025 revenue rose 7% to $6,074.5M [13], and its Q3 2026 revenue grew 10%, with international markets up 9% [3].",
+    "For advice, the picture is slower and more cyclical. Source Global estimated that U.S. consulting grew 2.9% in 2024 and projected 6% for 2025, with clients turning to consultants for generative AI investments [14]. FTI's Q3 revenue grew 5.9% with all five segments up, led by Strategic Communications at 12.5% [7]. Booz Allen's FY27 guide of 1% to 3% growth shows government demand is weaker [4]. We think structural demand for data and risk analytics is solid, while consulting demand depends on the year's policy and budget mix."
+   ]
+  },
+  {
+   "id": "structure",
+   "paragraphs": [
+    "Using Porter's five forces: rivalry is intense in verification, employer services and consulting, where Equifax calls barriers to entry low [13], but concentrated in consumer credit. Threat of new entrants is limited for large datasets; Verisk lists InsurTech start-ups as emerging rivals [12]. Buyer power is meaningful because large lenders and insurers can build in-house [12]. Supplier power comes from data contributors, some of whom compete with Verisk [12]. Substitutes are rising: FHFA now allows VantageScore 4.0 as an alternative to Classic FICO [11].",
+    "Margins reflect these moats. Verisk's 56.7% adjusted EBITDA margin [2] and Equifax's 33.1% [3] are well above FTI at 15.2% [7] and Booz Allen at 11.3% [4]. We did not find a published market share figure for these segments, so none is quoted."
+   ]
+  },
+  {
+   "id": "environment",
+   "paragraphs": [
+    "Regulation is the most direct force. FHFA's interim policy lets lenders pick Classic FICO or VantageScore 4.0, opened VantageScore to all approved lenders on 9 September 2026, and says FICO 10T is not currently eligible for delivery [11]. TransUnion highlights uncertainty around FICO's Mortgage Direct License Program and potential government action on mortgage credit reporting [6].",
+    "Political factors reach consultancies through procurement: Booz Allen's slower start to programs weighed on civil revenue, which fell to $702M from $827M [4]. Technologically, Verisk says it has AI and machine learning in its analytics, but warns that AI-enhanced generic datasets or customer tools could compete with its products [12]. Equifax lists AI regulation and consumer-reporting laws among its legal risks [13]. We think the key unknown is whether regulators treat credit scores as a competitive market or a regulated utility."
+   ]
+  },
+  {
+   "id": "economics",
+   "paragraphs": [
+    "Data economics are strong. Verisk's Q3 adjusted EBITDA was $459M on $809M of revenue, a 56.7% margin, but nine-month free cash flow fell 10.0% to $824M [2]. Equifax's 2025 operating margin was 18.0% on GAAP numbers, with $1,615.7M of operating cash flow against $480.2M of capex [13]. TransUnion's adjusted EBITDA margin slipped to 35.4% from 36.3%, with U.S. Markets adjusted EBITDA up only 1% [6].",
+    "Damodaran's January 2026 data show 11.9% operating margin and 14.95% ROE for 15 Information Services firms, and 12.3% and 18.2% for 155 Business & Consumer Services firms [8][15]. Consultancies operate at lower margins and show operating leverage through utilization: FTI's adjusted EBITDA margin rose to 15.2% from 13.7%, though utilization fell in Corporate Finance and Forensic and Litigation Consulting [7]. Booz Allen's 11.3% margin and 3.3x net leverage leave less room [4]. We think the data firms' margins are structurally higher, but leverage at TransUnion and Booz Allen limits flexibility."
+   ]
+  },
+  {
+   "id": "earnings",
+   "paragraphs": [
+    "Guidance is mixed. Equifax lowered 2026 revenue to $6.646B to $6.676B and adjusted EPS to $8.45 to $8.55, a $0.04 cut at the midpoint [3]. Verisk left 2026 guidance unchanged at $3.19B to $3.24B revenue and $7.45 to $7.75 adjusted EPS [2]. TransUnion raised EPS guidance to $4.81 to $4.88 while holding the high end of revenue [6]. FTI reaffirmed revenue of $3.94B to $4.10B and raised adjusted EPS to $9.50 to $10.00 [7]. Booz Allen raised FY27 adjusted EPS to $6.50 to $6.70 while narrowing revenue [4].",
+    "Across StockStory's nine-stock data and business process services group, revenue beat consensus by 0.9% but next-quarter guidance came in 1.6% below expectations [18]. Verisk consensus EPS is $7.70 for 2026 and $8.70 for 2027 [5], which implies about 13% growth. Our view differs from consensus in one respect: we think Equifax's mortgage assumption is the bigger swing factor, since its cut assumes weakness persists [3]."
+   ]
+  },
+  {
+   "id": "valuation",
+   "paragraphs": [
+    "Valuations are premium to broad benchmarks. Verisk trades at 26.5x 2026 and 23.4x 2027 consensus EPS [5]. After its Q3 report, Equifax was at about 21.5x its guided 2026 adjusted EPS of roughly $8.50, and about 21x free cash flow on one author's estimate [19]. By contrast, the S&P 500 forward P/E was 17.7x on 5 November, below its 19.1x 10-year average [9].",
+    "The industrials sector ETF carried a 24.42x forward P/E on 2 December 2026 [20]. Damodaran's January 2026 averages were lower for the group: forward P/E of 13.2x for Information Services and 18.7x for Business & Consumer Services [17], with EV/EBITDA of 11.5x and 14.3x [16]. We think Verisk's multiple implies mid-teens earnings growth and a durable subscription model, which looks demanding if AI or regulatory change erodes pricing. Equifax's looks less stretched against its 52-week range of $137.01 to $228.67 [19]."
+   ]
+  },
+  {
+   "id": "positioning",
+   "paragraphs": [
+    "Momentum is weak for the data leaders. As of 30 November 2026, Verisk was down 7.6% year to date, against +9.2% for SPY and +11.0% for XLI [5]. Equifax closed at $177.07 on 3 December, within a 52-week range of $137.01 to $228.67 [19], and StockStory said it rose 18.6% after results to $188.12 on 16 November [18].",
+    "The industrials ETF XLI held about $31.2B in assets on 2 December 2026 and returned 8.82% year to date through October [20]. We did not find public short-interest or ETF-flow data specific to this sub-industry. The cited data show price performance, not flows; Verisk's lag behind industrials is consistent with investors demanding more proof on AI and regulatory risk, but that is our inference."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "List of S&P 500 companies (GICS sub-industry column)",
+   "publisher": "Wikipedia",
+   "date": "2026-12",
+   "url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+  },
+  {
+   "n": 2,
+   "title": "Verisk Reports Third Quarter 2026 Financial Results",
+   "publisher": "Verisk Analytics",
+   "date": "2026-11-05",
+   "url": "https://finviz.com/news/416797/verisk-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "n": 3,
+   "title": "Equifax third quarter 2026 results (Form 8-K exhibit 99.1)",
+   "publisher": "Equifax / SEC",
+   "date": "2026-10-20",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000033185/000003318526000037/exhibit99120260930.htm"
+  },
+  {
+   "n": 4,
+   "title": "Booz Allen Hamilton second quarter fiscal 2027 results (Form 8-K exhibit 99.1)",
+   "publisher": "Booz Allen Hamilton / SEC",
+   "date": "2026-10-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001443646/000162828026066971/bahexhibit991q2fy27.htm"
+  },
+  {
+   "n": 5,
+   "title": "What Are Verisk Analytics Investors Betting On?",
+   "publisher": "Trefis",
+   "date": "2026-11-30",
+   "url": "https://www.trefis.com/stock/vrsk/articles/629687/what-are-verisk-analytics-investors-betting-on/2026-11-30"
+  },
+  {
+   "n": 6,
+   "title": "TransUnion third quarter 2026 results (Form 8-K exhibit 99.1)",
+   "publisher": "TransUnion / SEC",
+   "date": "2026-10-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001552033/000155203326000056/exhibit99109302026.htm"
+  },
+  {
+   "n": 7,
+   "title": "FTI Consulting third quarter 2026 results (Form 8-K exhibit 99.1)",
+   "publisher": "FTI Consulting / SEC",
+   "date": "2026-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000887936/000119312526441751/fcn-ex99_1.htm"
+  },
+  {
+   "n": 8,
+   "title": "Margins by sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+  },
+  {
+   "n": 9,
+   "title": "S&P 500 Earnings Season Update, 6 November 2026",
+   "publisher": "FactSet",
+   "date": "2026-11-06",
+   "url": "https://insight.factset.com/sp-500-earnings-season-update-november-6-2026"
+  },
+  {
+   "n": 10,
+   "title": "FOMC statement, 28 October 2026",
+   "publisher": "Federal Reserve",
+   "date": "2026-10-28",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+  },
+  {
+   "n": 11,
+   "title": "Credit scores: FHFA interim policy page",
+   "publisher": "Federal Housing Finance Agency",
+   "date": "2026-10-02",
+   "url": "https://www.fhfa.gov/credit-scores"
+  },
+  {
+   "n": 12,
+   "title": "Verisk Analytics Form 10-K for the year ended 31 Dec 2025",
+   "publisher": "Verisk Analytics",
+   "date": "2026-02",
+   "url": "https://s29.q4cdn.com/767340216/files/doc_financials/2025/q4/4Q25-10-K.pdf"
+  },
+  {
+   "n": 13,
+   "title": "Equifax Form 10-K for the year ended 31 Dec 2025",
+   "publisher": "Equifax / SEC",
+   "date": "2026-02-19",
+   "url": "https://investor.equifax.com/sec-filings/all-sec-filings/content/0000033185-26-000010/0000033185-26-000010.pdf"
+  },
+  {
+   "n": 14,
+   "title": "Consulting Growth to Double After Sluggish 2024, Research Finds (Source Global Research)",
+   "publisher": "Bloomberg Law",
+   "date": "2025-03-26",
+   "url": "https://news.bloomberglaw.com/esg/consulting-growth-to-double-after-sluggish-2024-research-finds"
+  },
+  {
+   "n": 15,
+   "title": "Return on equity by sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+  },
+  {
+   "n": 16,
+   "title": "Enterprise value multiples by sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+  },
+  {
+   "n": 17,
+   "title": "PE ratios by sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+  },
+  {
+   "n": 18,
+   "title": "Data & business process services stocks Q3 recap: benchmarking Verisk",
+   "publisher": "StockStory",
+   "date": "2026-11-16",
+   "url": "https://stockstory.org/us/stocks/nasdaq/vrsk/news/earnings/data-and-business-process-services-stocks-q3-recap-benchmarking-verisk"
+  },
+  {
+   "n": 19,
+   "title": "Why Equifax Stock Popped After Earnings",
+   "publisher": "Motley Fool",
+   "date": "2026-10-20",
+   "url": "https://www.fool.com/investing/2026/10/20/why-equifax-stock-popped-after-earnings/"
+  },
+  {
+   "n": 20,
+   "title": "Industrial Select Sector SPDR Fund (XLI) fund page",
+   "publisher": "State Street Global Advisors",
+   "date": "2026-12-02",
+   "url": "https://www.ssga.com/us/en/intermediary/etfs/the-industrial-select-sector-spdr-fund-xli"
+  }
+ ]
+}

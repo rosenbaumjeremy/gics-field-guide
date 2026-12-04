@@ -1,0 +1,445 @@
+{
+ "code": "20302010",
+ "added": "2026-12-04",
+ "asOf": "2026-12-03",
+ "summary": "Airlines are growing revenue at a record pace but the Middle East war and the closure of the Strait of Hormuz from 28 February turned fuel into the swing factor [1]. IATA cut its 2026 global net profit forecast to $23.0 billion (2.0% margin) from $41 billion, with fuel up almost 40% to $350 billion [2]. In the U.S., United reported a 6.2% adjusted pre-tax margin [3], Delta guides full-year EPS of $5.10 to $5.60 [4] and American guides a loss [5]. We think 2027 depends on whether fares keep outrunning fuel.",
+ "metrics": [
+  {
+   "label": "Global airline net profit, 2026 forecast",
+   "value": "$23.0B",
+   "context": "Net margin 2.0%, versus a prior forecast of $41B and an estimated $45B in 2025; IATA, 7 Jun 2026",
+   "source": 2
+  },
+  {
+   "label": "Global jet fuel bill, 2026 forecast",
+   "value": "$350B",
+   "context": "Up nearly 40%; jet fuel 31.4% of operating expenses versus 25.4% in 2025; assumes $152/bbl jet fuel",
+   "source": 2
+  },
+  {
+   "label": "Global return on invested capital, 2026 forecast",
+   "value": "4.3%",
+   "context": "Against an 8.5% cost of capital; 6.6% in 2025",
+   "source": 2
+  },
+  {
+   "label": "Passenger load factor, 2026 forecast",
+   "value": "84.0%",
+   "context": "83.5% in 2025; 5.1 billion passengers",
+   "source": 2
+  },
+  {
+   "label": "United Q3 2026 adjusted pre-tax margin",
+   "value": "6.2%",
+   "context": "Revenue $17.9B, up 17.4%; fuel $3.90 per gallon, up 60.3%; quarter ended 30 Sep 2026",
+   "source": 3
+  },
+  {
+   "label": "Delta Q3 2026 adjusted operating margin",
+   "value": "9.4%",
+   "context": "Full-year EPS guide cut to $5.10 to $5.60; released 9 Oct 2026",
+   "source": 4
+  },
+  {
+   "label": "Air transport operating margin (US, Damodaran)",
+   "value": "5.68%",
+   "context": "23 firms; net margin 2.51%; ROE 14.19%; January 2026 data",
+   "source": 6
+  },
+  {
+   "label": "Aircraft order backlog, May 2026",
+   "value": "18,100",
+   "context": "Almost 60% of the active fleet; delivery shortfall about 5,600 aircraft",
+   "source": 7
+  }
+ ],
+ "watch": [
+  "Fuel is the swing factor: American assumes about $4.70 per gallon for Q4 and sees fuel headwinds of more than $7 billion for 2026 [5].",
+  "Capacity discipline is the offset: American says 2027 growth will slow considerably [5], and Southwest trimmed 2026 capacity growth to about 1.2% [8].",
+  "Demand looks resilient but not accelerating: TSA screened 3,043,874 people on 29 Nov 2026, below the 3,134,613 record of a year earlier [9].",
+  "Rates could stay restrictive: the Fed held at 3.75% to 4.00% on 28 Oct with two dissents in favour of a hike [10].",
+  "Europe's low-cost model faces a fare test: Ryanair says it would need fares up about 20% in the year to March 2028 to cover a roughly EUR2 billion higher fuel bill, and is unsure it can get them [11]."
+ ],
+ "bellwethers": [
+  "Delta Air Lines",
+  "United Airlines",
+  "American Airlines",
+  "Southwest Airlines",
+  "Ryanair",
+  "International Airlines Group",
+  "Alaska Air",
+  "JetBlue"
+ ],
+ "basics": {
+  "intro": "Passenger airlines sell seats on scheduled flights and make money from fares, extras such as bags and seat choice, and loyalty programs, which sell miles to credit card partners. Customers are leisure travelers, business travelers and corporate contracts. Costs are fuel, labor, aircraft and airports. GICS puts full-service and low-cost passenger carriers here. Cargo-only carriers and parcel companies sit in Air Freight & Logistics, and airports in Airport Services, not here.",
+  "products": [
+   {
+    "name": "Main cabin (economy) seats",
+    "what": "The bulk of seats, sold at fares that vary by date, demand and how early the traveler books. Basic economy is the cheapest tier, with fewer perks.",
+    "examples": "Delta Main, United Basic Economy, Ryanair base fares"
+   },
+   {
+    "name": "Premium cabins",
+    "what": "Business, first and premium economy seats. They carry much higher fares and lean on corporate and affluent travelers.",
+    "examples": "Delta One, United Polaris, American Flagship"
+   },
+   {
+    "name": "Ancillary fees",
+    "what": "Paid extras: checked bags, seat selection, boarding priority and onboard sales. Low-cost carriers rely on them heavily.",
+    "examples": "Ryanair ancillary revenue, Southwest bag and assigned-seating fees"
+   },
+   {
+    "name": "Loyalty programs and co-brand cards",
+    "what": "Airlines sell miles and brand access to banks, mainly credit card issuers. The cash flow is high-margin and steady.",
+    "examples": "Delta and American Express, United MileagePlus"
+   },
+   {
+    "name": "Cargo and other",
+    "what": "Freight carried in the bellies of passenger planes, plus maintenance (MRO) and other services sold to third parties.",
+    "examples": "United cargo, Delta TechOps"
+   }
+  ],
+  "terms": [
+   {
+    "term": "ASM / ASK",
+    "meaning": "Available seat miles (or kilometers): seats flown multiplied by distance. The standard measure of capacity."
+   },
+   {
+    "term": "RPM / RPK",
+    "meaning": "Revenue passenger miles (or kilometers): paying passengers multiplied by distance flown. Measures demand."
+   },
+   {
+    "term": "Load factor",
+    "meaning": "Share of seats filled, RPMs divided by ASMs. Higher means each flight spreads fixed costs over more paying passengers."
+   },
+   {
+    "term": "RASM / TRASM",
+    "meaning": "Revenue per available seat mile, the airline's unit revenue. Combines fares, how full planes are and ancillary income."
+   },
+   {
+    "term": "CASM / CASM-ex",
+    "meaning": "Cost per available seat mile. CASM-ex leaves out fuel, so it shows costs management controls, such as labor and maintenance."
+   },
+   {
+    "term": "Yield",
+    "meaning": "Average revenue per passenger mile. Falling yield with rising load factor means the airline is discounting to fill seats."
+   },
+   {
+    "term": "Hub-and-spoke",
+    "meaning": "A network that funnels passengers through central airports so one plane can serve many routes. Hubs give dominant carriers pricing power at their home airports."
+   },
+   {
+    "term": "Low-cost carrier",
+    "meaning": "An airline built on one aircraft type, dense seating and high utilization to sell fares below full-service rivals."
+   },
+   {
+    "term": "Fuel hedging",
+    "meaning": "Buying fuel contracts to lock in prices. It smooths costs, but a hedge can lose money if fuel then falls, so many U.S. carriers do not hedge."
+   },
+   {
+    "term": "Slot",
+    "meaning": "Permission to take off or land at a congested airport at a set time. Slots at crowded airports are a barrier to entry."
+   },
+   {
+    "term": "Sale-leaseback",
+    "meaning": "Selling an aircraft to a lessor and leasing it back. It raises cash and can create accounting gains that flatter quarterly profit."
+   },
+   {
+    "term": "Net debt / EBITDAR",
+    "meaning": "Debt less cash, divided by earnings before interest, tax, depreciation, amortization and aircraft rent. The main leverage gauge, because rent matters to airlines."
+   }
+  ],
+  "drivers": [
+   {
+    "name": "Jet fuel price",
+    "how": "Fuel is among the biggest costs and moves fast. When it spikes, margins fall unless fares and capacity cuts catch up, which takes months."
+   },
+   {
+    "name": "Fares and yield",
+    "how": "Airlines can raise fares when capacity is tight. Unit revenue is the main offset to fuel, and it shows up quickly in RASM."
+   },
+   {
+    "name": "Capacity discipline",
+    "how": "If carriers add seats faster than demand, fares drop. Cutting growth when costs rise protects unit revenue."
+   },
+   {
+    "name": "Business and premium demand",
+    "how": "Corporate and premium travel earns far more per seat. Strength there lifts margins; a recession hits it first."
+   },
+   {
+    "name": "Labor contracts",
+    "how": "Pilot and flight attendant contracts reset pay in steps, lifting non-fuel unit costs for years once signed."
+   },
+   {
+    "name": "Aircraft supply",
+    "how": "Late deliveries and engine problems limit growth and keep old planes flying. Scarce seats support fares but raise maintenance costs."
+   },
+   {
+    "name": "Loyalty cash flow",
+    "how": "Co-brand card revenue grows with consumer spending and is steady through cycles, so a higher share of it cushions earnings."
+   }
+  ]
+ },
+ "fundamentals": {
+  "business": [
+   "Airlines earn money from passenger tickets, ancillary fees and loyalty income. IATA expects 2026 global revenue of $1.165 trillion: $839 billion in tickets, $165 billion in ancillary and other revenue, and $162 billion in cargo [2]. Delta says diversified streams, such as co-brand card, cargo and maintenance, were 60% of its 2025 revenue [12].",
+   "Customers are leisure and business travelers, corporate contract accounts and card partners. Delta's American Express remuneration was $8.2 billion in 2025, up 11% [12]. United says contracted business revenue rose 26% and loyalty revenue 17% in Q3 2026 [3].",
+   "Fuel and labor dominate costs. IATA expects fuel at 31.4% of 2026 operating expenses, up from 25.4%, with labor of $271 billion [2]. Delta's fuel was about 17% of operating expense in 2025, when prices were far lower [13]. Aircraft ownership, airport fees and maintenance make up the rest.",
+   "Pricing power depends on route and cabin. Hub carriers face competition from rivals at nearby airports [13]. Premium cabins, loyalty and slots give more pricing power than economy seats on routes where low-cost rivals fly. Ryanair's average fare fell 4% in its first half [11], showing how quickly price falls when capacity outruns demand.",
+   "Major assets are aircraft, engines, slots and loyalty programs. Delta's fleet was 1,314 aircraft at end 2025 [13]. The main liabilities are debt, leases and unused-ticket and loyalty obligations. American had a shareholders' equity deficit of $4.2 billion in Q3 2026 [5].",
+   "The business is capital-intensive. Southwest guides 2026 net capex of $2.5 to $2.75 billion [8] and Delta's 2025 capex was $4.5 billion on GAAP basis [12]. Aircraft are bought with debt or leased, so interest and rent take a fixed slice of revenue."
+  ],
+  "overview": [
+   "IATA expects 2026 global revenue of $1.165 trillion, up 9.4% on mostly higher fares, and 5.1 billion passengers, up 2.4% [2]. Passenger demand in revenue passenger kilometers is forecast up only 2.1% [2]. Growth is now price-led rather than volume-led.",
+   "The main segments are domestic and international, and within each, premium, main cabin and low-cost. Delta's domestic network is centered on hubs in Atlanta, Detroit, Minneapolis-St. Paul and Salt Lake City [13]. Low-cost models range from Southwest in the U.S. to Ryanair in Europe.",
+   "Airlines sit between aircraft and engine makers, fuel refiners and airports on the supply side, and travelers on the demand side. Airbus had a backlog of 9,430 aircraft and Boeing 6,972 at end October 2026 [14]. Delta also owns a refinery, Monroe Energy, near Philadelphia [13].",
+   "The industry has moved from deregulated growth through consolidation and the pandemic to a stronger-pricing, premium and loyalty model. IATA estimates 2025 net profit at $45 billion, a 4.2% margin [2]. Delta's co-brand card income has grown to $8.2 billion [12].",
+   "Regional profit is uneven. IATA's 2026 forecast: Europe $9.6 billion and North America $9.4 billion net profit, Asia Pacific $6.6 billion, and the Middle East a $4.3 billion loss [2]. Middle East capacity is forecast down 4.4% [2]."
+  ],
+  "competition": [
+   "There are hundreds of airlines worldwide but only a few dozen significant ones. In the U.S., Delta's 10-K names United and American as traditional network rivals, Alaska, JetBlue and Southwest as point-to-point carriers, and Allegiant, Frontier and Spirit as ultra-low-cost [13].",
+   "Market leaders by revenue include Delta, with $58.3 billion adjusted revenue in 2025 [12], United, with $17.9 billion in Q3 2026 alone [3], American with $16.34 billion in Q3 [5], and in Europe IAG, with Q3 revenue of EUR9.74 billion [15] and Ryanair with H1 revenue of EUR10.08 billion [11]. We did not find a sourced global share table.",
+   "The industry is consolidated at the national level in the U.S., where four large carriers dominate, and fragmented globally. Hub dominance means competition is often local: rivals fly at nearby airports and in small and medium markets [13].",
+   "Barriers to entry are high: capital for aircraft, regulatory approval, scarce slots and gates, and brand and loyalty. Slots at congested airports are allocated by regulators, such as the FAA in the U.S., and by IATA scheduling rules abroad [13]. Aircraft are scarce: global backlog was 18,100 in May 2026, almost 60% of the active fleet [7].",
+   "Economies of scale matter: a bigger hub network feeds more traffic and spreads fixed costs, and big carriers can finance new aircraft and negotiate with Boeing and Airbus. Ryanair holds 620 unencumbered Boeing 737s [11], a scale advantage in cost and credit that smaller rivals lack.",
+   "Economy seats are close to a commodity: fares are compared online, and Ryanair's 4% fare drop shows the pricing pressure [11]. Premium seats, loyalty and hub access are differentiated, which is why Delta and United stress premium and loyalty revenue [12][3].",
+   "Suppliers have strong power over airlines: two airframe makers and a few engine makers, with delivery shortfalls of roughly 5,600 aircraft against pre-pandemic trend [7]. Customers have power on price in economy and on large corporate contracts, but weak power over premium and loyalty-linked purchases."
+  ],
+  "drivers": [
+   "Revenue growth comes from passenger volumes, fares and mix, and ancillary and loyalty income. In 2026 it is mostly fares: IATA forecasts revenue up 9.4% on traffic up only 2.1% [2], and Southwest's unit revenue rose 21.6% in Q3 [8].",
+   "Operating margins depend on fares against fuel and labor. IATA's 2026 net operating margin is forecast at 4.1% versus 7.2% in 2025 as fuel rose almost 40% [2]. Load factor matters: each extra point of seats filled drops largely to profit because costs are mostly fixed.",
+   "The key cost variables are jet fuel and its refining margin, labor contracts and aircraft and engine availability. The jet fuel crack spread is forecast at a historic $57 per barrel [2], and Gulf Coast jet fuel averaged $3.91 per gallon from March to May, about double the start of the year [1].",
+   "Interest rates matter through debt and leases and through consumers' ability to pay. The Fed held at 3.75% to 4.00% on 28 Oct 2026 with two members wanting another hike [10]. American and United carry sizeable net debt, $20.5 billion adjusted at United [3], so higher rates raise interest costs.",
+   "Demand follows GDP and employment, especially business travel, and inflation hits costs and consumer budgets. IATA's central scenario has global GDP growth at around 2.5% in 2026 and inflation above 5% [7]. Oil prices are the strongest macro link for airlines, as 2026 shows [2].",
+   "Airlines are cyclical, with a secular growth trend of long-run passenger volumes. The industry's profit rate is low and volatile: IATA's 2026 ROIC of 4.3% is below its 8.5% cost of capital [2]. Loyalty and premium income make large network carriers more defensive than ultra-low-cost ones."
+  ],
+  "financials": [
+   "Revenue growth is strong, earnings growth volatile. IATA forecasts industry revenue up 9.4% in 2026 while net profit falls to $23.0 billion from $45 billion [2]. Delta's 2025 adjusted revenue was up only 2.3% [12], showing how growth swings with price and capacity.",
+   "Margins are thin. Damodaran's U.S. air transport group (23 firms, January 2026) shows a 24.79% gross margin, a 5.68% operating margin and a 2.51% net margin [6]. IATA forecasts a 2.0% global net margin in 2026 [2]. United's Q3 adjusted pre-tax margin was 6.2% [3].",
+   "Returns are modest against the cost of capital. Damodaran lists air transport ROE at 14.19% [16]. IATA expects 2026 ROIC of 4.3% against an 8.5% cost of capital [2]. Delta's 2025 after-tax ROIC was 12.0% [12], showing the gap between the best operators and the average.",
+   "Leverage is high but falling at the leaders. Delta cut adjusted net debt by $3.7 billion to $14.3 billion in 2025, a leverage of 2.4x [12]. United had adjusted net debt of $20.5 billion and 2.4x leverage in Q3 2026 [3]. American targets 3.0x net debt to EBITDAR and had a $4.2 billion equity deficit [5]. Southwest's leverage was 1.9x [8].",
+   "Free cash flow is positive in good years but thin in a fuel shock. Delta generated $4.6 billion in 2025 [12] and guides about $2.5 billion for 2026 [4]. United's Q3 free cash flow was negative $1.84 billion, with $1.38 billion over nine months [3].",
+   "Capital spending is heavy: Delta's 2025 capex was $4.5 billion [12] and Southwest guides $2.5 to $2.75 billion for 2026 [8]. Ryanair spent EUR0.8 billion in H1 and holds 620 unencumbered aircraft, an unusually clean balance sheet [11].",
+   "Valuation is low versus other sectors because of cyclicality: Damodaran's U.S. air transport EV/EBITDA is 7.58x for positive-EBITDA firms, and EV/EBIT is 19.32x on depressed earnings (January 2026) [17]. We did not find a sourced sector forward P/E."
+  ],
+  "risks": [
+   "Regulation can change costs and rights. The FAA controls slots and operating authorizations, and the Department of Transportation regulates consumer matters [13]. IATA estimates compliance with CORSIA, the carbon offsetting scheme, at $1.2 to $1.6 billion for 2026 and the extra cost of sustainable fuel at $4.3 billion [2].",
+   "Technology is a mixed risk. Delta cites AI for flight operations planning and is trialing new aircraft concepts with partners [13]. Southwest expects fleet-wide Starlink wifi by fall 2027 [8]. AI could cut costs, but we do not see it replacing flying itself.",
+   "Demographics matter modestly: older, wealthier travelers spend more on premium. We found no sourced figure on this; our read is that income and employment matter much more than age profile. Passenger numbers are forecast to rise 2.4% in 2026 [2].",
+   "Consumer behavior is shifting toward premium and loyalty spending while price-sensitive travelers pull back. TSA volume on Thanksgiving Day 2026 was about 10.6% below 2025 [9]. Video calls and remote work cap some business travel.",
+   "New entrants are limited by aircraft scarcity. Ryanair targets over 300 million passengers a year by FY34 [11], a bigger low-cost presence in Europe. Starlink, premium lounges and basic-economy tiers are new product models rather than new competitors.",
+   "Geopolitical risk is the defining issue of 2026: the Strait of Hormuz closed on 28 Feb, cutting Persian Gulf jet fuel supply to Europe and Asia [1], and IATA forecasts a Middle East airline loss of $4.3 billion [2]. IAG capacity to the Gulf region fell 19% [15]. Supply chains for aircraft and engines remain constrained [14].",
+   "Substitutes are limited: high-speed rail in short-haul Europe and Asia, and video conferencing for business trips. For long-haul and island routes there is no real substitute. Cars compete on short U.S. trips when fares jump, but we found no sourced estimate."
+  ],
+  "horizon": {
+   "opportunities": [
+    "Premium and loyalty income keeps growing as card spending and affluent travel rise as Delta's $8.2 billion of 2025 co-brand income shows [12].",
+    "Scarce aircraft keep seat supply tight, supporting fares: backlog was 18,100 aircraft in May 2026 and the delivery shortfall about 5,600 [7].",
+    "Fuel cost relief would lift profit sharply, since fuel is forecast at 31.4% of 2026 expenses against 25.4% in 2025 [2].",
+    "Cost and revenue gains from technology, such as Starlink wifi and AI scheduling, add up over several years [8]."
+   ],
+   "threats": [
+    "Fuel stays high: American sees 2027 growth slowing considerably because of fuel prices [5], and Ryanair expects a roughly EUR2 billion higher FY28 fuel bill [11].",
+    "A fuel-led slowdown in GDP and higher inflation could dent travel: IATA sees global inflation above 5% and risks of stagflation [7].",
+    "Rates stay high: two Fed members voted on 28 Oct for a rate hike [10], raising the cost of debt for the most leveraged carriers.",
+    "Aircraft and engine delivery delays raise costs and limit growth [14][7]."
+   ],
+   "assessment": "Over the next three to five years we expect a split industry. Large network carriers with premium cabins, loyalty cash flow and falling debt, such as Delta and United, look best placed to earn above their cost of capital, as Delta did in 2025 [12]. Ultra-low-cost and highly leveraged carriers are more exposed to fuel and fares. Aircraft scarcity should keep capacity growth modest and support fares [7], but the 2026 fuel shock shows that profits can fall by half in one year [2]. The outcome turns mainly on the oil price, the rate path and whether consumers keep paying higher fares."
+  }
+ },
+ "sections": [
+  {
+   "id": "macro",
+   "paragraphs": [
+    "The cycle looks late and under stress. IATA's central scenario has global GDP growth slowing from around 3% to about 2.5% in 2026 and inflation rising above 5%, with downside risks if the energy shock lasts into 2027 [7]. The cause is the Strait of Hormuz closure on 28 February, which cut Persian Gulf jet fuel to Europe and Asia [1].",
+    "Policy offers no relief. The Fed held at 3.75% to 4.00% on 28 Oct in a 10 to 2 vote, with both dissenters wanting a further quarter-point hike, and it calls inflation elevated [10]. Higher rates raise the cost of aircraft debt for leveraged carriers such as United, which had $20.5 billion adjusted net debt at 2.4x leverage in Q3 [3].",
+    "Currency matters for European and Asian carriers, which pay fuel in dollars and earn in local currency. Ryanair says its unhedged fuel, about 20% of FY27 needs, roughly doubled to around $130 per barrel [11]. We did not find a sourced currency estimate for the sector."
+   ]
+  },
+  {
+   "id": "demand",
+   "paragraphs": [
+    "Structural demand is intact, but 2026 growth is price-led. IATA forecasts 5.1 billion passengers, up 2.4%, and revenue passenger kilometers up just 2.1%, against revenue up 9.4% [2]. Load factor is forecast at 84.0%, a high level, so there is little room to fill more seats [2].",
+    "Supply, not demand, is the constraint. Order backlog reached 18,100 aircraft in May 2026, almost 60% of the active fleet, and the shortfall against pre-pandemic trend is about 5,600 aircraft [7]. Airbus delivered 621 aircraft and Boeing 524 through October, with backlogs of 9,430 and 6,972 [14].",
+    "Near-term demand looks firm but flat in the U.S. TSA screened 3,043,874 people on Sunday 29 Nov 2026, the busiest day of the year but short of the 3,134,613 record of 30 Nov 2025, and Thanksgiving Day itself was about 10.6% lower than a year earlier [9]. Premium demand is stronger: United's premium revenue grew 17% in Q3 [3]. Long-term, we expect passenger growth to follow GDP, since air travel is income-elastic."
+   ]
+  },
+  {
+   "id": "structure",
+   "paragraphs": [
+    "Rivalry is intense in economy and softer in premium and loyalty. Delta names United and American as network rivals, plus Alaska, JetBlue, Southwest and ultra-low-cost carriers Allegiant, Frontier and Spirit [13]. Ryanair's fare fell 4% in its first half on 6% traffic growth [11], showing price competition.",
+    "Supplier power is high: two airframe makers and few engine makers, with orders far above deliveries [14][7]. Buyer power is high in economy because fares are easy to compare, lower for premium and loyalty. The threat of substitutes is low for long-haul and moderate for short-haul rail and video calls.",
+    "Barriers to entry are high: aircraft scarcity, capital, and slots and gates controlled by the FAA and local coordinators [13]. Hub dominance and loyalty programs are the moats. Delta's American Express remuneration of $8.2 billion in 2025 and 60% of revenue from diversified streams show how large that moat has become [12]. Ryanair's moat is cost: 620 unencumbered aircraft and a BBB+ rating [11]. We did not find sourced global market shares."
+   ]
+  },
+  {
+   "id": "environment",
+   "paragraphs": [
+    "Politics is the dominant factor in 2026: the Hormuz closure and the war behind it hit Middle East airlines hardest, with IATA forecasting a $4.3 billion net loss and capacity down 4.4% there [2]. IAG cut Gulf-region capacity 19% and expects 2026 capacity slightly down [15].",
+    "Regulation shapes capacity and cost. In the U.S. the FAA allocates slots and the Department of Transportation oversees consumer rules [13]. IATA estimates CORSIA offsetting costs of $1.2 to $1.6 billion in 2026 and extra sustainable aviation fuel cost of $4.3 billion, only 0.8% of fuel used [2].",
+    "Technology helps costs and service. Southwest expects fleet-wide Starlink wifi installation by fall 2027 [8]. Delta uses AI to plan operations and runs partnerships on new aircraft concepts [13].",
+    "Emerging risks are supply chains and labor. About 20% of Delta's employees are unionized, and contracts reset pay in steps [13]. Aircraft and engine supply is still tight [7]."
+   ]
+  },
+  {
+   "id": "economics",
+   "paragraphs": [
+    "Airline economics are thin-margin and operationally leveraged. Damodaran's U.S. air transport group shows a 24.79% gross margin, 5.68% operating margin and 2.51% net margin, with ROE of 14.19% (January 2026) [6][16]. IATA expects a global 2026 net margin of 2.0% and ROIC of 4.3% against an 8.5% cost of capital [2].",
+    "Costs are mostly fixed once a flight is scheduled, so load factor and fares drive profit. IATA forecasts total operating expenses of $1.117 trillion, up 13%, on revenue up 9.4%, with non-fuel costs up only 4.0% [2]. The fuel shock explains the gap: fuel is forecast at $350 billion, 31.4% of costs [2].",
+    "Capital intensity is high. Delta's capex was $4.5 billion in 2025, free cash flow $4.6 billion, adjusted net debt $14.3 billion and after-tax ROIC 12.0% [12]. In Q3 2026, United's free cash flow was negative $1.84 billion [3], and Southwest had 1.9x gross leverage [8]. Ryanair's H1 FY27 profit after tax was EUR2.15 billion, down 15%, with operating costs up 10% [11]."
+   ]
+  },
+  {
+   "id": "earnings",
+   "paragraphs": [
+    "Revenue is the strength; fuel erased earnings. United's Q3 revenue rose 17.4% to $17.9 billion, but fuel rose to $3.90 per gallon from $2.43 and adjusted EPS was $2.54 [3]. Delta's non-GAAP operating margin was 9.4% and EPS $1.72; its full-year EPS guide is $5.10 to $5.60 with a pre-tax profit of about $4.5 billion after $6 billion of extra fuel [4].",
+    "American reported a record $16.34 billion of revenue but guides a Q4 adjusted loss of $0.50 to $1.10 a share on fuel near $4.70, and a full-year loss of $1.00 to $1.60 with fuel headwinds above $7 billion [5]. Southwest guides full-year adjusted EPS of $2.60 to $2.85 and Q4 of $0.55 to $0.80, assuming $4.553 fuel [8].",
+    "In Europe, IAG's Q3 operating profit fell to EUR1.73 billion from EUR2.05 billion, but it kept a 2026 operating margin target of at least 12% [15]. Ryanair withheld meaningful FY27 profit guidance [11]. We could not find sourced consensus estimates or revision trends for the group. Our read: the market is anchored on fuel, and the gap between guided Q4 results is wide, so estimates are likely to remain unstable."
+   ]
+  },
+  {
+   "id": "valuation",
+   "paragraphs": [
+    "We did not find a sourced forward P/E or free cash flow yield for the group, so we rely on structural data. Damodaran's January 2026 U.S. air transport EV/EBITDA was 7.58x for firms with positive EBITDA (9.99x for all firms) and EV/EBIT 19.32x [17]. High EV/EBIT on low EBIT shows how thin operating profit is.",
+    "Earnings, not multiples, drive the story. Delta guides full-year EPS of $5.10 to $5.60  [4]. Delta's 2025 adjusted EPS was $5.82 [12], so 2026 guidance sits below last year's level. American guides a loss [5].",
+    "Our view: airlines trade on mid-cycle earnings power, and with the 2026 ROIC forecast at 4.3% against an 8.5% cost of capital [2], the group is not earning its cost of capital this year. Valuation looks attractive only if fuel normalizes and fares hold; priced for that outcome, it leaves little cushion if fuel stays near $4.50 per gallon [8]."
+   ]
+  },
+  {
+   "id": "positioning",
+   "paragraphs": [
+    "Airline stocks have not recovered. The U.S. Global Jets ETF (JETS), which holds airlines, had net assets of $846.68 million, a 2.17% year-to-date return and an 8.50% one-year return at the 3 Dec 2026 close of $28.94, with a 0.60% expense ratio [18]. The comparison category returned 13.30% year to date and 45.64% over one year [18], so airlines have lagged.",
+    "The fuel shock was the trigger. Gulf Coast jet fuel averaged $3.91 per gallon from March to May, about double the start of the year [1], and the 28 Oct FOMC hold at 3.75% to 4.00% leaves no rate tailwind [10].",
+    "Fundamental momentum is mixed: record revenue and demand at United and Southwest [3][8] against guided losses at American [5], and the TSA's peak day was below last year's record [9]. We did not find sourced data on short interest, institutional flows or breadth for the group, so we draw no conclusion on positioning beyond the fund's lagging return."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "Jet fuel prices and production after the Strait of Hormuz closure (Today in Energy)",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "2026-06-08",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67764"
+  },
+  {
+   "n": 2,
+   "title": "Middle East disruptions, high fuel prices halve airline industry profitability (press release 26)",
+   "publisher": "IATA",
+   "date": "2026-06-07",
+   "url": "https://www.iata.org/en/pressroom/2026-releases/06-07-middle-east-disruptions-high-fuel-prices-halve-airline-industry-profitability/"
+  },
+  {
+   "n": 3,
+   "title": "United delivers record 17% revenue growth in Q3 and expects record Q4 revenue growth",
+   "publisher": "United Airlines",
+   "date": "2026-10-20",
+   "url": "https://finviz.com/news/404790/united-delivers-record-17-revenue-growth-in-q3-and-expects-record-q4-revenue-growth-underpinned-by-accelerating-customer-investments"
+  },
+  {
+   "n": 4,
+   "title": "Delta Air Lines announces September quarter 2026 financial results",
+   "publisher": "Delta Air Lines",
+   "date": "2026-10-09",
+   "url": "https://news.delta.com/delta-air-lines-announces-september-quarter-2026-financial-results?lv=true"
+  },
+  {
+   "n": 5,
+   "title": "American Airlines Q3 2026: record revenue swamped by a 67.5% fuel surge",
+   "publisher": "24/7 Wall St. (summarising American Airlines results)",
+   "date": "2026-10-22",
+   "url": "https://247wallst.com/cards/american-airlines-group-q3-2026-earnings-aal-01m5hmj47wkydhrpta3x56pqrw"
+  },
+  {
+   "n": 6,
+   "title": "Margins by sector (US), Air Transport",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+  },
+  {
+   "n": 7,
+   "title": "Global Outlook for Air Transport, June 2026",
+   "publisher": "IATA Economics",
+   "date": "2026-06",
+   "url": "https://www.iata.org/en/iata-repository/publications/economic-reports/global-outlook-for-air-transport-june-2026/"
+  },
+  {
+   "n": 8,
+   "title": "Southwest Airlines reports third quarter 2026 results",
+   "publisher": "Southwest Airlines",
+   "date": "2026-10-21",
+   "url": "https://finviz.com/news/405898/southwest-airlines-reports-third-quarter-2026-results-record-revenue-performance-drives-year-over-year-margin-expansion"
+  },
+  {
+   "n": 9,
+   "title": "TSA screens over three million people Sunday after Thanksgiving, its busiest day this year",
+   "publisher": "Travelers Today",
+   "date": "2026-12-01",
+   "url": "https://www.travelerstoday.com/articles/61555/20261201/tsa-screens-over-three-million-people-sunday-after-thanksgiving-its-busiest-day-this-year.htm"
+  },
+  {
+   "n": 10,
+   "title": "Federal Reserve press release, FOMC statement, 28 October 2026",
+   "publisher": "Federal Reserve Board",
+   "date": "2026-10-28",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+  },
+  {
+   "n": 11,
+   "title": "Ryanair H1 PAT falls 15% to EUR2.15bn as unhedged oil doubles, traffic grows 6% at lower fares",
+   "publisher": "Ryanair Holdings",
+   "date": "2026-11-02",
+   "url": "https://corporate.ryanair.com/news/ryanair-h1-pat-falls-15-to-e2-15bn-as-unhedged-oil-doubles-traffic-grows-6-at-lower-fares/"
+  },
+  {
+   "n": 12,
+   "title": "Delta Air Lines announces December quarter and full year 2025 financial results",
+   "publisher": "Delta Air Lines",
+   "date": "2026-01-13",
+   "url": "https://ir.delta.com/news/news-details/2026/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2025-Financial-Results/default.aspx"
+  },
+  {
+   "n": 13,
+   "title": "Delta Air Lines Form 10-K for the year ended 31 December 2025",
+   "publisher": "Delta Air Lines / SEC",
+   "date": "2026-02-10",
+   "url": "https://s2.q4cdn.com/181345880/files/doc_downloads/annual/2026/DAL-12-31-2025-10K.pdf"
+  },
+  {
+   "n": 14,
+   "title": "Airbus and Boeing report October 2026 commercial aircraft orders and deliveries",
+   "publisher": "Forecast International",
+   "date": "2026-11-10",
+   "url": "https://flightplan.forecastinternational.com/2026/11/10/airbus-and-boeing-report-october-2026-commercial-aircraft-orders-and-deliveries/"
+  },
+  {
+   "n": 15,
+   "title": "IAG reports margin of 18pc as quarterly revenue up 4.5pc to EUR9.74bn",
+   "publisher": "TravelExtra",
+   "date": "2026-11-07",
+   "url": "https://www.travelextra.ie/?p=158290"
+  },
+  {
+   "n": 16,
+   "title": "Return on equity by sector (US), Air Transport",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+  },
+  {
+   "n": 17,
+   "title": "Enterprise value multiples by sector (US), Air Transport",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+  },
+  {
+   "n": 18,
+   "title": "U.S. Global Jets ETF (JETS) quote and summary",
+   "publisher": "Yahoo Finance",
+   "date": "2026-12-03",
+   "url": "https://finance.yahoo.com/quote/JETS/"
+  }
+ ]
+}
