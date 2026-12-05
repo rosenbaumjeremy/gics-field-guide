@@ -1,0 +1,404 @@
+{
+ "code": "20104020",
+ "added": "2026-12-05",
+ "asOf": "2026-12-04",
+ "summary": "Makers of turbines, generators and large transformers are in a supercycle: orders are running far ahead of capacity. GE Vernova booked $29.3 billion of Q3 orders, up 96% organically, and holds a $197 billion backlog [1]. Siemens Energy ended fiscal 2026 with a record EUR164 billion backlog and guides a 14% to 16% margin for fiscal 2027 [3]. Transformer lead times run past two years [5]. The question we think matters is not demand but delivery: how fast factories can add output before the order boom is tested [1][5].",
+ "metrics": [
+  {
+   "label": "GE Vernova backlog",
+   "value": "$197B",
+   "context": "Up $20B in the quarter; management expects more than $200B in Q4; as of 30 Sep 2026",
+   "source": 1
+  },
+  {
+   "label": "GE Vernova gas turbine backlog plus slot reservations",
+   "value": "122 GW",
+   "context": "Backlog 64 GW, reservations 58 GW; at least 130 GW expected by end-2026",
+   "source": 1
+  },
+  {
+   "label": "GE Vernova Q3 2026 adjusted EBITDA margin",
+   "value": "15.4%",
+   "context": "Up 730 basis points; Power segment margin 21.4%; revenue $12.6B, up 27%",
+   "source": 1
+  },
+  {
+   "label": "Siemens Energy order backlog",
+   "value": "EUR164B",
+   "context": "Book-to-bill 1.54; FY2026 orders EUR68.1B, up 18.8%; year to 30 Sep 2026",
+   "source": 3
+  },
+  {
+   "label": "Siemens Energy FY2027 margin guide",
+   "value": "14% to 16%",
+   "context": "Profit before special items; FY2026 was 12.4%; 2030 target 20% to 22%",
+   "source": 3
+  },
+  {
+   "label": "Power transformer lead time",
+   "value": "128 weeks",
+   "context": "Generator step-up units 144 weeks; Wood Mackenzie Q2 2025 survey",
+   "source": 5
+  },
+  {
+   "label": "U.S. planned capacity additions, 2026",
+   "value": "86 GW",
+   "context": "Record; 53 GW in 2025; only 6.3 GW is gas; EIA, 20 Feb 2026",
+   "source": 6
+  },
+  {
+   "label": "Electrical equipment operating margin (Damodaran)",
+   "value": "10.90%",
+   "context": "112 global firms, broad group; net margin 0.94%; forward P/E 29.6; January 2026",
+   "source": 9
+  }
+ ],
+ "watch": [
+  "Delivery, not orders, is the constraint: GE Vernova expects gas equipment backlog plus slot reservations of at least 130 GW by year-end [1].",
+  "Slot reservations are not orders: GE Vernova warns some counterparties may not place orders equal to the value of their agreements [2], and its reservations fell from 63 GW to 58 GW in Q3 [1].",
+  "Siemens Energy's Q4 order growth slowed to 5.2% and Gas Services booked only about 2 GW, which management called timing [3].",
+  "Transformers stay tight: Wood Mackenzie sized the 2025 shortage at about 30% for power transformers, with lead times of 128 to 144 weeks [5].",
+  "Power demand growth is real but modest in the U.S. forecast: EIA expects generation up about 2.6% to 2.7% in 2026 and 1.2% in 2027 [7]."
+ ],
+ "bellwethers": [
+  "GE Vernova",
+  "Siemens Energy",
+  "Mitsubishi Heavy Industries",
+  "Hitachi",
+  "Doosan Enerbility",
+  "Hyundai Electric"
+ ],
+ "basics": {
+  "intro": "These companies build the large machines that make and move electricity: gas and steam turbines, generators, large power transformers, switchgear and grid equipment. Customers are utilities, independent power producers and, increasingly, data-centre developers. Revenue comes from selling equipment and then, over decades, from servicing it. Orders take years to deliver, so a backlog is the key indicator. Smaller electrical products such as cables, motors and lighting sit in Electrical Components & Equipment, and the utilities that run power plants sit in Utilities.",
+  "products": [
+   {
+    "name": "Gas turbines",
+    "what": "Engines that burn natural gas to spin a generator. Combined-cycle plants add a steam turbine to reuse the exhaust heat and raise efficiency.",
+    "examples": "GE Vernova HA turbines, Siemens Energy and Mitsubishi large gas turbines"
+   },
+   {
+    "name": "Steam turbines and generators",
+    "what": "Machines that convert steam into electricity in coal, nuclear and combined-cycle plants, plus the generators attached to them.",
+    "examples": "GE Vernova steam power, Mitsubishi thermal and nuclear systems, Doosan Enerbility"
+   },
+   {
+    "name": "Large power transformers",
+    "what": "Step voltage up and down so electricity can travel over long distances. Each is custom-built and takes years to make.",
+    "examples": "Hitachi Energy, Siemens Energy, GE Vernova's Prolec GE"
+   },
+   {
+    "name": "Switchgear and grid equipment",
+    "what": "Equipment that switches, protects and controls the grid, including high-voltage circuit breakers and substations.",
+    "examples": "Siemens Energy Grid Technologies, GE Vernova Electrification"
+   },
+   {
+    "name": "Aftermarket service",
+    "what": "Long-term service agreements, parts and upgrades on installed turbines. This is steadier and higher-margin than new equipment.",
+    "examples": "GE Vernova gas turbine services, Siemens Energy Gas Services"
+   },
+   {
+    "name": "Wind turbines",
+    "what": "Machines for onshore and offshore wind farms. Some of these makers also sell them, though margins have been weak.",
+    "examples": "GE Vernova Wind, Siemens Gamesa"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Backlog",
+    "meaning": "Orders signed but not yet delivered and recognised as revenue. For makers with multi-year build times, it shows revenue years ahead."
+   },
+   {
+    "term": "Slot reservation agreement",
+    "meaning": "A deposit that reserves a place in a maker's production queue before a firm order. It signals demand but can be cancelled."
+   },
+   {
+    "term": "Book-to-bill",
+    "meaning": "Orders received divided by revenue in the period. Above 1.0 means the backlog is growing."
+   },
+   {
+    "term": "Combined-cycle gas turbine (CCGT)",
+    "meaning": "A power plant that uses gas turbine exhaust to make steam for a second generator, getting more electricity from the same fuel."
+   },
+   {
+    "term": "Installed base",
+    "meaning": "The fleet of machines already operating. It generates service revenue for decades."
+   },
+   {
+    "term": "Long-term service agreement (LTSA)",
+    "meaning": "A contract in which the maker maintains a customer's turbine for many years for set fees, giving the maker predictable cash flow."
+   },
+   {
+    "term": "Lead time",
+    "meaning": "The wait from order to delivery. Long lead times give makers pricing power and extend the backlog."
+   },
+   {
+    "term": "Generator step-up transformer (GSU)",
+    "meaning": "The transformer that lifts a power plant's output to grid voltage. Every new plant needs one."
+   },
+   {
+    "term": "Capacity (GW)",
+    "meaning": "Power output a plant or order can deliver at full load. Used to count turbine orders and plant additions."
+   },
+   {
+    "term": "Percentage-of-completion revenue",
+    "meaning": "Revenue booked over the build period rather than at delivery. It smooths revenue but can delay the margin impact of price changes."
+   }
+  ],
+  "drivers": [
+   {
+    "name": "Electricity demand growth",
+    "how": "Data centres, electrification and industry raise the need for firm power and grid upgrades. Orders respond first; revenue follows years later."
+   },
+   {
+    "name": "Utility and grid capital spending",
+    "how": "Utilities plan multi-year grid and generation budgets. Higher budgets lift orders for transformers and switchgear."
+   },
+   {
+    "name": "Pricing and backlog quality",
+    "how": "When capacity is short, makers can raise prices and secure deposits. Margins rise as higher-priced backlog is delivered."
+   },
+   {
+    "name": "Factory capacity and supply chain",
+    "how": "Casting, forging and skilled labour limit output. Expansion adds cost first and revenue later."
+   },
+   {
+    "name": "Aftermarket service",
+    "how": "A larger installed base brings steady, high-margin service revenue that cushions cycles."
+   },
+   {
+    "name": "Policy and trade",
+    "how": "Tax credits, tariffs and rules on foreign equipment shift where and what customers buy and raise input costs."
+   }
+  ]
+ },
+ "fundamentals": {
+  "business": [
+   "The main revenue is equipment (gas and steam turbines, generators, transformers, switchgear) and the services that follow. GE Vernova's 2025 revenue was $38.1 billion, up 9%, with Power, Wind and Electrification segments [2]; Siemens Energy's FY2026 revenue was EUR44.2 billion across Gas Services, Grid Technologies, Transformation of Industry and Siemens Gamesa [3].",
+   "Customers are utilities, independent power producers, industrial plants and data-centre-related developers. GE Vernova's 10-K cites demand from hyperscalers and data centres for reliable, dispatchable power [2]. Orders are lumpy and concentrated in a few large projects.",
+   "Principal costs are metals and castings, skilled labour, engineering, warranty and supply-chain logistics. Copper tariffs of up to 50% and wider steel and aluminium duties raise input costs for grid equipment, according to Wood Mackenzie's analysis [5].",
+   "Pricing power comes from scarcity and installed-base lock-in. Wood Mackenzie reports power transformer prices up 77% since 2019, GSU transformers up 45% and some distribution classes up as much as 95% [5]. Service contracts on the installed base add recurring pricing power [2].",
+   "Major assets are plants, inventory and contract assets; liabilities include customer deposits and warranty provisions. GE Vernova had $94.4 billion of remaining performance obligations at 31 Dec 2025 and a gas turbine installed base of about 7,000 units [2]. Slot-reservation deposits are an unusual funding source [2].",
+   "The business is capital-intensive in plants but asset-light in outcomes when deposits fund expansion. GE Vernova committed $6 billion of capex and $5 billion of R&D for 2025 to 2028 [1]. Transformer makers have announced nearly $2 billion of new North American capacity [5]."
+  ],
+  "overview": [
+   "We did not find a single sourced global market-size figure for this sub-industry, so we give none. Scale is visible at the leaders: GE Vernova's 2025 revenue was $38.1 billion [2], Siemens Energy's FY2026 revenue was EUR44.2 billion [3], and Mitsubishi Heavy's six-month revenue was 2,523.2 billion yen [8].",
+   "Main segments are gas and steam power, nuclear, grid equipment (transformers, switchgear), wind, and aftermarket service [3][2]. GE Vernova reports Power, Electrification and Wind; Siemens Energy reports Gas Services, Grid Technologies, Transformation of Industry and Siemens Gamesa [1][3].",
+   "Suppliers are forgings, castings, electrical steel, copper and electronics makers; customers are utilities and power developers, who in turn serve consumers and industry. Engineering, procurement and construction firms install the plants. GE Vernova says its installed base generates about 25% of the world's electricity [2].",
+   "The industry went through a long period of weak orders for fossil power and slow grid investment, then reversed as demand grew. Siemens Energy's profit before special items rose from EUR2.4 billion to EUR5.5 billion in a year [3], and GE Vernova's backlog reached $197 billion [1].",
+   "Production is concentrated in Europe, North America and Asia: GE Vernova has about 24,000 employees in Europe, 21,000 in the U.S. and 19,000 in Asia [2]. Mitsubishi Heavy is a Japanese leader [8]. U.S. transformer supply depends heavily on imports and expansion plans [5]."
+  ],
+  "competition": [
+   "GE Vernova lists Power competitors as Siemens Energy, Mitsubishi Power, Westinghouse, Framatome and Rolls-Royce; Electrification competitors as Hitachi Energy, Siemens Energy, Siemens, Schneider Electric, Mitsubishi Electric and others; and Wind competitors as Vestas, Siemens Gamesa, Nordex, Envision and Goldwind [2]. So the field is perhaps a dozen significant firms, with three or four in heavy gas turbines.",
+   "The three Western and Japanese leaders in large gas turbines are GE Vernova, Siemens Energy and Mitsubishi Heavy; GE Vernova's gas equipment backlog plus reservations is 122 GW [1], and Mitsubishi Heavy's orders rose 9.0% in six months to 3,612.5 billion yen group-wide [8]. We did not find a sourced global share table.",
+   "Heavy turbines are highly consolidated, an oligopoly in our reading, while transformers are more fragmented across regional and global makers [5]. Service is contested by independent shops but dominated by original makers.",
+   "Barriers to entry are very high: decades of engineering validation, forging and casting capacity, bank-grade guarantees and an installed base. Some competitors are government-supported and growing outside their home markets, particularly from China [2].",
+   "Economies of scale and learning matter in casting, testing and service networks. GE Vernova's installed base of about 7,000 gas turbines, with about 1,800 under long-term service agreements and about 10 years average remaining contract life, shows scale in service [2].",
+   "Equipment is differentiated by efficiency, reliability and delivery slot, not commodity-priced, although lead times are the key selling point right now [5][1]. Siemens Energy and GE Vernova both report record margins [1][3].",
+   "With demand above capacity, makers hold the bargaining power: customers are paying slot-reservation deposits ahead of firm orders, which GE Vernova's 10-K describes [2]. Suppliers of castings and forgings hold power in the chain. Customers regain power only if orders slow."
+  ],
+  "drivers": [
+   "Revenue growth follows power demand, grid build-out, fleet ageing and policy. EIA forecasts record U.S. generation in 2026, up about 2.6% to 2.7%, driven by commercial-sector demand, and 1.2% growth in 2027 [7]. Over half of U.S. distribution transformers, about 40 million units, are past their expected service life [5].",
+   "Operating margins depend on pricing, mix toward services and the grid, and factory absorption. GE Vernova's Power segment EBITDA margin was 21.4% and Electrification's 19.1% in Q3, while Wind was 2.6% [1]. Siemens Energy's Gas Services margin was 16.4% and Gamesa's 0.1% [3].",
+   "Key costs are metals, labour and logistics. Tariffs add: copper up to 50% and wide steel and aluminium duties raise equipment costs, per Wood Mackenzie [5]. Siemens Energy and GE Vernova both increased capacity spending [1][3].",
+   "Interest-rate sensitivity is moderate for the makers but high for buyers' project finance. The Fed held at 3.75% to 4.00% on 28 Oct 2026 with two dissents favouring a hike [13].",
+   "Inflation affects metals and wages; GDP matters through power demand; unemployment matters little. Commodity prices matter through copper and steel costs [5]. Gas prices influence which plants customers order.",
+   "The industry is cyclical, but the current phase has a secular backbone: grid replacement and power demand growth. A large backlog and service tail (about 10 years average remaining contract life on GE Vernova's service base) make it more defensive than past cycles [2]."
+  ],
+  "financials": [
+   "Growth is strong: GE Vernova's Q3 revenue rose 27% and orders 96% organically [1]; Siemens Energy's FY2026 revenue rose 15.5% on a comparable basis and net income reached EUR4,129 million from EUR1,685 million [3]. Mitsubishi Heavy's six-month revenue rose 19.4% [8].",
+   "Damodaran's January 2026 data for the broad electrical equipment industry (112 firms) show a 31.82% gross margin, 10.90% operating margin and 0.94% net margin [9]. Leaders are running higher: GE Vernova's Q3 adjusted EBITDA margin was 15.4% [1] and Siemens Energy's profit before special items margin was 12.4% [3].",
+   "Damodaran lists a pre-tax ROIC of 20.70% for electrical equipment [12]; we did not find a sourced ROE. Returns at the leaders are rising as backlog converts: Siemens Energy guides a 20% to 22% margin by fiscal 2030 [3].",
+   "Leverage is low. Damodaran shows debt at 10.72% of capital and a cost of capital of 8.99% for electrical equipment, with a beta of 1.25 [11]. Siemens Energy returned EUR3.1 billion in buybacks in FY2026 and plans up to EUR9 billion more through FY2030 [3].",
+   "Free cash flow is surging on rising margins and large order intake: GE Vernova raised its 2026 free cash flow guide to $16 billion to $17 billion from $11.5 billion to $12.5 billion [1]; Siemens Energy produced EUR8.8 billion of pre-tax free cash flow in FY2026 [3].",
+   "Capex is rising: GE Vernova's commitment is $6 billion of capex and $5 billion of R&D from 2025 to 2028 [1]. Siemens Energy is building a $150 million transformer plant in Charlotte for production in early 2027, and Hitachi Energy over $1 billion of North American expansions [5].",
+   "Valuations are rich: Damodaran's January 2026 table shows electrical equipment at 29.61 times forward earnings against 80.04 trailing, with a PEG of 2.50 [10]. Sector multiples for the S&P 500 Industrials were 21.3 times forward on 20 Nov 2026 [4]."
+  ],
+  "risks": [
+   "Policy is a double-edged risk. Tariffs on copper, steel and aluminium raise costs, and phase-downs of renewable tax credits and foreign-entity rules change which equipment gets ordered, according to Wood Mackenzie [5]. Rules on gas-plant emissions and grid interconnection also matter.",
+   "Technology could shift demand mix: batteries, small modular reactors and efficiency gains in AI chips could reduce growth in firm-power needs. We treat this as judgement. EIA's 2026 additions plan is 86 GW, of which 24 GW is battery storage and only 6.3 GW gas [6].",
+   "Demographics matter through the skilled-labour shortage in factories and an ageing utility workforce; over half of U.S. distribution transformers are past service life [5]. Population growth matters little to near-term orders.",
+   "Customer behaviour is changing: hyperscalers now sign multi-year slot reservations and fund capacity. GE Vernova warns some counterparties may not convert reservations into orders [2], and reservations fell from 63 GW to 58 GW in Q3 [1].",
+   "New competitors are emerging, particularly Asian makers: GE Vernova's 10-K says some competitors are government-supported and expanding outside home markets, and lists Chinese wind makers Envision and Goldwind [2]. Wood Mackenzie says U.S. restrictions on Chinese bulk power equipment may worsen the transformer shortage [5].",
+   "Supply chain and geopolitics are central: castings, forgings and electrical steel are scarce and tariffed [5]. Siemens Energy's Q4 Gas Services bookings of about 2 GW were attributed to timing [3], so one weak quarter does not yet signal a slowdown.",
+   "Substitutes include batteries, solar and wind rather than gas, and demand-side efficiency. EIA expects 43.4 GW of U.S. solar and 24 GW of storage in 2026 against 6.3 GW of gas [6], though grid and service equipment benefits either way."
+  ],
+  "horizon": {
+   "opportunities": [
+    "Grid and generation demand: Siemens Energy guides fiscal 2027 revenue growth of 14% to 16% and Grid Technologies growth of 22% to 24% [3].",
+    "A multi-year backlog: GE Vernova's $197 billion backlog and Siemens Energy's EUR164 billion give revenue visibility [1][3].",
+    "Aftermarket growth as the installed base expands, with service contracts averaging about 10 years remaining [2].",
+    "Replacement of ageing grid assets, with over half of U.S. distribution transformers past service life [5]."
+   ],
+   "threats": [
+    "Order slowdown or cancelled reservations, since slot reservation agreements are not binding orders [2].",
+    "Tariffs, metals prices and tax-policy changes raising costs and altering customer plans [5].",
+    "Capacity expansion by competitors, including state-backed Chinese makers, eroding pricing power [2].",
+    "Faster growth in batteries, solar and wind reducing gas turbine share of new capacity [6]."
+   ],
+   "assessment": "Our read is that the next three to five years are defined by conversion, not demand. Backlogs of $197 billion at GE Vernova and EUR164 billion at Siemens Energy are largely sold, with margin targets such as Siemens Energy's 20% to 22% by fiscal 2030 resting on delivering them [1][3]. Constraints in castings, forgings and transformers should keep pricing firm [5]. The main risks are order cancellations, tariff-driven cost inflation and a rise in competition as expansions come online [2][5]. Because backlog is deposit-backed and service income recurs, we think the industry is more resilient than past power-equipment cycles, though multiples already price in much of this [10]."
+  }
+ },
+ "sections": [
+  {
+   "id": "macro",
+   "paragraphs": [
+    "Heavy electrical equipment is driven less by the business cycle than by the multi-year capital plans of utilities and power developers, but the macro backdrop still matters. The Fed held the target range at 3.75% to 4.00% on 28 Oct 2026, saying inflation remains elevated, with two members dissenting in favour of a rise [13]. High rates raise the cost of financing new plants and grid projects, yet orders have kept coming.",
+    "Power demand is the macro variable that counts. EIA's November 2026 outlook expects U.S. electric power generation to reach a record in 2026, up about 2.6% to 2.7%, driven by commercial-sector demand, and to grow 1.2% in 2027 [7]. EIA's planned additions of 86 GW for 2026 are a record, up from 53 GW in 2025, though only 6.3 GW is gas-fired [6]. Tariffs and commodity costs act as a cost-side macro factor: Wood Mackenzie notes copper tariffs of up to 50% and wider steel and aluminium duties [5]. We think the cycle is secular at the moment, with rates a drag on project timing rather than demand."
+   ]
+  },
+  {
+   "id": "demand",
+   "paragraphs": [
+    "Structural demand comes from three sources: new generation, grid expansion and replacement of ageing equipment. GE Vernova says gas power plays a fundamental role supplying reliable power to support industrialisation, grid stability and rising electricity demand from hyperscalers and data centres [2]. Its gas equipment backlog plus slot reservations rose from 116 GW to 122 GW in Q3, with at least 130 GW expected by the end of 2026 [1].",
+    "The grid side is as strong. Wood Mackenzie reports U.S. demand for power transformers up 119% since 2019, for GSU transformers up 274% and for substation power transformers up 116%, with over half of the roughly 40 million U.S. distribution transformers past their expected service life [5]. GE Vernova's Electrification equipment backlog rose 60% in a year to $42.2 billion [1]. Siemens Energy's backlog is EUR164 billion with a book-to-bill ratio of 1.54 [3].",
+    "Demand is cyclical in orders but long-lived in service. We did not find a sourced global market-size estimate, so we do not give one. Our view is that demand is limited by supply for several years."
+   ]
+  },
+  {
+   "id": "structure",
+   "paragraphs": [
+    "Porter's five forces favour the incumbents right now. Rivalry is limited in heavy turbines: GE Vernova names Siemens Energy, Mitsubishi Power, Westinghouse, Framatome and Rolls-Royce in Power, and Hitachi Energy, Siemens Energy, Siemens, Schneider Electric and Mitsubishi Electric in Electrification [2]. The threat of new entrants is low because of engineering validation, capital and installed-base lock-in, though the 10-K says some competitors are government-supported and expanding outside home markets [2].",
+    "Buyer power is low while demand exceeds capacity; GE Vernova has been able to take slot-reservation deposits ahead of orders, and its Q3 reservations stood at 58 GW [1][2]. Supplier power is notable in castings, forgings and electrical steel [5]. The threat of substitutes comes from batteries, solar and wind rather than gas, but the grid equipment is needed under any mix [6].",
+    "Moats are installed bases and service contracts: GE Vernova has about 7,000 gas turbines installed, about 1,800 under long-term service agreements with about 10 years of average remaining life [2]. We did not find sourced market shares, so we do not quote them."
+   ]
+  },
+  {
+   "id": "environment",
+   "paragraphs": [
+    "Regulation and policy shape what is ordered. Wood Mackenzie says the 'One Big Beautiful Bill' phases down renewable investment and production tax credits and tightens foreign-entity-of-concern rules, while tariffs on copper, steel and aluminium widen and federal and state incentives support reshoring [5]. It also says restrictions on Chinese bulk power equipment may worsen the transformer shortage [5].",
+    "Technological factors cut both ways. Gas turbines face competition from solar and storage, with EIA expecting 43.4 GW of solar and 24 GW of batteries in 2026 against 6.3 GW of gas [6]. Yet reliability needs and AI-related load support firm power, and GE Vernova argues gas plays an essential role [2]. Wind carries more regulatory and policy risk and is loss-making: GE Vernova guides $400 million to $500 million of Wind segment EBITDA losses for 2026 [1].",
+    "Environmental and social factors include emissions rules, permitting and skilled-labour shortages. Capacity additions are being financed by makers: Siemens Energy $150 million in Charlotte, Eaton $340 million in South Carolina, Hitachi Energy over $1 billion [5]."
+   ]
+  },
+  {
+   "id": "economics",
+   "paragraphs": [
+    "Economics are improving sharply as pricing and services flow through. GE Vernova's Q3 adjusted EBITDA margin was 15.4%, up 730 basis points, with Power at 21.4%, Electrification at 19.1% and Wind at 2.6% [1]. Siemens Energy's FY2026 profit before special items margin was 12.4% (EUR5.5 billion against EUR2.4 billion a year earlier), with Gas Services at 16.4% and Grid Technologies at 18.9% [3]. Mitsubishi Heavy's group profit attributable to owners rose 76.9% in the six months to September 2026 [8].",
+    "Damodaran's January 2026 data for the broad electrical equipment industry show a 31.82% gross margin and a 10.90% operating margin, with pre-tax ROIC of 20.70% [9][12]. Leaders now exceed those on EBITDA margin, helped by operating leverage as volume rises on fixed plant [1].",
+    "Cash generation is the standout: GE Vernova guides 2026 free cash flow of $16 billion to $17 billion on revenue of $46.5 billion to $47.5 billion [1], and Siemens Energy generated EUR8.8 billion of pre-tax free cash flow [3]. Capital intensity is rising: GE Vernova plans $6 billion of capex and $5 billion of R&D across 2025 to 2028 [1]."
+   ]
+  },
+  {
+   "id": "earnings",
+   "paragraphs": [
+    "Guidance has been raised repeatedly. GE Vernova lifted its 2026 outlook in October to revenue of $46.5 billion to $47.5 billion, an adjusted EBITDA margin of 13.5% to 14.5% and free cash flow of $16 billion to $17 billion [1]. Siemens Energy guides fiscal 2027 comparable revenue growth of 14% to 16%, a 14% to 16% margin, net income of about EUR5 billion and free cash flow of about EUR10 billion, with a 2030 margin target of 20% to 22% [3].",
+    "FactSet shows S&P 500 earnings growth of 33.7% for CY2026 and 16.4% for CY2027, and the Industrials sector's Q3 aggregate EPS surprise was 7.2% [4]; we did not find sub-industry consensus figures. Revisions have been upward at the leaders, as the guidance raises show [1][3].",
+    "Our view differs from the narrative in one respect: the earnings path depends on delivery pace and pricing, not just orders. Siemens Energy's Q4 orders grew only 5.2% and Gas Services booked about 2 GW, which management called timing [3]. We would watch whether order growth normalises while backlog converts."
+   ]
+  },
+  {
+   "id": "valuation",
+   "paragraphs": [
+    "Valuations are high. Damodaran's January 2026 table shows electrical equipment at a 29.61 forward P/E and an 80.04 trailing P/E, with a PEG ratio of 2.50, across 112 broad-group firms [10]. FactSet shows the S&P 500 Industrials sector at 21.3 times forward earnings on 20 Nov 2026, versus 17.1 for the S&P 500, which is below its 5-year average of 19.8 and 10-year average of 19.1 [4]. These are group and sector figures, not heavy-equipment-only.",
+    "We did not find sourced forward multiples for GE Vernova or Siemens Energy alone, so we do not quote them. Our read is that prices embed several years of backlog conversion and margin gains: for example, Siemens Energy targets a 20% to 22% margin by 2030 from 12.4% now [3]. A free-cash-flow yield cannot be computed here without a sourced price. The risk is that expectations are high while order growth slows [3]."
+   ]
+  },
+  {
+   "id": "positioning",
+   "paragraphs": [
+    "Positioning is crowded in the sector's best-known names. The Industrial Select Sector SPDR ETF (XLI) held $31.5 billion across 83 holdings on 3 Dec 2026, with GE Vernova at 4.10% of the fund, the fourth-largest weight, and Eaton at 2.53% [14]. XLI's year-to-date NAV return was 8.82% to 31 Oct 2026 [14].",
+    "At index level, FactSet shows the S&P 500 price down 6.2% since 30 Sep 2026 while forward EPS estimates rose 4.4% [4]. We did not find short-interest or ETF-flow data for this sub-industry. Qualitatively, the group has been a momentum leader tied to AI-driven power demand, and the order pause at Siemens Energy in Q4 [3] and fewer slot reservations at GE Vernova [1] are the kind of datapoints that can move positioning quickly."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "GE Vernova Reports Third Quarter 2026 Results (Form 8-K press release)",
+   "publisher": "GE Vernova / SEC",
+   "date": "2026-10-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gevpressrelease3q26.htm"
+  },
+  {
+   "n": 2,
+   "title": "GE Vernova 2025 Annual Report (Form 10-K)",
+   "publisher": "GE Vernova",
+   "date": "2026-02",
+   "url": "https://www.gevernova.com/sites/default/files/gevernova_2025_form10-k.pdf"
+  },
+  {
+   "n": 3,
+   "title": "Earnings Release Q4 FY2026: Siemens Energy reports a record year and targets a margin of 20 to 22 percent by 2030",
+   "publisher": "Siemens Energy",
+   "date": "2026-11-11",
+   "url": "https://www.siemens-energy.com/us/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html"
+  },
+  {
+   "n": 4,
+   "title": "FactSet Earnings Insight, 20 November 2026",
+   "publisher": "FactSet",
+   "date": "2026-11-20",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+  },
+  {
+   "n": 5,
+   "title": "Transformers in 2026: Shortage, Scramble or Self-Inflicted Crisis?",
+   "publisher": "POWER Magazine (citing Wood Mackenzie)",
+   "date": "2026",
+   "url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/"
+  },
+  {
+   "n": 6,
+   "title": "New U.S. electric generating capacity expected to reach a record high in 2026",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "2026-02-20",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67205"
+  },
+  {
+   "n": 7,
+   "title": "Short-Term Energy Outlook: Electricity, Coal, Renewables, and Emissions",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "2026-11-10",
+   "url": "https://www.eia.gov/outlooks/steo/report/elec_coal_renew.php"
+  },
+  {
+   "n": 8,
+   "title": "Outline of FY2026 First 6 Months Financial Results",
+   "publisher": "Mitsubishi Heavy Industries",
+   "date": "2026-11-06",
+   "url": "https://www.mhi.com/finance/library/result/pdf/fy20262q/financial_results.pdf"
+  },
+  {
+   "n": 9,
+   "title": "Margins by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+  },
+  {
+   "n": 10,
+   "title": "PE Ratios by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+  },
+  {
+   "n": 11,
+   "title": "Cost of Capital by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html"
+  },
+  {
+   "n": 12,
+   "title": "Return on Capital by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+  },
+  {
+   "n": 13,
+   "title": "Federal Reserve issues FOMC statement, 28 October 2026",
+   "publisher": "Board of Governors of the Federal Reserve System",
+   "date": "2026-10-28",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+  },
+  {
+   "n": 14,
+   "title": "Industrial Select Sector SPDR Fund (XLI)",
+   "publisher": "State Street Investment Management",
+   "date": "2026-12-03",
+   "url": "https://www.ssga.com/us/en/intermediary/etfs/the-industrial-select-sector-spdr-fund-xli"
+  }
+ ]
+}

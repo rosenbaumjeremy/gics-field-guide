@@ -1,0 +1,405 @@
+{
+ "code": "20106015",
+ "added": "2026-12-05",
+ "asOf": "2026-12-04",
+ "summary": "Farm-equipment makers are at the bottom of a cycle that is starting to turn. Deere earned $4.86 billion in fiscal 2026 and guides $4.50 to $5.25 billion for fiscal 2027, with U.S. and Canadian large-ag industry sales expected up 5% to 15% [1]. CNH calls 2026 the North American trough [2], while AGCO cut its 2026 guidance on weak Europe and South America [3]. USDA sees 2026 net farm income down 11.8% to $143.6 billion [4], and farm loans cost about 7% to 7.5% [5]. We think 2027 is a recovery year for North America only.",
+ "metrics": [
+  {
+   "label": "Deere FY2026 net income",
+   "value": "$4.86B",
+   "context": "Fiscal 2027 guide $4.50B to $5.25B including a $0.25B to $0.40B pension charge; year ended 1 Nov 2026",
+   "source": 1
+  },
+  {
+   "label": "Deere Production & Precision Ag Q4 sales",
+   "value": "-15%",
+   "context": "$4.02B, operating margin 10.1% vs 12.7% a year earlier; guided up 5% to 15% in FY2027",
+   "source": 1
+  },
+  {
+   "label": "CNH Agriculture adjusted EBIT margin, Q3 2026",
+   "value": "6.0%",
+   "context": "Sales $2.91B, down 2%; full-year margin guide 5.1% to 5.4%; helped by tariff refunds",
+   "source": 2
+  },
+  {
+   "label": "AGCO 2026 adjusted operating margin guide",
+   "value": "about 7.0%",
+   "context": "Net sales guide $9.8B to $10.0B; Q3 sales down 8.6%; guidance dated 29 Oct 2026",
+   "source": 3
+  },
+  {
+   "label": "U.S. net farm income, 2026 forecast",
+   "value": "$143.6B",
+   "context": "Down 11.8% from 2025; net cash farm income $163.4B; USDA ERS, 2 Dec 2026",
+   "source": 4
+  },
+  {
+   "label": "Farm real estate loan rate",
+   "value": "about 7%",
+   "context": "Operating loans about 7.5%, well above 20-year averages; Kansas City Fed, 12 Nov 2026",
+   "source": 5
+  },
+  {
+   "label": "Machinery industry operating margin (Damodaran)",
+   "value": "16.78%",
+   "context": "105 global firms, broad machinery group, pre-tax and pre-stock-compensation; net margin 10.58%; January 2026",
+   "source": 7
+  },
+  {
+   "label": "S&P 500 Industrials forward P/E",
+   "value": "21.3x",
+   "context": "S&P 500 at 17.1x; sector, not sub-industry; FactSet, 20 Nov 2026",
+   "source": 6
+  }
+ ],
+ "watch": [
+  "Large-ag recovery timing: Deere guides U.S. and Canada large-ag industry sales up 5% to 15% in fiscal 2027, but says the outlook carries a wider range of outcomes [1].",
+  "Dealer inventory: CNH expects dealer stock to fall further in Q4 and is spending about $50 million this year clearing aged equipment [2].",
+  "Europe and Brazil: AGCO's Q3 sales fell 19.1% in Europe and the Middle East and 15.4% in Latin America, and Brazil combine sales fell 38% in nine months [3].",
+  "Farm cash flow: USDA forecasts net farm income down 11.8% in 2026 and farm debt up 4.8% to $606.7 billion [4].",
+  "Tariff refunds are a one-off lift: CNH and AGCO both booked refunds after the Supreme Court ruling, and AGCO says some could be repaid if the government wins its appeal [2][3]."
+ ],
+ "bellwethers": [
+  "Deere",
+  "CNH",
+  "AGCO",
+  "Kubota",
+  "CLAAS",
+  "Toro",
+  "Lindsay",
+  "Titan International"
+ ],
+ "basics": {
+  "intro": "These companies build the machines that plant, spray and harvest crops: tractors, combines, sprayers, planters and irrigation systems. Customers are farmers and contractors, who buy through independent dealers, often with financing from the maker's own finance arm. Revenue comes from new machines, used equipment, parts and service, and increasingly precision-technology subscriptions. GICS puts the whole farm-machinery business here. Construction and mining machines sit in Construction Machinery & Heavy Transportation Equipment, and fertilizer and seed companies sit in Materials and Consumer Staples.",
+  "products": [
+   {
+    "name": "Tractors",
+    "what": "General-purpose power units sold in sizes from garden tractors to machines of several hundred horsepower. They pull planters, tillage tools and carts.",
+    "examples": "John Deere 8 series, Case IH Magnum, Massey Ferguson, Kubota compact tractors"
+   },
+   {
+    "name": "Combines and harvesting",
+    "what": "Large machines that cut, thresh and clean grain in one pass. A single combine can cost several hundred thousand dollars.",
+    "examples": "John Deere X9, CNH Axial-Flow, CLAAS Lexion"
+   },
+   {
+    "name": "Planting, spraying and tillage",
+    "what": "Implements and self-propelled sprayers that place seed and apply crop protection. Precision features adjust the rate field by field.",
+    "examples": "Deere See & Spray, Case IH sprayers, Great Plains planters"
+   },
+   {
+    "name": "Precision technology",
+    "what": "GPS guidance, sensors, software and connectivity that raise yields and cut input costs. Some features are sold as subscriptions.",
+    "examples": "Deere Operations Center, Trimble-based CNH tools, AGCO PTx"
+   },
+   {
+    "name": "Parts, service and used equipment",
+    "what": "Replacement parts, repair work and trade-ins. This revenue is steadier than new-machine sales.",
+    "examples": "Dealer parts counters, certified used programs"
+   },
+   {
+    "name": "Customer financing",
+    "what": "Captive finance arms lend to buyers and to dealers who hold inventory. Loan interest is a profit line and a sales tool.",
+    "examples": "John Deere Financial, CNH Capital, AGCO Finance"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Large ag vs small ag",
+    "meaning": "Large ag means high-horsepower tractors and combines for row-crop farms. Small ag means compact tractors and equipment for smaller farms and rural owners. The two cycles often differ."
+   },
+   {
+    "term": "Cyclical trough",
+    "meaning": "The low point of the equipment cycle, when farmers delay replacing machines. Makers cut output to avoid building stock, which squeezes margins."
+   },
+   {
+    "term": "Dealer inventory (channel stock)",
+    "meaning": "Machines dealers hold unsold. Makers record a sale when they ship to a dealer, so when dealers cut stock, maker revenue falls faster than retail demand."
+   },
+   {
+    "term": "Retail sales vs shipments",
+    "meaning": "Retail sales are machines sold to farmers. Shipments are machines sold to dealers. The gap tells you whether the channel is filling or emptying."
+   },
+   {
+    "term": "Factory absorption",
+    "meaning": "How well fixed plant costs are spread across output. Lower production means higher cost per machine and lower margins."
+   },
+   {
+    "term": "Net farm income",
+    "meaning": "USDA's broad measure of farm profit. It drives how much farmers can spend on machinery."
+   },
+   {
+    "term": "Captive finance",
+    "meaning": "The maker's lending arm. It earns interest, supports sales and carries credit risk that rises when farm incomes fall."
+   },
+   {
+    "term": "Precision agriculture",
+    "meaning": "Using GPS, sensors and software so machines apply seed, fertilizer and chemicals only where needed. It raises the value per machine and can create recurring revenue."
+   },
+   {
+    "term": "Right to repair",
+    "meaning": "The push to let farmers and independent shops fix machines using the same software and tools as dealers. It threatens dealer service income."
+   },
+   {
+    "term": "Used-equipment values",
+    "meaning": "Resale prices of older machines. When they are weak, trade-in values fall and new sales get harder."
+   }
+  ],
+  "drivers": [
+   {
+    "name": "Farm income",
+    "how": "When crop prices and government payments leave farmers with cash, they replace machines. When income falls, they repair old equipment and delay purchases, and orders drop sharply."
+   },
+   {
+    "name": "Interest rates and farm credit",
+    "how": "Machines are bought with loans, so higher borrowing costs raise the real cost of a purchase and can delay it. Lower rates help affordability and the captive finance arm's volumes."
+   },
+   {
+    "name": "Dealer inventory cycle",
+    "how": "Makers over-ship in good years and then cut production while dealers work stock down. This makes maker revenue swing by more than farmer demand."
+   },
+   {
+    "name": "Regional mix",
+    "how": "North America, Europe and Brazil run on different cycles with different crop prices, currencies and credit. A weak region can cancel gains in another."
+   },
+   {
+    "name": "Technology and pricing",
+    "how": "Precision features let makers charge more per machine and sell software. Margins rise if farmers pay for the yield gains."
+   },
+   {
+    "name": "Tariffs and input costs",
+    "how": "Steel, components and cross-border parts add cost, and retaliation can hit farm exports. The effect shows up in cost of sales and in farmers' crop prices."
+   }
+  ]
+ },
+ "fundamentals": {
+  "business": [
+   "The main revenue stream is new equipment: tractors, combines, sprayers and planters sold through dealers. Deere's fiscal 2026 total was $47.7 billion, of which Production & Precision Ag, Small Ag & Turf and Construction & Forestry are the equipment segments [1]. Parts, service, used equipment and finance interest add steadier income [11].",
+   "Customers are farmers, ranchers, contractors and landowners. Deere sells through about 2,050 independent dealer locations in the U.S. and Canada, roughly 1,600 of them selling agricultural equipment, and through distributors in more than 100 other countries. Some compact products also sell at Home Depot and Lowe's [11].",
+   "The principal costs are steel and other materials, purchased components, labor, and research and development. Plant costs are largely fixed, so lower output lifts the cost per machine; AGCO blamed its Q3 margin drop mainly on lower sales and lower factory absorption [3].",
+   "Pricing power rests on brand, dealer coverage, technology and financing. Deere says its principal competitive factors include product performance, technology, quality, distribution, financing and service, and that brand recognition matters in North America [11]. CNH credited better pricing in Asia Pacific in Q3 [2].",
+   "Major assets are plants, inventory, receivables and, for Deere, a financial-services loan book that funds retail buyers and dealer inventories [11]. AGCO's inventories rose to $3.0 billion at 30 Sep 2026 from $2.7 billion at the end of 2025 [3]. Liabilities include debt that funds the finance arms.",
+   "It is moderately capital-intensive: factories and R&D are heavy, but less so than power or rail. Deere guided about $1.5 billion of capital expenditure for fiscal 2027 against $4.5 billion to $5.5 billion of equipment operating cash flow [1]. The finance arms add a balance-sheet-heavy leg."
+  ],
+  "overview": [
+   "We did not find a single sourced global market-size figure for farm machinery, so we do not give one. Revenue scale is visible at the leaders: Deere $47.7 billion in fiscal 2026 [1], AGCO guiding $9.8 billion to $10.0 billion for 2026 [3], and CNH Agriculture with Q3 sales of $2.9 billion [2]. The market is cyclical rather than steadily growing.",
+   "Main segments are large ag (high-horsepower tractors, combines, sprayers), small ag and turf (compact tractors, mowers), and the parts, service and precision-technology layers [11]. CNH reports industry volumes separately for tractors under 140 horsepower, tractors over 140 horsepower and combines [2].",
+   "Suppliers are steel mills and component makers upstream; customers are farmers, whose spending depends on crop prices and credit. Dealers and captive finance arms sit in between. Deere says its equipment sells through independent dealers, with some used inventory supported by pools of funds [11].",
+   "The industry has moved from mechanical machines toward connected, software-driven equipment. Deere describes a technology stack with telematics linking owners, managers and dealers to machines in the field, and notes that technology companies and start-ups are entering as competitors [11].",
+   "Sales are spread across North America, Europe, South America and Asia Pacific. In Q3 2026 AGCO's North America sales rose 34.8% while Europe and the Middle East fell 19.1% and Latin America fell 15.4% [3]. Brazil and the U.S. Midwest are the key large-ag markets."
+  ],
+  "competition": [
+   "Deere lists its global competitors in agriculture and turf as AGCO, CLAAS, CNH, Kubota and Toro, plus short-line and specialty makers and regional players [11]. So there are five to six significant global makers and many smaller ones.",
+   "Deere is the largest by revenue on the figures we opened ($47.7 billion in fiscal 2026 across all segments) [1]. We did not find a sourced global market-share table, so we give no shares. In North America, Deere and CNH are the two largest tractor and combine brands in our reading.",
+   "The core is concentrated among a handful of large makers, but the wider market is fragmented because short-line and regional producers fill niches [11]. Large-ag combines and high-horsepower tractors are the most concentrated.",
+   "Barriers to entry are high for large machines: dealer networks, parts supply, brand trust, service coverage and financing take decades to build [11]. They are lower in compact equipment and attachments, and technology start-ups are testing the edges [11].",
+   "Economies of scale matter in plants, purchasing, R&D and parts distribution. Deere's 73,100 employees, global sales offices and dedicated finance arm show the scale that smaller rivals lack [11]. Fixed-cost absorption makes volume important to margins [3].",
+   "Large machines are differentiated by performance, technology and service rather than commodity-priced, although buyers compare price closely at the low end of the cycle. Deere cites technology, innovation and customer service among the competitive factors [11].",
+   "Dealers and big farm customers have some bargaining power, especially when channel inventories are high. CNH is funding clearance of aged inventory with about $50 million this year [2]. Suppliers have more power in specialised components and when tariffs lift input costs [3]."
+  ],
+  "drivers": [
+   "Revenue growth follows farm income, crop prices, government payments, replacement age of the fleet and credit. USDA forecasts 2026 net farm income down 11.8% to $143.6 billion, with crop-specialised farms' cash income higher and livestock lower [4]. Equipment sales lag these swings.",
+   "Operating margins depend on volume, price versus cost, mix and factory absorption. Deere's Production & Precision Ag margin fell to 10.1% in Q4 from 12.7% on a 15% sales drop [1]; AGCO's adjusted margin fell to 6.1% from 7.5% on lower sales [3].",
+   "Key cost variables are steel and components, labor, freight, warranty and tariffs, plus R&D for precision technology. CNH said about $62 million of gross tariff refunds in Q3, with most to be reinvested [2], showing how tariffs flowed through costs.",
+   "Rates matter a lot: machines are financed, and Kansas City Fed bankers report farm loan rates of about 7% for real estate and 7.5% for operating loans, well above 20-year averages [5]. The Fed held at 3.75% to 4.00% on 28 Oct, with two dissents favoring a hike [13].",
+   "Inflation lifts input costs and machine prices; unemployment and GDP matter less than farm-specific income. Commodity prices matter most through crop revenue, and fuel and fertilizer costs are a stated concern of farmers [5]. Fixed-price contracts rarely cover the cycle.",
+   "It is cyclical, with a secular technology overlay. Deere's FY2026 PPA sales fell 9% while Small Ag & Turf rose 15% and Construction & Forestry rose 22% [1], showing that segments do not move together. Precision technology is the secular growth leg."
+  ],
+  "financials": [
+   "Revenue and earnings swing with the cycle. Deere's FY2026 net sales and revenues rose 4% to $47.7 billion, but net income fell to $4.86 billion from $5.03 billion in FY2025 [1]. Q4 revenue fell 2% and diluted EPS slipped to $3.89 from $3.93 [1].",
+   "Damodaran's January 2026 data for the broad machinery industry (105 firms, not only farm machinery) show a 37.47% gross margin, 16.78% operating margin and 10.58% net margin [7]. Farm-equipment makers sit below this: CNH Agriculture's adjusted EBIT margin was 6.0% in Q3 [2].",
+   "Damodaran lists pre-tax ROIC of 32.6% for machinery [10], though that page's date notes are inconsistent. For the makers, returns are lower at the bottom of the cycle and higher at the peak. We did not find a sourced ROE for the sub-industry.",
+   "Leverage is moderate for the industrials but heavier with finance arms. Damodaran shows debt at 12.81% of capital for machinery and a 7.70% cost of capital [9]. Deere's financial-services segment, expected to earn about $0.9 billion in FY2027, carries the borrowing that funds loans [1].",
+   "Free cash flow is strong for leaders but cyclical. Deere guides fiscal 2027 equipment operations operating cash flow of $4.5 billion to $5.5 billion against about $1.5 billion of capex [1]. CNH recognises tariff refunds as received and reinvests most [2].",
+   "Capital expenditure is moderate. Deere's guidance of about $1.5 billion is roughly 3% of its $47.7 billion FY2026 revenue [1]. The plant base, R&D and software are the main investment areas [11].",
+   "Damodaran's January 2026 table shows machinery at a 24.06 forward P/E and 35.76 trailing P/E [8]. The S&P 500 Industrials sector traded at 21.3 times forward earnings on 20 Nov 2026 [6]. Trough earnings make trailing multiples look high."
+  ],
+  "risks": [
+   "Regulation is a live risk. On 8 Jul 2026 the FTC and five states settled their right-to-repair case with Deere: for 10 years it must give farmers and independent shops the same repair tools and software it gives dealers [12]. This weakens the dealer service moat and may lower margin on parts and service.",
+   "Technology is mostly an opportunity: autonomy, spraying that targets weeds and data services raise machine value [11]. The risk is that technology firms and start-ups, which Deere names as non-traditional competitors, capture the software margin [11]. AI's direct effect is still small.",
+   "Demographics matter slowly. Fewer, larger farms favour big machines, and an ageing farm population affects succession and credit. We did not find a sourced figure and treat this as a long-run background factor rather than a near-term driver.",
+   "Farmer behaviour is shifting toward repair, used machines and rental when income falls. USDA expects farm debt to rise $28.0 billion, or 4.8%, to $606.7 billion, which may make farmers reluctant to buy new [4]. The Kansas City Fed reports farm income declines slowing for a fourth quarter [5].",
+   "New competitors include technology-focused companies and start-ups, per Deere [11]. Kubota and Toro are named rivals in compact and turf equipment [11]. We found no sourced data on equipment-as-a-service models and treat them as small.",
+   "Geopolitics and trade are the largest external risk. The Supreme Court ruled in February 2026 that IEEPA does not authorise the tariffs imposed under it, but AGCO says refunds remain subject to review and appeal, and replacement tariffs face their own challenges [3]. Brazil's weak profitability and tight credit hit sales [3].",
+   "Substitutes are limited: farming needs machines, but older machines can be repaired and used longer, and custom operators and rental can replace purchases. The right-to-repair settlement makes extending machine life easier [12]."
+  ],
+  "horizon": {
+   "opportunities": [
+    "Replacement demand after a long trough: Deere expects U.S. and Canada large-ag industry sales up 5% to 15% in fiscal 2027 [1].",
+    "Precision technology and software can lift revenue per machine and create recurring income [11].",
+    "CNH expects margins to improve each quarter in 2027 and calls 2026 the North American trough [2].",
+    "Lower dealer inventories set up cleaner production-to-demand alignment, which supports factory absorption [2][3]."
+   ],
+   "threats": [
+    "Farm income is falling in 2026 and farm debt is rising, which limits how fast demand can recover [4].",
+    "High borrowing costs of around 7% to 7.5% on farm loans weigh on affordability [5].",
+    "Europe and South America remain weak: AGCO sees European demand challenged and Brazil tractor sales down 17% in nine months [3].",
+    "Right-to-repair rules and tariff uncertainty could squeeze service profits and costs [12][3]."
+   ],
+   "assessment": "Our read is that the next three to five years bring a North American recovery, not a global boom. Deere and CNH both point to the trough being behind them in large ag, and Deere guides fiscal 2027 PPA sales up 5% to 15% [1][2]. But farm income is falling, farm debt is rising, and credit is costly [4][5], so we expect recovery to be gradual and to depend on crop prices and rates. Europe and Brazil lag [3]. Over the longer run, precision technology and services should raise the share of profit that is not tied to unit sales, while right-to-repair rules push the other way on service margin [12]. We think margins can recover first through volume and factory absorption."
+  }
+ },
+ "sections": [
+  {
+   "id": "macro",
+   "paragraphs": [
+    "Farm machinery is late-cycle in reverse: it is near the bottom of a downturn that has run since 2024, and the macro backdrop is not yet a tailwind. The Fed held the federal funds rate at 3.75% to 4.00% on 28 Oct 2026, saying inflation remains elevated, and two members dissented in favour of a rise [13]. That keeps farm credit expensive: the Kansas City Fed reports average farm loan rates of about 7% for real estate and 7.5% for operating loans, well above 20-year averages [5].",
+    "Income is the stronger driver. USDA forecasts 2026 net farm income down 11.8% to $143.6 billion, with farm debt up 4.8% to $606.7 billion and the debt-to-asset ratio rising to 13.61% [4]. The Kansas City Fed says the decline in farm income has slowed for four straight quarters [5]. We read this as stabilisation, not recovery. Currency and trade policy add noise: the Supreme Court ruled in February 2026 that IEEPA does not authorise the tariffs imposed under it, and AGCO says refunds remain subject to review and appeal [3]."
+   ]
+  },
+  {
+   "id": "demand",
+   "paragraphs": [
+    "Long-run demand rests on the need to raise output per acre with fewer workers and less input. Precision technology is the main structural driver: Deere describes telematics that connect owners, managers and dealers to machines in the field and a technology stack built around its Smart Industrial model [11]. We did not find a sourced market-size figure for farm machinery, so we do not quote one.",
+    "Near-term demand is cyclical. In Q3 2026 industry volumes fell in nearly every region CNH tracks: North American tractors over 140 horsepower down 5%, under 140 horsepower down 12% and combines down 13%; South American tractors down 22% [2]. AGCO reports nine-month North American retail tractor sales down 9% and combines down 10%, with demand below mid-cycle levels [3]. Deere expects fiscal 2027 U.S. and Canada large-ag industry sales up 5% to 15%, small ag and turf flat, Europe flat to down 5% and South American tractors and combines flat to up 5% [1]. Demand is elastic to farm income and credit, and replacement is deferred easily, so recoveries start slowly and then accelerate."
+   ]
+  },
+  {
+   "id": "structure",
+   "paragraphs": [
+    "Porter's five forces point to a structurally decent industry. Rivalry is among a small set of global makers: Deere names AGCO, CLAAS, CNH, Kubota and Toro, plus short-line and regional makers [11]. The threat of new entrants is low in large machines, because dealer networks, parts, service and financing take decades to build; Deere sells through about 2,050 U.S. and Canadian dealer locations [11]. Technology start-ups are a rising but small threat [11].",
+    "Buyer power is moderate: farmers are numerous but price-sensitive at the bottom of the cycle, and dealers can resist stock. CNH is spending about $50 million this year clearing aged and discontinued inventory [2]. Supplier power is moderate and shows up in tariff-hit steel and components [3]. The threat of substitutes is limited: farmers can repair and keep old machines longer, which the Deere right-to-repair settlement of 8 Jul 2026 makes easier [12].",
+    "Pricing power rests on brand, technology and service. We did not find sourced market shares, so we describe moats qualitatively: Deere's dealer coverage, precision stack and captive finance are the widest in our view."
+   ]
+  },
+  {
+   "id": "environment",
+   "paragraphs": [
+    "Regulation and politics are active. On 8 Jul 2026 the FTC and five states settled their right-to-repair antitrust case against Deere: for 10 years it must provide farmers and independent repair shops the repair tools, software and manuals it gives dealers, and must not retaliate against customers who use them [12]. That is a political and legal shift that favours customers over dealer service income.",
+    "Trade policy is the other large factor. AGCO notes that the Supreme Court held in February 2026 that IEEPA does not authorise the tariffs imposed under it, that refunds remain subject to customs review and a pending government appeal, and that replacement tariffs face their own challenges [3]. CNH booked about $62 million of gross refunds in Q3 and expects about $70 million for the year, but says it will reinvest most [2]. Deere recorded $383 million of tariff recoveries in 2026, per its release [1].",
+    "Technological disruption runs mainly in the industry's favour so far: autonomy, targeted spraying and connectivity raise value per machine [11]. The emerging risk is that technology firms take software margin. Environmental rules on emissions and farm inputs matter but Deere says compliance did not have a material effect on its earnings [11]."
+   ]
+  },
+  {
+   "id": "economics",
+   "paragraphs": [
+    "Margins compress when volume falls. Deere's Production & Precision Ag operating margin fell to 10.1% in Q4 from 12.7% as sales dropped 15% to $4.02 billion, while Small Ag & Turf margin rose to 8.6% from 1.0% and Construction & Forestry slipped to 8.9% from 10.3% [1]. CNH Agriculture's adjusted EBIT margin was 6.0% in Q3, up 140 basis points, helped by tariff refunds [2]. AGCO's adjusted operating margin was 6.1% versus 7.5% [3].",
+    "Damodaran's January 2026 data for the broad machinery industry (105 firms) show a 37.47% gross margin and 16.78% operating margin [7], with pre-tax ROIC of 32.6% [10] and a 7.70% cost of capital [9]. These are industry-wide, not farm-specific, and the farm makers' trough margins are far lower. Operating leverage is high because plants are fixed-cost; AGCO attributed its margin fall to lower factory absorption [3].",
+    "Free cash flow is resilient at the leader: Deere guides fiscal 2027 equipment operating cash flow of $4.5 billion to $5.5 billion and about $1.5 billion of capex [1]. Capital intensity is moderate, and the finance arm adds balance-sheet risk when farm credit worsens."
+   ]
+  },
+  {
+   "id": "earnings",
+   "paragraphs": [
+    "Earnings are near trough and consensus expects a rebound. Deere's fiscal 2026 net income was $4.86 billion, down from $5.03 billion, and Q4 EPS of $3.89 was just below the year-earlier $3.93 [1]. For fiscal 2027 it guides net income of $4.50 billion to $5.25 billion, including a one-time non-cash pension settlement charge of $0.25 billion to $0.40 billion, so underlying earnings guidance is higher than the headline range suggests [1].",
+    "AGCO cut 2026 guidance to net sales of $9.8 billion to $10.0 billion and adjusted EPS of about $5.50, with a margin of about 7.0% [3]. CNH narrowed its agriculture margin range to 5.1% to 5.4% and expects 2026 to be the North American trough, with margins improving each quarter of 2027 [2]. We did not find sourced sub-industry consensus EPS, so we do not quote it. For context, FactSet shows S&P 500 earnings growth of 16.4% expected for calendar 2027, and the Industrials sector delivered a 7.2% aggregate EPS surprise in Q3 [6].",
+    "Our view differs mainly on timing: management ranges are wide, and we think the recovery is North America-first, with Europe and Brazil still weak [3]."
+   ]
+  },
+  {
+   "id": "valuation",
+   "paragraphs": [
+    "On trough earnings, multiples look high. Damodaran's January 2026 table shows machinery at a 35.76 trailing P/E and 24.06 forward P/E across 105 firms [8]. FactSet shows the S&P 500 Industrials sector at 21.3 times forward earnings on 20 Nov 2026, against 17.1 for the S&P 500, which itself is below its 5-year average of 19.8 and its 10-year average of 19.1 [6]. Those are sector, not sub-industry, figures.",
+    "Our read is that the group is priced for the 2027 recovery rather than for current earnings: the price-to-earnings multiple only falls to normal if Deere's fiscal 2027 net income lands near the upper half of its range [1]. We did not find sourced free-cash-flow yield or historic farm-machinery multiple ranges, so we do not give them. The risk to valuation is a slower recovery in farm income [4]."
+   ]
+  },
+  {
+   "id": "positioning",
+   "paragraphs": [
+    "Positioning data for farm machinery specifically were not publicly available to us. At the sector level, the Industrial Select Sector SPDR ETF (XLI) held $31.5 billion in net assets across 83 holdings on 3 Dec 2026, with Deere at 3.06% of the fund and a year-to-date NAV return of 8.82% to 31 Oct 2026 [14]. That return is a sector figure and says little about farm machinery alone.",
+    "Analyst sentiment on the S&P 500 is constructive overall: FactSet shows the index's price down 6.2% since 30 Sep while forward EPS estimates rose 4.4%, leaving the forward P/E at 17.1 [6]. We did not find short-interest or ETF-flow data for the sub-industry. Qualitatively, the stock-level story depends on proof points: Deere's fiscal 2027 guide of PPA sales up 5% to 15% and CNH's trough call [1][2]."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year",
+   "publisher": "Deere & Company via Finviz",
+   "date": "2026-11",
+   "url": "https://finviz.com/news/427213/deere-reports-net-income-of-1051-billion-for-fourth-quarter-4860-billion-for-fiscal-year"
+  },
+  {
+   "n": 2,
+   "title": "CNH Industrial N.V. Reports Third Quarter 2026 Results (Exhibit 99.1)",
+   "publisher": "CNH Industrial / SEC",
+   "date": "2026-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001567094/000156709426000020/ex991q326.htm"
+  },
+  {
+   "n": 3,
+   "title": "AGCO Reports Third Quarter 2026 Results",
+   "publisher": "AGCO / SEC",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000880266/000088026626000075/a2026earningsreleaseq3.htm"
+  },
+  {
+   "n": 4,
+   "title": "Highlights from the Farm Income Forecast",
+   "publisher": "USDA Economic Research Service",
+   "date": "2026-12-02",
+   "url": "https://ers.usda.gov/topics/farm-economy/farm-sector-income-finances/highlights-from-the-farm-income-forecast"
+  },
+  {
+   "n": 5,
+   "title": "Signs of Easing Pressure on Farm Finances",
+   "publisher": "Federal Reserve Bank of Kansas City",
+   "date": "2026-11-12",
+   "url": "https://www.kansascityfed.org/agriculture/ag-credit-survey/signs-of-easing-pressure-on-farm-finances/"
+  },
+  {
+   "n": 6,
+   "title": "FactSet Earnings Insight, 20 November 2026",
+   "publisher": "FactSet",
+   "date": "2026-11-20",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+  },
+  {
+   "n": 7,
+   "title": "Margins by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+  },
+  {
+   "n": 8,
+   "title": "PE Ratios by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+  },
+  {
+   "n": 9,
+   "title": "Cost of Capital by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html"
+  },
+  {
+   "n": 10,
+   "title": "Return on Capital by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+  },
+  {
+   "n": 11,
+   "title": "2025 Deere & Company Annual Report (Form 10-K)",
+   "publisher": "Deere & Company",
+   "date": "2025",
+   "url": "https://s22.q4cdn.com/253594569/files/doc_financials/2025/ar/2025-Deere-Company-Annual-Report.pdf"
+  },
+  {
+   "n": 12,
+   "title": "FTC, States Secure Settlement with Deere & Company, Advancing Farmers' Right to Repair",
+   "publisher": "U.S. Federal Trade Commission",
+   "date": "2026-07-08",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-states-secure-settlement-deere-company-advancing-farmers-right-repair"
+  },
+  {
+   "n": 13,
+   "title": "Federal Reserve issues FOMC statement, 28 October 2026",
+   "publisher": "Board of Governors of the Federal Reserve System",
+   "date": "2026-10-28",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+  },
+  {
+   "n": 14,
+   "title": "Industrial Select Sector SPDR Fund (XLI)",
+   "publisher": "State Street Investment Management",
+   "date": "2026-12-03",
+   "url": "https://www.ssga.com/us/en/intermediary/etfs/the-industrial-select-sector-spdr-fund-xli"
+  }
+ ]
+}
