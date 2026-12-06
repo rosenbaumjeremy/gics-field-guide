@@ -1,0 +1,444 @@
+{
+ "code": "20201070",
+ "added": "2026-12-06",
+ "asOf": "2026-12-04",
+ "summary": "Diversified Support Services is a mixed group: Cintas rents uniforms, Copart auctions salvage vehicles, and Leidos does government technology work [1]. The two largest outsourced-service franchises are growing with high margins. Cintas grew organic revenue 8.9% in its August quarter with a 23.6% operating margin [2], while Copart's operating income fell 15.4% in the October quarter as US earnings weakened and it spent $1.66 billion on ACV Auctions [3]. The biggest open question is the FTC review of Cintas's $5.5 billion UniFirst purchase [4].",
+ "metrics": [
+  {
+   "label": "Cintas Q1 FY2027 revenue",
+   "value": "$3.01B",
+   "context": "Up 10.9%, organic 8.9%; operating margin 23.6%; quarter to 31 Aug 2026",
+   "source": 2
+  },
+  {
+   "label": "Cintas FY2027 guidance",
+   "value": "$12.15B to $12.27B",
+   "context": "Revenue, raised; adjusted EPS $5.45 to $5.54; excludes UniFirst; 23 Sep 2026",
+   "source": 2
+  },
+  {
+   "label": "Copart Q1 FY2027 revenue",
+   "value": "$1,210.9M",
+   "context": "Up 4.8%; operating income $364.4M, down 15.4%; quarter to 31 Oct 2026",
+   "source": 3
+  },
+  {
+   "label": "RB Global Q3 2026 gross transaction value",
+   "value": "$4,676.1M",
+   "context": "Up 20%; service revenue take rate 19.8%, down 186 bps; adjusted EBITDA $370.9M",
+   "source": 5
+  },
+  {
+   "label": "UniFirst FY2026 operating margin",
+   "value": "5.4%",
+   "context": "Revenue $2.523B, up 3.7%; prior year 7.6%; year to 29 Aug 2026",
+   "source": 6
+  },
+  {
+   "label": "Business & Consumer Services pre-tax operating margin (Damodaran)",
+   "value": "12.27%",
+   "context": "155 US firms, a broader group than this sub-industry; total market 12.82%; January 2026",
+   "source": 7
+  },
+  {
+   "label": "Business & Consumer Services forward P/E (Damodaran)",
+   "value": "18.70",
+   "context": "Broader group of 155 firms; total market 27.66; January 2026",
+   "source": 8
+  },
+  {
+   "label": "S&P 500 Industrials forward P/E",
+   "value": "22.7x",
+   "context": "Sector, not sub-industry; S&P 500 17.5x vs 10-yr average 19.1x; FactSet, 4 Dec 2026",
+   "source": 9
+  }
+ ],
+ "watch": [
+  "FTC: Cintas and UniFirst agreed not to close before 11 Dec 2026 unless the FTC closes its investigation [10], and Bloomberg reported on 2 Dec that the FTC is preparing a challenge [4].",
+  "Copart's US earnings: US operating income fell to $303.6 million from $375.0 million in the October quarter, and the company gave no guidance [3].",
+  "ACV integration: Copart paid $1,662.1 million net cash for ACV on 16 Oct 2026 and booked $17.3 million of acquisition and integration costs in the quarter [3].",
+  "Auction mix: RB Global's service take rate fell 186 bps to 19.8% on portfolio mix, even as it raised 2026 volume growth guidance to 14% to 15% [5].",
+  "Rates and inflation: the Fed held at 3.75% to 4.00% on 28 Oct with two dissents favouring a rise, and said inflation remains elevated [11]."
+ ],
+ "bellwethers": [
+  "Cintas",
+  "Copart",
+  "Leidos",
+  "UniFirst",
+  "RB Global",
+  "Vestis"
+ ],
+ "basics": {
+  "intro": "This group holds companies that sell outsourced services to other businesses and do not fit a narrower label. The core is route-based uniform rental, where Cintas and UniFirst own the garments, launder them and deliver weekly. Copart runs online auctions for damaged cars from insurers. Leidos, a government technology contractor, also sits here in the S&P 500 list [1]. United Rentals is in Trading Companies & Distributors instead [1]. RB Global, an auction operator, is not confirmed here from sources we opened [12].",
+  "products": [
+   {
+    "name": "Uniform rental and facility services",
+    "what": "The provider owns uniforms, floor mats, towels and restroom supplies, cleans them and swaps them on a weekly route. Customers pay a recurring fee under multi-year contracts.",
+    "examples": "Cintas, UniFirst, Vestis"
+   },
+   {
+    "name": "First aid, safety and fire protection",
+    "what": "Cabinet restocking, safety training and fire extinguisher and alarm inspection sold to the same customers on the same routes.",
+    "examples": "Cintas First Aid and Safety and Fire Protection, UniFirst First Aid"
+   },
+   {
+    "name": "Salvage and used-vehicle auctions",
+    "what": "Insurers and others consign damaged or used vehicles. The auctioneer charges seller and buyer fees and often stores and moves the vehicle.",
+    "examples": "Copart, RB Global (including IAA), Openlane"
+   },
+   {
+    "name": "Commercial asset auctions",
+    "what": "Online and live sales of trucks, heavy equipment and farm assets, with fees earned on a share of the sale price.",
+    "examples": "RB Global (Ritchie Bros.)"
+   },
+   {
+    "name": "Government and enterprise technology services",
+    "what": "Contract work for defence, intelligence, health and civil agencies, paid on multi-year awards.",
+    "examples": "Leidos"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Route-based model",
+    "meaning": "Trucks visit the same customers on fixed days. Density of stops per route is the main lever on cost per delivery."
+   },
+   {
+    "term": "Organic growth",
+    "meaning": "Revenue growth excluding acquisitions, divestitures and currency. It shows underlying demand and pricing."
+   },
+   {
+    "term": "Retention",
+    "meaning": "The share of customers who renew. In rental, high retention plus price increases drives margin."
+   },
+   {
+    "term": "Penetration or outsourcing",
+    "meaning": "Share of potential customers who use a provider rather than doing the work in-house. It sets the long-run growth runway."
+   },
+   {
+    "term": "Gross transaction value (GTV)",
+    "meaning": "The total sale value of items sold through an auction platform. It measures volume, not the platform's own revenue."
+   },
+   {
+    "term": "Take rate",
+    "meaning": "Fees earned as a share of the value sold. Mix shifts can move it without any change in profit."
+   },
+   {
+    "term": "Total loss",
+    "meaning": "A car whose repair cost is too high relative to its value, so the insurer pays out and sells it for salvage. More total losses mean more auction supply."
+   },
+   {
+    "term": "Second Request",
+    "meaning": "A detailed information demand from US antitrust authorities during a merger review. It usually signals a lengthy investigation."
+   },
+   {
+    "term": "Backlog and book-to-bill",
+    "meaning": "For contractors, signed work not yet delivered, and new orders divided by revenue. A ratio above 1.0 means the backlog is growing."
+   },
+   {
+    "term": "Adjusted EBITDA",
+    "meaning": "Earnings before interest, tax, depreciation and certain items. Companies use it to compare profit across different capital structures."
+   }
+  ],
+  "drivers": [
+   {
+    "name": "Employment and business formation",
+    "how": "Uniform and facility demand follows the number of workers and workplaces served, so job growth adds routes and stops."
+   },
+   {
+    "name": "Pricing and retention",
+    "how": "Annual price increases and high renewal rates lift revenue per customer. Lost accounts or discounting reverse it."
+   },
+   {
+    "name": "Route density and labour costs",
+    "how": "Wages, fuel and energy are the largest costs for routes and plants. Denser routes spread them over more revenue."
+   },
+   {
+    "name": "Insurance claims and used-car prices",
+    "how": "Auctioneers earn fees on volume and sale price. Total-loss rates, vehicle age and used-car values change both."
+   },
+   {
+    "name": "Acquisitions and antitrust",
+    "how": "Consolidation adds scale and cost savings, but large combinations in concentrated markets can be delayed or blocked."
+   },
+   {
+    "name": "Government budgets",
+    "how": "Contractors like Leidos depend on defence and civil spending and on contract awards, which move revenue independently of the economy."
+   }
+  ]
+ },
+ "fundamentals": {
+  "business": [
+   "Cintas earns recurring fees from renting and servicing uniforms, mats and restroom supplies, plus first aid, safety and fire services. In its August 2026 quarter, uniform rental and facility services was 76.1% of revenue, first aid and safety 12.9% and all other 11.0% [10]. Copart earns auction and related fees, plus sales of vehicles it owns [13].",
+   "Customers are businesses of every size. Vestis reports more than 300,000 customer accounts, with its ten largest under 10% of revenue [14]. Copart's sellers are mainly insurers, which supplied 79% of vehicles processed in fiscal 2026, and it has roughly 1 million registered buyers [13].",
+   "Rental costs are labour, fuel, garment depreciation and plant operation. Vestis cites labour hiring and unions, energy and fuel prices, and inflation that may not be recoverable, with 10,880 of about 17,600 staff unionised [14]. Copart's facility operations expense was about 42% of fiscal 2026 revenue [13].",
+   "Pricing power comes from multi-year contracts, exit costs on early termination and route density. Vestis says most customers are on multi-year contracts and that it is losing more business than it wins, showing weaker providers lack pricing power [14]. Cintas's gross margin was 51.5% in its August 2026 quarter [2].",
+   "Main assets are plants, trucks, garments and, for Copart, land and yards. Cintas had $2.43 billion of debt and $243.6 million of cash on 31 Aug 2026 [2]. Copart held $1,478.3 million of cash plus $773.7 million of available-for-sale securities on 31 Oct 2026 [3]. RB Global had $3,176.7 million of debt [5].",
+   "Both models are capital-intensive. Cintas spent $395.1 million, or 3.5% of revenue, on capex in fiscal 2026 [15]. Copart spent $89.5 million in its October quarter [3]. UniFirst spent $134.5 million, including software, on $2.523 billion of revenue [6]. Leidos is lighter, with $476 million of free cash flow on $4.63 billion of quarterly revenue [16]."
+  ],
+  "overview": [
+   "We did not find a sourced market-size estimate for the whole sub-industry, so we give none. Scale is visible in company revenue: Cintas $11.26 billion in fiscal 2026, up 8.9% [15]; Copart about $4.67 billion [13]; UniFirst $2.523 billion [6]; Vestis about $2.6 billion [14].",
+   "The segments are uniform rental and facility services, first aid and safety, fire protection, vehicle and equipment auctions, and government services. GICS composition is mixed: the S&P 500 list shows Cintas, Copart and Leidos in this sub-industry [1]. UniFirst is an S&P 600 member [17]; RB Global is an S&P 400 member [12]. We did not confirm their GICS sub-industry.",
+   "These companies sit between large corporate and government buyers and their own suppliers. Cintas is a supplier to workplaces; Copart sits between insurers and the dismantlers, rebuilders and exporters who bid. Copart names LKQ, the largest US dismantler, as an alternative route that can buy salvage directly from insurers [13].",
+   "Uniform rental consolidated into a few national players: Vestis calls itself second-largest behind Cintas, with UniFirst the other notable large competitor [14], and Cintas agreed to buy UniFirst in March 2026 [10]. In auctions, Copart now owns ACV after buying it on 16 Oct 2026 [3], while RB Global bought BigIron in May 2026 [18].",
+   "Copart operates in 11 countries and earned 81.6% of fiscal 2026 revenue in the US and 18.4% internationally [13]. Vestis earns about 91% of revenue in the US and 9% in Canada [14]. Uniform rental is a mainly North American market for these firms, while auctions are internationalising."
+  ],
+  "competition": [
+   "Vestis says the uniform business has Cintas and UniFirst as large competitors plus many local and regional ones [14]. In auctions, Copart names RB Global (including IAA), Carvana, Openlane, Manheim and ACV [13]. So there are three large uniform rental companies and about five scaled auction rivals in the US.",
+   "Cintas is the leader in uniforms: its August 2026 quarter revenue was $3.01 billion against UniFirst's $645.0 million in its latest quarter and Vestis's roughly $2.6 billion for the year [2][6][14]. We did not find sourced market-share percentages. In salvage auctions, Copart and RB Global's IAA are the two leaders [13].",
+   "Uniform rental is described as local, fragmented and highly competitive by Vestis [14], but the US regulator is reportedly concerned about the combined Cintas and UniFirst share of the commercial uniform rental and laundry market [4]. We read that as national concentration with local competition.",
+   "Barriers to entry are route density, plant networks, garment inventory and customer contracts in rental; and seller relationships, yard capacity and buyer networks in auctions. Copart notes that storage limits after hurricanes hit its results and that sellers may end non-exclusive contracts on limited notice [13].",
+   "Economies of scale matter in both. Cintas's operating margin was 23.6% against UniFirst's 6.5% in its latest quarter and Vestis's 4.7% for the year [2][6][14]. The gap shows the benefit of density and size, although UniFirst's results also carried merger costs [6].",
+   "Rental is differentiated by service quality and bundled safety offerings, but sold to price-conscious buyers, as Vestis's customer losses show [14]. Auctions are somewhat commoditised: Copart's contracts are often non-exclusive, and its auction selling prices depend on market demand for rebuildable vehicles and used-car prices [13].",
+   "Customers hold the stronger bargaining position in auctions, because insurers are concentrated; Copart says a limited number of sellers have historically been a large share of revenue [13]. In rental, customers are fragmented, with Vestis's ten largest below 10% of revenue [14], so suppliers of labour and energy matter more than buyers."
+  ],
+  "drivers": [
+   "Revenue growth in rental follows employment, new customers, price and added services. Cintas had 8.9% organic growth in its August 2026 quarter and First Aid and Safety grew 16.1% [2]. Auction revenue follows volume and price: RB Global's GTV rose 20% and lots sold 13% [5].",
+   "Operating margins depend on route density, pricing against wages and energy, and, for Copart, fees per car. Cintas lifted its gross margin to 51.5% from 50.3% [2]. Copart's operating income fell 15.4% on 4.8% revenue growth in the October quarter [3].",
+   "Key cost variables are wages, fuel and energy, garment costs and facility operating costs. Vestis names labour, unionisation, energy and fuel volatility and tariffs as risks [14]. Cintas also lists inflation, interest rates, tariffs and labour among its risk factors [10].",
+   "Interest rates matter through financing and through insurance and auto markets. The Fed held at 3.75% to 4.00% on 28 Oct 2026 [11]. Cintas's notes carry fixed coupons of 3.70% to 6.15% [10], while RB Global has $882.9 million drawn on its revolving facilities [18].",
+   "Rental follows employment and GDP with a lag and is steady in recessions, but it does lose customers when jobs fall. For auctions, inflation lifts repair costs and total losses, and Copart says average car age rose from 11.4 years in 2013 to 13.0 in 2026 [13]. We found no sourced unemployment sensitivity.",
+   "The group is a blend: uniform rental behaves as defensive growth, auctions are tied to claims and used-vehicle cycles, and Leidos follows government budgets. Cintas has raised guidance in a mixed economy [2], while Copart's fiscal 2026 service revenue was flat, with US down 1.8% and International up 12.4% [13]."
+  ],
+  "financials": [
+   "Cintas's revenue grew 8.9% to $11.26 billion in fiscal 2026 (8.3% organic), with diluted EPS up 11.6% to $4.91 [15]. UniFirst grew 3.7% but net income fell to $109.5 million from $148.3 million [6]. Copart's fiscal 2026 service revenue was flat [13].",
+   "Margins vary widely. Cintas's fiscal 2026 gross margin was 50.7% and operating margin 23.1% [15]. Copart's operating income was 36% of revenue in fiscal 2026 [13]. UniFirst's was 5.4% [6]. Damodaran's broader Business & Consumer Services group (155 firms) shows a 33.38% gross and 12.27% pre-tax operating margin [7].",
+   "Damodaran puts that broader group's unadjusted after-tax ROIC at 35.65% and normalised ROIC at 30.96% over ten years, against 10.08% for all firms [19]. The data is for 155 US firms, not this sub-industry, and the dataset gives no ROE. We did not find sourced company ROIC figures.",
+   "Leverage is modest to moderate. Cintas had $2.43 billion of debt on 31 Aug 2026 [2]; UniFirst had no long-term debt [6]; RB Global's adjusted net debt to adjusted EBITDA was 1.8x [5]; Leidos had about $6.0 billion of debt [16]. Damodaran's broader group has 16.47% debt in its capital [20].",
+   "Free cash flow is strong at the leaders. Cintas generated $464.8 million in its August 2026 quarter [2]; Leidos $476 million in its October 2026 quarter [16]; Vestis's operating cash flow was $265.7 million for fiscal 2026 [14]. Copart's operating cash flow was $372.8 million with $89.5 million of capex [3].",
+   "Capex needs are moderate: Cintas 3.5% of revenue in fiscal 2026 [15], UniFirst about 5.3% ($134.5 million on $2.523 billion) [6]. Cash is returned heavily: Cintas returned $1.65 billion in fiscal 2026 [15], Copart repurchased $1.6 billion of stock in fiscal 2026 [13], and RB Global $500 million in nine months [5].",
+   "Damodaran's January 2026 table shows Business & Consumer Services at a 35.43 current P/E and 18.70 forward P/E, against 27.66 forward for all firms [8]. That is a broader group. We did not find sourced current multiples for the individual companies, so we do not quote them."
+  ],
+  "risks": [
+   "Antitrust is the main regulatory risk: the FTC issued a Second Request to Cintas and UniFirst on 11 June 2026, and Bloomberg reported on 2 Dec that it is preparing a challenge [10][4]. Employment, safety and environmental rules also matter: Vestis lists multiemployer pension plans and unionisation [14].",
+   "Technology risk differs by business. For auctions, online platforms are the product, and Copart lists cyber attacks and card fraud as risks [13]. We did not find a sourced estimate of AI's effect on uniform rental, which remains physical. Our read is that AI is more likely to shift back-office costs than to replace routes.",
+   "Demographics matter modestly and through labour supply and employment. Vestis cites difficulty hiring and retaining staff [14], and Copart ties salvage supply to the ageing car fleet, with average age at 13.0 years in 2026 [13]. We found no sourced population-based forecast.",
+   "Customer behaviour matters through outsourcing choices and insurer behaviour. Vestis lists customers reducing outsourcing or in-sourcing as a risk [14]. Copart notes that newer vehicles with costlier repairs may be more likely to be totalled, which could raise supply [13].",
+   "New competitors include digital auction rivals and consolidators. Copart names Carvana, Openlane, Manheim and ACV, and it has now acquired ACV [13][3]. RB Global bought the online BigIron marketplace in 2026 [18]. Cintas's UniFirst deal shows consolidation among rental rivals [10].",
+   "Geopolitics and supply chains work through energy prices and tariffs. Vestis links fuel and energy volatility to the US and Israel and Iran conflict and the Ukraine conflict, and describes tariff volatility [14]. RB Global's filing cites current or future tariffs as a risk [18]. Copart cites tariffs and currency in international expansion [13].",
+   "Substitutes are in-house laundering or purchased uniforms for rental, and selling vehicles directly to dismantlers for auctions. Copart names LKQ as able to buy salvage directly from insurers [13], and Vestis notes the risk of customers in-sourcing [14]."
+  ],
+  "horizon": {
+   "opportunities": [
+    "Cintas can keep compounding on pricing, new accounts and add-on services: it raised fiscal 2027 revenue guidance to $12.15 billion to $12.27 billion [2].",
+    "If the UniFirst purchase closes, Cintas gains a competitor's customer base worth about $2.5 billion of annual revenue, at an enterprise value of about $5.5 billion [10][6].",
+    "Auction platforms are growing volume: RB Global raised 2026 GTV growth guidance to 14% to 15% [5], and Copart added ACV's digital dealer marketplace [3].",
+    "Copart's international revenue rose 15.6% to $233.9 million in the October quarter, offering a growth path while US volumes are weak [3]."
+   ],
+   "threats": [
+    "An FTC challenge could block or delay Cintas's UniFirst deal, or force asset sales [4].",
+    "Higher labour, fuel and tariff costs could outrun pricing, as seen in Vestis's weak margins [14].",
+    "Copart's US earnings are weakening, with operating income down 19% to $303.6 million, and ACV integration adds execution risk [3].",
+    "Rates stuck near 4% and elevated inflation may weigh on customers and insurers [11]."
+   ],
+   "assessment": "Our read is that the next three to five years favour scale operators in recurring services, with Cintas the clear example: 23.6% operating margin, 8.9% organic growth and $464.8 million of quarterly free cash flow [2]. The test is regulatory: if the FTC blocks the UniFirst deal, Cintas still has strong organic economics, while UniFirst's 5.4% margin and Vestis's 4.7% show that sub-scale rivals struggle [6][14]. For auctions, Copart's weaker US profit and large ACV outlay [3] contrast with RB Global's volume gains but lower take rate [5]. We think the winners will be those that integrate acquisitions without losing pricing discipline. Government-linked Leidos adds a separate, budget-driven profile [16]."
+  }
+ },
+ "sections": [
+  {
+   "id": "macro",
+   "paragraphs": [
+    "Diversified support services follows business activity more than consumer spending, but it is rarely sharply cyclical. The Fed held its target at 3.75% to 4.00% on 28 Oct 2026 by a 10 to 2 vote, with two members preferring a quarter-point rise, and its statement said inflation remains elevated [11]. For route-based firms, higher rates raise financing cost modestly; Cintas's debt is fixed-rate notes at 3.70% to 6.15% with no revolver borrowing at 31 Aug 2026 [10]. Auction businesses feel it more through used-vehicle financing and insurer behaviour, which we did not find quantified.",
+    "Corporate earnings are strong overall: FactSet shows S&P 500 Q4 2026 earnings growth of 29.5% and calendar 2026 growth of 34.4%, with 2027 at 16.5% [9]. The Industrials sector is the only sector expected to show a Q4 decline, at 2.4%, mainly because of Boeing; without it, growth would be 14.6% [9]. We do not read that as a signal for support services. Cintas raised its fiscal 2027 guidance in September [2], and Copart's October results show that cycles inside the group differ, with US operating income down while International rose [3]."
+   ]
+  },
+  {
+   "id": "demand",
+   "paragraphs": [
+    "Demand rests on employment, workplace hygiene and safety, outsourcing and, for auctions, vehicle age and insurance claims. We did not find a sourced market size for the sub-industry. Company scale gives a guide: Cintas had $11.26 billion of fiscal 2026 revenue, up 8.9% [15], and Copart $4.67 billion [13]. Cintas's first aid and safety line grew 16.1% in the August 2026 quarter, faster than rental at 9.7% [2].",
+    "Auction demand has a secular driver in older vehicles: Copart says average car age rose from 11.4 years in 2013 to 13.0 in 2026, and that total-loss frequency has trended up over the long term [13]. RB Global's GTV grew 20% in the September quarter, with Automotive up 18% and Heavy Equipment & Transportation up 19%, helped by acquisitions [5]. Demand is not very price-elastic in rental, where uniforms are a small cost line for customers, but customers do shift suppliers, as Vestis's lost business shows [14]. Leidos's backlog of $49.6 billion, up 4%, gives its demand visibility from government contracts [16]."
+   ]
+  },
+  {
+   "id": "structure",
+   "paragraphs": [
+    "Porter's five forces point to concentrated, scale-driven rental and more contestable auctions. Rivalry in uniforms is among three large players, Cintas, Vestis and UniFirst, plus local firms [14]. The threat of new entrants is low in rental because of route density, plants and contracts, and moderate in auctions, where Copart lists RB Global (including IAA), Carvana, Openlane, Manheim and ACV [13]. Buyer power is high among insurers, whom Copart says supplied 79% of its vehicles [13], and low among fragmented rental customers [14]. Supplier power sits with labour and energy, which Vestis flags as risks [14]. The threat of substitutes is in-sourcing in rental [14] and direct sales to dismantlers in auctions [13].",
+    "Cintas's moat shows in numbers: 23.6% operating margin against 4.7% at Vestis [2][14]. The FTC's reported interest in the commercial uniform rental and laundry market after a $5.5 billion deal shows how concentrated that market is seen to be [4]. We did not find sourced share figures."
+   ]
+  },
+  {
+   "id": "environment",
+   "paragraphs": [
+    "Regulation and politics are the main swing factors this quarter. The FTC issued Second Requests to Cintas and UniFirst on 11 June 2026, and the parties agreed not to close before 11 Dec 2026 unless the investigation ends [10]. UniFirst also received a supplementary information request from Canada's Competition Bureau on 2 July 2026 [6]. On 2 Dec, Bloomberg reported that the FTC is preparing to challenge the deal, though no lawsuit had been filed [4].",
+    "Tariffs and trade policy affect equipment, garment costs and exports. Vestis cites a February 2026 Supreme Court ruling invalidating certain IEEPA tariffs and continued tariff volatility [14]. Technology matters most in auctions: Copart lists cyber and card fraud risk, and its ACV purchase adds a digital dealer platform [13][3]. Environmental liabilities from laundering are a listed Cintas risk [10]. We did not find sourced evidence that AI is displacing any of these businesses; we think its effect is likely to be on back-office and pricing tools."
+   ]
+  },
+  {
+   "id": "economics",
+   "paragraphs": [
+    "Returns are high at the leaders. Cintas's fiscal 2026 gross margin was 50.7% and operating margin 23.1%, and its operating cash flow of $2.28 billion exceeded capex of $395.1 million [15]. Copart's operating income was 36% of fiscal 2026 revenue [13]. In the October 2026 quarter, however, Copart's gross profit fell 6.5% to $502.0 million and operating income 15.4% [3], showing operating leverage in both directions.",
+    "The weaker rental players earn far less: UniFirst's fiscal 2026 operating margin was 5.4%, down from 7.6%, and net income fell to $109.5 million [6]. Vestis earned $125.2 million of operating income, 4.7% of revenue, and $22.9 million of net income [14]. RB Global is asset-heavier, with $3,176.7 million of debt and 1.8x adjusted net leverage [5].",
+    "Damodaran's broader Business & Consumer Services group shows a 12.27% pre-tax operating margin and 35.65% after-tax ROIC, well above the 10.08% for all firms [7][19]. That group has 155 firms and is not this sub-industry. We did not find sourced ROE or company ROIC figures."
+   ]
+  },
+  {
+   "id": "earnings",
+   "paragraphs": [
+    "Guidance is positive for rental and thin elsewhere. Cintas raised fiscal 2027 revenue guidance to $12.15 billion to $12.27 billion and adjusted EPS to $5.45 to $5.54, excluding UniFirst and future buybacks [2]. RB Global raised 2026 GTV growth to 14% to 15% and set adjusted EBITDA at $1,525 million to $1,545 million [5]. Leidos raised adjusted EPS guidance to $12.50 to $12.70 and set revenue guidance at $18.00 billion to $18.20 billion, down from $18.20 billion to $18.40 billion [16].",
+    "Copart gave no guidance for the next quarter or the rest of fiscal 2027 [3], and UniFirst no longer gives outlooks because of the pending deal [6]. We did not find sourced consensus EPS or revision data for the sub-industry; FactSet's sector view shows Industrials as the only sector with a Q4 decline in expected earnings, at 2.4%, driven by Boeing [9]. Our view is that Cintas's guide looks achievable given its 8.9% organic growth in the first quarter [2], while Copart's earnings are the most uncertain because US profit is falling and ACV costs are rising [3]."
+   ]
+  },
+  {
+   "id": "valuation",
+   "paragraphs": [
+    "We did not find sourced share prices or forward multiples for individual companies, so we do not quote them. The best available markers are broader. Damodaran's January 2026 table shows Business & Consumer Services at a 35.43 current P/E and an 18.70 forward P/E, against 27.66 forward for the whole US market [8]. That group has 155 firms and is not this sub-industry.",
+    "At the index level, FactSet's forward 12-month P/E for the S&P 500 was 17.5 on 4 Dec 2026, below its 5-year average of 19.7 and 10-year average of 19.1, and the Industrials sector was at 22.7 [9]. We think the premium to the index is consistent with the steady recurring-revenue profile of the uniform leaders, but we cannot test it against sourced company prices. Cintas's guided EPS of $5.45 to $5.54 [2] would be the denominator for such a check. Free cash flow yield cannot be computed from the sources we opened."
+   ]
+  },
+  {
+   "id": "positioning",
+   "paragraphs": [
+    "Capital returns are the clearest positioning signal. Cintas bought back $315.7 million of stock in its August 2026 quarter and paid $208.8 million of dividends [2]. Copart bought back $719.6 million in its October quarter, against none a year earlier, and spent $1,662.1 million on ACV [3]. RB Global repurchased $350.0 million in the September quarter and raised its buyback ceiling to $1.0 billion [5][18]. Leidos repurchased $504 million [16].",
+    "The Industrial Select Sector SPDR (XLI) had $31.5 billion of assets on 3 Dec 2026 and a year-to-date NAV return of 8.82% through 31 Oct [21]. Its Commercial Services & Supplies weight was 5.07% and Professional Services 4.84% [21]. The top ten holdings, which end at 2.30%, did not include Cintas, Copart or Leidos [21]. We did not find sourced short-interest, flow or relative-strength data for the sub-industry."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "List of S&P 500 companies (GICS sector and sub-industry columns)",
+   "publisher": "Wikipedia",
+   "date": "2026-12",
+   "url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+  },
+  {
+   "n": 2,
+   "title": "Cintas Corporation Announces Fiscal 2027 First Quarter Results",
+   "publisher": "Cintas Corporation",
+   "date": "2026-09-23",
+   "url": "https://finviz.com/news/394699/cintas-corporation-announces-fiscal-2027-first-quarter-results"
+  },
+  {
+   "n": 3,
+   "title": "Copart Reports First Quarter Fiscal 2027 Financial Results",
+   "publisher": "Copart, Inc.",
+   "date": "2026-12-01",
+   "url": "https://finviz.com/news/428274/copart-reports-first-quarter-fiscal-2027-financial-results"
+  },
+  {
+   "n": 4,
+   "title": "Cintas's $5.5 Billion UniFirst Takeover Faces U.S. Antitrust Challenge",
+   "publisher": "PYMNTS (Competition Policy International)",
+   "date": "2026-12-02",
+   "url": "https://www.pymnts.com/cpi-posts/cintas-5-5-billion-unifirst-takeover-faces-us-antitrust-challenge/"
+  },
+  {
+   "n": 5,
+   "title": "RB Global Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)",
+   "publisher": "RB Global, Inc. / SEC",
+   "date": "2026-11-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001046102/000162828026071893/rbaq320268kex991.htm"
+  },
+  {
+   "n": 6,
+   "title": "UniFirst Announces Financial Results for the Fourth Quarter and Full Year of Fiscal 2026 (Form 8-K)",
+   "publisher": "UniFirst Corporation / SEC",
+   "date": "2026-10-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000717954/000162828026066610/unf-2026xq4xex99earningsre.htm"
+  },
+  {
+   "n": 7,
+   "title": "Margins by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+  },
+  {
+   "n": 8,
+   "title": "PE Ratios by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+  },
+  {
+   "n": 9,
+   "title": "FactSet Earnings Insight, 4 December 2026",
+   "publisher": "FactSet",
+   "date": "2026-12-04",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+  },
+  {
+   "n": 10,
+   "title": "Cintas Corporation Form 10-Q for the quarter ended 31 August 2026",
+   "publisher": "Cintas Corporation / SEC",
+   "date": "2026-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000723254/000072325426000047/ctas-20260831.htm"
+  },
+  {
+   "n": 11,
+   "title": "Federal Reserve issues FOMC statement, 28 October 2026",
+   "publisher": "Board of Governors of the Federal Reserve System",
+   "date": "2026-10-28",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+  },
+  {
+   "n": 12,
+   "title": "RB Global",
+   "publisher": "Wikipedia",
+   "date": "2026-12",
+   "url": "https://en.wikipedia.org/wiki/RB_Global"
+  },
+  {
+   "n": 13,
+   "title": "Copart Form 10-K for fiscal 2026 (year ended 31 July 2026)",
+   "publisher": "Copart, Inc. / SEC",
+   "date": "2026-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000900075/000119312526405731/cprt-20260731.htm"
+  },
+  {
+   "n": 14,
+   "title": "Vestis Corporation Form 10-K for fiscal 2026 (year ended 2 October 2026)",
+   "publisher": "Vestis Corporation / SEC",
+   "date": "2026-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001967649/000162828026076330/vsts-20261002.htm"
+  },
+  {
+   "n": 15,
+   "title": "Cintas fiscal 2026 fourth quarter and full year results (Form 8-K excerpt)",
+   "publisher": "Cintas Corporation / Last10K",
+   "date": "2026-07-15",
+   "url": "https://last10k.com/sec-filings/ctas/0000723254-26-000028.htm"
+  },
+  {
+   "n": 16,
+   "title": "Leidos delivers strong third quarter and enhances full year guidance (Form 8-K)",
+   "publisher": "Leidos Holdings / SEC",
+   "date": "2026-11-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001336920/000133692026000290/ldos100226q3pressreleaseex.htm"
+  },
+  {
+   "n": 17,
+   "title": "UniFirst",
+   "publisher": "Wikipedia",
+   "date": "2026-12",
+   "url": "https://en.wikipedia.org/wiki/UniFirst"
+  },
+  {
+   "n": 18,
+   "title": "RB Global Form 10-Q for the quarter ended 30 September 2026",
+   "publisher": "RB Global, Inc. / SEC",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001046102/000162828026071895/rba-20260930.htm"
+  },
+  {
+   "n": 19,
+   "title": "Return on Capital by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+  },
+  {
+   "n": 20,
+   "title": "Cost of Capital by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html"
+  },
+  {
+   "n": 21,
+   "title": "Industrial Select Sector SPDR Fund (XLI)",
+   "publisher": "State Street Investment Management",
+   "date": "2026-12-03",
+   "url": "https://www.ssga.com/us/en/intermediary/etfs/the-industrial-select-sector-spdr-fund-xli"
+  }
+ ]
+}

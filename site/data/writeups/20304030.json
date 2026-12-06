@@ -1,0 +1,459 @@
+{
+ "code": "20304030",
+ "added": "2026-12-06",
+ "asOf": "2026-12-04",
+ "summary": "U.S. trucking looks like an early and uneven upcycle. Truckload carriers are repricing: Knight-Swift's revenue per loaded mile rose 9.7% in Q3 and its adjusted operating ratio improved 450 basis points to 89.3% [1], while Werner's one-way revenue per mile rose 9.7% [7]. Less-than-truckload leaders earn far better margins, with Old Dominion at a 71.5% operating ratio [2] and XPO's LTL unit at 80.1% [5], but volumes are flat to mixed. ATA tonnage is up only 1.1% year to date through October [11]. FactSet expects Q4 earnings growth of 57% for the wider Ground Transportation industry [16].",
+ "metrics": [
+  {
+   "label": "Knight-Swift Q3 2026 adjusted operating ratio",
+   "value": "89.3%",
+   "context": "Improved 450 bps; Truckload adjusted OR 89.2%, improved 700 bps; revenue per loaded mile up 9.7%, loaded miles down 3.0%; quarter to 30 Sep 2026",
+   "source": 1
+  },
+  {
+   "label": "Old Dominion Q3 2026 operating ratio",
+   "value": "71.5%",
+   "context": "Improved 280 bps; revenue $1,590.7M, up 13.1%; LTL tons per day down 0.1%; revenue per cwt excluding fuel up 5.1%",
+   "source": 2
+  },
+  {
+   "label": "XPO North American LTL adjusted operating ratio, Q3 2026",
+   "value": "80.1%",
+   "context": "Improved 260 bps; LTL tonnage per day up 5.0%; yield excluding fuel up 3.6%",
+   "source": 5
+  },
+  {
+   "label": "Ryder 2026 comparable EPS guidance",
+   "value": "$14.85 to $15.05",
+   "context": "Raised in October; Q3 rental utilization 77% against 70%; used tractor prices up 19% year on year; adjusted ROE 18%",
+   "source": 8
+  },
+  {
+   "label": "ATA for-hire truck tonnage index, October 2026",
+   "value": "114 (2015 = 100)",
+   "context": "Up 1.8% year on year, down from 116.1 in September; up 1.1% for the first 10 months of 2026",
+   "source": 11
+  },
+  {
+   "label": "Trucking industry operating margin (Damodaran)",
+   "value": "6.89%",
+   "context": "26 U.S. trucking firms, pre-tax, unadjusted; gross margin 21.19%, EBITDA margin 15.58%; January 2026",
+   "source": 12
+  },
+  {
+   "label": "Trucking industry pre-tax ROIC (Damodaran)",
+   "value": "10.80%",
+   "context": "After-tax 9.44%; normalized 10-year ROIC 15.06%; 26 firms; January 2026",
+   "source": 14
+  },
+  {
+   "label": "S&P 500 Industrials forward P/E",
+   "value": "22.7x",
+   "context": "Sector, not sub-industry; S&P 500 at 17.5x against a 10-year average of 19.1x; FactSet, 4 Dec 2026",
+   "source": 16
+  }
+ ],
+ "watch": [
+  "Rate durability: Knight-Swift says contract rates are still accelerating and that further meaningful rate growth will be needed in 2027 to repair margins [1].",
+  "Driver supply rules: FMCSA's final non-domiciled CDL rule took effect on 16 March 2026 and could affect up to 194,000 license holders over about five years [20].",
+  "Fuel: U.S. on-highway diesel was $5.474 a gallon in the week to 30 Nov, down five weeks in a row from a $6.529 September peak but about $1.72 above a year earlier [19].",
+  "LTL volumes: Old Dominion's tons per day fell 0.1% and Knight-Swift's LTL shipments per day fell 1.4%, while XPO's tonnage rose 5.0% and Saia's rose 8.9% [2][1][5][4].",
+  "Rates and leverage: the Fed held at 3.75% to 4.00% on 28 Oct with two dissents favouring a hike [18], which matters for leased-fleet owners such as Ryder, whose debt-to-equity was 242% [8]."
+ ],
+ "bellwethers": [
+  "Old Dominion Freight Line",
+  "J.B. Hunt",
+  "Knight-Swift",
+  "XPO",
+  "Saia",
+  "Schneider National",
+  "Werner Enterprises",
+  "Ryder System"
+ ],
+ "basics": {
+  "intro": "These companies move goods by truck and rent or lease the trucks to others. Truckload carriers haul a full trailer for one shipper; less-than-truckload (LTL) carriers combine many small shipments through a terminal network; dedicated carriers run fleets for one customer on contract. Ryder leases, rents and maintains trucks and also runs contract logistics. Customers are manufacturers, retailers and distributors. GICS puts railroads in Rail Transportation, parcel and freight brokers in Air Freight and Logistics, and truck makers in Machinery.",
+  "products": [
+   {
+    "name": "Truckload (one-way)",
+    "what": "A driver and tractor pull a full trailer from a shipper to a consignee. Prices are set per mile or per load, on annual contracts or in the spot market.",
+    "examples": "Knight-Swift, Werner, Schneider Truckload"
+   },
+   {
+    "name": "Less-than-truckload (LTL)",
+    "what": "Carriers collect small shipments, sort them at terminals and deliver on scheduled routes. The terminal network is costly to build and gives incumbents an edge.",
+    "examples": "Old Dominion, Saia, XPO, Knight-Swift LTL"
+   },
+   {
+    "name": "Dedicated contract carriage",
+    "what": "A carrier supplies trucks and drivers to one customer for a multi-year contract. Revenue is steadier than in one-way freight.",
+    "examples": "J.B. Hunt Dedicated, Werner, Schneider"
+   },
+   {
+    "name": "Intermodal",
+    "what": "Containers move by rail for the long haul and by truck at each end. It is cheaper than all-truck for long distances and depends on railroad service.",
+    "examples": "J.B. Hunt Intermodal, Schneider Intermodal, Knight-Swift Intermodal"
+   },
+   {
+    "name": "Truck leasing, rental and maintenance",
+    "what": "The lessor buys trucks and tractors, leases them for years or rents them short term, services them and sells them used. It also runs supply chain and dedicated services.",
+    "examples": "Ryder Fleet Management Solutions"
+   },
+   {
+    "name": "Asset-light logistics and brokerage",
+    "what": "Staff arrange loads on other carriers' trucks and keep a margin. It needs little capital but earns thin margins when carrier prices rise.",
+    "examples": "J.B. Hunt ICS, Schneider Logistics, Werner Logistics"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Operating ratio (OR)",
+    "meaning": "Operating expenses divided by revenue. A lower number is better: 90% means a 10% operating margin. Trucking companies use it as their main profit yardstick."
+   },
+   {
+    "term": "Contract versus spot rate",
+    "meaning": "Contract rates are fixed for months, often a year, with big shippers. Spot rates are one-off prices that move with daily supply and demand and lead the contract rate."
+   },
+   {
+    "term": "Tender rejection rate",
+    "meaning": "The share of load offers that carriers turn down. A rising rate means trucks are scarce and carriers can raise prices."
+   },
+   {
+    "term": "Revenue per loaded mile",
+    "meaning": "Truckload price per mile with cargo aboard, usually without fuel surcharge. It is the main price gauge in truckload."
+   },
+   {
+    "term": "Empty miles",
+    "meaning": "Miles driven without freight. Fewer empty miles means better use of the truck and driver."
+   },
+   {
+    "term": "Revenue per hundredweight (cwt)",
+    "meaning": "LTL's price measure: revenue per 100 pounds shipped. Yield is the same idea. It rises with price and with a heavier or simpler shipment mix."
+   },
+   {
+    "term": "Tonnage and shipments per day",
+    "meaning": "LTL volume measures. Terminals have high fixed costs, so more volume spreads them out and improves the operating ratio."
+   },
+   {
+    "term": "Fuel surcharge",
+    "meaning": "An add-on that passes diesel cost changes to shippers. It lifts revenue when diesel rises, so analysts quote revenue excluding fuel."
+   },
+   {
+    "term": "Owner-operator",
+    "meaning": "A driver who owns the truck and contracts to a carrier. This lets a carrier flex capacity without owning equipment."
+   },
+   {
+    "term": "Utilization",
+    "meaning": "For lessors, the share of the rental fleet out on rent. For carriers, how many miles or days each truck earns."
+   },
+   {
+    "term": "Self-insurance and claims",
+    "meaning": "Large carriers pay for accident claims up to a deductible. Adverse court verdicts and reserve changes can swing quarterly profit."
+   },
+   {
+    "term": "Purchased transportation",
+    "meaning": "What an asset-light logistics arm pays other carriers. When it rises faster than customer prices, logistics margins shrink."
+   }
+  ],
+  "drivers": [
+   {
+    "name": "Freight demand versus truck capacity",
+    "how": "When shipments grow faster than the number of trucks and drivers, carriers refuse loads and raise prices. When trucks outnumber loads, prices fall and weaker carriers lose money."
+   },
+   {
+    "name": "Contract rate resets",
+    "how": "Annual contracts reprice after the spot market moves, so earnings recover with a lag. Contract rate gains flow quickly into operating ratio because most costs are fixed."
+   },
+   {
+    "name": "LTL pricing and density",
+    "how": "LTL carriers raise yield each year and fill terminals with more freight. Both lower the operating ratio; a volume fall hits it quickly."
+   },
+   {
+    "name": "Fuel and driver wages",
+    "how": "Fuel and driver pay are the largest costs. Surcharges recover fuel with a lag; wages follow driver scarcity."
+   },
+   {
+    "name": "Insurance and legal costs",
+    "how": "Accident claims and insurance premiums have risen for years. A large claim can erase a quarter's margin gain."
+   },
+   {
+    "name": "Used-equipment prices and interest rates",
+    "how": "For lessors, falling resale prices raise depreciation and higher rates raise financing costs. Strong used prices lift gains on sale."
+   }
+  ]
+ },
+ "fundamentals": {
+  "business": [
+   "Carriers earn per-mile, per-load or per-hundredweight freight charges plus fuel surcharges. Knight-Swift reports Truckload, LTL, Logistics and Intermodal [1], and J.B. Hunt reports Intermodal, Dedicated, Integrated Capacity Solutions, Final Mile and Truckload segments [3]. Ryder earns lease and rental fees, supply chain and dedicated transportation revenue [8].",
+   "Customers are shippers: manufacturers, retailers and distributors. Concentration varies: Knight-Swift's largest customer was 13.1% of 2025 revenue and its top 10 customers were 34.8% [9]. Ryder's Fleet Management segment serves companies that prefer to lease trucks rather than buy them [8].",
+   "The main costs are drivers, fuel, equipment depreciation and financing, maintenance, insurance and terminal costs. Knight-Swift had 37,100 full-time employees at end-2025, of which 26,200 were company drivers [9], and it self-insures a significant part of its claims [9]. Werner cited fuel costs, driver recruiting and insurance reserves as Q3 margin pressures [7].",
+   "Pricing power depends on capacity and service. LTL carriers have more: Old Dominion's revenue per hundredweight excluding fuel rose 5.1% [2] and XPO's yield excluding fuel rose 3.6% [5]. Truckload pricing follows the cycle; Knight-Swift's revenue per loaded mile rose 9.7% as capacity tightened [1].",
+   "The main assets are tractors, trailers, terminals and, for lessors, rental and lease fleets. Liabilities are equipment debt and insurance reserves. Old Dominion had no long-term debt at 30 Sep 2026 [2]; Werner had $847.4 million of total debt [7]; Ryder's debt-to-equity was 242% [8].",
+   "The industry is capital-intensive, with a spread between models. Ryder expects $2.4 billion of 2026 capex [8], Old Dominion about $380 million with $180 million on real estate and service centers [2], and Saia about $350 million [4]. Asset-light logistics arms such as J.B. Hunt's ICS need far less capital [3]."
+  ],
+  "overview": [
+   "The largest sourced estimate is ATA's: U.S. trucking industry revenue was $906 billion in 2024, down from $1.004 trillion in 2023, and trucks hauled 11.27 billion tons [10]. This is the whole industry including private fleets and small carriers, not just listed companies. We did not open a later annual edition.",
+   "Main segments are truckload (one-way and dedicated), LTL, intermodal, logistics and equipment leasing. Q3 revenue shows the scale of the listed leaders: J.B. Hunt $3.68 billion [3], Knight-Swift $2.20 billion [1], XPO $2.37 billion [5], Schneider $1.59 billion [6], Old Dominion $1.59 billion [2], Ryder $3.43 billion [8].",
+   "Trucking sits between shippers and the economy's goods flows. Suppliers are equipment makers, fuel sellers, insurers and drivers; customers are shippers; railroads and brokers are both partners and rivals. Trucks carried more than 72% of U.S. domestic freight tonnage [10].",
+   "The industry has moved from a pandemic freight boom through a prolonged downturn into a recovery. ATA's industry revenue fell 9.8% in 2024 [10], by our arithmetic. Werner's chief executive says the company is positioned for the early stages of an upcycle [7]. Carriers have shifted toward dedicated and LTL work, and Knight-Swift added a $1.5 billion convertible issue [1].",
+   "Trucking is a U.S.-centred industry with strong cross-border links: trucks moved 67% of U.S.-Canada surface trade and 85% of goods crossing the Mexican border [10]. Our listed carriers earn their revenue mainly in the U.S.; Knight-Swift has about 1,600 Mexican drivers [9]."
+  ],
+  "competition": [
+   "There are thousands of competitors. Knight-Swift says it competes with thousands of truckload carriers, most with much smaller fleets, plus national, regional and inter-regional LTL carriers [9]. ATA reports 91.5% of carriers operate 10 or fewer trucks and 99.3% operate fewer than 100 power units [10].",
+   "Leaders by segment: Knight-Swift and Schneider in truckload [1][6], J.B. Hunt in intermodal and dedicated [3], Old Dominion, XPO and Saia in LTL [2][5][4], and Ryder in leasing [8]. We did not find sourced market shares. Q3 LTL revenue was $1.59 billion at Old Dominion in total [2], $1.47 billion at XPO's North American LTL [5] and $982.5 million at Saia [4].",
+   "Truckload is highly fragmented, while LTL is concentrated among a few national networks. Our read is that fragmentation is why truckload prices swing with the cycle and why the LTL leaders earn operating ratios of 71.5% to 87.6% [2][5][4] against 89% to 96% in truckload [1][6].",
+   "Barriers are low in truckload (a truck, a license and insurance) but high in LTL, where a terminal network takes years and large real estate spending: Old Dominion plans $180 million of real estate and service center capex in 2026 [2]. Regulation of non-domiciled and English-proficiency drivers also affects entry and labor [20][9].",
+   "Economies of scale matter in LTL density, fleet purchasing, insurance and fuel buying. Saia's record 26.91 thousand tons per workday and Old Dominion's best-in-class service claims show scale and service together [4][2]. For lessors, Ryder's size supports used-truck remarketing [8].",
+   "Truckload is largely commoditised; LTL and dedicated are more differentiated by service. Old Dominion reported 99% on-time service and a 0.1% claims ratio [2]. Contract dedicated carriage ties customers for years, giving J.B. Hunt's Dedicated unit $960 million of Q3 revenue [3].",
+   "Customers hold power in weak markets and carriers in tight ones. Knight-Swift says tender rejections ran two to three times broader market measures and that driver sourcing is as hard as in years [1]. Suppliers have power too: drivers, insurers and equipment makers. Ryder's used tractor prices rose 19% [8]."
+  ],
+  "drivers": [
+   "Revenue growth follows freight volume, price and fuel. Q3 growth ranged widely: Old Dominion revenue rose 13.1% with tons per day down 0.1% [2], Saia 17.0% with tonnage per workday up 8.9% [4], Werner 23% [7], and Knight-Swift 14.2% but only 7.7% excluding fuel surcharge [1].",
+   "Operating margin depends on rate against cost inflation, volume density and claims. Knight-Swift's Truckload adjusted OR improved 700 bps on rate [1]; Saia's OR worsened to 87.6% from 85.9% as it absorbed new terminals [4]. Damodaran's 26-firm trucking group had a 6.89% operating margin in January 2026 [12].",
+   "Key cost variables are driver pay, diesel, insurance, equipment cost and depreciation. U.S. diesel was $5.474 a gallon on 30 Nov, about $1.72 above a year earlier [19]. Schneider's Logistics income was hit by higher purchased transportation and claims costs [6].",
+   "Interest sensitivity is moderate for carriers and high for lessors. The Fed held at 3.75% to 4.00% on 28 Oct [18]. Ryder's debt-to-equity was 242% against a 250% to 300% long-term target [8]; Old Dominion had no long-term debt [2].",
+   "Demand is linked to goods production, retail inventories, imports and industrial output. ATA's chief economist credited rising imports and modest gains in factory output and consumer spending for October's tonnage rise [11]. Inflation affects wages and equipment costs; fuel prices pass through surcharges with a lag.",
+   "Trucking is cyclical, with some defensive tilt in dedicated and LTL. ATA's tonnage index was up just 1.1% year to date [11], while the rate cycle drove large earnings swings: Knight-Swift's adjusted EPS was $0.83 against $0.32 a year earlier [1]. Revenue declined 9.8% in 2024 by our calculation from ATA's figures [10]."
+  ],
+  "financials": [
+   "Growth is cyclical. Q3 2026 earnings recovered sharply: Knight-Swift adjusted EPS rose from $0.32 to $0.83 [1], Schneider from $0.12 to $0.29 [6], XPO from $1.07 to $1.70 [5], Old Dominion from $1.28 to $1.65 [2] and Ryder's comparable EPS rose 21% to $4.33 [8]. J.B. Hunt's grew only 3% to $1.82 [3].",
+   "Damodaran's January 2026 data for 26 U.S. trucking firms show a 21.19% gross margin, 15.58% EBITDA margin, 6.89% pre-tax operating margin and 3.79% net margin [12]. Company operating margins vary: Old Dominion's operating ratio of 71.5% implies about 28.5% [2]; Werner's operating margin was 1.8% [7].",
+   "Damodaran puts the trucking group's pre-tax ROIC at 10.80% and after-tax at 9.44%, with a normalized 10-year ROIC of 15.06% [14]; the page's data date is ambiguous. Ryder reports an adjusted trailing ROE of 18% and guides to 18% to 19% for 2026 [8].",
+   "Debt differs by model. Damodaran shows debt at 20.15% of capital for trucking, with a 7.52% cost of capital and 1.01 beta [15]. Knight-Swift has $2.1 billion of net debt [1], Schneider $393.6 million of debt and finance leases [6], Werner $847.4 million [7], and J.B. Hunt about $1.12 billion [3].",
+   "Free cash flow is positive but variable. Knight-Swift had $373.2 million for nine months [1], Saia over $240 million year to date [4], Schneider $194.5 million [6], and Ryder $992 million against 2026 guidance of $700 to $800 million [8]. Old Dominion's nine-month operating cash flow was $1.1 billion against $206.7 million of capex [2].",
+   "Capex swings with the cycle. J.B. Hunt's nine-month net capex fell to $291.1 million from $490.9 million [3]; Saia's fell to $235.9 million from $446.1 million [4]; Schneider guides $325 to $350 million [6]; Werner cut its 2026 range to $190 to $205 million [7]; Knight-Swift guides $600 to $625 million [1].",
+   "Damodaran's January 2026 table shows trucking at a 46.17 forward P/E, 37.42 trailing and 33.87 current, with a 1.62 PEG [13]. These multiples reflect depressed earnings at the time. FactSet puts the S&P 500 Industrials sector at 22.7 times forward earnings on 4 Dec 2026 [16]."
+  ],
+  "risks": [
+   "Regulation is a two-sided risk. FMCSA's non-domiciled CDL final rule took effect on 16 March 2026 and could affect up to 194,000 license holders over about five years [20]; Knight-Swift also lists electronic logs, hours-of-service enforcement and English proficiency, and California's rule requiring 9% of Class 4-8 trucks to be zero-emission from 2024, rising to 75% by 2035 [9]. Tighter driver rules cut supply and lift rates.",
+   "We did not find sourced evidence on autonomous-truck timing or AI disruption, so we do not quantify it. AI and automation more plausibly cut back-office and dispatch costs, while driverless trucks remain a long-dated threat to driver-based models. Knight-Swift's filing text we read did not discuss autonomy [9].",
+   "Demographics matter through driver supply. ATA reports 3.58 million professional drivers in 2024 [10], and Knight-Swift says quality driver sourcing is as hard as it has been in years [1]. We did not find sourced driver age data; an ageing workforce is a known industry concern in our view.",
+   "Shipper behaviour is shifting with imports and inventories. ATA's chief economist noted record imports helped October tonnage [11]. Knight-Swift's intermodal revenue grew 30.6% [1] while J.B. Hunt's Intermodal rose 20% [3], showing shippers will move freight to rail-linked options when price favours it.",
+   "New competitors and models include asset-light brokers, digital freight platforms and intermodal. J.B. Hunt's Integrated Capacity Solutions revenue grew 57% to $434 million [3], though Werner Logistics revenue fell 7% [7]. Small carriers that exit in downturns can re-enter quickly when rates rise [10].",
+   "Geopolitics and supply chains matter through fuel and tariffs. Diesel peaked at $6.529 in late September and fell as Strait of Hormuz tanker traffic recovered [19]. Knight-Swift lists tariffs among macro uncertainties [9]. Imports supported October tonnage [11].",
+   "The main substitutes are rail, intermodal and private fleets. Knight-Swift's intermodal load count rose 13.3% to 40,090 [1]. Trucks carry more than 72% of domestic tonnage, so full substitution is limited, but rail takes long-haul share when prices diverge [10]."
+  ],
+  "horizon": {
+   "opportunities": [
+    "A multi-year rate recovery as capacity tightens, with Knight-Swift guiding Q4 Truckload adjusted OR to improve 650 to 750 bps [1].",
+    "LTL pricing and density gains: Old Dominion's operating ratio is 71.5% and XPO's LTL adjusted OR improved 260 bps to 80.1% [2][5].",
+    "Used-equipment strength and higher rental utilization lifting lessors: Ryder's utilization rose to 77% and it raised 2026 EPS guidance [8].",
+    "Cash returns: Saia authorized $250 million of buybacks and J.B. Hunt bought back about $174 million in Q3 [4][3]."
+   ],
+   "threats": [
+    "A volume stall if tonnage stays near flat, with ATA up only 1.1% year to date [11].",
+    "Rate gains may not hold if capacity returns or demand fades; Knight-Swift says more rate growth is needed in 2027 [1].",
+    "Cost inflation from fuel, insurance and claims, as at Werner and Schneider Logistics [7][6].",
+    "Policy shifts on drivers, emissions or tariffs could raise costs or cut volume [20][9]."
+   ],
+   "assessment": "Our read is that the next three to five years favour carriers with scale, service and low leverage, and that the gap between LTL leaders and truckload carriers persists. Truckload margins are rebuilding from low levels, with Knight-Swift's adjusted OR at 89.3% [1] and Schneider's consolidated OR at 96.1% [6], so rate gains have the most room to lift earnings, if driver supply stays tight [20]. LTL leaders already earn high margins, so growth there depends on volume and price discipline [2][5]. Lessors benefit from strong used prices but carry high leverage [8]. Autonomy and tariffs are the unpriced risks. We think earnings leverage is high in both directions."
+  }
+ },
+ "sections": [
+  {
+   "id": "macro",
+   "paragraphs": [
+    "Trucking is a high-beta reflection of goods demand, and 2026 looks like the early stage of a recovery after a long freight downturn. Werner's chief executive says the company is positioned for the early stages of a freight upcycle [7], and Knight-Swift says industry capacity is still under pressure, with tender rejections running two to three times broader market measures [1]. Volume is not yet booming: ATA's tonnage index was 114 in October, up 1.8% on the year and 1.1% year to date, helped by rising imports [11].",
+    "The rate backdrop is firm but not easing. The Fed held the target range at 3.75% to 4.00% on 28 Oct, describing inflation as elevated, with two members preferring a rise [18]. That raises financing costs for leased and owned fleets; Ryder's debt-to-equity was 242% [8], while Old Dominion has no long-term debt [2].",
+    "Fuel is a key macro swing. U.S. diesel peaked at $6.529 in late September and was $5.474 on 30 Nov, about $1.72 above a year earlier, with the fall tied to cheaper crude and recovering Hormuz tanker traffic [19]. Across the market, FactSet's S&P 500 earnings growth is 34.4% for CY2026 and 16.5% for CY2027, but the Industrials sector alone is expected to see Q4 earnings fall 2.4% because of Boeing [16]. We did not find a sourced currency effect for this group."
+   ]
+  },
+  {
+   "id": "demand",
+   "paragraphs": [
+    "Structural demand rests on the size of the U.S. goods economy. ATA's latest edition we opened says trucking industry revenue was $906 billion in 2024, down from $1.004 trillion in 2023, with 11.27 billion tons hauled and more than 72% of domestic freight tonnage [10]. The industry employs 8.4 million people in related jobs, including 3.58 million professional drivers [10]. We did not open a later annual edition.",
+    "Demand is cyclical, tied to manufacturing, retail inventories and imports. ATA's chief economist credited rising imports and modest gains in factory output and consumer spending for October's year-on-year gain [11]. Within the group, demand is uneven: Old Dominion's LTL tons per day fell 0.1% [2], Knight-Swift's truckload loaded miles fell 3.0% [1], while Saia's tonnage per workday rose 8.9% [4] and XPO's rose 5.0% [5].",
+    "Intermodal is the fastest-growing niche in our sample: J.B. Hunt's Intermodal revenue rose 20% to $1.83 billion [3] and Knight-Swift's intermodal revenue grew 30.6% [1]. Dedicated contracts are a steadier growth path as shippers outsource fleets; J.B. Hunt's Dedicated revenue rose 11% to $960 million [3]. In our view, long-term growth is close to nominal GDP, with pricing doing more than volume."
+   ]
+  },
+  {
+   "id": "structure",
+   "paragraphs": [
+    "Porter's five forces split the industry. Rivalry and new-entrant threat are high in truckload: ATA reports 91.5% of carriers run 10 or fewer trucks [10], and Knight-Swift says it competes with thousands of truckload carriers [9]. Buyer power is high when capacity is loose, though Knight-Swift reports its largest customer at 13.1% of revenue and its top 10 at 34.8% [9]. Supplier power sits with drivers, insurers and equipment makers.",
+    "LTL is a different structure: a few national networks with expensive terminals. Old Dominion's Q3 revenue was $1.59 billion, XPO's North American LTL $1.47 billion and Saia's $982.5 million [2][5][4]. Old Dominion plans $180 million of 2026 real estate and service center capex [2], a barrier new entrants would struggle to match. The threat of substitutes is rail and intermodal: Knight-Swift's intermodal loads rose 13.3% to 40,090 [1].",
+    "Pricing power is strongest in LTL, where yield excluding fuel rose 5.1% at Old Dominion and 3.6% at XPO, though Saia's fell 2.2% on mix [2][5][4]. Moats are density, service (Old Dominion reports 99% on-time and a 0.1% claims ratio [2]) and, for lessors, size in remarketing used trucks [8]. We did not find sourced market-share tables."
+   ]
+  },
+  {
+   "id": "environment",
+   "paragraphs": [
+    "Regulation is the main policy lever, and it is currently tightening supply. FMCSA's final rule limits non-domiciled commercial licenses to holders of H-2A, H-2B or E-2 status, took effect on 16 March 2026 unless enjoined, and FMCSA estimates up to 194,000 holders could be affected over about five years; a court challenge was filed in February [20]. Knight-Swift also lists electronic logging devices, hours-of-service enforcement and English proficiency as regulatory initiatives [9].",
+    "Environmental rules are a longer-run cost. Knight-Swift's 10-K says California's Advanced Clean Trucks regulation requires 9% of Class 4-8 trucks sold to be zero-emission from 2024, rising to 75% by 2035 [9]. Tariffs are listed among macro uncertainties [9], and fuel prices shaped by the Middle East are a political factor: diesel fell after Hormuz tanker traffic recovered [19].",
+    "Technology matters for cost rather than demand so far. Carriers invest in tractors, trailers and IT, and Old Dominion budgets $155 million for tractors and trailers and $45 million for IT and other assets in 2026 [2]. We did not find sourced evidence on autonomous-truck deployment. Legal and insurance exposure is a further factor, as Werner's insurance reserve development and Schneider's claims costs show [7][6]."
+   ]
+  },
+  {
+   "id": "economics",
+   "paragraphs": [
+    "Profitability ranges from exceptional to marginal. Old Dominion's 71.5% operating ratio means a 28.5% operating margin, and net income of $343.7 million on $1,590.7 million of revenue is about 21.6% by our calculation [2]. XPO's LTL adjusted OR was 80.1% [5], Saia's 87.6% [4], Knight-Swift's 89.3% [1], Schneider's 96.1% [6]. Werner's operating margin was 1.8% [7]. Damodaran's 26-firm trucking group had a 6.89% operating margin and 15.58% EBITDA margin in January 2026 [12].",
+    "Operating leverage is high because drivers, terminals and equipment are largely fixed in the short run. Knight-Swift's Truckload adjusted OR improved 700 bps while loaded miles fell 3.0%, which shows rate alone can drive margins [1]. Capital intensity is high for carriers and extreme for lessors: Ryder expects $2.4 billion of 2026 capex and has free cash flow guidance of $700 to $800 million [8].",
+    "Returns are middling for the group. Damodaran puts pre-tax ROIC at 10.80%, after-tax at 9.44% and normalized at 15.06% [14]. Ryder's adjusted ROE is 18% [8]. Free cash flow is solid at the stronger names: Old Dominion generated $1.1 billion of operating cash flow in nine months against $206.7 million of capex [2], and Knight-Swift's nine-month free cash flow was $373.2 million [1]."
+   ]
+  },
+  {
+   "id": "earnings",
+   "paragraphs": [
+    "Earnings are rebuilding from a low base. Q3 adjusted EPS was $0.83 at Knight-Swift (against $0.32) [1], $0.29 at Schneider (against $0.12) [6], $1.70 at XPO (against $1.07) [5] and $1.65 at Old Dominion (against $1.28) [2]. J.B. Hunt's EPS was $1.82 against $1.76 as Dedicated operating income fell 22% [3].",
+    "Guidance is mostly constructive. Knight-Swift guides Q4 adjusted EPS of $0.78 to $0.84, with Truckload adjusted OR improving 650 to 750 bps year on year [1]. Schneider raised its 2026 adjusted EPS guidance to $1.00 to $1.10 [6], and Ryder raised comparable EPS guidance to $14.85 to $15.05 with Q4 at $4.25 to $4.45 [8]. Werner expects Q4 one-way revenue per mile up 10% to 13%, but flagged fuel and claims as near-term margin pressure [7].",
+    "At the market level, FactSet expects Q4 earnings growth of 57% for the Ground Transportation industry, which is the wider GICS industry that includes rail and passenger names, so it is only a proxy for this group [16]. We did not find sourced consensus EPS for individual companies in the pages we opened. Our view: estimates depend more on rate momentum than on volume, so a stall in tonnage [11] is the main way expectations could prove too high."
+   ]
+  },
+  {
+   "id": "valuation",
+   "paragraphs": [
+    "Sourced valuation data for this group is limited. Damodaran's January 2026 table shows U.S. trucking (26 firms) at a 33.87 current P/E, 37.42 trailing and 46.17 forward, with a PEG of 1.62 [13]. A forward multiple above the trailing one is unusual, and we read it as a sign that January 2026 earnings were depressed and the figures predate the Q3 recovery, so treat it with caution.",
+    "Against the wider market, FactSet's 4 Dec 2026 data show the S&P 500 at 17.5 times forward earnings, below its 5-year average of 19.7 and 10-year average of 19.1, while the Industrials sector, a broader group, is at 22.7 [16]. The index price has fallen 3.2% since 30 Sep while forward EPS rose 4.8% [16].",
+    "We did not open share-price data for individual carriers, so we cannot quote forward multiples or free cash flow yields for them. Using filings alone, earnings are rising fast from a low base: Knight-Swift's adjusted EPS was $0.83 against $0.32 [1] and Ryder guides comparable EPS to $14.85 to $15.05 [8]. Our read is that investors price this group on the size and duration of the rate recovery, so multiples on trough earnings look high and normalized earnings matter more."
+   ]
+  },
+  {
+   "id": "positioning",
+   "paragraphs": [
+    "Sector ETFs hold little trucking. The Industrial Select Sector SPDR Fund (XLI) had $31.5 billion of net assets and 83 holdings on 3 Dec 2026, a year-to-date NAV return of 8.82% to 31 Oct, and none of the six large truckers we checked in its top ten; Union Pacific held 3.26% [17]. The top-ten page did not list full holdings, so we cannot confirm weights for the others. These are sector figures.",
+    "Companies are returning capital where cash flow allows. Old Dominion repurchased $400.6 million of stock in nine months and paid $180.7 million of dividends [2]. J.B. Hunt bought about $174 million in Q3 with $619 million of authorization remaining [3], Saia authorized $250 million [4], and Schneider has used only $5.2 million of a $150 million program [6]. Knight-Swift raised $1.5 billion through 1.0% convertibles due 2031 [1].",
+    "We did not find short-interest, ETF-flow or relative-strength data for the sub-industry, so we cannot say how crowded it is. Market-wide, FactSet shows 85% of S&P 500 companies beat on EPS in Q3 and the index price is down 3.2% since 30 Sep [16]."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "Knight-Swift Transportation Holdings Inc. Announces Results for Third Quarter 2026 (Form 8-K, Exhibit 99.1)",
+   "publisher": "Knight-Swift Transportation / SEC",
+   "date": "2026-10-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001492691/000149269126000065/exhibit99109302026.htm"
+  },
+  {
+   "n": 2,
+   "title": "Old Dominion Freight Line Reports Third Quarter 2026 Earnings (Form 8-K, Exhibit 99.1)",
+   "publisher": "Old Dominion Freight Line / SEC",
+   "date": "2026-10-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000878927/000087892726000031/odfl-ex99_1.htm"
+  },
+  {
+   "n": 3,
+   "title": "J.B. Hunt Transport Services Reports Third Quarter 2026 Results (Form 8-K)",
+   "publisher": "J.B. Hunt Transport Services / SEC",
+   "date": "2026-10-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000728535/000143774926032715/ex_1025956.htm"
+  },
+  {
+   "n": 4,
+   "title": "Saia Reports Third Quarter 2026 Results",
+   "publisher": "Saia / GlobeNewswire",
+   "date": "2026-10-29",
+   "url": "https://www.financialcontent.com/article/gnwcq-2026-10-29-saia-reports-third-quarter-2026-results"
+  },
+  {
+   "n": 5,
+   "title": "XPO Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)",
+   "publisher": "XPO, Inc. / SEC",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001166003/000110465926119828/tm2628363d1_ex99-1.htm"
+  },
+  {
+   "n": 6,
+   "title": "Schneider National Third Quarter 2026 Earnings (Form 8-K, Exhibit 99.1)",
+   "publisher": "Schneider National / SEC",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001692063/000169206326000058/a2026q3exhibit991earnings.htm"
+  },
+  {
+   "n": 7,
+   "title": "Werner Enterprises Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)",
+   "publisher": "Werner Enterprises / SEC",
+   "date": "2026-10-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000793074/000079307426000165/wern-2026x930xex991.htm"
+  },
+  {
+   "n": 8,
+   "title": "Ryder Reports Third Quarter 2026 Results (Form 8-K)",
+   "publisher": "Ryder System / SEC",
+   "date": "2026-10-22",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000085961/000008596126000023/a3q26pressreleasedocument.htm"
+  },
+  {
+   "n": 9,
+   "title": "Knight-Swift Transportation Holdings Form 10-K for fiscal 2025",
+   "publisher": "Knight-Swift Transportation / SEC",
+   "date": "2026-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1492691/000149269126000016/knx-20251231.htm"
+  },
+  {
+   "n": 10,
+   "title": "ATA Releases Latest Edition of American Trucking Trends (2025 edition, 2024 data)",
+   "publisher": "American Trucking Associations",
+   "date": "2025-08-28",
+   "url": "https://trucking.org/news-insights/ata-releases-latest-edition-american-trucking-trends-0"
+  },
+  {
+   "n": 11,
+   "title": "Imports bolster October freight market flows (ATA For-Hire Truck Tonnage Index)",
+   "publisher": "Transport Topics",
+   "date": "2026-11-24",
+   "url": "https://www.ttnews.com/articles/ata-tonnage-october-2026"
+  },
+  {
+   "n": 12,
+   "title": "Margins by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+  },
+  {
+   "n": 13,
+   "title": "PE Ratios by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+  },
+  {
+   "n": 14,
+   "title": "Return on Capital by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+  },
+  {
+   "n": 15,
+   "title": "Cost of Capital by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html"
+  },
+  {
+   "n": 16,
+   "title": "FactSet Earnings Insight, 4 December 2026",
+   "publisher": "FactSet",
+   "date": "2026-12-04",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+  },
+  {
+   "n": 17,
+   "title": "Industrial Select Sector SPDR Fund (XLI)",
+   "publisher": "State Street Investment Management",
+   "date": "2026-12-03",
+   "url": "https://www.ssga.com/us/en/intermediary/etfs/the-industrial-select-sector-spdr-fund-xli"
+  },
+  {
+   "n": 18,
+   "title": "Federal Reserve issues FOMC statement, 28 October 2026",
+   "publisher": "Board of Governors of the Federal Reserve System",
+   "date": "2026-10-28",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+  },
+  {
+   "n": 19,
+   "title": "Diesel prices fall again, now more than $1 below September peak",
+   "publisher": "Blue Book Services (EIA data)",
+   "date": "2026-12-01",
+   "url": "https://www.bluebookservices.com/diesel-prices-fall-again-now-more-than-1-below-september-peak/"
+  },
+  {
+   "n": 20,
+   "title": "FMCSA New Rule Cracks Down on Non-Citizen Commercial Drivers Licenses, Creating Carrier Burdens",
+   "publisher": "Jackson Lewis",
+   "date": "2026-02-17",
+   "url": "https://www.jacksonlewis.com/insights/fmcsa-new-rule-cracks-down-non-citizen-commercial-drivers-licenses-creating-carrier-burdens"
+  }
+ ]
+}

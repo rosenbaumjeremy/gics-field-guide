@@ -1,0 +1,443 @@
+{
+ "code": "20201060",
+ "added": "2026-12-06",
+ "asOf": "2026-12-04",
+ "summary": "Office Services & Supplies is a small, mixed group of office furniture makers, stationery and office-products brands, mailing-equipment firms and commercial flooring, with HNI, MillerKnoll, ACCO Brands, Pitney Bowes and Interface as the core listed names [18]. Furniture demand is recovering: HNI's organic sales rose 5.6% in Q3 and MillerKnoll's orders rose 3.2% [1][4]. Paper-based products and mailing keep shrinking, with ACCO's comparable sales down 6.2% [5] and Pitney Bowes revenue down 1% [7]. Tariff refunds flattered several quarters [4][5], and balance sheets are geared at ACCO and Pitney Bowes [5][7].",
+ "metrics": [
+  {
+   "label": "HNI Q3 2026 net sales",
+   "value": "$1,592.9M",
+   "context": "Up 133%, organic growth 5.6%; Steelcase and a dealer added $870.6M; quarter to 3 Oct 2026",
+   "source": 1
+  },
+  {
+   "label": "MillerKnoll Q1 FY27 orders",
+   "value": "$913.9M",
+   "context": "Up 3.2% while net sales fell 3.4% to $923.4M; adjusted operating margin 7.1%; reported 22 Sep 2026",
+   "source": 4
+  },
+  {
+   "label": "ACCO Brands Q3 2026 comparable sales",
+   "value": "-6.2%",
+   "context": "Net sales $380.3M, down 0.9%; adjusted EPS $0.28 includes $0.11 of net tariff refunds; quarter to 30 Sep 2026",
+   "source": 5
+  },
+  {
+   "label": "Pitney Bowes Q3 2026 revenue",
+   "value": "$456.2M",
+   "context": "Down 1%; adjusted EBIT $113.9M, up 6%; adjusted free cash flow $147.1M; quarter to 30 Sep 2026",
+   "source": 7
+  },
+  {
+   "label": "U.S. office furniture market (Mordor estimate)",
+   "value": "$16.47B",
+   "context": "2026 estimate, up from $15.82B in 2025; 4.92% CAGR forecast for 2026 to 2031; third-party estimate, March 2026",
+   "source": 9
+  },
+  {
+   "label": "Office Equipment & Services operating margin (Damodaran)",
+   "value": "10.73%",
+   "context": "14 US firms, pre-tax unadjusted; gross margin 41.43%; closest Damodaran group, not GICS; January 2026",
+   "source": 10
+  },
+  {
+   "label": "Office Equipment & Services forward P/E (Damodaran)",
+   "value": "10.31x",
+   "context": "Trailing 18.55x; 14 US firms; January 2026 data, now stale",
+   "source": 11
+  },
+  {
+   "label": "S&P 500 Industrials forward P/E",
+   "value": "22.7x",
+   "context": "S&P 500 at 17.5x vs 5-year average 19.7x; sector, not sub-industry; FactSet, 4 Dec 2026",
+   "source": 15
+  }
+ ],
+ "watch": [
+  "Tariff refunds are inflating reported profit: MillerKnoll booked $16.5M of refunds in Q1 and ACCO $15.1M in Q3, and both flagged that new tariffs or refund timing could change results [4][5].",
+  "Steelcase integration at HNI: management targets at least $130M of mature synergies, yet expects Steelcase to be neutral to 2026 EPS because of international profit pressure and price-cost headwinds [1].",
+  "MillerKnoll reports fiscal Q2 on 16 Dec 2026 against guidance of $972M to $1.012B sales and $0.43 to $0.49 adjusted EPS, after it cut its full-year sales range to $3.88B to $4.03B [4].",
+  "ACCO closed its Trust acquisition on 1 Oct 2026 with leverage at 3.6x, and comparable sales are falling in both segments [5].",
+  "Pitney Bowes' SendTech installed base is shrinking while it uses cash to cut debt: $148M repaid in Q3 [7]."
+ ],
+ "bellwethers": [
+  "HNI",
+  "MillerKnoll",
+  "ACCO Brands",
+  "Pitney Bowes",
+  "Interface",
+  "Steelcase (now part of HNI)",
+  "MSA Safety"
+ ],
+ "basics": {
+  "intro": "This group holds companies that equip and run offices. Furniture makers such as HNI and MillerKnoll sell desks, seating and workstations, mostly through independent dealers to employers. ACCO Brands sells pens, binders and computer accessories through retailers and office dealers. Pitney Bowes leases mailing machines and sorts mail. Interface makes carpet tile for commercial buildings. Commercial printers sit in Commercial Printing, and facility, waste and uniform services sit in neighbouring sub-industries. Steelcase was bought by HNI in December 2025 and is no longer listed on its own [3].",
+  "products": [
+   {
+    "name": "Office furniture",
+    "what": "Desks, benching, seating, storage and walls for offices, schools and hospitals. Sales are usually project-based and sold through dealers who design and install the layout.",
+    "examples": "HNI (HON, Allsteel, Steelcase), MillerKnoll (Herman Miller, Knoll)"
+  },
+  {
+    "name": "Stationery and office products",
+    "what": "Everyday school and office goods sold through retailers, e-commerce and office dealers. Demand tracks school calendars and white-collar offices.",
+    "examples": "ACCO Brands (Kensington, Swingline, Five Star)"
+  },
+  {
+    "name": "Technology accessories",
+    "what": "Docks, laptop locks, mice, headsets and keyboards for workers and gamers. It is more tied to PC cycles than to paper.",
+    "examples": "ACCO's Kensington and Trust brands"
+  },
+  {
+    "name": "Mailing and shipping equipment",
+    "what": "Postage meters, mail-processing equipment and shipping software, usually leased or sold with supplies and service. The installed base slowly shrinks as mail volumes fall.",
+    "examples": "Pitney Bowes SendTech"
+  },
+  {
+    "name": "Presort mail services",
+    "what": "A service that sorts clients' mail by postal code to earn postage discounts. Volume is steadier than that of equipment.",
+    "examples": "Pitney Bowes Presort Services"
+  },
+  {
+    "name": "Commercial flooring",
+    "what": "Modular carpet tile and resilient flooring for offices, schools, hospitals and hotels, sold to designers and building owners.",
+    "examples": "Interface"
+  }
+ ],
+ "terms": [
+  {
+   "term": "Contract channel",
+   "meaning": "Large furniture projects for new offices, relocations or redesigns, bought via dealers and designers. It is lumpy and follows corporate leasing and capital spending."
+  },
+  {
+   "term": "SMB channel",
+   "meaning": "Smaller orders from small and mid-sized businesses, bought on price, selection and delivery speed, often via office-products distributors or online."
+  },
+  {
+   "term": "Dealer network",
+   "meaning": "Independent firms that sell, design and install furniture for the manufacturer. They matter because they hold the customer relationship and decide which brand to specify."
+  },
+  {
+   "term": "Orders and backlog",
+   "meaning": "Orders are bookings received in a period and backlog is unfilled orders. For furniture, orders lead revenue by months, so they signal where sales are heading."
+  },
+  {
+   "term": "Organic growth",
+   "meaning": "Sales growth excluding acquisitions, disposals and currency. It strips out deals such as HNI's purchase of Steelcase."
+  },
+  {
+   "term": "Comparable sales",
+   "meaning": "Sales growth on a like-for-like basis. ACCO uses it to separate underlying demand from currency and acquisitions."
+  },
+  {
+   "term": "Price-cost",
+   "meaning": "The gap between price increases and input-cost increases such as steel, freight and tariffs. A negative gap squeezes margins."
+  },
+  {
+   "term": "Tariff refund",
+   "meaning": "Money returned to importers after duties are cut or ruled invalid. It lifts profit once and is not a sign of better demand."
+  },
+  {
+   "term": "Installed base",
+   "meaning": "The number of mailing machines in use. Supplies, service and financing revenue flow from it, so a shrinking base means falling recurring sales."
+  },
+  {
+   "term": "Presort",
+   "meaning": "Sorting bulk mail by delivery route so the sender qualifies for lower postal rates. The firm earns the spread and a service fee."
+  },
+  {
+   "term": "Synergies",
+   "meaning": "Cost savings promised after a merger, such as combined purchasing and fewer plants. Investors check whether they arrive on schedule."
+  },
+  {
+   "term": "Leverage ratio",
+   "meaning": "Net debt divided by earnings before interest, tax, depreciation and amortisation. Higher leverage leaves less room if sales fall."
+  }
+ ],
+ "drivers": [
+  {
+   "name": "Office occupancy and leasing",
+   "how": "Furniture orders follow companies moving, redesigning or adding space. Hybrid work cut desks per person but raised demand for collaboration areas and refreshes."
+  },
+  {
+   "name": "Digitisation of paper and mail",
+   "how": "Each year fewer documents are printed or mailed, so volume of paper products and mailing equipment shrinks. Firms must cut cost or find new lines to hold earnings."
+  },
+  {
+   "name": "Tariffs and input costs",
+   "how": "Steel, components and imported finished goods carry duties and freight. Firms raise prices to offset them, but timing gaps and refunds move reported margins."
+  },
+  {
+   "name": "Acquisitions and integration",
+   "how": "The group consolidates through deals such as HNI-Steelcase and ACCO-Trust. Revenue jumps at closing and profit depends on synergies delivered."
+  },
+  {
+   "name": "Interest rates and leverage",
+   "how": "Several companies carry sizeable debt, so higher rates raise interest costs. Rates also affect commercial construction and office-lease decisions."
+  },
+  {
+   "name": "Education and school calendars",
+   "how": "Stationery sales peak around back-to-school, so weak school-year demand or inventory cuts by retailers show up in the second and third quarters."
+  }
+ ]
+ },
+ "fundamentals": {
+  "business": [
+   "Revenue comes from furniture and flooring sales, branded office and school products, and mailing equipment, supplies and services. HNI's fiscal 2025 net sales were $2.8 billion, 76% from workplace furnishings and 24% from residential building products such as fireplaces [2]. ACCO's top 12 brands made about $1.1 billion of 2025 sales [6].",
+   "Furniture customers are corporations, health care, government and education buyers, reached mostly through independent dealers, company-owned dealers and office-product distributors [2]. ACCO sells to mass retailers, e-tailers, warehouse clubs, office dealers and contract stationers, and says its key customers have substantial and growing bargaining strength [6]. Pitney Bowes sells to mailers and postal-dependent businesses [7].",
+   "Main costs are materials (steel, fabrics, plastics, components), labour, freight and selling expense. HNI's Q3 gross margin was 42.6% and SG&A 33.5% of sales, so selling and administration costs are about as large as the gross profit left after production [1]. ACCO sources about 60% of its products from lower-cost countries, mainly in Asia, creating currency and tariff exposure [6].",
+   "Pricing power is moderate and varies. HNI describes intense competition and significant price pressure in workplace furnishings [2]. ACCO says retailers press for lower prices [6]. MillerKnoll's gross margin rose to about 41.7% on pricing actions plus $16.5 million of tariff refunds, which shows price is a lever but partly a one-off [4].",
+   "Major assets are plants, dealer and showroom networks, brands, and goodwill from deals; HNI added $515.9 million of preliminary goodwill from Steelcase [2]. Liabilities are mainly debt: HNI had $1.33 billion of long-term debt [1], ACCO $878.1 million [5], and Pitney Bowes $1.89 billion including the current portion (our sum) [7].",
+   "The group is mostly asset-light for stationery and mailing, which outsource much production or lease machines, and more capital-intensive for furniture and flooring with plants and showrooms. Damodaran's Office Equipment & Services group spent 120.87% of depreciation as capex [14]. HNI's nine-month capex was $86.9 million [1]."
+  ],
+  "overview": [
+   "We found no single sourced global estimate for the GICS sub-industry. One third-party estimate puts the U.S. office furniture market at $15.82 billion in 2025 and $16.47 billion in 2026, with a 4.92% forecast CAGR to 2031 [9]. Estimates vary by provider, so we treat this as indicative only.",
+   "Main segments are workplace furniture, stationery and office products, mailing equipment and services, and commercial flooring. In U.S. furniture, chairs lead with 37.88% of the 2025 market and corporate offices with 48.92% of end-use, per Mordor [9].",
+   "Furniture makers buy steel, wood, fabric and components and sell through dealers to employers; stationery brands buy from Asian factories and sell through retailers and e-commerce [2][6]. Pitney Bowes sits between postal networks and mailers [7].",
+   "The industry has been reshaped by remote and hybrid work and by digital substitution. ACCO says digital tools and hybrid working have reduced demand for traditional paper products [6]. In furniture, HNI bought Steelcase on 10 Dec 2025, creating pro forma annual revenue of $5.8 billion [3].",
+   "Production and sales are concentrated in North America and Europe. ACCO's 2025 sales were 59% Americas and 41% International [6]. HNI primarily competes in the United States and also sells in Europe, the Middle East, Africa and Asia Pacific [2]. Mordor puts the U.S. South at 36.47% of U.S. office furniture [9]."
+  ],
+  "competition": [
+   "A handful of listed names matter: a screener shows MSA Safety, HNI, Pitney Bowes, Interface, MillerKnoll and ACCO Brands in the GICS sub-industry [18]. Steelcase is now part of HNI [3]. The group is a mix of unrelated lines rather than one competitive arena.",
+   "In workplace furniture the leaders are HNI (which calls itself market leader) and MillerKnoll, with Haworth, Global, Krueger and Teknion as other named competitors [2]. We did not find sourced market-share percentages, so none are given.",
+   "Furniture is concentrated at the top yet still intense: large manufacturers cover a substantial portion of North American share, with significant competitors offering similar products and global importers [2]. Mordor rates the U.S. market as medium-concentrated with a long tail of regional makers [9].",
+   "Barriers include dealer networks, brands and design reputation, and long project selling cycles that favour established makers [2]. Entry is easier in commodity seating, where HNI says new entrants and importers add pressure [2].",
+   "Scale helps with purchasing, plant utilisation and dealer coverage. HNI targets at least $130 million of mature Steelcase synergies [1]. ACCO's brands in the No. 1 or No. 2 position account for about 75% of its sales [6].",
+   "Stationery is partly commoditised and exposed to private label and importers [6]. Furniture is differentiated by design, ergonomics and service, but mid-range lines compete on price and lead time [2]. Mailing is differentiated by compliance and service ties.",
+   "Customers hold the bargaining power in stationery: ACCO says key retailers press for lower prices, shorter lead times and private label [6]. In furniture, dealers and specifiers influence brand choice, and HNI cites strength of dealers as a competitive factor [2]."
+  ],
+  "drivers": [
+   "Revenue growth depends on office construction and refurbishment, hybrid-work redesigns, school and office usage, and price. HNI's Workplace Furnishings orders rose 6% and MillerKnoll's orders rose 3.2% in their latest quarters [1][4]. Paper-based lines and mailing equipment face structural volume decline [6][7].",
+   "Operating margin depends on price-cost, plant utilisation, mix and selling cost. HNI's non-GAAP operating margin was 10.9% in Q3 [1]; MillerKnoll's adjusted margin was 7.1% [4]; Interface's adjusted operating margin was about 15.6% on our arithmetic from its release [8].",
+   "Key cost variables are steel, resin, textiles, freight, labour and tariffs. MillerKnoll expects new U.S.-Canada tariffs to cut EPS by $0.07 [4], and Interface cited higher raw material and tariff-related costs [8]. ACCO said tariff refunds added 400 basis points to Q3 adjusted operating margin [5].",
+   "Rate sensitivity is moderate to high. Debt is meaningful at ACCO (leverage 3.6x) [5], Pitney Bowes ($1.89 billion) [7] and HNI after Steelcase ($1.35 billion in debt) [1], and rates also affect commercial real estate decisions. The Fed held at 3.75% to 4.00% on 28 Oct 2026 with two members favouring a hike [16].",
+   "Inflation raises input and wage costs and the Fed says inflation remains elevated [16]. Employment matters most for furniture because white-collar headcount drives space needs. We found no sourced numerical sensitivity to GDP or commodity prices and treat those links qualitatively.",
+   "Furniture and flooring are cyclical, following corporate profits and construction. Stationery and mailing are slowly declining but cash-generative, with defensive cash flows. Pitney Bowes' Q3 revenue fell 1% yet adjusted free cash flow rose to $147.1 million [7]."
+  ],
+  "financials": [
+   "Growth is low outside acquisitions. HNI's Q3 sales grew 133% mostly through Steelcase, with 5.6% organic growth [1]. ACCO's net sales fell 0.9% with comparable sales down 6.2% [5]; Pitney Bowes' revenue fell 1% [7]; Interface's rose 0.6% [8]; MillerKnoll's fell 3.4% [4].",
+   "Damodaran's January 2026 Office Equipment & Services group (14 US firms, a broader peer set than GICS) shows a 41.43% gross margin, 10.73% pre-tax operating margin and 4.38% net margin [10]. By comparison HNI's Q3 gross margin was 42.6% [1], and ACCO's was 35.7% [5].",
+   "Damodaran puts the group's after-tax ROIC at 24.83% unadjusted and 18.26% after lease and R&D adjustments, with a normalized 10-year figure of 22.23% [12]. The page shows no ROE column; footers on that page disagree on data date, so treat it with care.",
+   "Leverage is mixed. Damodaran shows debt at 32.48% of capital and a 7.92% cost of capital for the group [13]. Interface had net debt of $49.1 million, 0.2x [8], MillerKnoll 2.75x net debt to EBITDA [4], and ACCO 3.6x [5].",
+   "Cash flow is positive but uneven. Pitney Bowes' Q3 adjusted free cash flow was $147.1 million and it guides $380 million to $420 million for 2026 [7]. ACCO guides about $100 million of free cash flow [5]. HNI's nine-month operating cash flow fell to $163.3 million from $198.9 million [1].",
+   "Capex is moderate. Damodaran shows the group's capex at 120.87% of depreciation and sales per dollar of invested capital of 2.21 [14]. MillerKnoll spent $32.5 million in the quarter against $49.1 million of operating cash flow [4], and HNI $86.9 million over nine months [1].",
+   "Damodaran's January 2026 table shows a 10.31 forward P/E and 18.55 trailing P/E for this group, against 18.70 forward for the wider Business & Consumer Services group [11]. This is stale and not GICS-aligned; we found no current sourced multiples for individual companies."
+  ],
+  "risks": [
+   "Regulatory risk is mainly trade policy, tax and product rules. HNI lists changes in trade policy among its risks [2], and ACCO flags the timing and recoverability of tariff refund claims [5]. Postal pricing and policy affect Pitney Bowes, though we found no sourced detail in this research.",
+   "Technology cuts both ways: digital tools reduce paper and mail demand, which ACCO says has lowered paper-based product demand [6]. We found no sourced evidence on AI's effect, though in our view AI-driven workforce changes could alter office space needs.",
+   "Demographics and work patterns matter through headcount and office use. Hybrid work reshapes layouts, and Mordor lists elevated office vacancy and densification as a restraint worth -1.8% on its forecast CAGR [9]. School enrolment affects stationery.",
+   "Consumer and buyer behaviour is moving to online and digital procurement and to private label. ACCO sells through e-tailers and warns of retailer consolidation [6]. Mordor puts online B2C furniture as the fastest-growing channel at 7.36% a year [9].",
+   "New competitors include importers and direct-to-consumer brands. HNI says it may face new entrants and global importers [2]; Mordor notes a long tail of regional and direct-to-consumer makers [9]. Haworth bought the Heller brand in February 2026 per the same source.",
+   "Supply-chain and geopolitical exposure is notable: ACCO sources about 60% of products from lower-cost countries, mainly in Asia [6]. MillerKnoll expects new U.S.-Canada tariffs to cost $0.07 per share [4]. Interface cited tariffs and raw materials as margin pressures [8].",
+   "Substitutes include digital documents for paper, electronic communication for mail, and remote work or co-working for owned office space. ACCO and Pitney Bowes show the effect in falling comparable sales and revenue [5][7]. Furniture is partly protected by the need for refreshed space [9]."
+  ],
+  "horizon": {
+   "opportunities": [
+   "Office refresh cycles and hybrid-work ergonomics could add demand: Mordor attributes +1.5% and +1.2% of CAGR to those factors [9].",
+   "Steelcase synergies of at least $130 million at maturity and a double-digit EPS growth goal for 2027 give HNI self-help [1].",
+   "Cash generation can fund debt paydown and buybacks: Pitney Bowes cut debt by $148 million in Q3 [7].",
+   "Healthcare and education flooring and furniture are growing: Interface's healthcare sales rose 5% in Q3 [8]."
+   ],
+   "threats": [
+   "Continued digital substitution erodes paper, stationery and mailing volumes [6][7].",
+   "Tariffs and raw-material costs could squeeze margins once one-off refunds are gone [4][5].",
+   "Office vacancy and densification may cap furniture demand [9].",
+   "Leverage at ACCO (3.6x) and Pitney Bowes leaves less flexibility if sales slip [5][7]."
+   ],
+   "assessment": "Our read is that the group splits in two. Furniture and flooring look cyclically healthy, with HNI orders up 6%, MillerKnoll orders up 3.2% and Interface orders up 0.8% [1][4][8], and consolidation under HNI could raise efficiency. Stationery and mailing are shrinking franchises that rely on cost control, acquisitions and cash generation, as ACCO's falling comparable sales and Pitney Bowes' falling revenue show [5][7]. Over three to five years we think earnings depend on tariffs, office space use and how well Steelcase is integrated, and that tariff refunds in 2026 flatter the base [1][4][5]. Because company data points are few, we avoid a numerical forecast."
+  }
+ },
+ "sections": [
+  {
+   "id": "macro",
+  "paragraphs": [
+    "The sub-industry sits late in a long, uneven post-pandemic cycle. Office furniture orders are growing again, with HNI's Workplace Furnishings orders up 6% in its Q3 and MillerKnoll's orders up 3.2% in its fiscal Q1, while MillerKnoll's net sales still fell 3.4% [1][4]. Stationery and mailing are in structural decline rather than a cycle: ACCO's comparable sales fell 6.2% and Pitney Bowes' revenue fell 1% [5][7].",
+    "Monetary policy is restrictive and no longer easing. The Fed held the target range at 3.75% to 4.00% on 28 Oct 2026, said inflation remains elevated and recorded two dissents in favour of a quarter-point rise [16]. That matters for leveraged names: ACCO's leverage ratio was 3.6x and Pitney Bowes had about $1.89 billion of debt (our sum of long-term and current portions) [5][7].",
+    "Corporate earnings are strong overall: FactSet shows S&P 500 earnings growth of 34.4% expected for CY2026 and 16.5% for CY2027, though the Industrials sector alone is expected to post a 2.4% earnings decline in Q4 2026 because of Boeing [15]. Trade policy is a swing factor, since refunds of earlier tariffs helped MillerKnoll, ACCO and Interface results [4][5][8]."
+   ]
+  },
+  {
+   "id": "demand",
+   "paragraphs": [
+    "Structural demand is mixed. For furniture, one third-party estimate sizes U.S. office furniture at $16.47 billion in 2026 with a 4.92% CAGR to 2031, driven by hybrid-work ergonomics, return-to-office refreshes and tax-advantaged purchases, and held back by office vacancy and densification [9]. This is a single provider's estimate, and we found no BIFMA data to cross-check it.",
+    "Demand is cyclical because furniture is bought when firms move, expand or redesign. Healthcare and education are steadier end-markets: Interface's healthcare sales rose 5% in Q3 and education and corporate office each rose low single digits [8]. MillerKnoll says its project funnel additions and internal demand indicators rose year over year [4].",
+    "For paper products and mail, demand is secular decline. ACCO says digital tools and hybrid work have reduced demand for traditional paper-based products [6], and Pitney Bowes attributes SendTech's revenue fall to a shrinking install base [7]. Technology accessories and presort services offer partial offsets: Presort revenue rose 1% [7]. We think demand elasticity is low for stationery but high for furniture, which firms defer when profits fall."
+   ]
+  },
+  {
+   "id": "structure",
+   "paragraphs": [
+    "Porter's five forces point to a moderately competitive structure. Rivalry in furniture is intense, with HNI, MillerKnoll, Haworth, Global, Krueger and Teknion plus global importers competing, and HNI says price competition is significant [2]. Buyer power is high: large retailers press ACCO for lower prices and private label [6], while dealers influence which furniture brand is specified [2].",
+    "Supplier power is moderate, because steel, components and freight are widely available but tariffs add cost, as MillerKnoll and Interface report [4][8]. The threat of new entrants is limited in contract furniture by dealer networks, brands and long project cycles, but higher in commodity seating through importers [2]. Substitutes are the biggest force for paper, mail and, indirectly, owned office space [6][7].",
+    "Concentration is highest in furniture after HNI bought Steelcase on 10 Dec 2025, creating $5.8 billion of pro forma revenue [3]. HNI calls itself the workplace furnishings market leader [2]. Moats are brands, dealer reach and scale: ACCO says about 75% of 2025 sales came from No. 1 or No. 2 brands in their categories [6]. We found no sourced market-share tables."
+   ]
+  },
+  {
+   "id": "environment",
+   "paragraphs": [
+    "Trade policy is the dominant political factor. MillerKnoll booked $16.5 million of tariff refunds in fiscal Q1 and expects new U.S.-Canada tariffs to cost $0.07 per share [4]. ACCO's Q3 included $15.1 million of net tariff refunds, worth 400 basis points of adjusted operating margin, and it lists refund timing and recoverability as a risk [5]. Interface's guidance includes $15.6 million of tariff refunds received in Q2 [8]. Mordor treats import tariffs on China-origin inputs as a restraint of about -0.9% on market CAGR [9].",
+    "Economic and social factors matter through office use. Mordor lists elevated vacancy and footprint densification as a -1.8% drag on forecast growth, against +1.5% from hybrid-work ergonomics and +1.2% from return-to-office refresh cycles [9]. Environmental rules and customer demands for certifications such as BIFMA LEVEL and GREENGUARD, and for PFAS-free materials, add compliance cost and also differentiation [9].",
+    "Technology is a disruptor for paper and mail, which ACCO says reduced demand for traditional products as digital workflows spread [6]. We did not find sourced evidence on how AI will change office space needs, so we treat it as an open risk. Postal-regulatory changes affect Pitney Bowes, but our sources gave no detail."
+   ]
+  },
+  {
+   "id": "economics",
+   "paragraphs": [
+    "Margins differ by line. HNI's Q3 gross margin was 42.6% and non-GAAP operating margin 10.9%; its legacy business earned 16.2% and Steelcase 8.5% on a non-GAAP basis, so the acquisition dilutes margin until synergies arrive [1]. MillerKnoll's adjusted operating margin was 7.1% [4], Interface's about 15.6% on our arithmetic [8], and ACCO's adjusted operating margin 12.6% including tariff refunds [5].",
+    "Damodaran's January 2026 data for Office Equipment & Services (14 US firms, broader than GICS) show a 41.43% gross margin, 10.73% pre-tax operating margin, 24.83% unadjusted after-tax ROIC and 22.23% normalized ROIC [10][12]. The page shows no ROE. Its capex was 120.87% of depreciation [14].",
+    "Operating leverage is high in furniture, where fixed plant and showroom costs spread over volume; HNI's SG&A was 33.5% of sales [1]. Free cash flow is good in the shrinking franchises: Pitney Bowes' Q3 adjusted free cash flow was $147.1 million and ACCO guides about $100 million for 2026 [7][5]. HNI's nine-month operating cash flow was $163.3 million with $86.9 million of capex [1]."
+   ]
+  },
+  {
+   "id": "earnings",
+   "paragraphs": [
+    "Guidance suggests earnings growth driven by self-help and acquisitions. HNI expects 2026 non-GAAP EPS growth of 20% to 25%, Q4 non-GAAP EPS up in the mid-20% range and double-digit EPS growth in 2027, but says Steelcase will be neutral to 2026 EPS [1]. MillerKnoll guides fiscal Q2 adjusted EPS of $0.43 to $0.49 and full-year $1.85 to $2.15, while lowering its sales range to $3.88 billion to $4.03 billion [4].",
+    "ACCO raised 2026 adjusted EPS guidance to $0.98 to $1.02, which includes $0.12 from tariff refunds, and expects sales up 4% to 6% including one quarter of Trust [5]. Pitney Bowes narrowed adjusted EPS to $1.58 to $1.67 and adjusted EBIT to $450 million to $470 million, with the midpoint unchanged [7]. Interface reaffirmed earnings guidance but cut its sales range to $1.440 billion to $1.455 billion on softer Europe [8].",
+    "We did not find sourced consensus EPS figures for this sub-industry. Our view is that tariff refunds make 2026 comparisons look better than underlying trends: stripping them, MillerKnoll's Q1 EPS was $0.42 rather than $0.53 [4], and ACCO's $0.28 included $0.11 [5]. Guidance cuts to sales at MillerKnoll and Interface suggest revenue risk beyond what EPS guidance shows."
+   ]
+  },
+  {
+   "id": "valuation",
+   "paragraphs": [
+    "Current sourced multiples for this sub-industry were not publicly available to us. The closest dataset, Damodaran's January 2026 Office Equipment & Services group of 14 US firms, shows a forward P/E of 10.31 and a trailing P/E of 18.55, against 18.70 forward for the broader Business & Consumer Services group [11]. This data is nearly a year old and may not match GICS membership.",
+    "For context, FactSet shows the S&P 500 Industrials sector at 22.7 times forward earnings on 4 Dec 2026, the third-highest of the eleven sectors, while the S&P 500 is at 17.5, below its 5-year average of 19.7 [15]. On that measure the group looked cheaper than the sector in January, but we cannot confirm that today.",
+    "We did not compute free cash flow yields because we have no sourced prices. Our read is that these companies are priced for modest growth and cash return rather than expansion: ACCO and Pitney Bowes carry the heaviest leverage [5][7], while MillerKnoll's quarterly dividend of $0.1875 implies a 3.7% annual yield per one summary [4]. Normalised earnings should exclude tariff refunds [4][5]."
+   ]
+  },
+  {
+   "id": "positioning",
+   "paragraphs": [
+    "We did not find sourced short-interest, ETF-flow, relative-strength or breadth data for this sub-industry. The Industrial Select Sector SPDR ETF (XLI) had $31.5 billion of net assets on 3 Dec 2026 and an 8.82% year-to-date NAV return to 31 Oct 2026, but none of the group's names appear among its ten largest holdings [17]. That return describes the sector, not this sub-industry.",
+    "Capital return and balance-sheet repair are visible: Pitney Bowes repaid $148 million of debt and repurchased about $17 million of stock in Q3 [7]; HNI repurchased only $5.6 million in nine months as it digests Steelcase [1]; MillerKnoll's quarterly dividend was $0.1875 [4]. FactSet shows the S&P 500 price down 3.2% since 30 Sep as forward EPS estimates rose 4.8% [15]. With a screener listing only six names in this GICS group [18], the sub-industry is small and likely thinly followed, though we have no sourced data to confirm that."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "HNI Corporation Reports Third Quarter 2026 Results (Form 8-K exhibit 99.1)",
+   "publisher": "HNI Corporation / SEC",
+   "date": "2026-11-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000048287/000004828726000145/hni-ex991q32026.htm"
+  },
+  {
+   "n": 2,
+   "title": "HNI Corporation 2025 Annual Report (Form 10-K business section)",
+   "publisher": "HNI Corporation / SEC",
+   "date": "2026-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/48287/000114036126011106/ny20067633x4_ars.pdf"
+  },
+  {
+   "n": 3,
+   "title": "HNI Corporation Completes Acquisition of Steelcase Inc.",
+   "publisher": "Steelcase / HNI Corporation",
+   "date": "2025-12-10",
+   "url": "https://www.steelcase.com/press-releases/hni-corporation-completes-acquisition-of-steelcase-inc/"
+  },
+  {
+   "n": 4,
+   "title": "MillerKnoll (MLKN) Q1 fiscal 2027 earnings summary",
+   "publisher": "Quartr",
+   "date": "2026-09-28",
+   "url": "https://quartr.com/events/millerknoll-inc-mlkn-q1-2027_33oeixKt"
+  },
+  {
+   "n": 5,
+   "title": "ACCO Brands Reports Third Quarter Results (Form 8-K exhibit 99.1)",
+   "publisher": "ACCO Brands / SEC",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000712034/000119312526437823/acco-ex99_1.htm"
+  },
+  {
+   "n": 6,
+   "title": "ACCO Brands Form 10-K for fiscal 2025",
+   "publisher": "ACCO Brands / SEC",
+   "date": "2026-03-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000712034/000119312526098616/acco-20251231.htm"
+  },
+  {
+   "n": 7,
+   "title": "Pitney Bowes Announces Third Quarter 2026 Results (Form 8-K exhibit 99.1)",
+   "publisher": "Pitney Bowes / SEC",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000078814/000162828026067888/ex991q32026earningspress.htm"
+  },
+  {
+   "n": 8,
+   "title": "Interface Reports Third Quarter 2026 Results",
+   "publisher": "Interface, Inc. (via Finviz)",
+   "date": "2026-11-06",
+   "url": "https://finviz.com/news/418205/interface-reports-third-quarter-2026-results"
+  },
+  {
+   "n": 9,
+   "title": "United States Office Furniture Market",
+   "publisher": "Mordor Intelligence",
+   "date": "2026-03-13",
+   "url": "https://www.mordorintelligence.com/industry-reports/united-states-office-furniture-market"
+  },
+  {
+   "n": 10,
+   "title": "Margins by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+  },
+  {
+   "n": 11,
+   "title": "PE Ratios by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+  },
+  {
+   "n": 12,
+   "title": "Return on Capital by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+  },
+  {
+   "n": 13,
+   "title": "Cost of Capital by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html"
+  },
+  {
+   "n": 14,
+   "title": "Capital Expenditures by Sector (US), January 2026",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html"
+  },
+  {
+   "n": 15,
+   "title": "FactSet Earnings Insight, 4 December 2026",
+   "publisher": "FactSet",
+   "date": "2026-12-04",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+  },
+  {
+   "n": 16,
+   "title": "Federal Reserve issues FOMC statement, 28 October 2026",
+   "publisher": "Board of Governors of the Federal Reserve System",
+   "date": "2026-10-28",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+  },
+  {
+   "n": 17,
+   "title": "Industrial Select Sector SPDR Fund (XLI)",
+   "publisher": "State Street Investment Management",
+   "date": "2026-12-03",
+   "url": "https://www.ssga.com/us/en/intermediary/etfs/the-industrial-select-sector-spdr-fund-xli"
+  },
+  {
+   "n": 18,
+   "title": "GIC Sub-Industry: Office Services & Supplies",
+   "publisher": "ValueRay",
+   "date": "2026",
+   "url": "https://www.valueray.com/gicsubindustry/Office_Services_+_Supplies"
+  }
+ ]
+}
