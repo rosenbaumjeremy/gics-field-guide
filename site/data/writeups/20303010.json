@@ -1,0 +1,452 @@
+{
+  "code": "20303010",
+  "added": "2026-12-07",
+  "asOf": "2026-12-03",
+  "summary": "Marine Transportation is enjoying a strong but disruption-fed upcycle. Maersk lifted 2026 underlying EBITDA guidance to $14.0-14.5B [1], Hapag-Lloyd to $4.6-5.0B [2] and ZIM to $3.3-3.5B adjusted [3], as spot rates, congestion and long routings tightened effective supply. Drewry's container index stood at $4,308 per 40ft on 3 Dec 2026 [4]. Yet UNCTAD sees zero seaborne trade growth in 2026 [5], and the container orderbook is about 44% of the fleet [6]. Dry bulk is firm, with Star Bulk earning $24,616 a day [7], but 2027 supply is set to outgrow demand [8].",
+  "metrics": [
+    {
+      "label": "Maersk 2026 underlying EBITDA guidance",
+      "value": "$14.0-14.5B",
+      "context": "Third raise of the year, up from $10.5-12.5B; Q3 EBITDA $4.7B on revenue of $18.1B; announced 5 Nov 2026",
+      "source": 1
+    },
+    {
+      "label": "Hapag-Lloyd 2026 EBIT guidance",
+      "value": "$2.0-2.4B",
+      "context": "Raised 11 Nov 2026 from $1.25-1.75B; Q3 average rate $1,808 per TEU vs $1,413 a year earlier",
+      "source": 2
+    },
+    {
+      "label": "ZIM Q3 2026 net income",
+      "value": "$830M",
+      "context": "Revenue $2.71B; average rate $2,480 per TEU; adjusted EBIT margin 37%; reported 18 Nov 2026",
+      "source": 3
+    },
+    {
+      "label": "Drewry World Container Index",
+      "value": "$4,308 per 40ft",
+      "context": "Up 7% on the week, as of 3 Dec 2026; July 2026 peak was $4,639",
+      "source": 4
+    },
+    {
+      "label": "Container orderbook (Alphaliner)",
+      "value": "15.12M TEU",
+      "context": "Almost 44% of the existing fleet at end-Oct 2026; top 10 carriers hold about 85% of capacity",
+      "source": 6
+    },
+    {
+      "label": "Global seaborne trade growth, 2026 (UNCTAD)",
+      "value": "0%",
+      "context": "2025 was 12.3B tonnes, up 1.9%; 2027 forecast +3.2%; container trade +3.3% in 2026",
+      "source": 5
+    },
+    {
+      "label": "Star Bulk Q3 2026 TCE rate",
+      "value": "$24,616 per day",
+      "context": "Capesize $35,713, Kamsarmax $21,465; net debt $275M; quarterly dividend $1.00",
+      "source": 7
+    },
+    {
+      "label": "Dry bulk orderbook (Xclusiv)",
+      "value": "about 15% of fleet",
+      "context": "Up from about 8% at end-2023; 52.1M dwt due in 2027 (4.9% of fleet) vs trade growth of about 1.7%; as of Oct 2026",
+      "source": 8
+    }
+  ],
+  "watch": [
+    "Carriers are gradually returning to Suez, and a full return would release about 6% of the global container fleet according to one estimate [9]; Maersk said its ME1 service would resume the route [10].",
+    "Container deliveries are set to accelerate against an orderbook of about 44% of fleet, with the 2027-2029 supply wave the main threat to rates [6][11].",
+    "US Section 301 port fees on China-linked ships are suspended only until 9 Jan 2027, and the example given is $2.5M for a 50,000-net-ton ship [12].",
+    "Dry bulk deliveries of 52.1M dwt in 2027 meet trade growth of about 1.7%, and scrapping is minimal [8].",
+    "Hapag-Lloyd's $35 per share offer for ZIM is targeted to close in Q1 2027 but needs Israeli golden-share approval [3]."
+  ],
+  "bellwethers": [
+    "MSC (private)",
+    "A.P. Moller-Maersk",
+    "CMA CGM (private)",
+    "COSCO Shipping Holdings",
+    "Hapag-Lloyd",
+    "ZIM",
+    "Star Bulk Carriers",
+    "Genco Shipping & Trading"
+  ],
+  "basics": {
+    "intro": "Marine transportation companies own or operate ships that carry cargo for a fee. Container lines run scheduled services that move boxed goods such as electronics, clothing and food between ports, and they sell space to shippers and forwarders. Dry-bulk carriers move loose commodities such as iron ore, coal, grain and bauxite, usually chartered voyage by voyage. Revenue is freight, and the business is capital heavy and cyclical. GICS places oil and gas tankers in Energy, and port terminals, airports and freight forwarders sit in other Industrials sub-industries, although several liners own terminals.",
+    "products": [
+      {
+        "name": "Liner container shipping",
+        "what": "Scheduled services on fixed port rotations that carry standard boxes for thousands of customers, sold on long contracts and on the spot market.",
+        "examples": "Maersk, MSC, CMA CGM, Hapag-Lloyd, ZIM"
+      },
+      {
+        "name": "Capesize and Newcastlemax bulkers",
+        "what": "The largest dry-bulk ships, mainly carrying iron ore and coal on long voyages, with the most volatile earnings.",
+        "examples": "Star Bulk and Genco Capesize fleets"
+      },
+      {
+        "name": "Panamax, Kamsarmax and Ultramax bulkers",
+        "what": "Mid-sized ships for coal, grain, bauxite and minor bulks such as fertilizer and steel, calling at more ports.",
+        "examples": "Star Bulk Kamsarmax and Ultramax vessels, Genco Ultramax and Supramax vessels"
+      },
+      {
+        "name": "Integrated logistics and terminals",
+        "what": "Door-to-door services and port terminal stakes that smooth earnings, owned mostly by the large liners.",
+        "examples": "Maersk Logistics & Services and APM Terminals, Hapag-Lloyd terminal stakes"
+      },
+      {
+        "name": "Container leasing and chartering",
+        "what": "Owners rent ships or boxes to carriers rather than operating services themselves.",
+        "examples": "Charter owners that supply tonnage to ZIM and other liners"
+      }
+    ],
+    "terms": [
+      {
+        "term": "TEU",
+        "meaning": "Twenty-foot equivalent unit, the standard measure of container capacity. A 40-foot box is 2 TEU."
+      },
+      {
+        "term": "FEU",
+        "meaning": "Forty-foot equivalent unit. Spot indices such as Drewry's are quoted per FEU."
+      },
+      {
+        "term": "Spot vs contract rate",
+        "meaning": "Spot is the price for immediate shipments; contract rates are fixed for months, so earnings lag spot moves."
+      },
+      {
+        "term": "TCE (time charter equivalent)",
+        "meaning": "Daily revenue per ship after voyage costs such as fuel and port fees. It is the standard dry-bulk earnings measure."
+      },
+      {
+        "term": "Baltic indices",
+        "meaning": "Daily freight indices for dry-bulk size classes, such as the Capesize index, that owners and charterers use as benchmarks."
+      },
+      {
+        "term": "Orderbook-to-fleet",
+        "meaning": "Ships on order as a share of the existing fleet. A high ratio signals future oversupply, since deliveries arrive in a wave."
+      },
+      {
+        "term": "Tonne-miles",
+        "meaning": "Cargo tonnes multiplied by distance. Longer routes raise demand for ships without any extra cargo."
+      },
+      {
+        "term": "Effective capacity",
+        "meaning": "Ship supply after delays, congestion and detours. It can tighten even when nominal fleet growth is high."
+      },
+      {
+        "term": "Alliance",
+        "meaning": "A vessel-sharing agreement between carriers that pools ships on routes to cut costs and widen port coverage."
+      },
+      {
+        "term": "Scrubber",
+        "meaning": "Exhaust cleaning equipment that lets a ship burn cheaper high-sulfur fuel while meeting emission rules."
+      },
+      {
+        "term": "Slow steaming",
+        "meaning": "Sailing slower to save fuel, which also absorbs capacity."
+      },
+      {
+        "term": "Blank sailing",
+        "meaning": "A carrier cancels a scheduled sailing to cut capacity and support rates."
+      },
+      {
+        "term": "Charter-in / charter-out",
+        "meaning": "Carriers rent ships from owners, so a share of capacity is variable cost rather than owned."
+      },
+      {
+        "term": "Drydocking",
+        "meaning": "Scheduled yard stops for inspection and repair, during which a ship earns nothing."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Spot freight rates",
+        "how": "Rates move far more than volumes because supply cannot adjust quickly. A small imbalance between cargo and effective capacity changes earnings per ship several times over."
+      },
+      {
+        "name": "Effective capacity",
+        "how": "Rerouting around chokepoints, port congestion and slower speeds soak up ships. When routes normalize, that capacity returns and rates fall."
+      },
+      {
+        "name": "Newbuilding deliveries and scrapping",
+        "how": "Ships ordered in good times arrive two to three years later. Fleet growth then outruns trade unless old ships are scrapped."
+      },
+      {
+        "name": "Trade volumes and distances",
+        "how": "Industrial output, consumer goods demand and commodity flows set cargo volumes, while longer routes add tonne-miles."
+      },
+      {
+        "name": "Bunker fuel and carbon costs",
+        "how": "Fuel is a large voyage cost. Carriers pass part of it on through surcharges, but dry-bulk owners bear it through lower net earnings."
+      },
+      {
+        "name": "Industry consolidation",
+        "how": "Fewer large carriers and alliances manage capacity more tightly, which supports rates in weak markets."
+      },
+      {
+        "name": "Geopolitics and trade policy",
+        "how": "Wars, sanctions, tariffs and port fees shift trade lanes, creating both disruption premiums and demand losses."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Container lines earn freight from shippers and forwarders, with ancillary income from surcharges and logistics. Dry-bulk owners earn charter-hire or voyage revenue from miners, traders and grain merchants. Maersk shows the integrated model: Q3 2026 revenue of $18.1B across ocean, logistics and terminals [1]. Star Bulk's Q3 revenue came from a fleet of 135 vessels earning a TCE of $24,616 per day [7].",
+      "Customers are retailers, manufacturers and freight forwarders for containers, and miners, steelmakers, utilities and grain traders for dry bulk. Container customers are fragmented but sign annual contracts; bulk customers charter ships for single voyages or periods, so earnings follow the spot market closely.",
+      "The main costs are fuel, port and canal charges, ship operating costs, crewing and depreciation. Star Bulk reported daily operating costs of $5,266 per vessel and net cash G&A of $1,260 per vessel per day in Q3 2026 [7]. Container lines add terminal handling, inland haulage and box costs, and Hapag-Lloyd said unit costs were under pressure from disruptions [2].",
+      "Pricing power is weak in dry bulk, where thousands of owners sell a near-commodity service and rates follow supply and demand. Container lines have more leverage through scale and alliances, but rates still depend on capacity: Hapag-Lloyd's average rate rose from $1,413 to $1,808 per TEU year on year in Q3 while volumes were flat [2].",
+      "Ships are the main asset and debt is the main liability. Star Bulk held total debt of $1,041M and net debt of $275M against equity of $2,678M at the end of Q3 2026 [7]. Genco's long-term debt was $370.2M at 30 Sep 2026 with a net loan-to-value of 18% [13]. Container lines also hold containers and terminal stakes.",
+      "The business is highly capital intensive: ships cost tens of millions of dollars each and live 20 to 25 years, and liners also fund containers and terminals. Some carriers hedge by chartering part of the fleet from owners, and 42% of the global fleet is more than 20 years old [5]."
+    ],
+    "overview": [
+      "UNCTAD puts 2025 seaborne trade at 12.3 billion tonnes, up 1.9% after 3.9% in 2024, and projects zero growth in 2026 and 3.2% in 2027 [5]. Container trade is forecast to grow 3.3% in 2026 [5], while Maersk assumes about 4% global container volume growth [1]. These describe all seaborne trade, not only this sub-industry.",
+      "The two segments are liner container shipping, with high concentration and scheduled networks, and dry bulk, split into Capesize, Panamax and Kamsarmax, and Supramax and Ultramax classes. Xclusiv puts the dry-bulk fleet at about 1.066 billion dwt [8], and FreightWaves puts the operating container fleet at about 33.8 million TEU as of Aug 2026 [11].",
+      "Shipping sits between shippers and ports. Suppliers are shipyards, fuel providers, container makers and ports and terminals, while customers are cargo owners and forwarders. Several liners integrate downward into logistics and terminals, such as Maersk's record terminal results [1] and Hapag-Lloyd's stakes in 27 marine terminals [2].",
+      "The industry has consolidated and professionalized. Top-10 container carriers now control about 85% of capacity [6], and Hapag-Lloyd has agreed to buy ZIM for $35 per share [3]. Dry bulk remains fragmented, though listed owners such as Star Bulk and Genco pay out dividends tied to the market.",
+      "Production is concentrated in Asia. Chinese yards won most containership contracts in Q2 2026 [11], and Chinese owners accounted for about half of new bulker deadweight ordered in 2025 [14]. Trade flows are anchored on China, Australia, Brazil and Guinea for bulk, and on Asia-Europe and transpacific lanes for containers."
+    ],
+    "competition": [
+      "In containers, about ten carriers matter, and the top 10 control about 85% of global capacity [6]. In dry bulk, there are hundreds of owners, including large listed fleets such as Star Bulk with 135 ships [7] and Genco with 44 [13], and many private owners.",
+      "Alphaliner's 10 Nov 2026 ranking has MSC at 7.48 million TEU and 21.5% share, Maersk at 4.71 million TEU and 13.5%, CMA CGM at 4.48 million TEU and 12.9%, COSCO at 3.70 million TEU and 10.7% and Hapag-Lloyd at 2.41 million TEU and 6.9% [6].",
+      "Container shipping is consolidated at the top: the five largest carriers hold 65.5% of capacity [6]. Dry bulk is fragmented, and a leader such as Star Bulk has only 135 vessels in a fleet of about 1.066 billion dwt [7][8].",
+      "Barriers to entry are high in liner shipping because a global network needs large capital, terminals and customer relationships, but low in dry bulk, where an owner can buy one second-hand ship. Newbuilding capacity is the real limit: shipyard slots and financing set how fast new supply can arrive.",
+      "Scale economies are large in containers: bigger ships cut unit cost, and alliances and terminal ownership add efficiency. Ships of 10,000 TEU or more account for 55.2% of the container orderbook ratio [11]. In dry bulk, scale gives some fuel and charter benefits but less pricing power.",
+      "The service is largely commoditized. Shippers buy on price, schedule reliability and network coverage, and differentiation comes from integrated logistics and service quality, as Maersk has pursued. Dry bulk is almost purely commoditized, with ships differing by size and age.",
+      "Customers have the stronger hand in weak markets, because they can switch carriers, while suppliers such as shipyards and fuel sellers dominate in tight ones. In a tight market, ship availability decides: Maersk, Hapag-Lloyd and ZIM all raised guidance as rates exceeded their plans [1][2][3]."
+    ],
+    "drivers": [
+      "Revenue growth comes from trade volumes, voyage distance and freight rates. Rates dominate in the current upcycle: Maersk's Q3 freight rates rose 46% from the prior quarter and more than doubled year on year, while ocean volumes were roughly flat [10].",
+      "Operating margins are set by rates against unit costs. Maersk's group EBIT margin was 18.1% in Q3 2026 [1], and ZIM's adjusted EBIT margin was 37% [3], versus Damodaran's US pre-tax operating margin of 12.60% for the Shipbuilding & Marine group in Jan 2026 [15].",
+      "Key cost variables are bunker fuel, port and canal fees, charter hire, ship operating costs and depreciation. Fuel is the largest swing: UNCTAD notes a 70-80% rise in maritime fuel costs against Jan-Feb levels in its scenario [5].",
+      "Interest-rate sensitivity runs through ship financing and newbuilding decisions, not through demand. Net debt matters: ZIM's net leverage was 0.8x at 30 Sep 2026 [3] and Star Bulk's net debt was $275M [7]. Long-term data on rate sensitivity were not found in the sources we opened.",
+      "Shipping is tied to global GDP and industrial output, to China's steel and coal demand for bulk, and to consumer goods demand for containers. Maersk noted that China's growth was constrained by sluggish domestic demand [10]. Commodity price changes matter mainly through fuel and cargo demand.",
+      "The industry is strongly cyclical with a long boom-and-bust pattern driven by supply, not a defensive or secular growth business. Maersk's own guidance moved from $10.5-12.5B to $14.0-14.5B EBITDA within one year [1], and bulk rates swing between quarters [13]."
+    ],
+    "financials": [
+      "Growth is volatile. Hapag-Lloyd's nine-month 2026 revenue rose to $17.64B from $16.05B, while Q3 revenue was $6.88B against $5.46B [2]. ZIM's Q3 revenue rose 53% to $2.71B [3]. Earnings swing more than revenue because costs are largely fixed.",
+      "Damodaran's January 2026 US data for Shipbuilding & Marine (8 firms, a proxy rather than a pure shipping group) show a 12.60% pre-tax operating margin and a 9.48% net margin [15]. Actual carriers earn far more at peak: Maersk's Q3 EBIT margin was 18.1% [1].",
+      "ROE and ROIC figures for a pure shipping group were not available in the sources we opened. Returns are cyclical: they stay modest through the cycle and spike when rates run well above costs.",
+      "Leverage is moderate among listed names after the recent boom. ZIM's net debt was $1.86B at 30 Sep 2026, down from $2.92B at end-2025, for 0.8x net leverage [3]. Star Bulk's net debt was $275M against $2,678M of equity [7].",
+      "Free cash flow is strong at peak rates and thin in troughs. ZIM generated $1.22B of free cash flow in Q3 2026 [3], and Maersk guides to FCF above $3B for the year [1]. Dry-bulk owners distribute most of it as dividends: Star Bulk and Genco paid $1.00 and $1.05 per share [7][13].",
+      "Capex is lumpy. Liners must renew ships and fund containers and terminals, and Orderbooks are large: Maersk 1.80 million TEU and MSC 3.38 million TEU [6]. Dry-bulk owners spend on ship purchases, drydocking and scrubbers; Genco's debt rose to $370.2M from $189.1M in nine months [13].",
+      "Valuations are low against the wider transportation group: Damodaran's January 2026 EV/EBITDA for Shipbuilding & Marine was 8.51x for all firms, against 16.69x for the Transportation group [16]. These are US-listed proxies, not European liners such as Maersk or Hapag-Lloyd."
+    ],
+    "risks": [
+      "Regulation is a mix of cost and uncertainty. The IMO net-zero framework would penalise polluting ships and reward clean fuels, but governments largely failed to negotiate it by May 2026 and talks were planned for later in the year [17]. US Section 301 port fees on China-linked ships are suspended only until 9 Jan 2027 [12].",
+      "Technology disruption is mostly operational: bigger ships, digital booking and alternative fuels. AI plays a limited role in the sources we opened. Uncertainty over fuels and rules is the bigger issue, since UNCTAD warns it may delay fleet investment [5].",
+      "Demographics matter indirectly. We think ageing populations in China and Europe slow consumption of goods and commodities over time, but we did not find a sourced estimate. The more visible demographic effect is on supply, where UNCTAD notes that 42% of vessels are over 20 years old [5].",
+      "Consumer behavior affects container demand through spending on goods, e-commerce and inventory cycles. Maersk noted that global trade had been resilient but that Asian exports slowed in July and August 2026 [10]. Tariffs and trade policy can shift demand quickly.",
+      "New entrants are limited in liners, but new owners can enter dry bulk and order ships. The bigger competitive threat is existing: JPMorgan expects capacity-share losses to require higher ocean capex, which could limit shareholder returns [18]. Orderbooks are a 44% share of fleet in containers [6].",
+      "Geopolitics drive both profit and risk. UNCTAD reports that Strait of Hormuz traffic fell roughly 95% by early March 2026 and that Red Sea instability keeps ships on the Cape route [5]. A Suez return could release about 6% of the container fleet [9].",
+      "Substitutes are limited because there is no alternative to sea transport for bulk commodities, though air and rail compete for some container cargo. The more relevant substitution is geographic: nearshoring and regional trade reduce distance, and we think coal demand could fall if the energy mix shifts."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Guinea's Simandou iron ore project is expected to ramp toward about 120 Mt a year by late 2027 to mid-2028 and could tie up almost 200 Capesize vessels [14].",
+        "Bauxite is forecast to grow about 7.3% in 2027, well ahead of overall dry-bulk trade growth of 1.7% [8].",
+        "Container lines have used the upcycle to cut leverage, as ZIM did to 0.8x net debt to EBITDA, and to fund consolidation such as the Hapag-Lloyd-ZIM deal [3].",
+        "UNCTAD sees a trade recovery of 3.2% in 2027 after a flat 2026 [5]."
+      ],
+      "threats": [
+        "The container orderbook is about 44% of the fleet and delivering into 2027-2029, which could outweigh demand growth [6][11].",
+        "A Suez return would release capacity and could trigger port congestion and rate corrections [9].",
+        "Dry-bulk deliveries of 52.1M dwt in 2027 exceed trade growth of about 1.7%, with little scrapping [8].",
+        "Trade policy and port fees remain unresolved, with the US suspension running only to 9 Jan 2027 [12]."
+      ],
+      "assessment": "Our read is that 2026 profits are a peak driven by disruption, not by underlying demand: UNCTAD sees flat seaborne trade [5] while rates more than doubled [10]. Over three to five years, the key variable is fleet growth against effective capacity. Container supply faces a 44% orderbook [6] and a possible Suez return [9], so we expect rates to normalise lower and returns to compress unless demand surprises or scrapping rises. Dry bulk looks better balanced in 2026 but weakens in 2027 on Xclusiv's numbers [8], with Simandou and bauxite the main upside. Consolidation and low leverage should leave the large carriers better placed than in past downturns."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Marine transportation sits late in an unusual cycle: profits are rising sharply while underlying trade is flat. UNCTAD projects global seaborne trade growth of zero in 2026 after 1.9% in 2025, with container trade up 3.3% and tonne-miles up 1.5% because ships take longer routes [5]. Disruption, not demand, is lifting earnings. Hormuz traffic fell roughly 95% by early March 2026 and the Red Sea remains unstable [5].",
+        "Maersk assumes global container volume growth of about 4% in 2026 [1], but its own main-line volumes fell about 1% in Q3 and Asian exports slowed in July and August [10]. China's domestic demand is sluggish, and the policy backdrop is trade-driven: US Section 301 port fees on China-linked ships are suspended only until 9 Jan 2027 [12].",
+        "Interest rates and currency affect the industry mainly through ship financing and the dollar value of European carriers' reporting. Specific sourced figures on rate paths and currency effects were not found in the sources we opened, so we do not quantify them. Our read is that the cycle is now supply-led: rates are high because effective capacity is tight, which is the part most likely to reverse."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Seaborne trade reached 12.3 billion tonnes in 2025, and UNCTAD projects 3.2% growth in 2027 after a flat 2026 [5]. For containers, the structural drivers are consumer goods, manufacturing relocation and e-commerce. Maersk expects around 4% global container volume growth this year [1]. Demand is cyclical and fairly inelastic in the short term, since shippers pay more for space rather than cancel cargo.",
+        "In dry bulk, demand growth depends on a few commodities. Xclusiv projects 2027 seaborne dry-bulk trade growth of about 1.7%, with iron ore at a similar rate and bauxite up about 7.3% [8]. DNV highlights Simandou, which is expected to reach about 120 Mt a year by late 2027 to mid-2028, and notes that bauxite made up about 16% of Capesize tonne-mile demand in 2025 [14].",
+        "Longer routes act as a demand source. UNCTAD says tonne-miles are growing faster than tonnes because of detours [5]. We see long-term demand as modest and consistent rather than fast: growth comes from emerging-market consumption and resource flows, while a return to shorter routes would remove some demand without removing any cargo."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Using Porter's five forces: rivalry is intense in dry bulk and moderated in containers by alliances. Alphaliner data show the top 10 carriers hold about 85% of capacity and the top five 65.5%, led by MSC at 21.5% and Maersk at 13.5% [6]. Buyer power is high because cargo is a commodity service, and supplier power sits with shipyards and fuel sellers, with Chinese yards winning most Q2 2026 containership contracts [11].",
+        "The threat of new entrants is low in liners, where scale and terminals matter, and moderate in dry bulk, where a single ship can be bought. Capital is the main barrier, and orderbook dynamics show how quickly newcomers can add supply: the container orderbook was about 44% of the fleet at end-October 2026 [6], and the dry-bulk orderbook about 15%, up from 8% at end-2023 [8].",
+        "The threat of substitutes is small for bulk commodities, with limited alternatives to sea transport. Pricing power is cyclical, not structural. Moats are scale, network density, terminal ownership and cost of capital, which is why the largest carriers are consolidating, for example Hapag-Lloyd's agreed purchase of ZIM at $35 per share [3]. Dry bulk has few moats beyond low costs and a strong balance sheet."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation is the main long-term environmental factor. The IMO net-zero framework would penalise polluting ships and reward cleaner fuels, but governments largely failed to negotiate it in 2026 and the US and Saudi Arabia opposed it [17]. DNV says this uncertainty reduces the incentive for owners to move first on alternative fuels [14], and UNCTAD warns it may delay fleet investment [5].",
+        "Political factors are heavy. US Section 301 port fees on China-linked ships, which could reach millions of dollars per visit, are suspended only until 9 Jan 2027, and China extended its matching suspension to 10 Jan [12]. Chokepoints are the other political risk: UNCTAD notes Hormuz, the Red Sea, the Black Sea and Panama Canal restrictions [5].",
+        "Technological change is gradual: larger ships, newer fuel types and digital operations. The sourced facts point to fleet renewal being held back by regulatory uncertainty and 42% of vessels being over 20 years old [5]. We did not find sourced estimates for the impact of AI or autonomous ships. Emerging risks include insurance costs and seafarer safety, with over 20,000 seafarers initially stranded in the Persian Gulf [5]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Economics are set by freight rates against costs on a largely fixed asset base, which means high operating leverage. Maersk's Q3 2026 EBIT was $3.3B on revenue of $18.1B, an 18.1% margin, against EBIT of $1.3B a year earlier [1]. ZIM's adjusted EBIT margin was 37% [3]. Hapag-Lloyd's Q3 EBIT of $1,085M compared with $228M a year earlier on the same volumes [2].",
+        "Through the cycle the picture is much less rosy. Damodaran's January 2026 data for the US Shipbuilding & Marine group, a proxy of only 8 firms, show a 12.60% pre-tax operating margin, and a 9.48% net margin [15]. Capital intensity is high, and dry-bulk owners need to cover operating costs of about $5,266 per ship per day, as at Star Bulk [7].",
+        "Free cash flow is the clearest sign of peak conditions. ZIM generated $1.22B of FCF in Q3 [3], Maersk guides to above $3B for 2026 [1], and dry-bulk owners are paying their highest dividends in years, such as Star Bulk's $1.00 per share [7] and Genco's record $1.05 [13]. Balance sheets are in good shape: Genco's net loan-to-value is 18% [13]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Management guidance has been raised repeatedly. Maersk lifted 2026 underlying EBITDA to $14.0-14.5B, its third raise of the year, with EBIT of $8.0-8.5B and FCF above $3B [1]. Hapag-Lloyd now expects EBITDA of $4.6-5.0B and EBIT of $2.0-2.4B [2], and ZIM expects adjusted EBITDA of $3.3-3.5B and adjusted EBIT of $2.0-2.2B [3].",
+        "Consensus has largely caught up. Maersk's EBITDA guidance was in line with the LSEG consensus of $14.02B, but Q3 EBITDA of $4.7B was below the $5.04B average estimate, and the shares fell as much as 11.6% [1][10]. In dry bulk, Genco has fixed 66% of Q4 owned days at $30,102 per day [13], and Star Bulk is constructive for year-end [7].",
+        "Where we differ from the market: the current rate level looks supported by disruption rather than demand. JPMorgan called current earnings and rate levels unsustainable [18], and some analysts expect congestion gains to fade as ships return to Suez [10]. We therefore treat 2026 as a peak year and 2027 earnings as the key risk. We did not find sourced 2027 consensus figures for the group."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Shipping equities typically trade on low multiples because earnings are cyclical. Damodaran's January 2026 US data show the Shipbuilding & Marine group at 8.51x EV/EBITDA for all firms and 12.84x EV/EBIT, versus 16.69x EV/EBITDA for the wider Transportation group [16]. This is a small US-listed proxy and does not include Maersk, Hapag-Lloyd or the bulk companies.",
+        "Consensus forward P/E and FCF yield figures for the sub-industry were not publicly available in the sources we opened, so we do not give them. What can be said is that peak-cycle earnings make low multiples look cheaper than they are: Maersk's guided FCF is above $3B [1], but JPMorgan argues the earnings level is unsustainable [18].",
+        "Price action shows the market is already cautious about durability. By 15 Sep 2026 Maersk shares were up nearly 60% year to date and about 25% above the average 12-month analyst target, with only one of 26 analysts rating them a buy [18]. After results on 5 Nov they fell as much as 11.6% despite a guidance raise [1]. Hapag-Lloyd's offer of $35 per share for ZIM sets a visible private-market reference [3]."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Momentum was strong for much of 2026. Maersk shares were up nearly 60% year to date at 15 Sep 2026, and short interest, measured by shares on loan, fell from about 20% at the start of the year to about 10% [18]. After the Q3 report, the shares fell as much as 11.6% as results missed elevated expectations [1].",
+        "Positioning is therefore more balanced than earlier in the year. Only one of 26 analysts tracked by Bloomberg rated Maersk a buy in September [18], which suggests sentiment is cautious on durability even as numbers beat. In dry bulk, Star Bulk raised its dividend to $1.00 per share, the highest since Q3 2022 [7], and Genco paid a record $1.05 [13].",
+        "Rates themselves are still moving up: the Drewry index rose 7% in the week to 3 Dec 2026 to $4,308 per 40ft [4]. We did not find sourced sector ETF flows or institutional positioning data for this group, so we cannot comment on flows. Our read is that the stock market is looking through current rates to the orderbook and a possible Suez return."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Maersk raises profit outlook as earnings surge, but shares slide on expectations miss",
+      "publisher": "FreightWaves",
+      "date": "2026-11-05",
+      "url": "https://www.freightwaves.com/news/maersk-raises-profit-outlook-as-earnings-surge-but-shares-slide-on-expectations-miss"
+    },
+    {
+      "n": 2,
+      "title": "Hapag-Lloyd with a strong third quarter",
+      "publisher": "Hapag-Lloyd press release via EQS/finanzen.net",
+      "date": "2026-11-12",
+      "url": "https://www.finanzen.net/nachricht/aktien/eqs-news-hapag-lloyd-with-a-strong-third-quarter-16058907"
+    },
+    {
+      "n": 3,
+      "title": "ZIM reports third quarter 2026 profitability",
+      "publisher": "ZIM Integrated Shipping Services",
+      "date": "2026-11-18",
+      "url": "https://finviz.com/news/424481/zim-reports-industry-leading-third-quarter-2026-profitability-driven-by-favorable-market-conditions-and-focused-strategic-execution"
+    },
+    {
+      "n": 4,
+      "title": "World Container Index",
+      "publisher": "Drewry",
+      "date": "2026-12-03",
+      "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry"
+    },
+    {
+      "n": 5,
+      "title": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty",
+      "publisher": "UNCTAD",
+      "date": "2026-11-27",
+      "url": "https://unctad.org/press-material/global-maritime-trade-set-stall-2026-amid-shipping-disruptions-and-trade-uncertainty"
+    },
+    {
+      "n": 6,
+      "title": "Ten shipowners control 85 per cent of the market; MSC is pulling away",
+      "publisher": "Trans.info (Alphaliner data)",
+      "date": "2026-11-11",
+      "url": "https://trans.info/en/ten-shipowners-control-85-per-cent-of-the-market-msc-is-pulling-away-from-its-rivals-whilst-orders-are-breaking-records-513796"
+    },
+    {
+      "n": 7,
+      "title": "Star Bulk Carriers reports net profit of $141.9 million for Q3 2026",
+      "publisher": "Star Bulk Carriers",
+      "date": "2026-11-18",
+      "url": "https://finviz.com/news/424887/star-bulk-carriers-corp-reports-net-profit-of-1419-million-for-the-third-quarter-of-2026-and-declares-quarterly-dividend-of-100-per-share-the-highest-since-the-third-quarter-of-2022"
+    },
+    {
+      "n": 8,
+      "title": "Dry bulk supply to rise faster than demand in 2027",
+      "publisher": "SAFETY4SEA (Xclusiv Shipbrokers)",
+      "date": "2026-10-06",
+      "url": "https://safety4sea.com/dry-bulk-supply-to-rise-faster-than-demand-in-2027/"
+    },
+    {
+      "n": 9,
+      "title": "Sogese H2 Outlook: Suez Return Could Unleash Capacity and Trigger Fresh Port Congestion",
+      "publisher": "Hellenic Shipping News",
+      "date": "2026-07-16",
+      "url": "https://www.hellenicshippingnews.com/?p=1140905"
+    },
+    {
+      "n": 10,
+      "title": "Maersk shares fall despite third profit guidance raise in 2026",
+      "publisher": "Baird Maritime (Reuters)",
+      "date": "2026-11-05",
+      "url": "https://www.bairdmaritime.com/shipping/boxships/maersk-shares-fall-despite-third-profit-guidance-raise-in-2026"
+    },
+    {
+      "n": 11,
+      "title": "Ocean rate concerns as orders for new container ships near 40% of global fleet",
+      "publisher": "FreightWaves",
+      "date": "2026-08-26",
+      "url": "https://www.freightwaves.com/?p=579365"
+    },
+    {
+      "n": 12,
+      "title": "US postpones million-dollar China ship tax until January",
+      "publisher": "FreightWaves",
+      "date": "2026-11-11",
+      "url": "https://www.freightwaves.com/news/us-postpones-million-dollar-china-ship-tax-until-january"
+    },
+    {
+      "n": 13,
+      "title": "Genco Shipping & Trading Limited announces Q3 2026 financial results",
+      "publisher": "Genco Shipping & Trading",
+      "date": "2026-11-04",
+      "url": "https://finviz.com/news/416015/genco-shipping-trading-limited-announces-q3-2026-financial-results"
+    },
+    {
+      "n": 14,
+      "title": "Optimism continues as bulk carrier market enters a new phase",
+      "publisher": "DNV",
+      "date": "2026-01-14",
+      "url": "https://www.dnv.com/expert-story/maritime-impact/optimism-continues-as-bulk-carrier-market-enters-a-new-phase/"
+    },
+    {
+      "n": 15,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 16,
+      "title": "EV/EBITDA multiples by sector (US), January 2026",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 17,
+      "title": "Key green shipping talks to be held in late 2026",
+      "publisher": "Climate Home News",
+      "date": "2026-05-01",
+      "url": "https://www.climatechangenews.com/2026/05/01/key-green-shipping-talks-to-be-held-in-late-2026/"
+    },
+    {
+      "n": 18,
+      "title": "Maersk keeps defying bearish expectations as shares soar",
+      "publisher": "gCaptain (Bloomberg)",
+      "date": "2026-09-15",
+      "url": "https://gcaptain.com/maersk-keeps-defying-bearish-expectations-as-shares-soar/"
+    }
+  ]
+}

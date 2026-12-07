@@ -1,0 +1,430 @@
+{
+  "code": "20201080",
+  "added": "2026-12-07",
+  "asOf": "2026-11-20",
+  "summary": "Security & Alarm Services is really three different businesses under one label: residential alarm monitoring (ADT), cash-in-transit and ATM services (Brink's) and privately run immigration and correctional detention (GEO Group, CoreCivic). The detention pair is the growth story, with GEO revenue up 12% to $761.1M and CoreCivic up 28.2% to $744.1M in Q3 2026 [4][5]. ADT is being taken private at $10.00 a share, a $15.3B enterprise value [2], after monitoring revenue fell 1% [1]. Brink's grew organic revenue 4% and is closing the NCR Atleos deal in January 2027 [6]. Demand for detention rests on federal policy, not the economic cycle [9][10].",
+  "metrics": [
+    {
+      "label": "GEO Group Q3 2026 revenue",
+      "value": "$761.1M",
+      "context": "Up 12% year on year; 2026 guidance $2.975-3.025B; adjusted EBITDA guidance $568-573M",
+      "source": 4
+    },
+    {
+      "label": "CoreCivic Q3 2026 revenue",
+      "value": "$744.1M",
+      "context": "Up 28.2%; occupancy 84.0% vs 76.7%; federal customers 53% of revenue",
+      "source": 5
+    },
+    {
+      "label": "ADT take-private enterprise value",
+      "value": "$15.3B",
+      "context": "$10.00 per share cash, 45.6% premium to $6.87 unaffected price; close expected Q1 2027",
+      "source": 2
+    },
+    {
+      "label": "ADT Q3 2026 monitoring revenue",
+      "value": "$1,084M",
+      "context": "Down 1%; trailing-12-month gross revenue attrition 13.1%; adjusted EBITDA margin about 49% vs 52%",
+      "source": 1
+    },
+    {
+      "label": "Brink's Q3 2026 non-GAAP operating margin",
+      "value": "15.1%",
+      "context": "Up 100 bps; revenue $1,375M, up 4% organic; AMS/DRS organic growth over 16%",
+      "source": 6
+    },
+    {
+      "label": "Securitas Q3 2026 adjusted operating margin",
+      "value": "8.2%",
+      "context": "Organic sales growth 0%, or 3% excluding the closed SCIS government business",
+      "source": 8
+    },
+    {
+      "label": "ICE detention population (7 Feb 2026)",
+      "value": "68,289",
+      "context": "73.6% had no criminal conviction; $45B of detention funding enacted over four years",
+      "source": 9
+    },
+    {
+      "label": "Industrials sector forward P/E (S&P 500)",
+      "value": "21.3x",
+      "context": "Sector, not sub-industry; S&P 500 17.1x vs 10-yr average 19.1x; FactSet, 20 Nov 2026",
+      "source": 16
+    }
+  ],
+  "watch": [
+    "ADT's go-shop period ran to 28 November 2026 and the Thrive Holdings deal still needs stockholder and US antitrust approval before a first-quarter 2027 close [2].",
+    "GEO and CoreCivic both guide higher on ICE demand, but GEO's revenue growth has slowed from 17% in Q1 to 12% in Q3, so the pace of new contract ramp-ups matters [4].",
+    "CoreCivic's four facilities sold to DHS for $2.2B will carry modified terms, and its preliminary 2027 adjusted EBITDA range of $436-450M sits below its 2026 guidance [5].",
+    "Brink's expects the NCR Atleos acquisition to close in early January 2027, adding debt to a balance sheet at roughly 2.5x net leverage on our arithmetic [6][7].",
+    "The Federal Reserve held rates at 3.75-4.00% on 28 October with two dissents favoring a hike, which keeps financing costs high for leveraged names like ADT [17][1]."
+  ],
+  "bellwethers": [
+    "ADT",
+    "Brink's",
+    "GEO Group",
+    "CoreCivic",
+    "Securitas",
+    "Allied Universal",
+    "Loomis",
+    "Vivint"
+  ],
+  "basics": {
+    "intro": "These companies sell protection and custody as a service. ADT installs and monitors home and small-business alarms for a monthly fee. Brink's moves cash, runs ATMs and stores valuables for banks and retailers. GEO Group and CoreCivic own or run prisons, immigration detention centers and reentry programs for governments, paid per detainee per day. Guard-force firms such as Securitas and Allied Universal supply staff to buildings. GICS puts physical-security services here, while security software and cameras are classified in technology and electronic-equipment industries instead.",
+    "products": [
+      {
+        "name": "Alarm monitoring",
+        "what": "Sensors and cameras in a home or shop signal a monitoring center, which dispatches help. Customers sign multi-year contracts and pay monthly.",
+        "examples": "ADT, Vivint, Brinks Home"
+      },
+      {
+        "name": "Cash and valuables logistics",
+        "what": "Armored trucks and vaults move and store cash and valuables for banks, retailers and mints. ATM servicing is a growing add-on.",
+        "examples": "Brink's, Loomis, Garda"
+      },
+      {
+        "name": "Manned guarding",
+        "what": "Uniformed guards and technology staff placed at offices, airports, campuses and sites on contracts priced as hourly labor plus a margin.",
+        "examples": "Securitas, Allied Universal, GardaWorld"
+      },
+      {
+        "name": "Secure detention and corrections",
+        "what": "Companies own or operate facilities for federal, state and local governments and are paid a per-diem rate for each occupied bed or a fixed management fee.",
+        "examples": "GEO Group, CoreCivic"
+      },
+      {
+        "name": "Community and monitoring programs",
+        "what": "Electronic ankle monitors, check-in programs and reentry services that serve as alternatives or follow-ons to detention.",
+        "examples": "GEO Group's electronic monitoring and reentry services"
+      }
+    ],
+    "terms": [
+      {
+        "term": "RMR",
+        "meaning": "Recurring monthly revenue: the fixed monthly fees an alarm company bills for monitoring. It is the main measure of an alarm book's value."
+      },
+      {
+        "term": "Attrition",
+        "meaning": "The share of recurring revenue lost each year as customers cancel, move or stop paying. Lower attrition lets a subscriber base last longer, so each dollar spent winning a customer pays back more."
+      },
+      {
+        "term": "Revenue payback",
+        "meaning": "How many years of a customer's revenue it takes to recover the cost of winning them. Short paybacks mean growth is cheap."
+      },
+      {
+        "term": "Per diem",
+        "meaning": "The daily rate a government pays for each person held. Revenue is the per diem times occupied beds, so occupancy matters more than total capacity."
+      },
+      {
+        "term": "Occupancy",
+        "meaning": "Occupied beds divided by available beds. Most facility costs are fixed, so profit rises sharply as occupancy rises."
+      },
+      {
+        "term": "Idle beds",
+        "meaning": "Built capacity with no contract. It costs money to keep and is the upside a new contract can switch on."
+      },
+      {
+        "term": "Adjusted EBITDA",
+        "meaning": "Earnings before interest, tax, depreciation and amortization, with company-defined add-backs. Useful for comparing cash earnings but flatters firms that capitalize large customer-acquisition costs."
+      },
+      {
+        "term": "Subscriber acquisition cost",
+        "meaning": "What an alarm company spends on equipment, installation and sales to win a customer. It is often capitalized, which moves cost out of EBITDA and into capex or amortization."
+      },
+      {
+        "term": "Cash-in-transit (CIT)",
+        "meaning": "Secure transport of banknotes and coins. Volumes track how much consumers still pay in cash."
+      },
+      {
+        "term": "Guard bill rate",
+        "meaning": "The hourly price a guard-services firm charges, versus the wage it pays. The gap is thin, so wage increases must be passed on quickly."
+      },
+      {
+        "term": "Take-private",
+        "meaning": "A buyout of a listed company by an investor group, usually financed with debt, which removes the shares from the market."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Government policy",
+        "how": "Detention revenue depends on how many people federal agencies choose to hold and which facilities they contract. A funding or enforcement change moves occupancy, and with fixed costs, profit moves more than revenue."
+      },
+      {
+        "name": "Customer attrition",
+        "how": "For alarm companies, every point of attrition removes recurring revenue that costs money to replace, so small changes in cancellations or non-payment show up directly in margins and cash flow."
+      },
+      {
+        "name": "Labor costs and pass-through",
+        "how": "Guard firms and cash-logistics firms are labor heavy. Wage increases squeeze margins unless contracts reprice, which takes months."
+      },
+      {
+        "name": "Cash usage and ATM outsourcing",
+        "how": "Falling cash use shrinks traditional cash handling, while banks outsourcing ATM operations adds higher-growth service revenue."
+      },
+      {
+        "name": "Interest rates and leverage",
+        "how": "Alarm and detention firms carry meaningful debt, so rate levels affect interest cost, buyout financing and equity valuations."
+      },
+      {
+        "name": "Technology substitution",
+        "how": "Cameras, sensors and remote monitoring can replace guards and lower-cost do-it-yourself systems compete with professional alarms, which pressures price and volume."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue is mostly recurring or contracted. ADT bills monitoring fees on contracts it describes as typically two to five years, and its 2025 revenue was $5.13B with about 6.1M subscribers [3]. GEO and CoreCivic earn per-diem rates for occupied beds [4][5]. Brink's sells cash and valuables management plus ATM and retail services [7].",
+      "Customers split by segment. ADT serves homeowners and small businesses [3]. Detention operators sell to government: federal customers produced 53% of CoreCivic's Q3 revenue [5]. Brink's serves banks, retailers and ATM networks in over 100 countries [7]. Guarding firms sell to building owners, airports and corporations [8].",
+      "Labor is the largest cost for guarding, cash logistics and facilities. BLS puts the median security guard wage at $38,020 [11]. Alarm firms also carry equipment, installation and customer-acquisition spending, and all four types carry debt service and insurance.",
+      "Pricing power is modest and differs by model. Detention per-diem rates are negotiated with governments, and the buyer is the state. Guard contracts are competitively bid. ADT claims a brand premium [3], yet faces lower-priced do-it-yourself rivals. Brink's technology and ATM services have more pricing flexibility than basic transport [6].",
+      "Major assets are customer contracts and monitoring centers (ADT), armored fleets, vaults and ATMs (Brink's) and owned facilities (GEO, CoreCivic). On the liability side, ADT's balance sheet shows about $7.8B of debt against $228M of cash, our arithmetic from its release [1]. Brink's has about $4.2B of debt [7], while CoreCivic and GEO have cut debt using sale proceeds [4][5].",
+      "Models differ: guarding is asset-light and labor-heavy, alarm monitoring is capital-intensive because acquisition costs are front-loaded, cash logistics needs trucks and vaults, and detention is real-estate heavy. Brink's spent $112.1M on capex in nine months on $4.14B of revenue, about 2.7% [7]."
+    ],
+    "overview": [
+      "A single market-size figure for the whole group was not available from sources we could open, because the sub-industry spans alarms, cash logistics and detention. The best proxies are company scale: ADT $5.13B of 2025 revenue [3], Brink's $4.14B in nine months of 2026 [7], and GEO guiding $2.975-3.025B for 2026 [4].",
+      "Main segments are residential and small-business alarms, commercial guarding, cash and valuables logistics, and secure detention. Securitas shows the shift inside guarding: technology and solutions were 35% of sales and grew 6% in real terms in Q3 2026 [8]. At Brink's, ATM managed services and retail solutions made $1.25B of $4.14B of nine-month revenue [7].",
+      "In the value chain, suppliers include device makers and telecom or platform partners, and ADT has a commercial agreement with Google that runs to November 2030 [3]. Customers are households, firms and governments. Detention operators sit between government funding and the people they hold, while cash logistics sits between banks and retailers.",
+      "The industry has moved from labor and trucks toward technology, recurring contracts and government outsourcing. ADT now sells app-based smart-home systems and DIY options [3], Brink's is building ATM and digital retail services [6], and detention operators have used asset sales and buybacks since federal demand rose [4][5].",
+      "Geography differs by line. ADT's non-US revenue is not material [3]. Brink's drew about 32% of nine-month revenue from North America, 27% from Europe, 25% from Latin America and 16% elsewhere [7]. Securitas reports in Swedish krona across Europe and North America [8]. GEO and CoreCivic are US-centered [4][5]."
+    ],
+    "competition": [
+      "Competitors are numerous and vary by line. In US alarms, ADT names SimpliSafe, Comcast's Xfinity, Vivint and Brinks Home in professional installation, and Ring, SimpliSafe, Roku, Arlo and Wyze in self-installation [3]. In guarding, Securitas and Allied Universal are global names [8]. Detention is dominated by GEO and CoreCivic [4][5].",
+      "Leaders and shares are mostly not published. ADT had about 6.1M subscribers at end-2025 [3]. Share data for guarding and detention were not publicly available in sources we opened.",
+      "The industry is fragmented in alarms and guarding, and more concentrated in detention and cash logistics. ADT describes US alarm markets as highly competitive and fragmented with many local and regional players [3]. Securitas calls Ibero-America fragmented [8]. Two large operators run most privately managed US detention capacity [4][5].",
+      "Barriers differ. In alarms, ADT cites relatively low barriers to entry and outsourced monitoring that lets new entrants appear [3]. In guarding, barriers are low, and licensing and labor management are the main hurdles. In cash logistics, a vault and fleet network is costly to replicate. In detention, government relationships and facilities are the barrier [4][5].",
+      "Economies of scale matter in route density for cash logistics, monitoring-center utilization for alarms and fixed costs per bed for detention. Brink's expects $200M of synergies from the NCR Atleos deal, which shows how much scale is worth to management [6]. Large guard firms benefit from purchasing and technology scale, but local density matters too.",
+      "Offerings are mostly commoditized on basic services but differentiated by brand, technology and relationships. ADT leans on brand and trust while rivals compete on lower price and DIY [3]. Basic guarding and transport are priced as labor. Facilities with specialized government contracts are harder to substitute [5].",
+      "Customers hold the bargaining power in guarding and detention, since a single government or large client can set terms. In alarms, suppliers such as Google and device makers have leverage because ADT depends on a partner for devices [3]. Brink's has more power where it provides integrated ATM services that banks find hard to replace [6]."
+    ],
+    "drivers": [
+      "Revenue growth comes from new contracts, price, volume and acquisitions. At GEO, new or expanded ICE contracts signed in 2026 should add about $500M of annual revenue [4]. At Brink's, organic growth was 4% in Q3, led by AMS and DRS above 16% [6]. ADT's monitoring revenue fell 1% while installation sales rose 32% [1].",
+      "Operating margins depend on labor productivity, utilization and the pass-through of cost increases. Detention margins rise with occupancy: CoreCivic's occupancy moved from 76.7% to 84.0% and adjusted EBITDA rose 32.6% [5]. Brink's non-GAAP margin was 15.1% [6], Securitas 8.2% [8].",
+      "Key cost variables are wages, vehicle and fuel costs, facility costs, equipment, insurance and subscriber acquisition. Securitas notes airport business and mix effects on margin [8]. ADT's margin fell to about 49% from 52% on higher G&A and technology investment [1].",
+      "Interest rate sensitivity is meaningful because of leverage and take-private financing. The Fed held rates at 3.75-4.00% on 28 October 2026, with two members preferring a hike [17]. ADT's buyout is financed by Apollo funds [2]. GEO's new notes carry a 10.250% coupon [4].",
+      "Inflation and wages affect labor-heavy firms, while GDP matters less to government-funded detention. BLS projects only 1% security guard job growth over 2025-35, with 157,200 average annual openings on turnover [11]. Brink's has Argentina exposure of about 3% of revenue and currency swings [7]. Commodity prices matter mostly through fuel.",
+      "Most of the group is defensive or contracted rather than cyclical, with exceptions. Detention follows policy and funding rather than GDP [9][10]. Alarm monitoring is recurring but sensitive to housing turnover and non-payment, and ADT's attrition rose partly on non-payment [1][3]. Brink's depends on cash use and consumer spending [6]."
+    ],
+    "financials": [
+      "Growth is uneven. ADT's 2025 revenue rose 4.7% to $5.13B from $4.90B [3], while nine-month 2026 revenue rose 2% [1]. GEO and CoreCivic grew 12% and 28.2% in Q3 [4][5]. Securitas had 0% organic growth in Q3, or 3% adjusted [8].",
+      "Margins span a wide range. Damodaran's US Business & Consumer Services group (155 firms, a proxy; no Security & Alarm row exists) shows a 33.38% gross margin, 12.27% pre-tax operating margin and 7.03% net margin as of January 2026 [12]. Company margins: ADT about 49% adjusted EBITDA [1], Brink's 19.9% [6].",
+      "Returns vary by model. Damodaran shows after-tax ROIC of 35.65% for the Business & Consumer Services proxy against 10.08% for the total market, though the page's date is ambiguous and the group is asset-light [15]. Capital-heavy security operators would likely sit well below that, and we do not have a sourced figure for them.",
+      "Leverage differs sharply. ADT carries about $7.8B of debt [1]. Brink's has about $4.2B of debt and roughly 2.5x net leverage on our arithmetic [7]. GEO guides net leverage of 0.92-0.96x [4], and CoreCivic reports net leverage of (0.1)x after repaying over $700M [5]. Securitas reports 2.1x [8]. Damodaran shows debt at 16.47% of capital for the proxy group [14].",
+      "Free cash flow is solid at the larger firms. ADT generated $1,007M of free cash flow in nine months of 2026 [1]. Brink's guides free cash flow conversion of 40-45% [6]. Securitas targets cash flow of 80-90% of operating income before amortization [8].",
+      "Capital expenditure depends on the model. Brink's capex was $112.1M in nine months, down from $155.4M [7]. ADT's capex includes subscriber-acquisition costs, which are not detailed in the sources we opened. Detention operators spend more when they build or buy facilities and less when they sell.",
+      "Multiples are mixed. Damodaran's EV/EBITDA for Business & Consumer Services was 14.26x (positive-EBITDA firms) against 19.73x for the market as of January 2026 [13]. ADT's buyout enterprise value of $15.3B [2] is about 5.8x annualized Q3 adjusted EBITDA of $665M [1], our arithmetic and a rough figure."
+    ],
+    "risks": [
+      "Regulatory and legislative risk is greatest for detention, where revenue follows federal policy, appropriations and court challenges. The $45B enacted for ICE detention helped demand [10], but it is an authorization that still needs spending decisions. Alarm firms face privacy, telecom and licensing rules, and ADT's 10-K lists insurer discount changes as a risk [3].",
+      "Technology and AI cut both ways. ADT is adding AI features and Google devices [3], while Securitas says technology sales are growing [8]. For guarding, we think remote detection and AI monitoring can reduce staff needs over time, though we found no sourced estimate of the effect [11][8].",
+      "Demographics matter little for detention and cash logistics, but guard firms depend on a labor pool. BLS expects only 1% employment growth for guards through 2035 and high turnover of about 157,200 annual openings [11]. Alarm demand is tied to housing and household formation.",
+      "Consumer behavior is the main threat to cash logistics: Brink's depends on cash volumes and has shifted toward ATM and digital retail services, which grew over 16% [6]. For alarms, shoppers increasingly accept DIY systems and self-monitoring with no monthly fee [3]. ADT's attrition of 13.1% shows pressure from non-payment [1].",
+      "New competitors include Amazon's Ring, SimpliSafe, Google and telecom providers in alarms [3], and tech-enabled guarding. In detention, new government-owned capacity could compete, as the DHS purchase of four CoreCivic facilities hints [5]. Private equity ownership, as with ADT, can change cost and pricing behavior [2].",
+      "Geopolitical and supply-chain risk is limited for guarding and detention, but real for Brink's, which operates in 51 countries with currency and Argentina exposure [7]. ADT depends on device supply and a Google partnership [3]. Securitas cited closing government business in SCIS and softer airport activity [8].",
+      "Substitutes include DIY security, self-monitored cameras, digital payments for cash, alternatives to detention such as electronic monitoring (179,991 people were monitored versus 68,289 detained in February 2026 [9]), and in-house guard forces. Our read is that substitution is the slowest-moving but most persistent risk."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Detention operators have multi-year demand backed by $45B of enacted funding and a detained population of 68,289 in February 2026 [10][9].",
+        "Brink's can grow ATM managed services and digital retail solutions, which grew over 16% organically, and the NCR Atleos deal may add $200M of synergies [6].",
+        "Securitas sees technology and solutions at 35% of sales and record installation order intake in North America and Ibero-America [8].",
+        "ADT's private ownership can fund a technology upgrade and DIY expansion without public-market pressure on near-term margins [2][3]."
+      ],
+      "threats": [
+        "Policy reversal or slower appropriations could cut detention demand, and CoreCivic's preliminary 2027 EBITDA range of $436-450M is below 2026 guidance [5].",
+        "DIY and self-monitored rivals could push alarm attrition above ADT's 13.1% [1][3].",
+        "Higher leverage after the ADT buyout and Brink's NCR Atleos acquisition leaves less room if rates stay at 3.75-4.00% [17][2][6].",
+        "Technology can reduce demand for guards and cash logistics over time, though we have no sourced estimate [8][6]."
+      ],
+      "assessment": "Our read is that the next three to five years favor the government-funded detention operators and the technology-heavy services over the traditional labor-based ones, because demand there is already contracted and visible in 2026 guidance [4][5]. Alarm monitoring looks mature, with flat recurring revenue and a buyout valuation that implies low growth expectations [1][2]. Cash logistics should grow where it replaces cash with ATM and retail services [6]. The main uncertainty is policy: detention is the fastest growth and the most politically exposed, and we do not have a sourced estimate of how long the funding lasts beyond four years [10]."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Security & Alarm Services is less tied to the economic cycle than most industrials, but it is not immune. Detention follows federal policy, alarm monitoring is a subscription, and cash logistics follows consumer payment habits. The economy still matters through wages, financing costs and household credit.",
+        "The Federal Reserve held its target range at 3-3/4 to 4 percent on 28 October 2026 by a 10-2 vote, with two members preferring a quarter-point increase, and said inflation remains elevated [17]. For a leveraged group that matters. ADT's buyout is financed by Apollo funds at a $15.3B enterprise value [2], and GEO's remaining corporate debt is 10.250% senior notes due 2031 [4].",
+        "Household stress shows up in alarms. ADT's trailing-12-month gross revenue attrition was 13.1%, up 10 basis points, and management has linked the rise to non-payment disconnects [1][3]. Brink's has currency exposure, with Argentina about 3% of revenue and a 5% peso decline in nine months [7]. FactSet's Industrials sector forward P/E of 21.3x as of 20 November 2026 shows the market still pays up for the broader group [16]. In our view this sub-industry sits mid-cycle, with policy-driven detention earnings running ahead of subscription and labor businesses."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "No single addressable-market figure covers this sub-industry, so we describe demand by line using company and agency data. In detention, demand is policy-driven. ICE held 68,289 people on 7 February 2026, with 73.6% having no criminal conviction [9], and the enacted budget gave ICE $45B for detention over four years, which CBS reported could support more than 100,000 beds against just over 58,000 detainees at the time [10].",
+        "In the private market, GEO's new or expanded ICE agreements signed in 2026 should add about $500M of annual revenue [4], and CoreCivic's occupancy rose to 84.0% [5]. Those are cyclical only to politics. The opposite side is alternatives to detention: 179,991 people were in monitoring programs in February 2026 [9].",
+        "In alarms and guarding, growth is slow. ADT's monitoring revenue fell 1% in Q3 [1], and BLS projects security guard employment to grow 1% through 2035 [11]. Growth sits in technology: Securitas technology and solutions grew 6% in real terms and reached 35% of sales [8]. Brink's AMS and DRS organic growth topped 16% [6]. Our read is that demand growth is concentrated in government-funded detention and technology-enabled services, while basic labor services grow roughly with the economy."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces point to a mixed picture. Rivalry is intense in alarms and guarding, where ADT calls the market highly competitive and fragmented and names Ring, SimpliSafe, Comcast, Vivint and others [3]. Threat of new entrants is high in alarms because of low barriers and outsourced monitoring [3], and low in detention and cash logistics, where facilities, relationships and fleets are costly to build.",
+        "Buyer power is strong. Governments set per-diem terms, and federal customers produced 53% of CoreCivic's Q3 revenue [5]. In guarding, large clients bid contracts competitively. Supplier power is moderate: ADT relies on Google devices under an agreement running to 2030 [3], and labor is the key input for guarding and cash firms [11]. Threat of substitutes is real from DIY systems, self-monitoring, digital payments and electronic monitoring [3][9].",
+        "Concentration is highest in detention, where GEO and CoreCivic are the two main private operators in the sources we opened, with 2026 revenue guidance near $3B for GEO [4] and $744.1M in Q3 revenue at CoreCivic [5]. Moats are brand and contract base for ADT, which had about 6.1M subscribers [3], route density and ATM services for Brink's [6], and government relationships for detention. Market-share figures for the whole group were not publicly available in sources we opened. Consolidation is active: Thrive Holdings is buying ADT [2], Brink's is buying NCR Atleos [6], and DHS bought four CoreCivic facilities for $2.2B [5]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Political and regulatory factors dominate for detention. The $45B of enacted detention funding is an authorization, and spending still depends on appropriations and procurement, so contract revenue can change with administrations, court rulings and local opposition [10]. Moves such as the DHS purchase of four CoreCivic facilities show government can also take ownership of capacity, with CoreCivic expecting modified terms on those sites [5].",
+        "GEO sold Adelanto for $950M gross and will keep providing services under its contract through 19 December 2034, which is a sign operators will trade assets for contracts [4]. Alarm companies face a different regulatory set: privacy and data-protection rules, licensing, telecom network retirements and insurer discount practices, all listed in ADT's risk factors [3].",
+        "Technology is the main disruptive force. ADT is rolling out an app-based platform, adding AI and sensing features and relying on a Google partnership [3]. Securitas says technology and guarding together are winning in North America [8]. For guards, we think AI monitoring and remote detection let clients reduce staff, though we found no sourced estimate. Social and environmental factors include reputational and ESG scrutiny of detention, which can affect financing, though we do not have sourced data on cost of capital effects. Litigation and custody-related legal risk is also real, though we have no sourced figures. Our view is that policy risk, not technology, is the largest swing factor for earnings."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Economics vary by business. Alarm monitoring has high gross margins but heavy acquisition and capital spending: ADT's adjusted EBITDA margin was about 49% in Q3 2026 versus 52% a year earlier [1], and it produced $1,007M of free cash flow in nine months [1]. Revenue grew 4.7% in 2025 to $5.13B [3].",
+        "Cash logistics earns mid-teens operating margins. Brink's non-GAAP operating margin was 15.1% and adjusted EBITDA margin 19.9% in Q3 [6], with capex of $112.1M in nine months on $4.14B of revenue [7]. Guarding is thinner: Securitas reported an 8.2% adjusted operating margin and a long-term ambition above 10% [8].",
+        "Detention has high operating leverage because facilities are fixed-cost. CoreCivic's adjusted EBITDA rose 32.6% on a 28.2% revenue gain as occupancy rose from 76.7% to 84.0% [5]. GEO's adjusted EBITDA rose 21% on 12% revenue growth [4].",
+        "For benchmarks, Damodaran's US Business & Consumer Services group, which is a proxy because he does not publish a Security & Alarm row, shows a 33.38% gross margin, 12.27% operating margin and 7.03% net margin as of January 2026 [12], and a 35.65% unadjusted after-tax ROIC against 10.08% for the market [15]. Those returns look high for an asset-intensive group like detention or armored transport, so we treat them as an upper bound. Balance sheets have been repaired at the detention pair, with CoreCivic net leverage at (0.1)x [5] and GEO guided to under 1x [4]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Earnings direction is split. Detention is rising: GEO raised 2026 adjusted EBITDA guidance to $568-573M from $550-560M and adjusted EPS to $1.40-1.44 [4]. CoreCivic raised adjusted EPS guidance to $1.74-1.80 and adjusted EBITDA to $442.5-445.5M [5]. Brink's guided Q4 revenue of $1,365-1,415M, adjusted EBITDA of $275-295M and EPS of $2.45-2.80 [6].",
+        "ADT has withdrawn guidance and is not taking questions because of the buyout [1]. Securitas gave no numeric guidance but expects to reach its cash-flow target [8]. Consensus estimates for the sub-industry are not publicly available in sources we opened, so we cannot compare our view with consensus. FactSet's S&P 500 forward P/E fell to 17.1x on rising estimates, but its data are for the index and sectors only [16].",
+        "Our view is that the detention pair's 2026 numbers are well supported by signed contracts, while 2027 is less clear. CoreCivic's preliminary 2027 adjusted EBITDA planning range of $436-450M is flat to slightly below 2026 guidance because of the facility sales [5], and GEO expects Big Spring to reach a normalized contribution only in the second quarter of 2027 [4]. Revenue growth at GEO slowed from 17% in Q1 to 12% in Q3 [4]. For Brink's, the key swing is the NCR Atleos closing and integration, with management seeing the $200M synergy target as more credible [6]. We would watch whether detention occupancy gains plateau."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Valuation is easier to read through transactions than through index multiples. Thrive Holdings agreed to pay $10.00 per ADT share, a 45.6% premium to the $6.87 unaffected close on 27 October and a $15.3B enterprise value [2]. On annualized Q3 adjusted EBITDA of $665M, our arithmetic gives roughly 5.8x EV/EBITDA, a rough figure because adjusted EBITDA excludes some customer-acquisition costs [1][2].",
+        "For context, Damodaran's EV/EBITDA for US Business & Consumer Services was 14.26x for positive-EBITDA firms and 16.17x for all firms in January 2026, versus 19.73x for the total market [13]. That group is a proxy, not this sub-industry. The cost of capital was 7.23% for the proxy and 6.96% for the market [14]. FactSet put the Industrials sector at 21.3x forward earnings and the S&P 500 at 17.1x, below its 10-year average of 19.1x, on 20 November 2026 [16]. Those are sector figures, not sub-industry.",
+        "Free cash flow yields are not available because we do not have current market capitalizations from an opened source. Implied expectations are visible in the deal: a buyer is paying a high-leverage, low-multiple price for slow-growing recurring revenue [2][1]. Our view is that detention equities price in continued federal demand, while the ADT deal suggests mature alarm cash flows are valued at a discount to the broader market."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "We did not find sourced data on ETF flows, short interest or relative price performance for this sub-industry, so we limit this section to capital-allocation signals. Companies are returning cash: GEO raised its buyback authorization by $750M to $1.25B and had repurchased about 10.1M shares for about $177M by 5 November [4]. CoreCivic entered a $500M accelerated share repurchase in August and raised its total authorization to $1.7B [5].",
+        "Asset sales funded much of that. GEO's Adelanto sale yielded about $705M of net proceeds [4], and CoreCivic's four facility sales to DHS produced about $1.6B net [5]. ADT's equity holders are being cashed out at $10.00 a share, which sets a floor-like reference for the stock while the deal is pending [2]. Brink's has taken on a large acquisition that is expected to close in early January 2027 [6].",
+        "Breadth across the group is narrow: it has few listed US names, and two are being reshaped by transactions. Sentiment toward detention operators is tied to politics, and TRAC counted 68,289 people in detention in February 2026 [9]. Without sourced price data, we cannot say whether positioning is crowded. The recent FactSet read, with the S&P 500 down 6.2% since 30 September while forward estimates rose 4.4%, suggests a market that is de-rating broadly [16]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "ADT Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "ADT Inc. / SEC",
+      "date": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001703056/000170305626000113/q32026adtearningsrelease-e.htm"
+    },
+    {
+      "n": 2,
+      "title": "ADT to Be Acquired by Thrive Holdings (Form 8-K, Exhibit 99.1)",
+      "publisher": "ADT Inc. / SEC",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001703056/000119312526437123/d572133dex991.htm"
+    },
+    {
+      "n": 3,
+      "title": "ADT Inc. 2025 Annual Report (Form 10-K)",
+      "publisher": "ADT Inc.",
+      "date": "2026-03-02",
+      "url": "https://s201.q4cdn.com/833622905/files/doc_financials/2026/ar/2025-Annual-Report.pdf"
+    },
+    {
+      "n": 4,
+      "title": "The GEO Group Reports Third Quarter 2026 Results and Updates Full Year 2026 Guidance (Form 8-K, Exhibit 99.1)",
+      "publisher": "GEO Group / SEC",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000923796/000119312526448438/d311130dex991.htm"
+    },
+    {
+      "n": 5,
+      "title": "CoreCivic Reports Third Quarter 2026 Financial Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "CoreCivic / SEC",
+      "date": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001070985/000119312526447206/d165428dex991.htm"
+    },
+    {
+      "n": 6,
+      "title": "Brink's Delivers Strong Third-Quarter Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "The Brink's Company / SEC",
+      "date": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000078890/000007889026000068/ex991q32026.htm"
+    },
+    {
+      "n": 7,
+      "title": "The Brink's Company Form 10-Q for the quarter ended 30 September 2026",
+      "publisher": "The Brink's Company / SEC",
+      "date": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000078890/000007889026000069/bco-20260930.htm"
+    },
+    {
+      "n": 8,
+      "title": "Securitas AB Interim Report Q3 2026, January-September",
+      "publisher": "Securitas AB",
+      "date": "2026-10-23",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-10/69916042-securitas-ab-interim-report-q3-2026-january-september-008.htm"
+    },
+    {
+      "n": 9,
+      "title": "ICE detention statistics update (as of 7 February 2026)",
+      "publisher": "TRAC Immigration, Syracuse University",
+      "date": "2026-02-17",
+      "url": "https://tracreports.org/whatsnew/email.260217.html"
+    },
+    {
+      "n": 10,
+      "title": "How $45 billion in the budget bill aids ICE detention",
+      "publisher": "CBS News",
+      "date": "2025-07-10",
+      "url": "https://www.cbsnews.com/news/ice-funding-big-beautiful-bill-trump-deportations"
+    },
+    {
+      "n": 11,
+      "title": "Security Guards and Gambling Surveillance Officers, Occupational Outlook Handbook",
+      "publisher": "US Bureau of Labor Statistics",
+      "date": "2026-01-01",
+      "url": "https://www.bls.gov/ooh/Protective-Service/Security-guards.htm"
+    },
+    {
+      "n": 12,
+      "title": "Margins by Sector (US), Business & Consumer Services",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 13,
+      "title": "Enterprise Value Multiples by Sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 14,
+      "title": "Cost of Capital by Sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html"
+    },
+    {
+      "n": 15,
+      "title": "Return on Capital by Sector (US)",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+    },
+    {
+      "n": 16,
+      "title": "FactSet Earnings Insight, 20 November 2026",
+      "publisher": "FactSet",
+      "date": "2026-11-20",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+    },
+    {
+      "n": 17,
+      "title": "Federal Reserve issues FOMC statement, 28 October 2026",
+      "publisher": "Federal Reserve Board",
+      "date": "2026-10-28",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+    }
+  ]
+}
