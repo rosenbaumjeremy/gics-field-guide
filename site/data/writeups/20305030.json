@@ -1,0 +1,430 @@
+{
+  "code": "20305030",
+  "added": "2026-12-08",
+  "asOf": "2026-11-13",
+  "summary": "Port operators are earning well on volumes that are growing faster than world trade, but the group is exposed to chokepoint disruption and geopolitics. COSCO Shipping Ports' Q3 throughput rose 8.4% [1], ICTSI's Q3 EBITDA rose 15.0% to $635.7M [2] and Adani Ports raised its FY27 EBITDA guidance [4]. DP World's H1 EBITDA fell 5.6% because Jebel Ali traffic collapsed in the Gulf conflict [3]. Westports profit rose 26.4% on higher tariffs [5], while CK Hutchison's $23B port sale remains stalled [6]. Drewry says the top seven operators now handle 40.3% of global throughput [7].",
+  "metrics": [
+    {
+      "label": "COSCO Shipping Ports Q3 2026 throughput",
+      "value": "42.27M TEU",
+      "context": "Up 8.4% year on year; overseas terminals +19.4%; attributable profit flat (+0.1%) at $82.6M; announced 29 Oct 2026",
+      "source": 1
+    },
+    {
+      "label": "ICTSI Q3 2026 EBITDA",
+      "value": "$635.7M",
+      "context": "Up 15.0%; about 64.6% of gross port revenue of $984.1M (our calculation); volume 4.00M TEU, +8.1% reported but -1.8% excluding new and discontinued operations",
+      "source": 2
+    },
+    {
+      "label": "DP World H1 2026 adjusted EBITDA",
+      "value": "$2,863M",
+      "context": "Down 5.6% on revenue up 13.1% to $12,715M; gross TEU 42.8M, -5.7%, but +5.4% excluding Jebel Ali; reported 13 Aug 2026",
+      "source": 3
+    },
+    {
+      "label": "Adani Ports Q2 FY27 EBITDA",
+      "value": "INR 6,807 crore",
+      "context": "Up 23% on revenue of INR 11,340 crore; domestic ports margin 72.5%; net debt to EBITDA 1.8x; quarter to 30 Sep 2026",
+      "source": 4
+    },
+    {
+      "label": "Top 7 terminal operators' share of global throughput (2025)",
+      "value": "40.3%",
+      "context": "401M TEU equity-adjusted, +8.3%; all 19 Drewry-listed operators 49.9%; world container volumes +4.7% (CTS)",
+      "source": 7
+    },
+    {
+      "label": "Global seaborne trade growth, 2026 (UNCTAD)",
+      "value": "0%",
+      "context": "2025 was 12.3B tonnes, +1.9%; 2027 forecast +3.2%; container trade +3.3% in 2026",
+      "source": 8
+    },
+    {
+      "label": "Port of Los Angeles, January to October 2026",
+      "value": "9.11M TEU",
+      "context": "Up 5%; October 1,026,872 TEU was its busiest October; as of 13 Nov 2026",
+      "source": 15
+    },
+    {
+      "label": "EV/EBITDA, Shipbuilding & Marine (US proxy)",
+      "value": "8.51x",
+      "context": "All firms, January 2026, 8 firms; Transportation group 16.69x; no pure port group in the dataset",
+      "source": 11
+    }
+  ],
+  "watch": [
+    "The US Section 301 port fees on China-linked ships are suspended only until 9 Jan 2027, with China's matching suspension to 10 Jan [9].",
+    "CK Hutchison's roughly $23B ports sale to a BlackRock, MSC-linked and COSCO consortium has made no visible progress, and Panama arbitration claims of more than $2B continue [6][13].",
+    "DP World's Jebel Ali volumes fell sharply in H1 2026 and a recovery depends on Gulf shipping traffic normalising [3][8].",
+    "Terminal operators are spending more: Drewry says capex rose 23% in 2025 and capacity is set to grow by 186M TEU by 2030 [7].",
+    "Rail dwell at US West Coast ports is a bottleneck, with 39.8% of Los Angeles import boxes waiting nine or more days for a train [15]."
+  ],
+  "bellwethers": [
+    "DP World",
+    "COSCO Shipping Ports",
+    "China Merchants Port",
+    "Hutchison Ports (CK Hutchison)",
+    "International Container Terminal Services",
+    "Adani Ports and SEZ",
+    "Westports Holdings",
+    "Qube Holdings"
+  ],
+  "basics": {
+    "intro": "Port operators run the terminals where ships load and unload. They earn fees from shipping lines for each container or tonne handled, plus storage, towage and other port services, usually under long concessions granted by a port authority or government. Most listed names focus on container terminals; some also run bulk berths, logistics parks and tugs. GICS places the terminal and marine-services businesses here, but the shipping lines themselves sit in Marine Transportation, and airports and toll roads sit in neighbouring Transportation Infrastructure sub-industries. Several shipping lines own terminals, so the boundary is blurred.",
+    "products": [
+      {
+        "name": "Container terminals",
+        "what": "Quays, cranes and yards that move boxes between ships, trucks and trains. The operator is paid per lift, plus storage and extra services.",
+        "examples": "DP World, ICTSI, COSCO Shipping Ports, China Merchants Port, Hutchison Ports, Westports"
+      },
+      {
+        "name": "Transhipment hubs",
+        "what": "Terminals where boxes switch between ocean services rather than going to local customers. Volumes are large, but tariffs per box are lower and rely on lines' network choices.",
+        "examples": "Westports in Malaysia, Piraeus, Jebel Ali"
+      },
+      {
+        "name": "Bulk and general-cargo berths",
+        "what": "Berths for coal, ore, grain and project cargo, often with long contracts tied to a mine or a utility.",
+        "examples": "Adani Ports' dry bulk berths, Qube's bulk terminals"
+      },
+      {
+        "name": "Marine services",
+        "what": "Tugs, pilotage, dredging, and ship and port support, usually priced per call.",
+        "examples": "DP World marine services, Adani Ports' fleet of vessels"
+      },
+      {
+        "name": "Logistics and inland links",
+        "what": "Rail, trucking, warehouses and free-trade zones that keep cargo moving beyond the quay and tie customers in.",
+        "examples": "Adani Logistics, DP World logistics, Qube Logistics"
+      }
+    ],
+    "terms": [
+      {
+        "term": "TEU",
+        "meaning": "Twenty-foot equivalent unit, the standard container measure. Throughput is quoted in TEU."
+      },
+      {
+        "term": "Gross vs equity throughput",
+        "meaning": "Gross counts every box a terminal handles; equity throughput scales it by the operator's ownership share, so it better matches the profit it can claim."
+      },
+      {
+        "term": "Concession",
+        "meaning": "A long licence, often 25 to 50 years, to operate a terminal. Remaining concession life tells analysts how long cash flows are secured."
+      },
+      {
+        "term": "Transhipment vs gateway",
+        "meaning": "Transhipment boxes change ships at the port; gateway boxes enter or leave the local economy. Gateway cargo tends to follow local demand and is stickier."
+      },
+      {
+        "term": "Tariff",
+        "meaning": "The per-box or per-tonne price set in a concession or by regulator. Terminal revenue is volume multiplied by tariff, so tariff rises feed margins directly."
+      },
+      {
+        "term": "Utilisation",
+        "meaning": "Volume as a share of terminal capacity. High utilisation lifts profit per box but needs expansion capex."
+      },
+      {
+        "term": "Dwell time",
+        "meaning": "How long a box sits in the terminal before leaving. Long dwell signals congestion in rail, trucking or customs."
+      },
+      {
+        "term": "Alliance",
+        "meaning": "A vessel-sharing pact between shipping lines. Alliances decide where several lines call, so one decision can move a terminal's volume."
+      },
+      {
+        "term": "Vertical integration",
+        "meaning": "A shipping line that also owns terminals, such as Maersk, COSCO or MSC, which can steer its own cargo to its own berths."
+      },
+      {
+        "term": "Landlord port model",
+        "meaning": "The port authority owns the land and leases it to private operators, who invest in equipment. Most listed operators work this way."
+      },
+      {
+        "term": "Throughput guarantee",
+        "meaning": "A minimum payment or volume commitment from a customer, which cushions the operator when box volumes fall."
+      },
+      {
+        "term": "EBITDA per TEU",
+        "meaning": "Operating profit before depreciation per box handled. It is the headline profitability measure for comparing terminal operators."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Container volumes",
+        "how": "Terminals have high fixed costs, so extra boxes on existing berths flow through to profit faster than revenue grows, and a volume drop hurts just as fast."
+      },
+      {
+        "name": "Tariff increases and mix",
+        "how": "Tariffs and add-on services such as storage and logistics lift revenue per box. Gateway cargo and long contracts earn more than transhipment."
+      },
+      {
+        "name": "Shipping network changes",
+        "how": "Rerouting, alliance changes or war can shift calls from one port to another overnight, giving some terminals a windfall and others a shortfall."
+      },
+      {
+        "name": "Concession terms and politics",
+        "how": "Renewals, extensions and cancellations decide how long cash flows last, and governments can change terms or take back a terminal."
+      },
+      {
+        "name": "Capex and capacity",
+        "how": "Expansion spending is lumpy and front-loaded, so margins and returns dip until new berths fill up."
+      },
+      {
+        "name": "Trade policy",
+        "how": "Tariffs, port fees on certain ships and sanctions change the volume and origin of cargo and can force shippers to redirect it."
+      },
+      {
+        "name": "Interest rates and currency",
+        "how": "Terminals carry debt and earn in many currencies, so higher funding costs and weaker local currencies reduce reported profit."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes mainly from handling fees per container or tonne, plus storage, marine services, logistics and, for some, land leases. Adani Ports reports domestic ports, international ports, logistics, marine and SEZ segments; its marine fleet numbered 138 vessels in Q2 FY27 [4]. DP World reports revenue growth from logistics, marine and ports [3].",
+      "Customers are shipping lines and alliances for container terminals, and miners, utilities and traders for bulk berths. A few lines can account for a large share of a terminal's volume, which is why vertical integration matters: COSCO Shipping Ports has non-controlled terminals handling 78.9% of its throughput, many serving its parent line and others [12].",
+      "Main costs are labour, equipment, energy, concession fees and depreciation of cranes and quays. We found no sourced cost split for the group. The high EBITDA margins reported, about 64.6% of gross port revenue at ICTSI (our calculation) [2] and 72.5% in Adani's domestic ports [4], show that costs are modest relative to revenue before depreciation.",
+      "Pricing power rests on location, scarcity of berth space and the tariff framework. Westports lifted revenue mainly through higher port tariffs, with operational revenue up 19.6% in Q3 2026 while container volumes were up only 5.9% [5]. Where lines can move calls elsewhere, pricing power is weaker, as in transhipment.",
+      "The principal asset is the concession and the quays, cranes and yards built on it. ICTSI cites an average remaining concession life of more than 22 years [2]. Liabilities are mostly project debt: Adani Ports' gross debt was INR 57,717 crore against cash of INR 12,502 crore [4].",
+      "The business is capital intensive. ICTSI budgets $740M of capex in 2026, mostly for expansions [2], and DP World expects about $3B in 2026 [3]. Marine services and logistics are lighter, but the core terminal model requires heavy upfront spending recovered over decades."
+    ],
+    "overview": [
+      "Drewry's 19 global terminal operators handled 496.1M TEU in 2025, 49.9% of global quayside container handling, against container volume growth of 4.7% measured by CTS [7]. We did not find a single sourced market size in revenue terms for the sub-industry.",
+      "The main segments are container terminals, bulk and general cargo, marine services and inland logistics. Container terminals dominate the listed names: Westports handled a record 11.33M TEU in 2025 [5], and COSCO Shipping Ports handled 122.42M TEU in the first nine months of 2026 [1].",
+      "Operators sit between shipping lines, which pay them, and hinterland rail, trucking and customs, which carry cargo onward. Suppliers are crane makers, dredgers and energy providers. Congestion in the inland leg backs up the quay: in Los Angeles, 39.8% of import boxes waited nine or more days for rail against a four-day norm [15].",
+      "The industry has moved from state port authorities to global private and state-linked operators, and is now drawn into geopolitics. Drewry says the top seven operators handle 40.3% of global throughput [7], while a $23B sale of most of CK Hutchison's ports business has stalled since March 2025 [6][13]. Private-equity takeovers continue: Macquarie's consortium completed its acquisition of Qube on 14 Aug 2026, valuing it at about A$11.7B [16].",
+      "Activity is concentrated in Asia: COSCO Shipping Ports' Chinese terminals handled 73.2% of its Q3 throughput [1]. Hubs also sit in the Gulf, Malaysia, India and the Mediterranean, while Panama is now outside CK Hutchison's operations [6]. The RWI/ISL index tracks 90 ports covering about 64% of global container throughput [14]."
+    ],
+    "competition": [
+      "A small group of global terminal operators matters, and Drewry counts 19 listed operators with 49.9% of global quayside handling [7]. Beyond them are many local port authorities, regional operators and state-owned terminals.",
+      "Drewry's top seven handled 401M TEU in 2025, equity-adjusted, 40.3% of global throughput [7]. The leaders include shipping-line terminal arms and independent operators such as DP World, COSCO Shipping Ports, China Merchants Port, Hutchison Ports and ICTSI. We did not find a sourced ranking with individual shares, because the operator table is not publicly available.",
+      "The industry is moderately consolidated at the global level but fragmented locally: each port is a local market with a few terminals competing for the same lines. Hutchison grew only 1.5% in 2025 while most leaders outgrew the 4.7% market [7].",
+      "Barriers to entry are high: land, dredging, concessions and relationships with lines take years to build and government approval. Westports' expansion illustrates it, with dredging and reclamation expected to take about four years and CT10 not ready until 2028 [5].",
+      "Economies of scale are real in equipment procurement, network relationships and finance, and in volume on a fixed berth. Utilisation turns volume gains into margin, as ICTSI's EBITDA grew 15.0% on 8.1% reported volume growth [2].",
+      "Terminal handling is largely commoditised on price but differentiated by location, productivity, rail links and reliability. A line chooses a port for its network, so gateway terminals with strong hinterland links have stickier volume than transhipment hubs.",
+      "Shipping lines have strong bargaining power over terminals where they can move calls, and vertically integrated lines such as COSCO can steer cargo. Suppliers such as crane makers have power too, and US tariffs on Chinese cranes were among the measures suspended with the port fees [9]."
+    ],
+    "drivers": [
+      "Revenue growth comes from container volumes, tariffs, new capacity and services. UNCTAD sees seaborne trade flat in 2026 and 3.2% in 2027 [8], yet terminals can still grow faster through capacity additions and share gains, as COSCO Shipping Ports' overseas throughput rose 19.4% in Q3 2026 [1].",
+      "Margins are set by volume over a mostly fixed cost base, plus tariffs and mix. ICTSI's EBITDA rose 15.0% on gross port revenue up 18.9% [2], and Adani's domestic ports earn a 72.5% EBITDA margin [4]. Damodaran's broader Transportation group shows only 9.83% EBITDA to sales [10], which indicates how unusual terminals are within transport.",
+      "Key costs are labour, energy, equipment maintenance, concession payments and depreciation. Specific cost-line data were not found in the sources we opened. Depreciation and interest matter because of the heavy asset base.",
+      "Interest-rate sensitivity runs through debt costs and valuation of long-life concessions. Adani's net debt to EBITDA was 1.8x with an average debt maturity of 4.9 years [4]. We found no sourced figure for rate sensitivity, and we think higher rates mainly reduce the value of long-dated cash flows.",
+      "Volumes follow GDP, goods trade and consumer demand, while bulk berths follow commodities. In Los Angeles, October loaded imports rose 25% on consumer spending, restocking and trade policy shifts [15]. Pricing is mostly fixed in tariffs, so inflation passes through with a lag.",
+      "The industry is cyclical on volumes but more stable than shipping, because concessions and minimum-volume contracts cushion revenue. Even in 2026, with flat world trade [8], Westports, ICTSI and COSCO Shipping Ports reported growing profits in the third quarter [1][2][5], while DP World's EBITDA fell because of Jebel Ali [3]."
+    ],
+    "financials": [
+      "Growth is steady but uneven by company. COSCO Shipping Ports' nine-month revenue rose 12.6% to $1.39B [1], ICTSI's nine-month revenue rose 24.2% to $2.90B [2], and DP World's H1 revenue rose 13.1% but only 4.1% like-for-like [3]. Acquisitions and currency explain some of the difference.",
+      "Terminal margins are far above wider transport. ICTSI's EBITDA was about 64.6% of gross port revenue in Q3 (our calculation) [2], Adani's domestic ports 72.5% [4] and DP World's group margin about 22.5% on a revenue base that includes logistics (our calculation from [3]). Damodaran's Transportation group shows 7.57% operating margin [10].",
+      "We did not find a pure port-operator group in Damodaran's tables, so ROE and ROIC for the sub-industry are not available from the sources we opened. Capital-heavy concessions typically earn moderate returns on invested capital in the early years and more once volumes fill the berths, which is our judgment, not a sourced figure.",
+      "Leverage is moderate to high. Adani's gross debt was INR 57,717 crore with net debt to EBITDA of 1.8x and a guidance ceiling of 2.5x [4]. S&P upgraded the group to BBB, according to the same source [4].",
+      "Free cash flow is positive but absorbed by expansion. Adani's H1 FY27 operating cash flow was INR 13,327 crore against capex of INR 10,521 crore, leaving free cash flow of INR 2,806 crore [4]. ICTSI's nine-month operating cash flow was $1.56B [2].",
+      "Capex requirements are large and rising: Drewry says operator capital investment rose 23% in 2025 and that operators will add 186M TEU of capacity from 2025 to 2030 [7]. ICTSI budgets $740M for 2026 [2] and Adani guides INR 15,000-17,000 crore for FY27 [4].",
+      "Valuation data for the exact group were not found. Damodaran's January 2026 EV/EBITDA is 8.51x for Shipbuilding & Marine (8 firms, a proxy) and 16.69x for Transportation (19 firms); railroads, another infrastructure-like group, are at 13.55x [11]. Neither is a port operator group."
+    ],
+    "risks": [
+      "Regulation and policy risk is high. The US Section 301 port fees on China-linked ships, and duties on Chinese cranes, are suspended only until 9 Jan 2027, a pause that could end or be extended [9]. Concessions are also political: Panama cancelled CK Hutchison's port concessions and the operator is seeking more than $2B in arbitration [6].",
+      "Technology risk is mostly about automation and productivity, and about digital customs and rail links. We did not find sourced AI figures. Automation can cut labour costs but needs capex, and operators with weak hinterland connections lose share to those with better links.",
+      "Demographics matter mainly through consumer goods and commodity demand. We think ageing populations in China and Europe slow goods consumption over the long term, but we did not find a sourced estimate. India and Southeast Asia are the structural growth markets: Adani estimates its domestic ports at about 27% of India's port volumes [4].",
+      "Consumer behaviour affects import volumes through spending and inventory cycles. Los Angeles loaded imports rose 25% in October 2026 on consumer spending and restocking, while exports fell 7% [15]. Such swings can reverse quickly when inventories are rebuilt.",
+      "New competitors include shipping-line terminal arms and infrastructure investors. Private equity has moved in, with Macquarie's consortium completing its purchase of Qube in August 2026 [16], and Drewry expects 186M TEU of new operator capacity by 2030 [7]. More capacity can bring pricing pressure where it lands in the same region.",
+      "Geopolitics is the largest risk. DP World's gross throughput fell 5.7% in H1 2026 and Jebel Ali throughput fell roughly 59% on our calculation from its table [3], as UNCTAD reports Hormuz traffic down about 95% by early March [8]. COSCO's Abu Dhabi terminal throughput fell 44.3% in H1 [12].",
+      "Substitutes for ports are limited, since sea trade has no practical replacement for most bulk and containerised cargo. The substitution that matters is between ports: lines can shift calls to another hub, as chokepoint disruptions have done, so a given terminal's volume is not guaranteed [8]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Operators plan 186M TEU of additional capacity between 2025 and 2030, backed by capex growing 23% in 2025 [7].",
+        "Emerging-market expansions are under way: Westports plans CT10 to CT17 with CT10 ready in 2028 [5], and ICTSI expects 3M TEU of expansion capacity over three years [2].",
+        "Adani targets throughput of 1 billion tonnes and has raised its FY27 EBITDA guidance to INR 26,000-27,000 crore [4].",
+        "Tariff increases and logistics add-ons can raise revenue per box, as at Westports [5]."
+      ],
+      "threats": [
+        "Trade policy and port fees on China-linked ships remain unresolved, with the suspension running only until 9 Jan 2027 [9].",
+        "Concession and sale risk is visible in the stalled CK Hutchison deal and in Panama's cancellation [6][13].",
+        "Gulf disruption cut DP World's Jebel Ali volumes and could recur [3][8].",
+        "Flat seaborne trade in 2026 leaves growth dependent on market-share gains and new capacity [8]."
+      ],
+      "assessment": "Our read is that port operators remain among the better structural businesses in transport, with long concessions [2], high EBITDA margins [2][4] and volumes that grew faster than trade in 2025 [7]. The next three to five years depend on whether new capacity (186M TEU by 2030 [7]) is absorbed by trade growth, which UNCTAD sees recovering to 3.2% in 2027 after a flat 2026 [8]. Geopolitics is the swing factor: Jebel Ali, Panama and US-China port fees show that control and location can change quickly [3][6][9]. We expect strong operators with diversified footprints and gateway cargo to compound, while single-region hubs carry more risk."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Port operators are in a phase where volumes are growing but trade is not. UNCTAD projects global seaborne trade growth of zero in 2026 after 1.9% in 2025, with a recovery of 3.2% in 2027, and container trade up 3.3% in 2026 [8]. The RWI/ISL index of 90 ports, covering about 64% of global container throughput, stood at 141.9 in May 2026, ending two months of declines [14].",
+        "The Middle East conflict that began in late February 2026 cut Strait of Hormuz traffic by roughly 95% by early March and left ports facing growing congestion [8]. That is why DP World's Jebel Ali volumes fell while other terminals gained [3]. For many operators the cycle is shaped by rerouting and inventory restocking rather than final demand.",
+        "Specific sourced data on interest-rate paths and currency were not found in the sources we opened. We think the main channel is financing cost and local-currency earnings: Adani's net debt to EBITDA of 1.8x and 4.9-year average maturity show how much debt sits behind expansion plans [4]. Our read is that the cycle favours operators with exposure to Asia and the Americas over the Gulf."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Demand follows containerised and bulk trade, and port volumes have recently grown faster than shipping trade. Drewry's operators grew equity-adjusted throughput by 8.3% in 2025 for the top seven, against global container volume growth of 4.7% [7]. The addressable market is large: Drewry's 19 operators handled 496.1M TEU, 49.9% of global quayside handling [7].",
+        "Structural drivers include rising consumption in India and Southeast Asia, manufacturing shifts away from China, larger ships needing deeper berths, and transhipment growth. Adani says it handles about 27% of India's port volumes [4], and Westports' 2025 volume was a record 11.33M TEU with a large expansion under way [5]. Demand is cyclical but fairly inelastic in the short term, because cargo has to move through some port.",
+        "Short-term demand is lumpy. Los Angeles handled 9.11M TEU between January and October 2026, up 5%, with October loaded imports up 25% [15]. Westports now expects 2026 throughput at least the same as 2025 [5]. Demographics matter only indirectly, and long-run prospects depend on trade growth recovering as UNCTAD projects [8]."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Using Porter's five forces: rivalry is moderate globally but intense in individual port regions, where terminals compete for the same lines. Drewry's top seven operators handle 40.3% of throughput [7]. Buyer power is high because lines and alliances can move calls and some own terminals; COSCO Shipping Ports' parent line is one example [12].",
+        "Supplier power is moderate, with crane makers, dredgers and energy suppliers; the US pause on crane tariffs shows how policy reaches equipment costs [9]. The threat of new entrants is low for greenfield terminals because land, dredging, approvals and customer relationships take years, as Westports' four-year reclamation illustrates [5]. Investors can buy their way in, however, as Macquarie did with Qube [16].",
+        "The threat of substitutes is low for the port itself but real between ports. Moats are concession life, location, hinterland links and scale: ICTSI cites more than 22 years of average remaining concession life [2]. Pricing power is strongest at gateway ports with scarce berth capacity and weakest at transhipment hubs where a line can move its calls."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Politics dominates the regulatory picture. US Section 301 port fees on China-linked ships and duties on Chinese cranes are suspended until 9 Jan 2027, and a 50,000-net-ton ship could owe $2.5M per visit if they return [9]. Panama cancelled CK Hutchison's concessions, which the operator is contesting through arbitration of more than $2B [6]. Ownership of ports has become a strategic question for governments.",
+        "The $23B sale of most of Hutchison's ports business to a consortium including BlackRock, MSC's Terminal Investment Ltd and COSCO has been at an impasse since March 2026 [13]. In August 2026, the finance director said there was nothing to report on the transaction [6]. That is a clear example of how geopolitics can freeze a transaction for more than a year.",
+        "Technological change, such as automation, digital customs and rail integration, is gradual. We did not find sourced estimates of AI or automation impact. Emerging risks include chokepoint closures: UNCTAD says Hormuz traffic fell about 95% by early March and more than 20,000 seafarers were initially stranded [8]. Congestion at inland links is another constraint, as the US rail dwell data show [15]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Terminal economics combine high fixed assets with strong operating leverage. ICTSI's Q3 EBITDA of $635.7M was about 64.6% of gross port revenue (our calculation), and its parent-attributable net income rose 15.4% to $308.9M [2]. Adani's domestic ports earned a 72.5% EBITDA margin in Q2 FY27 [4]. COSCO Shipping Ports reported Q3 gross profit of $128.1M, up 19.3%, on revenue of $484.3M [1].",
+        "Mixed groups look different. DP World's adjusted EBITDA was $2,863M on revenue of $12,715M, a 22.5% margin (our calculation), reflecting logistics and marine services [3]. Damodaran's January 2026 data for the Transportation group show a 7.57% pre-tax operating margin and 9.83% EBITDA to sales, and 20.41% for Shipbuilding & Marine, neither of which is a port group [10].",
+        "Free cash flow is positive but consumed by growth: Adani's H1 FY27 free cash flow was INR 2,806 crore after capex of INR 10,521 crore [4], and ICTSI spent $561.8M on investing in nine months against operating cash flow of $1.56B [2]. We did not find sourced ROE or ROIC figures for the group, so we do not give them."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Recent results are mostly strong. Adani Ports raised its FY27 revenue guidance to INR 44,000-46,000 crore and EBITDA guidance to INR 26,000-27,000 crore, each higher by INR 1,000 crore [4]. ICTSI's nine-month recurring net income rose 22% to $913.6M [2]. Westports' third-quarter net profit rose 26.4% to RM342.56M, and nine-month profit rose 42% to RM1.03B [5].",
+        "There are soft spots. COSCO Shipping Ports' Q3 attributable profit was flat (+0.1%) despite throughput up 8.4% [1]. DP World's H1 EBITDA fell 5.6% as Jebel Ali volumes dropped, though excluding it, EBITDA grew 9.7% [3]. CK Hutchison's ports EBITDA rose 4% to HK$9B despite a HK$496M Panama hit [6].",
+        "Where we differ from a headline reading: some growth is acquired or reflects accounting, not underlying demand. ICTSI's volume excluding new and discontinued operations fell 1.8% in Q3 [2], and Westports' revenue growth of 42.1% includes RM270.72M of construction revenue [5]. We did not find sourced consensus figures for the group, so we treat company guidance as the best available guide."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Sourced valuation data for a pure port-operator group were not available in the sources we opened. Damodaran's January 2026 US tables show EV/EBITDA of 8.51x for Shipbuilding & Marine (8 firms, all firms), 16.69x for Transportation (19 firms) and 13.55x for railroads, with EV/EBIT of 12.84x, 21.46x and 17.81x [11]. These are US-listed proxies, not DP World, ICTSI or Adani.",
+        "Our read is that long concessions and high margins, such as ICTSI's more than 22 years of remaining concession life and Adani's 72.5% domestic ports margin, should earn a premium to shipping lines and to ordinary transport [2][4]. The proxy multiples cannot confirm that. Consensus forward P/E and yield figures were not publicly available in the sources we opened.",
+        "Private-market transactions give a reference. Macquarie's consortium valued Qube at about A$11.7B when it completed the takeover on 14 Aug 2026 [16], and the $23B Hutchison Ports sale price, announced in March 2025, remains a benchmark although the deal has stalled [6]. We do not give a view on whether the listed group is cheap or expensive."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Sourced fund flow, short-interest and ETF positioning data for this group were not found, so we cannot comment on flows. What can be said comes from operating signals. Westports raised its volume outlook from roughly flat to at least the same as last year [5], Adani raised guidance [4], and ICTSI says expansion projects will add 3M TEU over the next three years [2].",
+        "Expectations are shaped by event risk. The stalled Hutchison sale, Panama arbitration and the 9 Jan 2027 expiry of US port fee suspension leave outcomes binary [6][9]. DP World's recovery depends on Jebel Ali: gross throughput excluding it grew 5.4% [3].",
+        "Our read is that the market looks through quarterly volume to concession security and capacity. Los Angeles recorded its busiest October with 1,026,872 TEU [15], showing near-term strength, but with UNCTAD forecasting flat seaborne trade in 2026 [8] and Drewry expecting 186M TEU of new capacity by 2030 [7], we think expectations hinge on utilisation more than on current volume."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "COSCO Shipping Ports Q3 throughput rises, but profit stays flat",
+      "publisher": "Baird Maritime",
+      "date": "2026-10-29",
+      "url": "https://www.bairdmaritime.com/shipping/ports/cosco-shipping-ports-throughput-rises"
+    },
+    {
+      "n": 2,
+      "title": "International Container Terminal Services (ICT) Q3 2026 earnings summary",
+      "publisher": "Quartr",
+      "date": "2026-11-11",
+      "url": "https://quartr.com/events/international-container-terminal-services-inc-ict-q3-2026_FPb3sejR"
+    },
+    {
+      "n": 3,
+      "title": "DP World revenue rises 13.1% to $12.7 billion as global portfolio navigates trade disruption",
+      "publisher": "DP World",
+      "date": "2026-08-13",
+      "url": "https://www.dpworld.com/en/news/dp-world-revenue-rises-131-to-127-billion-as-global-portfolio-navigates-trade-disruption"
+    },
+    {
+      "n": 4,
+      "title": "Adani Ports Q2 FY27: Revenue up 24%, EBITDA up 23%; company raises FY27 guidance",
+      "publisher": "OneIndia",
+      "date": "2026-10-28",
+      "url": "https://www.oneindia.com/india/apsez-q2-fy27-results-and-guidance-012-8243789.html"
+    },
+    {
+      "n": 5,
+      "title": "Westports records 26% increase in net profit",
+      "publisher": "The Star (Malaysia)",
+      "date": "2026-10-22",
+      "url": "https://www.thestar.com.my/business/business-news/2026/10/22/westports-records-26-increase-in-net-profit"
+    },
+    {
+      "n": 6,
+      "title": "CK Hutchison earnings hit by Panama shutdown as $23b port deal stalls",
+      "publisher": "Baird Maritime (Reuters)",
+      "date": "2026-08-13",
+      "url": "https://www.bairdmaritime.com/shipping/ports/ck-hutchison-earnings-hit-by-panama-shutdown-as-23b-port-deal-stalls"
+    },
+    {
+      "n": 7,
+      "title": "Drewry Global Container Terminal Operators Annual Review and Forecast 2026/27 (coverage)",
+      "publisher": "The Loadstar",
+      "date": "2026-07-22",
+      "url": "https://theloadstar.com/?p=322300"
+    },
+    {
+      "n": 8,
+      "title": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty",
+      "publisher": "UNCTAD",
+      "date": "2026-11-26",
+      "url": "https://unctad.org/press-material/global-maritime-trade-set-stall-2026-amid-shipping-disruptions-and-trade-uncertainty"
+    },
+    {
+      "n": 9,
+      "title": "US postpones million-dollar China ship tax until January",
+      "publisher": "FreightWaves",
+      "date": "2026-11-11",
+      "url": "https://www.freightwaves.com/news/us-postpones-million-dollar-china-ship-tax-until-january"
+    },
+    {
+      "n": 10,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 11,
+      "title": "EV/EBITDA multiples by sector (US), January 2026",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 12,
+      "title": "COSCO SHIPPING Ports Announces Positive 2026 Interim Results",
+      "publisher": "Hellenic Shipping News",
+      "date": "2026-08-28",
+      "url": "https://www.hellenicshippingnews.com/?p=1145921"
+    },
+    {
+      "n": 13,
+      "title": "CK Hutchison Looks to Trump-Xi Summit as Ports Deal Drags On",
+      "publisher": "Bloomberg Law",
+      "date": "2026-03-05",
+      "url": "https://news.bloomberglaw.com/international-trade/ck-hutchison-looks-to-trump-xi-summit-as-ports-deal-drags-on"
+    },
+    {
+      "n": 14,
+      "title": "RWI/ISL Container Throughput Index: Global trade is showing signs of recovery",
+      "publisher": "RWI Essen / ISL",
+      "date": "2026-06-29",
+      "url": "https://www.rwi-essen.de/en/press/science-communication/press-releases/translate-to-english-detail/rwi-isl-container-throughput-index-global-trade-is-showing-signs-of-recovery"
+    },
+    {
+      "n": 15,
+      "title": "Record October as Los Angeles tops 1 Million TEUs for second straight month",
+      "publisher": "FreightWaves",
+      "date": "2026-11-13",
+      "url": "https://freightwaves.com/news/record-october-as-los-angeles-tops-1-million-teus-for-second-straight-month"
+    },
+    {
+      "n": 16,
+      "title": "Macquarie Asset Management-led consortium successfully completes acquisition of Qube",
+      "publisher": "Qube Holdings",
+      "date": "2026-08-17",
+      "url": "https://qube.com.au/?p=7261"
+    }
+  ]
+}

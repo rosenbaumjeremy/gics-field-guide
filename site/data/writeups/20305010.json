@@ -1,0 +1,452 @@
+{
+  "code": "20305010",
+  "added": "2026-12-08",
+  "asOf": "2026-12-03",
+  "summary": "Airport operators are having a two-speed year. IATA says global passenger demand fell 0.3% in October, the third straight monthly decline [1], and ACI estimates airport traffic grew only 0.6% in the first half [2], well short of its January forecast of 3.9% growth for 2026 [3]. Operators with regulated tariffs and commercial depth still grew profits: Aena's nine-month EBITDA rose 6.8% at a 58.3% margin [4] and Fraport's rose 2.0%, with international airports at 48% of the total [5]. Paris is softer, and ADP expects the low end of its EBITDA range [6]. Cancun-exposed ASUR saw its margin compress [7].",
+  "metrics": [
+    {
+      "label": "Global airport passengers, H1 2026 (ACI World)",
+      "value": "4.7B, +0.6%",
+      "context": "2025 was 9.8B, up 4.3%; Middle East down 21% in H1 2026, North America flat",
+      "source": 2
+    },
+    {
+      "label": "ACI 2026 passenger forecast (made Jan 2026)",
+      "value": "10.2B, +3.9%",
+      "context": "Long-term forecast of 18.8B by 2045; H1 data suggests 2026 is running well behind",
+      "source": 3
+    },
+    {
+      "label": "IATA global passenger demand, Oct 2026",
+      "value": "-0.3% y/y",
+      "context": "Load factor 83.9%; domestic -3.5%, international +1.6%; published 30 Nov 2026",
+      "source": 1
+    },
+    {
+      "label": "Aena EBITDA, Jan-Sep 2026",
+      "value": "EUR 3,077.9M",
+      "context": "Up 6.8%, margin 58.3%; revenue EUR 5,283.9M; net debt 1.47x EBITDA; 28 Oct 2026",
+      "source": 4
+    },
+    {
+      "label": "Fraport EBITDA, Jan-Sep 2026",
+      "value": "EUR 1,178M",
+      "context": "Up 2.0%; net profit EUR 314.5M, down 28.8%; Frankfurt traffic flat at 47.5M; 6 Nov 2026",
+      "source": 5
+    },
+    {
+      "label": "ADP 2026 EBITDA guidance",
+      "value": "EUR 2.30-2.35B, low end",
+      "context": "Paris traffic now seen slightly down; net debt about 3.8x EBITDA; updated 15 Oct 2026",
+      "source": 6
+    },
+    {
+      "label": "OMA adjusted EBITDA margin, Q3 2026",
+      "value": "75.0%",
+      "context": "Adjusted EBITDA MXN 2.9B, up 8.7%; passengers 7.7M, up 1.3%; net debt 1.0x",
+      "source": 9
+    },
+    {
+      "label": "Damodaran EBITDA margin, US Transportation (Jan 2026)",
+      "value": "9.83%",
+      "context": "Total market 16.56%; compare listed airport operators at 58-75% in recent quarters",
+      "source": 14
+    }
+  ],
+  "watch": [
+    "Whether the Middle East disruption fades: ACI has regional airport traffic down 21% in H1 [2] and IATA still sees uncertain demand, with scheduled capacity expected to fall in November [1].",
+    "Spain's DORA III tariff path of +0.33% a year for 2027-2031 and EUR 12.9B of planned investment set the template for Aena's next regulatory cycle [4].",
+    "Heathrow's H8 price control starts January 2027, with the CAA consulting on an average charge of GBP 27.20-30.50 per passenger and a final decision due in 2027 [18].",
+    "ASUR's net debt to EBITDA jumped to 2.6x after acquisitions while its Mexico traffic fell 4.6% [7], testing the Mexican airport growth-by-acquisition model.",
+    "ADP's Paris tariffs for 2025 still apply because the regulator refused both proposals [6], and Fraport's net profit fell 28.8% on higher interest and depreciation after its expansions [5]."
+  ],
+  "bellwethers": [
+    "Aena",
+    "Fraport",
+    "Aeroports de Paris (ADP)",
+    "Grupo Aeroportuario del Pacifico",
+    "ASUR",
+    "OMA",
+    "Flughafen Zurich",
+    "Auckland Airport"
+  ],
+  "basics": {
+    "intro": "Airport operators own or run the land, runways, terminals and associated property that airlines and passengers use. They earn aeronautical fees (landing, passenger and security charges, often set or capped by a regulator) and commercial income from retail, duty free, parking, food and beverage, advertising and real estate. Customers are airlines, passengers and tenants. GICS also places airport service companies here. Airlines sit in Passenger Airlines, freight carriers in Air Freight and Logistics, and toll roads and ports in Highways and Railtracks or Marine Ports and Services.",
+    "products": [
+      {
+        "name": "Aeronautical services",
+        "what": "Letting airlines use runways, gates and terminals, charged per landing, per passenger or per aircraft weight. Many tariffs are regulated and reset every few years.",
+        "examples": "Aena's DORA tariffs in Spain, Heathrow's price control"
+      },
+      {
+        "name": "Retail and duty free",
+        "what": "Shops, duty free and restaurants inside the terminal. Operators earn a concession fee or a share of sales, and spending rises with dwell time and passenger mix.",
+        "examples": "Extime at Paris airports, ASUR and GAP terminal retail"
+      },
+      {
+        "name": "Car parking and ground transport",
+        "what": "Parking, car rental concessions and rail or taxi access fees, a large income line at airports with many local passengers.",
+        "examples": "Zurich Airport landside businesses"
+      },
+      {
+        "name": "Real estate and property",
+        "what": "Leasing land and buildings for logistics, offices, hotels and cargo handling, which gives stable rental income less tied to traffic.",
+        "examples": "ADP real estate, Fraport's Gateway Gardens area"
+      },
+      {
+        "name": "International concessions and management",
+        "what": "Operating airports abroad under long concessions, or advising and managing terminals for a fee, which diversifies away from one home market.",
+        "examples": "Fraport Greece and Lima, ADP's TAV Airports stake, Aena in Brazil and the UK"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Aeronautical revenue",
+        "meaning": "Income from airlines and passengers for using the airfield and terminal, including landing, parking and passenger charges."
+      },
+      {
+        "term": "Non-aeronautical revenue",
+        "meaning": "Commercial income from retail, parking, property and services. It usually has higher margins and is less regulated."
+      },
+      {
+        "term": "Regulated asset base (RAB)",
+        "meaning": "The value of airport assets on which a regulator lets the operator earn a return. Tariffs are set so that a fair return is earned on it."
+      },
+      {
+        "term": "Single till and dual till",
+        "meaning": "Single till counts commercial income when setting aeronautical charges, lowering them. Dual till sets charges on aeronautical assets alone."
+      },
+      {
+        "term": "WACC",
+        "meaning": "Weighted average cost of capital, the return investors require. A regulator's allowed WACC largely sets an airport's regulated profit."
+      },
+      {
+        "term": "Concession",
+        "meaning": "A government grants the right to operate an airport for a fixed period, often 20 to 50 years, after which the assets revert to the state."
+      },
+      {
+        "term": "IFRIC 12",
+        "meaning": "An accounting rule for concessions. Construction work is booked as revenue and cost, which inflates revenue and lowers reported margins, so analysts quote margins excluding it."
+      },
+      {
+        "term": "Passengers per year",
+        "meaning": "The core volume measure. Most revenue scales with passengers, so traffic is the first number analysts check each month."
+      },
+      {
+        "term": "Transfer passengers",
+        "meaning": "Travellers changing planes at a hub. They pay fees but spend less on parking and landside retail than local passengers."
+      },
+      {
+        "term": "Spend per passenger",
+        "meaning": "Retail and food revenue divided by passengers, a measure of commercial productivity."
+      },
+      {
+        "term": "Load factor",
+        "meaning": "Share of airline seats filled. High load factors mean more passengers per flight and more revenue per movement."
+      },
+      {
+        "term": "Slot",
+        "meaning": "Permission to land or take off at a congested airport at a set time. Scarce slots limit growth and support pricing."
+      },
+      {
+        "term": "Net debt to EBITDA",
+        "meaning": "The main leverage measure for airports, whose steady cash flows support more debt than most industries."
+      },
+      {
+        "term": "Capacity expansion",
+        "meaning": "New runways or terminals needed to handle growth. They are costly, slow and often need regulatory approval to recover costs."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Passenger traffic",
+        "how": "Most fees and a large share of retail sales scale with passengers. Because costs are largely fixed, small traffic changes move EBITDA by more."
+      },
+      {
+        "name": "Regulated tariffs",
+        "how": "A regulator resets aeronautical charges each cycle. A higher allowed return or inflation indexing lifts earnings, while a refusal or cut caps them."
+      },
+      {
+        "name": "Commercial spend per passenger",
+        "how": "Retail, duty free and food revenue grow with passenger mix, nationality, shop space and dwell time, and add high-margin income."
+      },
+      {
+        "name": "Airline route decisions",
+        "how": "Carriers add or drop routes and bases. Low-cost carriers can grow traffic fast but pay lower fees per passenger."
+      },
+      {
+        "name": "Interest rates and cost of capital",
+        "how": "Airports are long-life, debt-funded assets. Higher rates raise interest costs and lower the present value of regulated cash flows."
+      },
+      {
+        "name": "Capital spending and capacity",
+        "how": "Big expansion programmes lift depreciation and interest before traffic arrives, then free cash flow improves once they finish."
+      },
+      {
+        "name": "Geopolitics and airspace",
+        "how": "Conflicts close airspace and cut routes, hitting international traffic at exposed airports faster than domestic traffic."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Airport operators earn aeronautical fees from airlines and passengers, commercial revenue from retail, parking and property, and sometimes ground-handling or construction-service income. At Aena in the first nine months of 2026, aeronautical revenue was EUR 2,781.3M and commercial revenue EUR 1,574.1M out of EUR 5,283.9M total [4]. Across the global sample, aeronautical income was 53.6% of 2023 revenue and non-aeronautical 36.7% [13].",
+      "Customers are airlines, who pay the charges, passengers, who spend in terminals, and tenants and concessionaires such as shops, rental car firms and logistics operators. Governments are the effective counterparty through tariff regulation or concession terms. Aena notes its tariffs are set in a Spanish regulatory plan, DORA III, which the cabinet approved on 15 September 2026 for 2027-2031 [4].",
+      "Principal costs are staff, maintenance, security and utilities, plus depreciation and interest on very large assets. Aena's nine-month operating expenses were EUR 2,187.4M, up from EUR 1,929.4M, driven by other operating expenses (+15%) and staff costs (+12.3%) [4]. Capital costs were an estimated US$40 billion across a global sample in 2023, including a sharp rise in interest expense [13].",
+      "Pricing power comes from scarcity. Airports are local monopolies, so regulators limit tariffs: Aena's DORA III path is only +0.33% a year [4], and the UK regulator proposes an average Heathrow charge of GBP 27.20-30.50 per passenger [18]. Commercial income is freer to price,; airlines can still shift routes.",
+      "The main assets are runways, terminals, land and concession rights. The main liabilities are long-dated bonds and loans. Aena had net financial debt of EUR 5,845M, 1.47x EBITDA [4], while global airports averaged debt to EBITDA of 5.74x in 2023 [13]. ASUR's net debt to trailing EBITDA rose to 2.6x in Q3 2026 after acquisitions [7].",
+      "The industry is highly capital intensive but needs little working capital. ACI projects a US$2.4 trillion capital investment need by 2040 [13]. Aena paid EUR 1,133.5M of investment in nine months, including EUR 343.5M for 51% of the Augusta group holding Leeds Bradford and Newcastle airports [4]."
+    ],
+    "overview": [
+      "ACI World counted 9.8 billion airport passengers in 2025, up 4.3% [2], and in 2023 a sample of about 1,060 airports covering 82% of traffic generated US$146 billion of revenue [13]. ACI's January 2026 forecast was 10.2 billion passengers in 2026 and 18.8 billion by 2045, a 3.4% compound rate [3]; H1 2026 growth was only 0.6% [2].",
+      "The main segments are aeronautical (US$79 billion, 53.6% of 2023 revenue) and non-aeronautical (US$54 billion, 36.7%), with the remainder from other sources [13]. Operators also split by hub airports, point-to-point and leisure airports, and by traffic type: in 2025 international passengers rose 6.1% and domestic 1.7% [2].",
+      "Airports sit between suppliers such as construction firms, security, energy and IT vendors, and customers, the airlines and passengers who buy access. Airline route choices and aircraft deliveries decide demand: ACI points to constraints from airport infrastructure and aircraft delivery challenges [3]. Airlines' own costs and fares matter because airports share their demand.",
+      "The industry shrank during the pandemic and recovered unevenly. In 2023 global airport revenue was still 11.4% below 2019 and passengers 5.4% below, while debt to EBITDA stayed elevated at 5.74x [13]. By 2025 traffic was a record 9.8 billion [2], and Fraport's group traffic exceeded pre-pandemic levels in the first nine months of 2026 [5].",
+      "Traffic is concentrated in a few regions. In 2025 growth was fastest in Africa (+9%), the Middle East (+6.5%) and Asia-Pacific (+5.1%), while North America fell 0.7% [2]. Profit pools are concentrated in listed European and Mexican operators and in UK and Australasian private airports, with Aena handling 309.9M passengers in nine months across Spain, the UK and Brazil [4]."
+    ],
+    "competition": [
+      "There are thousands of airports, but only a limited number of significant listed or private operators. Our read is that this is a group of regional monopolies, not a single competitive market. Examples from 2026 results include Aena [4], Fraport [5], ADP [6], ASUR [7], GAP [8], OMA [9], Vienna [10], Zurich [11] and Auckland [12].",
+      "Leaders by passengers among those reported are Fraport (about 146M in nine months across its airports) [5], Aena (309.9M in nine months including Spain, the UK and Brazil) [4] and ADP (287.3M across its network) [6]. These counts use different perimeters and are not shares of a global total, which we did not find.",
+      "The industry is fragmented globally but highly concentrated locally: Madrid and Barcelona, Frankfurt and Paris-Charles de Gaulle dominate their regions, and Aena operates the Spanish network under one regulated plan [4]. Consolidation continues through acquisitions: Aena bought Rio de Janeiro-Galeao and a stake in Augusta [4], and ASUR completed its acquisition of CPC Aeroportos on 1 September 2026 [7].",
+      "Barriers to entry are extremely high: land, planning approval, noise limits, capital and concession rights. Expansion also needs approvals and regulatory cost recovery, which adds years before new capacity earns a return. New entrants mainly appear as buyers of existing concessions.",
+      "Economies of scale and network effects are strong. Fixed infrastructure costs fall per passenger as traffic grows, and large hubs benefit from transfer traffic. At Zurich, 27.4% of passengers were transferring in October 2026, which supports its route network [11].",
+      "The service is largely commoditized for airlines, which pay regulated charges, but differentiated for passengers through retail, location and connectivity. Differentiation shows up in commercial productivity: Zurich spending per passenger past passport control was CHF 23.2 in October 2026 [11], and Paris duty free revenue fell 4.1% in nine months [6].",
+      "Airlines, particularly large carriers and low-cost groups, hold bargaining power over smaller airports with competing alternatives, while hubs with scarce slots hold power over airlines. Suppliers have limited power, though construction costs are rising. Regulators and governments are the real arbiter, as the ADP regulator's refusal of both tariff proposals shows [6]."
+    ],
+    "drivers": [
+      "Revenue growth follows passengers, tariffs and commercial spend per passenger. Aena's nine-month passengers rose 4.1% while revenue rose 10.4% and aeronautical revenue 8.8% [4], showing that tariffs and mix matter as well as volume. At Fraport, Frankfurt passengers were flat at 47.5M while group traffic grew 1.7% [5].",
+      "Operating margins depend on traffic against largely fixed costs, commercial mix and regulated returns. Reported EBITDA margins were 58.3% at Aena [4] and 75.0% at OMA (adjusted) [9]. ASUR's adjusted margin fell to 60.3% from 66.7% in Q3 2026 while its Mexican traffic fell 4.6% [7].",
+      "Key cost variables are labour, maintenance, security, utilities, depreciation and interest. At Aena staff costs rose 12.3% and other operating expenses 15% in nine months [4]. OMA's net debt was 1.0x adjusted EBITDA [9].",
+      "Airports are rate sensitive through both debt costs and regulation. Fraport's nine-month net profit fell 28.8% mainly from higher interest and depreciation after the Lima and Frankfurt expansions [5]. The UK regulator's Heathrow H8 consultation range is GBP 27.20-30.50 per passenger, in 2024 prices [18].",
+      "Inflation passes through partly via regulated indexation, but with a lag, and lifts wages. GDP, consumer confidence and oil prices drive travel demand: IATA cited high oil prices and fragile consumer confidence behind October's 0.3% decline [1]. Commodity effects arrive through airlines' fuel costs and fares rather than directly.",
+      "The business is secular growth with cyclical and shock-driven swings. Long-run growth is expected at 3.4% a year [3], but 2026 shows how conflicts and weak domestic travel can stall it: ACI recorded 0.6% growth in H1 [2]. Airports are generally more defensive than airlines because of fixed regulated income."
+    ],
+    "financials": [
+      "Revenue growth has been faster than earnings for several operators in 2026. Aena revenue rose 10.4% and EBITDA 6.8% in nine months [4], Fraport revenue rose 3.8% and EBITDA 2.0% [5], ADP revenue rose 1.4% [6], and Vienna revenue was flat (+0.1%) while EBITDA rose 4.2% [10].",
+      "Margins are high by industrial standards. We found reported EBITDA margins of 58.3% for Aena [4] and 75.0% for OMA [9], against Damodaran's January 2026 US Transportation industry EBITDA to sales of 9.83% and total-market 16.56% [14]. Damodaran has no airport industry, so this is a proxy only and not like for like.",
+      "Returns on capital are modest because assets are huge and regulators cap returns. We did not find a sourced ROIC or ROE for airports. In Damodaran's January 2026 data the closest bucket, Transportation, shows an after-tax operating margin of 6.92% [14], showing how little reaches shareholders after depreciation in transport assets.",
+      "Debt and leverage are high. A global airport sample had debt to EBITDA of 5.74x in 2023 [13]. Reported 2026 ratios vary: Aena 1.47x net debt to EBITDA [4], OMA 1.0x [9], ASUR 2.6x [7], ADP about 3.8x targeted [6]. Damodaran's Transportation industry shows market debt to capital of 26.74% and debt to EBITDA of 4.70 [16].",
+      "Free cash flow depends on the capex cycle. Fraport's nine-month free cash flow was EUR 93M, nearly double the prior year, after its Lima and Frankfurt expansions completed [5]. Vienna's operating cash flow rose to EUR 305.5M from EUR 268M [10]. Aena's operating cash flow was EUR 2,811.3M [4].",
+      "Capital spending is large and lumpy. ADP guides to about EUR 1,450M of investment [6], Aena's DORA III plan covers EUR 12,888M for 2027-2031 [4] and Auckland commissioned NZ$1 billion of assets in FY26 [12]. Dividends often follow: Auckland paid a 6.75 cent final dividend [12].",
+      "Valuation is typically in the low double digits of EBITDA. A Morgan Stanley note from October 2025 put European airport operators at about 10x one-year-forward EV/EBITDA with dividend and FCF yields near 4% [17]. Damodaran's January 2026 EV/EBITDA for US Transportation was 12.55x for positive-EBITDA firms against 19.73x for the market [15]."
+    ],
+    "risks": [
+      "Regulation is the largest controllable risk. ADP's regulator refused both tariff proposals, so 2025 tariffs apply from 1 April 2026 [6]. Heathrow's H8 range of GBP 27.20-30.50 sits below Heathrow's forecast and above airlines' proposals [18], and Aena's tariff path is only +0.33% a year [4]. Environmental rules add further limits.",
+      "Technology matters through automation and security, but AI is more a cost and service opportunity than a threat to demand. We did not find sourced estimates of AI's effect on airport revenue. Sustainability technology such as electric aircraft or new fuels could change infrastructure needs, but we have no sourced figures.",
+      "Demographics are mostly a tailwind: ACI cites population growth, rising incomes and connectivity as intact long-term drivers [2]. ACI expects growth driven primarily by emerging and developing markets [3], which favours Latin American, African and Asian airports. Ageing in Europe and Japan is a modest drag we did not quantify.",
+      "Consumer behaviour is shifting: IATA shows international travel up 1.6% against domestic down 3.5% in October [1], and retail spend is under pressure. Zurich's spending per passenger after passport control fell 2.4% [11], and Paris duty free revenue fell 4.1% [6]. Remote work and cost-conscious travellers could weigh further.",
+      "New business models mostly pressure airports at the margins: low-cost carriers push for lower charges and may shift traffic between airports. We did not find a sourced threat from new competitors building airports. A more relevant change is private owners and foreign operators buying concessions, as ASUR, Aena and Fraport did [4][5][7].",
+      "Geopolitics is the clearest 2026 risk. Middle East airport traffic fell 21% in H1 [2] and ADP's Middle East traffic fell 12.9% in nine months [6]. Zurich's Middle East share fell to 4.1% from 5.1% [11]. Vienna's guidance assumes no additional geopolitical or traffic restrictions [10].",
+      "Substitutes are limited for long-distance travel but real for short routes: high-speed rail and video conferencing can replace short-haul flights, though Frankfurt passengers were flat at 47.5M in nine months [5]. We did not find a sourced estimate of modal shift. Cargo and logistics volumes are another line affected: Zurich freight fell 22.2% in October [11]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Long-term traffic growth of about 3.4% a year to 18.8 billion passengers by 2045, led by emerging markets [3].",
+        "International growth and a lower capex burden: Fraport's international airports supplied 48% of nine-month EBITDA, up from 43%, and its free cash flow nearly doubled to EUR 93M [5].",
+        "Consolidation of concessions in Latin America and Europe, as ASUR's CPC Aeroportos deal and Aena's Rio and Augusta deals show [4][7].",
+        "Commercial yield improvements as terminals add retail: Aena's commercial revenue rose 7.4% in nine months [4]."
+      ],
+      "threats": [
+        "Regulatory resets that cap returns, such as Heathrow's H8 and ADP's refused tariffs [6][18].",
+        "Prolonged Middle East disruption and weak domestic demand holding back traffic [1][2].",
+        "Higher interest and depreciation on completed expansions pressuring net profit, as at Fraport [5].",
+        "Weak spend per passenger and leverage after acquisitions, as seen at Zurich and ASUR [7][11]."
+      ],
+      "assessment": "Over three to five years, we think airports remain structural growers, because ACI's long-term forecast of 3.4% annual passenger growth [3] and sticky regulated returns support steady EBITDA. 2026 shows the near-term wobble: traffic is flat to slightly positive at the group level [2][5], while margins diverge by region and by tariff regime [4][7][9]. Returns depend heavily on regulators, as ADP and Heathrow show [6][18], and on interest rates, since earnings are being squeezed by rising depreciation and interest [5]. Our read is that operators with completed capex, regulated escalators and international growth should convert more revenue into cash, as Fraport's doubled free cash flow suggests [5], while those buying assets with leverage take more risk."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Airports are late in a growth cycle that has stalled on external shocks rather than economic weakness. IATA reported global passenger demand down 0.3% in October 2026, the third consecutive monthly decline, with capacity up 0.5% and a load factor of 83.9% [1]. ACI estimated first-half airport traffic of 4.7 billion, up just 0.6%, with the Middle East down 21% and North America flat [2].",
+        "IATA blamed Middle East disruption, high oil prices and fragile consumer confidence, and said scheduled capacity is expected to fall in November and recover only slightly in December [1]. Regions diverge: Latin America and the Caribbean demand rose 5.4% in October, Europe 1.4% and North America fell 1.8% [1].",
+        "We did not find a sourced central-bank rate path or currency view for this brief. The rate effect is visible in company results, however: Fraport's nine-month net profit fell 28.8% on higher interest and depreciation [5], and Aena's net debt rose to EUR 5,845M while remaining at only 1.47x EBITDA [4]. Mexican operators report in pesos and several carry foreign-currency effects we did not quantify."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Structural demand is positive. ACI's January 2026 forecast was 10.2 billion passengers in 2026, up 3.9%, and 18.8 billion by 2045, a 3.4% compound rate, driven by emerging and developing markets but constrained by airport infrastructure and aircraft deliveries [3]. In 2025 traffic reached 9.8 billion, up 4.3%, with international up 6.1% and domestic 1.7% [2].",
+        "ACI says long-term drivers such as population growth, rising incomes and connectivity remain intact, even though geopolitical tensions, airspace disruption and rising costs shape the near term [2]. Demand is more cyclical than the structural story suggests: first-half 2026 growth of 0.6% compares with the 3.9% forecast for the full year [2][3].",
+        "ACI also puts the capital investment need at US$2.4 trillion by 2040, which signals that capacity, not demand, is the bottleneck in many places [13]. Operator results show uneven local demand: Aena's passengers rose 4.1% in nine months [4], Frankfurt was flat [5], Vienna airport passengers fell 4.5% [10], and ASUR's Mexican traffic fell 4.6% [7]."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Using Porter's five forces, rivalry among airports is low where one operator serves a region, such as Aena in Spain [4], but higher between hubs competing for transfer traffic. The threat of new entrants is very low because of land, approvals and capital. Supplier power is moderate, mainly for construction and technology. Substitutes, mainly rail and virtual meetings, matter only for short routes.",
+        "Buyer power belongs to airlines, who can move routes, and to regulators who set charges. ADP's regulator refused two tariff proposals, so 2025 tariffs remain in force [6], and Spain's DORA III limits annual tariff growth to 0.33% [4]. The moat is the monopoly asset, but it is a regulated moat that caps pricing.",
+        "Concentration is local rather than global. Aena handled 309.9M passengers in nine months [4], Fraport about 146M [5] and ADP's network 287.3M [6], though perimeters differ and we did not find global market-share data. In Mexico, ASUR, GAP and OMA each hold large regional positions: ASUR's Mexican airports handled about 9.1M passengers in Q3 [7], GAP's 14 airports 15.44M [8] and OMA 7.7M [9]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation dominates. Spain's cabinet approved DORA III on 15 September 2026 with EUR 9,991M of regulated and EUR 2,897M of unregulated investment for 2027-2031 and a tariff path of +0.33% a year [4]. In the UK, the CAA proposed a Heathrow H8 average charge range of GBP 27.20-30.50 per passenger for 2027-2031, with a midpoint of GBP 28.80 versus GBP 28.40 in H7 [18].",
+        "Political and geopolitical factors are now material: ACI describes the Iran war as an escalating crisis that disrupted Middle East airspace [2], and ADP said Middle East traffic from Paris fell 12.9% [6]. In France the regulator refused ADP's tariff proposals [6], and Vienna's guidance assumes no further geopolitical restrictions [10].",
+        "Economic factors include oil prices and consumer confidence [1]. Technology and social factors act mainly through retail and operations: Zurich's landside shops and restaurants revenue fell 5.4% while airside rose 2.4% [11]. We did not find sourced figures for sustainability rules, security-technology costs or AI. Environmental and legal constraints on expansion, noise and carbon remain structural limits, but we cannot quantify them from our sources."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Airport economics combine high margins with heavy capital. Aena reported nine-month revenue of EUR 5,283.9M, EBITDA of EUR 3,077.9M (58.3% margin), net profit of EUR 1,774.7M and operating cash flow of EUR 2,811.3M [4]. OMA's Q3 adjusted EBITDA margin was 75.0% [9] and GAP's was 67.8% excluding concession construction accounting [8].",
+        "Operating leverage is high but cuts both ways. ASUR's adjusted EBITDA margin fell to 60.3% from 66.7% on weaker Mexican international traffic and acquisition costs [7]. Fraport's EBITDA rose 2.0% on 3.8% revenue growth, while net profit fell 28.8% on higher interest and depreciation [5]. Vienna's EBITDA rose 4.2% on flat revenue [10].",
+        "Returns are modest relative to the asset base. ACI's global sample shows debt to EBITDA of 5.74x in 2023 and capital costs of US$40 billion [13]. We did not find a sourced global ROIC for airports, and Damodaran's Transportation bucket is only a proxy, showing EBITDA to sales of 9.83% [14]. Free cash flow depends on the capex cycle, as Fraport's EUR 93M and Vienna's EUR 305.5M operating cash flow show [5][10]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Earnings are growing but unevenly. Aena's nine-month EBITDA rose 6.8% [4], Vienna's 4.2% [10], OMA's Q3 adjusted EBITDA 8.7% [9], GAP's Q3 EBITDA 19.2% [8], Fraport's 2.0% [5], while Auckland's FY26 underlying profit slipped 0.5% to NZ$309M [12]. ASUR's consolidated EBITDA rose 1.7% [7].",
+        "Management guidance is mostly maintained. Fraport reported record nine-month EBITDA of EUR 1,178M [5], but we could not verify its 2026 targets from a primary document. Vienna kept 2026 guidance of about EUR 425M EBITDA and about 42.5M group passengers [10]. ADP now expects the low end of EUR 2,300-2,350M [6]. Auckland guided FY27 underlying profit of NZ$290-330M [12].",
+        "We did not find a sourced consensus for the group, so we do not claim a view versus consensus. Our read is that earnings in 2026 are being carried by tariffs, commercial income and international diversification, rather than volume, and that 2027 depends on regulatory resets (Heathrow H8 and DORA III) [4][18] and on whether the Middle East disruption fades [1][2]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Current multiples were not available from a single dated source. A Morgan Stanley note from October 2025 described European airport operators as trading near fair value at about 10x one-year-forward EV/EBITDA, with dividend and free cash flow yields around 4% [17]. It put Aena at 9.7x 2026e, Fraport at 10.9x, Zurich at about 11x and ADP at 8.2x-9.4x [17].",
+        "Regulated asset base is the other anchor: the same note said ADP's Paris airports shares reflected a 35%-40% discount to RAB [17]. That note is about 14 months old and predates the 2026 results, so treat it as context, not a current quote.",
+        "Compared with the broad market, Damodaran's January 2026 data show US Transportation at 12.55x EV/EBITDA for positive-EBITDA firms versus 19.73x for the total market [15]. It is a US proxy and not airports, but it is consistent with airports trading at a discount to the market. Our read is that airports are priced for steady regulated returns rather than for growth, and that the main swing factor is regulatory risk."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "We did not find sourced ETF flow, short interest or relative-performance data for the airports group, and there is no dedicated GICS-level ETF we could verify, so we do not quantify positioning. Individual price moves are the only evidence we have.",
+        "Stock reactions have been mixed on results: one source reports OMA shares rose about 4.75% on its Q3 report [9]. The Morgan Stanley note from October 2025 said the sector was up about 2% year to date and had outperformed MSCI Europe by roughly 6% without earnings upgrades [17], which is now stale.",
+        "Our read is that positioning is cautious: traffic momentum is weak [1][2], leverage is rising at acquirers such as ASUR [7], and regulatory decisions are pending at Heathrow and ADP [6][18]. Breadth is narrow: international exposure, as at Fraport (48% of EBITDA) [5], is where growth is concentrated."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Air passenger demand falls in October 2026",
+      "publisher": "IATA",
+      "date": "2026-11-30",
+      "url": "https://www.iata.org/en/pressroom/2026-releases/11-30-air-passenger-falls-october/"
+    },
+    {
+      "n": 2,
+      "title": "ACI World: Air Passenger Traffic Growth Slowing Considerably",
+      "publisher": "Aviation Week (ACI World report)",
+      "date": "2026-09-25",
+      "url": "https://aviationweek.com/air-transport/airports-networks/aci-world-air-passenger-traffic-growth-slowing-considerably"
+    },
+    {
+      "n": 3,
+      "title": "ACI World releases global airport traffic forecasts as long-term demand growth continues to reshape aviation",
+      "publisher": "ACI World",
+      "date": "2026-01-28",
+      "url": "https://aci.aero/2026/01/28/aci-world-releases-global-airport-traffic-forecasts-as-long-term-demand-growth-continues-to-reshape-aviation/"
+    },
+    {
+      "n": 4,
+      "title": "Aena earns a profit of 1,774.7 million euros in the first nine months of 2026",
+      "publisher": "Aena",
+      "date": "2026-10-28",
+      "url": "https://www.aena.es/en/press/aena-earns-a-profit-of-1774.7-million-euros-in-the-first-nine-months-of---2026.html"
+    },
+    {
+      "n": 5,
+      "title": "Fraport revenue rises as international airports drive growth",
+      "publisher": "AviTrader",
+      "date": "2026-11-06",
+      "url": "https://avitrader.com/2026/11/06/fraport-revenue-rises-as-international-airports-drive-growth/"
+    },
+    {
+      "n": 6,
+      "title": "ADP Group revenue up 1.4% over nine months, TAV compensates for Paris",
+      "publisher": "Ideal Investisseur",
+      "date": "2026-10-23",
+      "url": "https://www.ideal-investisseur.fr/en/actions-b/adp-group-revenue-up-1-4-over-nine-months-tav-compensates-for-paris/27804.html"
+    },
+    {
+      "n": 7,
+      "title": "ASUR announces 3Q26 results",
+      "publisher": "ASUR (via StockAnalysis)",
+      "date": "2026-10-22",
+      "url": "https://stockanalysis.com/news/pr/261793-asur-announces-3q26-results/"
+    },
+    {
+      "n": 8,
+      "title": "Grupo Aeroportuario del Pacifico revenue climbs 21.8% with CBX",
+      "publisher": "EconoTimes",
+      "date": "2026-10-20",
+      "url": "https://econotimes.com/Grupo-Aeroportuario-del-Pac-fico-Revenue-Climbs-21-8-With-CBX-1758195"
+    },
+    {
+      "n": 9,
+      "title": "OMAB Q3 2026 earnings",
+      "publisher": "AllInvestView",
+      "date": "2026-11-03",
+      "url": "https://www.allinvestview.com/earnings/OMAB/q3-2026/"
+    },
+    {
+      "n": 10,
+      "title": "Flughafen Wien steigert Ergebnis dank Auslandsgeschaeft (Jan-Sep 2026)",
+      "publisher": "LEADERSNET",
+      "date": "2026-11-19",
+      "url": "https://www.leadersnet.at/news/105908,flughafen-wien-steigert-ergebnis-dank-auslandsgeschaeft-und.html"
+    },
+    {
+      "n": 11,
+      "title": "Zurich Airport reports stagnant passenger numbers in October",
+      "publisher": "blue News",
+      "date": "2026-11-11",
+      "url": "https://www.bluewin.ch/en/news/zurich-airport-reports-stagnant-passenger-numbers-in-october-li.3670237"
+    },
+    {
+      "n": 12,
+      "title": "Auckland Airport posts $309 million profit",
+      "publisher": "1News",
+      "date": "2026-08-20",
+      "url": "https://www.1news.co.nz/2026/08/20/auckland-airport-posts-309-million-profit/"
+    },
+    {
+      "n": 13,
+      "title": "ACI World Airport Economics Report: 2023 fiscal year analysis",
+      "publisher": "AviationPros (ACI World)",
+      "date": "2025-04-29",
+      "url": "https://www.aviationpros.com/airport-business/airport-infrastructure-operations/press-release/55286745/aci-world-airport-economics-report-2023-fiscal-year-analysis"
+    },
+    {
+      "n": 14,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 15,
+      "title": "EV/EBITDA multiples by sector (US), January 2026",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 16,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 17,
+      "title": "Morgan Stanley flags ADP, Aena as top EU airport bets amid valuation squeeze",
+      "publisher": "Investing.com",
+      "date": "2025-10-20",
+      "url": "https://ng.investing.com/news/stock-market-news/morgan-stanley-flags-adp-aena-as-top-eu-airport-bets-amid-valuation-squeeze-2153436"
+    },
+    {
+      "n": 18,
+      "title": "Aviation regulator publishes initial proposals for Heathrow H8 price cap",
+      "publisher": "UK Civil Aviation Authority",
+      "date": "2026-03-31",
+      "url": "https://www.caa.co.uk/newsroom/news/aviation-regulator-publishes-initial-proposals-for-heathrow-h8-price-cap/"
+    }
+  ]
+}
