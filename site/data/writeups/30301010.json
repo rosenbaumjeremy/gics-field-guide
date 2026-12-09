@@ -1,0 +1,415 @@
+{
+  "code": "30301010",
+  "added": "2026-12-09",
+  "asOf": "2026-11-05",
+  "summary": "Household products makers are growing sales but squeezing margins. P&G's organic sales rose 4% in the September quarter, yet core gross margin fell 150 basis points on commodity costs, and it guides core EPS growth of only in line to 3% [1]. Colgate (organic +3.6%) [2], Church & Dwight (+5.1%) [5] and Clorox (+18%, flattered by an easy comparison) [4] reported growth, while Kimberly-Clark's organic sales fell 1.3% and it closed the Kenvue deal on 2 Nov 2026 [3][14]. FactSet shows staples at a 22.9x forward P/E with the lowest share of Buy ratings of any S&P 500 sector [10].",
+  "metrics": [
+    {
+      "label": "P&G organic sales, Jul-Sep 2026 quarter",
+      "value": "+4%",
+      "context": "Volume +2%, mix +1%; core gross margin -150 bps; core EPS $2.00, +1%; reported 22 Oct 2026",
+      "source": 1
+    },
+    {
+      "label": "Household Products operating margin (US, Damodaran)",
+      "value": "18.62%",
+      "context": "Pre-tax, 110 US firms; gross margin 51.04%, EBITDA/sales 22.34%; January 2026 data",
+      "source": 6
+    },
+    {
+      "label": "Household Products EV/EBITDA (US, Damodaran)",
+      "value": "13.69x",
+      "context": "All 110 firms; 13.17x for positive-EBITDA firms; EV/EBIT 16.28x; January 2026",
+      "source": 7
+    },
+    {
+      "label": "Household Products ROE (US, Damodaran)",
+      "value": "27.02%",
+      "context": "Unadjusted; 23.80% adjusted for R&D; January 2026. The page gives no ROIC",
+      "source": 8
+    },
+    {
+      "label": "Household Products forward P/E (US, Damodaran)",
+      "value": "16.85x",
+      "context": "Trailing 33.07x, PEG 2.45; January 2026 data, which is stale for a December 2026 reader",
+      "source": 9
+    },
+    {
+      "label": "Consumer Staples forward P/E (S&P 500 sector, FactSet)",
+      "value": "22.9x",
+      "context": "Versus 18.7x for the S&P 500 as a whole; sector has the lowest Buy-rating share (48%); 30 Oct 2026",
+      "source": 10
+    },
+    {
+      "label": "Global household cleaning products market, 2026",
+      "value": "US$294.3B",
+      "context": "Persistence Market Research estimate; 4.6% CAGR 2026-2033; Asia Pacific about 35%; a third-party estimate, not audited",
+      "source": 11
+    }
+  ],
+  "watch": [
+    "Colgate's full-year organic sales growth is now guided to about its nine-month pace of around 3%, with North America organic sales down 1.6% in Q3 [2][12].",
+    "Further rate rises may pressure consumer budgets and valuations: the Fed held at 3.75% to 4% on 28 Oct 2026 with CPI at 3.7% and a December hike widely expected [13].",
+    "Kimberly-Clark must now integrate Kenvue (closed 2 Nov 2026), target about $1.9B of cost synergies in three years and cut substantially higher debt [14][3].",
+    "Commodity inflation is the main margin risk: P&G flags about $1.4B after-tax of higher costs this fiscal year and Clorox cut its gross margin outlook to about 41.5% [1][4].",
+    "Church & Dwight's Q4 guide implies organic growth of about 4% and adjusted EPS up 17% to 19%, so execution against that bar matters [5]."
+  ],
+  "bellwethers": [
+    "Procter & Gamble",
+    "Colgate-Palmolive",
+    "Kimberly-Clark",
+    "Clorox",
+    "Church & Dwight",
+    "Reckitt",
+    "Unilever",
+    "Henkel"
+  ],
+  "basics": {
+    "intro": "Household products companies make the everyday goods that keep a home clean and running: laundry detergent, dish soap, surface cleaners, bleach, paper towels, toilet paper, diapers, and often toothpaste and pet food. They sell mainly to retailers such as grocery chains, mass merchants and online platforms, and earn money by building brands that shoppers repurchase often. GICS puts them here, while skin care, cosmetics and hair care sit in Personal Care Products next door and packaged food sits in Food Products. Several big names, including P&G and Colgate, straddle both neighbours.",
+    "products": [
+      {
+        "name": "Laundry and fabric care",
+        "what": "Detergents, pods and fabric softeners. It is usually the largest and most profitable home category, with heavy innovation in concentrates and pods.",
+        "examples": "P&G Tide and Downy, Church & Dwight Arm & Hammer"
+      },
+      {
+        "name": "Surface and home cleaning",
+        "what": "Sprays, wipes, bleach, dish soap and disinfectants for kitchens and bathrooms.",
+        "examples": "Clorox bleach and wipes, Colgate Palmolive dish soap, P&G Mr. Clean and Dawn"
+      },
+      {
+        "name": "Paper and tissue",
+        "what": "Toilet paper, paper towels, facial tissue and napkins. Bulky and low in value per pound, so freight and pulp prices matter a lot.",
+        "examples": "Kimberly-Clark Cottonelle and Kleenex, P&G Bounty and Charmin"
+      },
+      {
+        "name": "Baby and adult incontinence care",
+        "what": "Diapers, wipes and adult care products, sold on absorbency and fit.",
+        "examples": "P&G Pampers, Kimberly-Clark Huggies and Depend"
+      },
+      {
+        "name": "Oral care",
+        "what": "Toothpaste, brushes and mouthwash. A habitual, low-price purchase with strong brand loyalty.",
+        "examples": "Colgate, P&G Crest and Oral-B"
+      },
+      {
+        "name": "Pet nutrition and specialty",
+        "what": "Premium pet food sold through vets and pet shops, and bulk specialty chemicals sold to other businesses.",
+        "examples": "Colgate's Hill's Pet Nutrition, Church & Dwight Specialty Products"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Organic sales growth",
+        "meaning": "Sales growth excluding currency moves, acquisitions and disposals. It is the headline measure of underlying demand and pricing."
+      },
+      {
+        "term": "Volume, price and mix",
+        "meaning": "The three parts of organic growth: units sold, the price per unit and the shift toward bigger or premium items. Growth from volume is seen as higher quality than growth from price."
+      },
+      {
+        "term": "Private label",
+        "meaning": "Retailer-owned brands such as store-brand detergent. They compete on price and gain share when shoppers trade down."
+      },
+      {
+        "term": "Trade down",
+        "meaning": "Shoppers switching to cheaper brands or pack sizes when budgets are tight."
+      },
+      {
+        "term": "Gross margin",
+        "meaning": "Sales minus the direct cost of making the goods, as a share of sales. Commodity and freight costs hit it first."
+      },
+      {
+        "term": "Commodity costs",
+        "meaning": "Input prices for pulp, resins, surfactants, oils and packaging. Companies usually pass them on only after a lag."
+      },
+      {
+        "term": "Reinvestment",
+        "meaning": "Spending on advertising, innovation and promotion to defend share. It is the lever management trades off against profit."
+      },
+      {
+        "term": "Productivity savings",
+        "meaning": "Cost cuts from automation, procurement and restructuring that fund price cuts or advertising and protect margins."
+      },
+      {
+        "term": "Core EPS",
+        "meaning": "Earnings per share excluding one-off items such as restructuring. Companies guide to it, so analysts track it closely."
+      },
+      {
+        "term": "Free cash flow productivity",
+        "meaning": "Free cash flow as a share of net earnings. P&G uses it to show how much profit turns into cash for dividends and buybacks."
+      },
+      {
+        "term": "Retailer destocking",
+        "meaning": "Retailers running down their own inventory, which makes a maker's shipments weaker than consumer purchases for a time."
+      },
+      {
+        "term": "Emerging-market exposure",
+        "meaning": "Share of sales from faster-growing but more volatile and currency-prone countries, important for Colgate and Clorox's international arm."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Pricing versus volume",
+        "how": "Price increases lift margin, but if shoppers trade down or buy private label, volume falls and the gain disappears. Recent results lean on volume."
+      },
+      {
+        "name": "Commodity and freight costs",
+        "how": "Pulp, resin, surfactant and packaging inflation hits gross margin within a few quarters, before price increases catch up."
+      },
+      {
+        "name": "Advertising and innovation",
+        "how": "Higher marketing keeps brands relevant and protects share but reduces operating margin in the short run."
+      },
+      {
+        "name": "Retailer power",
+        "how": "A few big retailers decide shelf space, promotions and private label, so inventory moves at retailers show up as lumpy quarterly sales."
+      },
+      {
+        "name": "Currency and emerging markets",
+        "how": "Foreign sales are translated into dollars, so a weaker dollar adds to reported sales while currency devaluations cut profit."
+      },
+      {
+        "name": "Portfolio changes and M&A",
+        "how": "Disposals, acquisitions and integration costs swing reported sales, leverage and margins away from underlying trends."
+      },
+      {
+        "name": "Interest rates and valuation",
+        "how": "Stable cash flows make these shares behave like bonds, so higher yields tend to pressure their multiples."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes from branded consumables sold at volume. P&G reported $23.3B of net sales in the September 2026 quarter, with organic growth from volume +2%, mix +1% and minor price [1]. Colgate splits sales into oral care 44%, pet nutrition 22%, personal care 17% and home care 17% [12]. Church & Dwight adds a Specialty Products unit [5].",
+      "Customers are retailers, who resell to households: grocers, mass merchants, club stores, drugstores and online sellers. We found no sourced customer-concentration figures (for example Walmart's share) in the filings we opened. Kimberly-Clark also sells through business channels such as institutional paper, and Church & Dwight's Specialty Products sells to industrial customers [3][5].",
+      "Principal costs are raw materials (pulp, resin, surfactants, packaging), manufacturing, freight and brand advertising. P&G cites a 140 bps hit to gross margin from commodities in the quarter and about $1.4B after tax this year [1]. Church & Dwight spends about 11% of sales on marketing [5].",
+      "Pricing power comes from brand trust and category leadership, and it is tested when shoppers trade down. P&G's quarter showed price near zero, with growth from volume and mix [1]. Colgate got 2.0% pricing and 1.7% volume [2]. Church & Dwight's 5.1% organic growth was mostly volume (4.6%) [5].",
+      "Major assets are brands, plants and distribution, and goodwill from acquisitions. Liabilities are mostly bonds: Colgate had $7,184M of long-term debt and $532M short-term at 30 Sep 2026 [12], and Kimberly-Clark warns of substantially increased debt after Kenvue [14].",
+      "Moderately capital-intensive, not asset-light. P&G guides capital spending at 4.5% to 5.5% of sales [1] and Kimberly-Clark spent $1.0B on capex in nine months [3]. Brand-led firms outsource little production, but advertising makes the model less heavy than heavy industry."
+    ],
+    "overview": [
+      "One third-party estimate puts global household cleaning products at US$294.3B in 2026, growing 4.6% a year to 2033 against a historical 3.8% [11]. That excludes paper, diapers and oral care, so it is only a slice of this sub-industry, and a market-research estimate we cannot audit. We found no sourced total for the full GICS group.",
+      "Main segments are laundry (about 34% of household cleaning), surface cleaners (the fastest-growing at over 6.2% a year), and, within our companies, paper, baby care and oral care [11]. Per the same source, chemical formulations hold about 64% of ingredients and offline channels about 72% of distribution, with online growing fastest at over 7.5% [11].",
+      "Makers sit between chemical, pulp and packaging suppliers and the retailers that control shelves. Kimberly-Clark's four pro forma segments after Kenvue are North America at about $18.0B, EMEA about $5.0B, Asia Pacific Focus Markets about $4.3B and Enterprise Markets about $4.3B in combined 2025 sales [14].",
+      "The industry has evolved from local soap and paper producers into global brand portfolios and is now consolidating again. Kimberly-Clark's $48.7B Kenvue purchase closed on 2 Nov 2026 [14]; Church & Dwight divested brands in 2025, trimming reported sales growth by about 6.1 points in Q3 [5]; Clorox bought GOJO in April 2026 [4].",
+      "Sales are broad-based, but Asia Pacific is about 35% of household cleaning, the largest region [11]. Colgate gets about two-thirds of sales outside the US and about 45% from emerging markets [12]. Kimberly-Clark's pro forma North America is about $18.0B of roughly $31.6B in the segments listed [14]."
+    ],
+    "competition": [
+      "A handful of global groups plus many regional ones. Persistence names P&G, Unilever, Reckitt, Clorox, Colgate-Palmolive, Henkel, S.C. Johnson, Church & Dwight, Kao and Godrej as key players [11]. The US-listed Damodaran group has 110 firms, but most are small [6].",
+      "P&G is the largest, with $23.3B of quarterly sales [1]. We found no sourced market shares for the group, so we do not quote them. The best-known brands are P&G's Tide and Pampers, Colgate and Hill's, Kimberly-Clark's Huggies and Kleenex, Clorox bleach and Church & Dwight's Arm & Hammer [1][2][3][4][5].",
+      "Globally the market is fragmented, but within each category (diapers, toothpaste, bleach) a few brands dominate. Consolidation is continuing, with Kimberly-Clark absorbing Kenvue and Clorox adding GOJO [14][4].",
+      "Barriers are brand equity, retailer relationships, distribution, scale advertising budgets and manufacturing know-how. Church & Dwight's marketing alone was $190.7M in one quarter [5], a budget a new entrant would struggle to match.",
+      "Scale matters in procurement, advertising reach and logistics. P&G's 120 bps of productivity savings in the quarter [1] and Kimberly-Clark's $1.9B of targeted cost synergies [14] show scale and efficiency programs at work.",
+      "Products are functionally similar but heavily differentiated by brand, formula and format. Private label competes on price in the most commoditised lines, such as paper and basic cleaners. We found no sourced private-label share figure for this group.",
+      "Retailers hold most bargaining power: they control shelves and promotions and sell private label. Suppliers of commodities such as pulp and resin hold pricing power in inflationary periods, as P&G's commodity headwind and Clorox's gross margin cut show [1][4]."
+    ],
+    "drivers": [
+      "Revenue growth comes from volume, price and mix, plus emerging-market expansion and acquisitions. Church & Dwight's Q3 organic growth was 5.1%, with 4.6% from volume [5]. P&G guides FY27 organic growth of just 1% to 3% [1], showing the group's modest long-run growth, in our read.",
+      "Operating margins depend on gross margin, advertising and overhead. Colgate's gross margin rose 80 bps to 60.2% in Q3 [2], while P&G's fell 160 bps [1] and Clorox's fell 130 bps to 40.4% [4]. The difference lies mostly in commodity exposure and pricing.",
+      "Key cost variables are pulp, resin, surfactants, packaging, freight, energy and labour. We found no sourced cost-by-line breakdown. P&G attributed 140 bps of gross-margin pressure to commodities and another 140 bps to reinvestment [1].",
+      "Interest-rate sensitivity is indirect, through debt costs and through valuation, since steady cash flows make the shares bond-like. The Fed held at 3.75% to 4% in October with a December hike widely expected [13]. We think rising rates weigh on multiples more than on operations. Kimberly-Clark's post-Kenvue debt is the most exposed [14].",
+      "Household staples are less sensitive to GDP and unemployment, but inflation squeezes shoppers and trade-down shifts mix. CPI was 3.7% in September 2026 [13]. Commodity prices matter most through input costs. Tariffs are cited only as a risk factor by Colgate and Clorox, without quantification in the releases we opened [2][4].",
+      "Defensive with modest secular growth. FactSet notes 93% of Consumer Staples companies beat EPS estimates in Q3 2026, yet analysts cut sector Q4 EPS estimates by 4.0% in October, the most of any sector [10]. Earnings are steady on volume but margin-sensitive to costs."
+    ],
+    "financials": [
+      "Growth is single-digit. P&G guides FY27 organic sales growth of 1% to 3% and core EPS growth of in line to 3% [1]. Colgate guides Base Business EPS growth of 5% to 7% [2], and Church & Dwight about 7% [5]. Clorox's adjusted EPS guide is $5.70 to $6.00 [4].",
+      "Damodaran's US Household Products group (110 firms, January 2026) shows a 51.04% gross margin, a 22.34% EBITDA margin and an 18.62% pre-tax operating margin [6]. Colgate's Q3 gross margin was 60.2% [2] and Clorox's 40.4% [4], showing the spread between companies.",
+      "Damodaran's January 2026 ROE for the group is 27.02% (23.80% adjusted for R&D) [8]. His ROE table gives no ROIC, so we cannot quote a sourced ROIC. High ROE partly reflects leverage and buybacks, in our read, not just operating returns.",
+      "Debt is moderate for most and rising for some. Colgate's total debt was about $7.7B [12]; Church & Dwight's $2.2B against $447M cash [5]; Kimberly-Clark's continuing operations debt was $6.5B at 30 Sep 2026 before the Kenvue deal added substantially to it [3][14].",
+      "Free cash flow is strong. P&G targets free cash flow productivity of 85% to 90% in FY27 and returned $3.9B in the quarter [1]. Colgate's nine-month free cash flow before dividends was $2,513M [2]. Church & Dwight guides about $1.175B of operating cash flow for 2026 [5].",
+      "Capex is moderate. P&G guides 4.5% to 5.5% of sales [1], and Kimberly-Clark's nine-month capex was $1.0B against $741M a year earlier [3]. The more important investment is advertising: Colgate spent $775M in Q3 [2].",
+      "Damodaran (January 2026, US group) shows EV/EBITDA of 13.69x for all firms and 13.17x for positive-EBITDA firms, EV/EBIT of 16.28x [7] and forward P/E of 16.85x [9]. FactSet's sector-level Consumer Staples forward P/E of 22.9x on 30 Oct 2026 is a different, newer measure [10]."
+    ],
+    "risks": [
+      "Regulatory risk includes trade policy and competition review. Colgate and Clorox cite tariffs as a risk factor without quantifying them in the releases we opened [2][4]. The Kenvue closing release names indemnification obligations to Johnson & Johnson among its risks [14]. We found no sourced figure on chemical or packaging rules.",
+      "Technology and AI are modest threats to these businesses, which sell physical goods. The more relevant change is online retail, the fastest-growing channel at over 7.5% a year [11], which shifts power to platforms. We found no sourced AI estimate for the group.",
+      "Demographics matter through birth rates, which affect diaper demand, and through ageing, which supports adult care. Kimberly-Clark lists Depend among its brands [14]. We found no sourced estimate of the effect, and Asia Pacific's roughly 35% of the market is where population trends bite most [11].",
+      "Consumer behaviour is the near-term risk: budgets are stretched, and trade-down to private label would hurt volumes and mix. Colgate's North America volume fell 3.7% in Q3 [2], and Kimberly-Clark cited retailer inventory moves [3]. We found no sourced private-label share data.",
+      "New competitors are mostly retailers' own brands, direct-to-consumer start-ups and natural-ingredient brands, with natural ingredients the fastest-growing at over 6.8% a year [11]. Large peers also consolidate, with Kimberly-Clark and Kenvue creating 10 billion-dollar brands [14].",
+      "Geopolitical and supply-chain risk comes through commodity prices, freight and tariffs. P&G expects about $0.79 per share of headwinds this fiscal year, 11% of core EPS growth [1]. Kimberly-Clark's International Personal Care operating profit fell 32.7% on a China social media disruption [3].",
+      "Substitutes are limited for basic cleaning and hygiene, but cheaper formats exist: concentrates, refills, reusable cloths and private label. Persistence names natural ingredients as the fastest-growing ingredient segment [11], a form of substitution within the category rather than away from it."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Volume-led growth at Church & Dwight (4.6% volume in Q3) and Colgate's Latin America (+6.0% organic) shows room for emerging-market and premium gains [5][2].",
+        "Kimberly-Clark targets about $2.1B of run-rate synergies from Kenvue, which could lift margins if delivered [14].",
+        "P&G's Thorne acquisition and Clorox's GOJO deal add health and wellness and hygiene lines with growth potential [1][4].",
+        "Productivity programs, such as P&G's 120 bps of savings in one quarter, can offset part of cost inflation [1]."
+      ],
+      "threats": [
+        "Commodity and freight inflation is compressing gross margins at P&G, Clorox and Kimberly-Clark [1][4][3].",
+        "Higher interest rates and stubborn inflation squeeze consumers and the valuation of bond-like shares [13].",
+        "Integration and leverage risk at Kimberly-Clark after the $48.7B Kenvue deal [14].",
+        "Weak North America volume at Colgate and a China disruption at Kimberly-Clark show demand is uneven [2][3]."
+      ],
+      "assessment": "Our read is that the next three to five years will be a story of low-single-digit organic growth, with earnings depending on cost control rather than demand. P&G guides organic growth of 1% to 3% and core EPS growth of in line to 3% [1], and Colgate and Church & Dwight are growing faster with volume [2][5]. Cost inflation and a rising-rate backdrop are the main threats [1][13], while consolidation (Kenvue, GOJO, Thorne) is how large players try to buy growth [14][4][1]. We expect the winners to be companies with pricing and productivity programs that can protect margin, while highly leveraged or integration-heavy ones carry more execution risk."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Household products are defensive, but this cycle is testing that. The Fed held its policy rate at 3.75% to 4% on 28 Oct 2026 with September CPI at 3.7%, and a December rate rise was widely expected, with Governor Cook and Cleveland Fed's Hammack already voting for a hike [13]. The Fed chair is Kevin Warsh [13].",
+        "For this sub-industry the cycle shows up in two places. First, inflation raises input costs: P&G's core gross margin fell 150 bps, with 140 bps from commodities, and it flags about $1.4B after tax of cost headwinds this fiscal year [1]. Clorox cut its fiscal 2027 gross margin outlook to about 41.5% on higher inflation [4].",
+        "Second, stretched shoppers favour value. Colgate's North America organic sales fell 1.6% with volume down 3.7% in Q3, while its international divisions grew [2]. Currency was a tailwind for Colgate (+1.0% on net sales) [2]. We found no sourced figure on the dollar's path or on fiscal policy. Our read is that rising rates and sticky inflation hurt these shares through both margins and multiples, and that the group's volume resilience is the main support."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Demand is steady and tied to households, not to the economy's swings. One third-party estimate puts the global household cleaning market at US$294.3B in 2026 and growing 4.6% a year to 2033, with laundry detergents about 34%, surface cleaners fastest-growing (over 6.2%) and online fastest-growing among channels (over 7.5%) [11]. These are estimates from a market research firm, not audited figures, and exclude paper, baby care and oral care.",
+        "Secular drivers are emerging-market income growth, premium and natural products, and health and hygiene. Colgate gets about 45% of sales from emerging markets [12], and its Latin America division grew 6.0% organically in Q3 [2]. Clorox's Health and Wellness segment grew 23% in its easy-comparison quarter [4], and P&G is buying Thorne (effective 1 Oct 2026) [1].",
+        "Demand is inelastic in the short run but responsive over the long run, since shoppers can swap brands or buy private label. Demographics matter modestly, with births supporting diapers and ageing supporting adult care. Our read is that long-term growth is in the low to mid single digits, in line with P&G's organic guide of 1% to 3% [1] and the market growth of 4.6% [11]."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces point to a profitable but pressured structure. Rivalry is intense inside each category among a few global brands [11]. Buyer power is high because retailers control shelf space, promotions and private label. Supplier power is moderate to high for pulp, resin and packaging inputs: P&G's 140 bps commodity hit [1] and Clorox's margin cut [4] show it.",
+        "The threat of new entrants is low for scaled brands, since advertising and distribution are expensive (Church & Dwight spent $190.7M on marketing in one quarter) [5], though small natural and direct-to-consumer brands can enter niches. Natural ingredients are the fastest-growing ingredient segment at over 6.8% a year [11]. The threat of substitutes is low for basic hygiene but real through private label.",
+        "Concentration is high by category and low globally. We found no sourced shares for the group, and Persistence names ten global players [11]. Moats are brand equity, scale and retailer relationships, strongest in baby care, oral care and bleach. Consolidation continues: Kimberly-Clark's Kenvue deal closed on 2 Nov 2026 and creates 10 billion-dollar brands [14]. Pricing power is real but limited, with P&G's pricing roughly flat in the quarter [1]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Political factors centre on trade policy. Colgate and Clorox list tariffs and trade relations among risk factors without quantifying their effect in the releases we opened [2][4]. Kimberly-Clark's Kenvue deal closed on 2 Nov 2026 after regulatory review; we did not open a source on the remedies attached, so we do not describe them [14].",
+        "Economic factors are inflation and rates: CPI of 3.7% and a policy rate of 3.75% to 4% [13]. Social factors include trade-down and health consciousness. Technological change is gradual: product formats, automation and online channels, which are growing at over 7.5% a year [11]. We found no sourced AI estimate for the group.",
+        "Environmental and legal factors (packaging rules, chemical regulation, product liability, indemnification) are real but we did not find sourced specifics in the documents we opened. Kimberly-Clark notes indemnification obligations to Johnson & Johnson tied to the Kenvue deal [14]. Emerging risks are China (a social media disruption cost Kimberly-Clark about 100 bps of organic growth this year) [3] and execution on large deals."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Industry economics are attractive but margins are slipping at some firms. Damodaran's January 2026 US Household Products data (110 firms) show a 51.04% gross margin, 22.34% EBITDA margin, 18.62% pre-tax operating margin and 11.68% net margin [6], with ROE of 27.02% [8]. His ROE table gives no ROIC, so we do not quote one.",
+        "Company data show the spread. Colgate's Q3 gross margin was 60.2% and operating margin 20.3% [2], Church & Dwight's gross margin 46.8% [5], Clorox's 40.4% [4], Kimberly-Clark's adjusted gross margin 35.5% [3]. P&G's operating margin fell 70 bps on reported results [1]. Operating leverage is moderate because advertising is flexed against profit.",
+        "Free cash flow is the strength: P&G expects free cash flow productivity of 85% to 90%, dividends over $10B and about $5B of buybacks in FY27 [1]. Colgate's nine-month free cash flow before dividends was $2,513M [2]. Capital intensity is moderate: P&G capex 4.5% to 5.5% of sales [1]; Kimberly-Clark spent $1.0B in nine months [3]. Returns are helped by buybacks, in our read, as well as by operating strength."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Recent results beat on the top line but guidance is mixed. P&G kept organic growth at 1% to 3% and core EPS growth at in line to 3% from $6.89 [1]. Colgate raised its outlook: Base Business EPS growth of 5% to 7% and gross margin up [2]. Church & Dwight raised organic growth to about 5% and kept adjusted EPS up about 7% [5]. Clorox kept organic growth of 3.5% to 4.5% but said EPS would be near the low end of $5.70 to $6.00 [4].",
+        "Kimberly-Clark reaffirmed standalone guidance for adjusted EPS from continuing operations of high-single-digit growth, even with Q3 organic sales down 1.3% [3]. The Kenvue deal adds substantially to its debt [14].",
+        "Consensus: FactSet reports analysts cut Q4 2026 bottom-up EPS estimates for Consumer Staples by 4.0% in October, the biggest cut of any sector, even though 93% of staples companies beat Q3 EPS estimates [10]. We found no sourced sector earnings growth number for the household group. Our read is that guidance rather than quarterly beats sets the tone, and cost inflation is the main risk to estimates."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "FactSet puts the Consumer Staples sector at a forward 12-month P/E of 22.9x on 30 Oct 2026, above the S&P 500's 18.7x, which is itself below its 10-year average of 19.1x [10]. It is a whole-sector figure, and includes food, beverage and retail names, not just household products.",
+        "Damodaran's US Household Products data (110 firms, January 2026) show EV/EBITDA of 13.69x (13.17x for positive-EBITDA firms), EV/EBIT of 16.28x and forward P/E of 16.85x, with trailing P/E of 33.07x and PEG of 2.45 [7][9]. That dataset is almost a year old and covers small and unprofitable firms, so it is not a clean read on today's multiples.",
+        "Against low-single-digit growth, such as P&G's core EPS guide of in line to 3% [1], a sector multiple of 22.9x looks full on our read, since it prices steady execution rather than growth. We found no sourced free cash flow yield for the group. P&G's planned $10B+ of dividends and $5B of buybacks, against its share count, gives a sense of cash return but we do not compute a yield [1]."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Sentiment toward staples is cautious. FactSet reports that Consumer Staples has the lowest percentage of Buy ratings in the S&P 500 at 48% (versus 59.9% across all ratings) and the smallest implied upside to analyst targets at 7.4%, compared with 20.8% for the index [10]. That is a measure of analyst opinion rather than investor flows.",
+        "We could not find sourced ETF flow, short-interest or relative-strength figures for the group in documents we opened, so we do not comment on flows or momentum. Operating signals are mixed: Kimberly-Clark's Q3 featured weaker organic sales and a China disruption [3], while Colgate raised its outlook [2].",
+        "Our read is that expectations are low on growth but not on defensiveness: with a sector forward P/E of 22.9x [10], investors are paying for stability, and the risks are cost inflation [1][4] and rising rates [13]. Breadth within the group is uneven: Church & Dwight (+5.1% organic) and Colgate (+3.6%) are growing faster than Kimberly-Clark (-1.3%) and P&G's guide of 1% to 3% [5][2][3][1]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "P&G Announces Fiscal Year 2027 First Quarter Results",
+      "publisher": "Procter & Gamble",
+      "date": "2026-10-22",
+      "url": "https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/"
+    },
+    {
+      "n": 2,
+      "title": "Colgate-Palmolive Announces 3rd Quarter 2026 Results",
+      "publisher": "Colgate-Palmolive (via Finviz)",
+      "date": "2026-10-30",
+      "url": "https://finviz.com/news/412451/colgate-palmolive-announces-3rd-quarter-2026-results"
+    },
+    {
+      "n": 3,
+      "title": "Kimberly-Clark Q3 2026 earnings release (Form 8-K, Exhibit 99.1)",
+      "publisher": "SEC EDGAR / Kimberly-Clark",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000055785/000162828026070514/kmbq32026ex-991.htm"
+    },
+    {
+      "n": 4,
+      "title": "Clorox Reports Q1 Fiscal Year 2027 Results, Updates Outlook",
+      "publisher": "Clorox (via Finviz)",
+      "date": "2026-11-02",
+      "url": "https://finviz.com/news/413562/clorox-reports-q1-fiscal-year-2027-results-updates-outlook"
+    },
+    {
+      "n": 5,
+      "title": "Church & Dwight Delivers Strong Third Quarter Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "SEC EDGAR / Church & Dwight",
+      "date": "2026-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000313927/000119312526439864/chd-ex99_1.htm"
+    },
+    {
+      "n": 6,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 7,
+      "title": "EV/EBITDA multiples by sector (US), January 2026",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 8,
+      "title": "Return on equity by sector (US), January 2026",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 9,
+      "title": "PE ratios by sector (US), January 2026",
+      "publisher": "Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 10,
+      "title": "FactSet Earnings Insight, 30 October 2026",
+      "publisher": "FactSet",
+      "date": "2026-10-30",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_103026.pdf"
+    },
+    {
+      "n": 11,
+      "title": "Household Cleaning Products Market Size, Share, and Growth Forecast 2026-2033",
+      "publisher": "Persistence Market Research",
+      "date": "2026-01-01",
+      "url": "https://www.persistencemarketresearch.com/market-research/household-cleaning-products-market.asp"
+    },
+    {
+      "n": 12,
+      "title": "Colgate-Palmolive Form 10-Q for the quarter ended 30 September 2026",
+      "publisher": "SEC EDGAR / Colgate-Palmolive",
+      "date": "2026-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000021665/000002166526000048/cl-20260930.htm"
+    },
+    {
+      "n": 13,
+      "title": "Fed holds interest rates steady even as inflation remains stubborn",
+      "publisher": "OPB",
+      "date": "2026-10-28",
+      "url": "https://www.opb.org/article/2026/10/28/fed-holds-interest-rates-steady-despite-stubborn-inflation/"
+    },
+    {
+      "n": 14,
+      "title": "Kimberly-Clark Completes Acquisition of Kenvue",
+      "publisher": "Kimberly-Clark (via Finviz)",
+      "date": "2026-11-02",
+      "url": "https://finviz.com/news/413289/kimberly-clark-completes-acquisition-of-kenvue-creating-the-preeminent-global-consumer-health-and-wellness-leader"
+    }
+  ]
+}

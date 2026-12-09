@@ -1,0 +1,447 @@
+{
+  "code": "30101040",
+  "added": "2026-12-09",
+  "asOf": "2026-12-04",
+  "summary": "Staples merchandise retailers are taking share from a stretched, price-focused shopper and are being rewarded with the group's highest multiples. Walmart raised guidance again after Q3 revenue of $188.8B, up 5.2% [1], Costco's fiscal 2026 net sales rose 10.1% to $297.2B [2], Target's Q3 comps rose 5.6% [3] and Dollar General raised its EPS range [4]. Much of the recent profit gain is one-off tariff refunds [3][5]. Walmart trades near 43x forward earnings against a 26x ten-year average [6], so expectations leave little room for a miss.",
+  "metrics": [
+    {
+      "label": "Walmart Q3 FY27 revenue",
+      "value": "$188.8B",
+      "context": "Up 5.2% (4.5% constant currency); Walmart U.S. comps ex fuel +2.9%, e-commerce +23%; quarter to 31 Oct 2026",
+      "source": 1
+    },
+    {
+      "label": "Walmart FY27 adjusted EPS guidance",
+      "value": "$2.84 to $2.89",
+      "context": "Raised from $2.80 to $2.87; FY26 base $2.64, so implied growth of about 8% to 9% (our calculation); 19 Nov 2026",
+      "source": 1
+    },
+    {
+      "label": "Costco fiscal 2026 net sales",
+      "value": "$297.2B",
+      "context": "Up 10.1%; net income $9.226B, EPS $20.76; operating income $11.685B; year ended 30 Aug 2026",
+      "source": 7
+    },
+    {
+      "label": "Target Q3 2026 comparable sales",
+      "value": "+5.6%",
+      "context": "Traffic +5.0%; operating margin 6.2% including about 1.1 points from tariff refunds; quarter to 31 Oct 2026",
+      "source": 3
+    },
+    {
+      "label": "Dollar General Q3 2026 operating margin",
+      "value": "4.28%",
+      "context": "Versus 4.00% a year earlier; same-store sales +3.1%; gross margin 30.6%; quarter to 30 Oct 2026",
+      "source": 4
+    },
+    {
+      "label": "Dollar Tree Q3 2026 comparable sales",
+      "value": "+4.6%",
+      "context": "Traffic +3.8%; operating margin 6.1%, down 110 bps after tariff reinvestment; 9,511 stores",
+      "source": 5
+    },
+    {
+      "label": "Consumer Staples sector forward P/E (S&P 500)",
+      "value": "23.5x",
+      "context": "Sector, not sub-industry; S&P 500 17.5x vs 10-year average 19.1x; as of 4 Dec 2026",
+      "source": 8
+    },
+    {
+      "label": "Walmart and Costco forward P/E",
+      "value": "43x and 48x",
+      "context": "Ten-year averages 26x and 37x; TIKR, 30 Nov 2026",
+      "source": 6
+    }
+  ],
+  "watch": [
+    "Tariff refunds are flattering reported earnings: Target booked about $1.3B pretax year to date and about $2.14 of 2026 EPS guidance, and Costco, Dollar General and Dollar Tree also cite refund benefits, so underlying growth looks lower than headline growth [3][7][4][5].",
+    "Rates are moving the wrong way for consumers: the Fed raised rates in September, held in October with two dissents favouring another hike, and September CPI was 3.7%; we could not find the 9 December decision [9].",
+    "SNAP is contracting, with roughly 2 million fewer households and about $10B less EBT spending than in 2025 according to Circana, which matters most for Walmart and the dollar stores [10].",
+    "Valuation leaves little room: Walmart at about 43x and Costco at about 48x forward earnings are far above their ten-year averages [6].",
+    "Amazon is closing on Costco for second place in US consumer packaged goods spending, while Walmart added 0.2 points of share [11]."
+  ],
+  "bellwethers": [
+    "Walmart",
+    "Costco",
+    "Target",
+    "Dollar General",
+    "Dollar Tree",
+    "BJ's Wholesale Club"
+  ],
+  "basics": {
+    "intro": "These companies sell everyday goods, mostly groceries, household items and health and beauty products, in large stores at low prices. Supercenters (Walmart), membership warehouse clubs (Costco, Sam's Club, BJ's), big-box discounters (Target) and small-box dollar stores (Dollar General, Dollar Tree) all earn a thin margin on each item and rely on high volume and fast inventory turns. Some also earn membership fees, advertising income and fuel sales. GICS moved them here in 2023 from general merchandise and food retail. Supermarket chains such as Kroger sit in Food Retail, and Amazon sits in Broadline Retail.",
+    "products": [
+      {
+        "name": "Supercenters",
+        "what": "Very large stores that combine a full grocery department with general merchandise, pharmacy and often a tire or optical centre. Low prices pull in frequent trips.",
+        "examples": "Walmart Supercenters, Target (with grocery)"
+      },
+      {
+        "name": "Warehouse clubs",
+        "what": "Members pay an annual fee to shop a limited range of bulk-sized items sold at very low markups. The fee is a large share of profit.",
+        "examples": "Costco, Sam's Club, BJ's Wholesale Club"
+      },
+      {
+        "name": "Dollar and small-box discount stores",
+        "what": "Small stores in rural and low-income areas that sell consumables, seasonal and basic items at low price points, close to where people live.",
+        "examples": "Dollar General, Dollar Tree"
+      },
+      {
+        "name": "E-commerce and delivery",
+        "what": "Online ordering with store pickup, same-day delivery and marketplace sellers. It adds convenience and feeds the advertising business.",
+        "examples": "Walmart.com, Target Drive Up, Costco.com"
+      },
+      {
+        "name": "Advertising and membership programs",
+        "what": "Suppliers pay to promote products on a retailer's site, app and stores, and shoppers pay for programs that bundle delivery and perks. Both earn far higher margins than selling goods.",
+        "examples": "Walmart Connect, Walmart+, Sam's Club Plus, Costco membership"
+      },
+      {
+        "name": "Fuel, pharmacy and services",
+        "what": "Gas stations, pharmacies, optical and travel services that bring traffic and add profit, though fuel sales can swing reported revenue.",
+        "examples": "Costco gas, Sam's Club fuel, Walmart pharmacy"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Comparable sales (comps)",
+        "meaning": "Sales growth in stores open at least a year. It strips out new stores and shows whether the existing base is growing through traffic or ticket."
+      },
+      {
+        "term": "Traffic and ticket",
+        "meaning": "Traffic is the number of transactions; ticket is the average spend per transaction. Growth from traffic is considered healthier than growth from price."
+      },
+      {
+        "term": "Gross margin",
+        "meaning": "Sales less the cost of goods, as a share of sales. Warehouse clubs run a low rate because membership fees carry profit."
+      },
+      {
+        "term": "Membership fee income",
+        "meaning": "Annual fees paid by members. Almost pure profit, and it makes earnings steadier. Renewal rate shows how loyal members are."
+      },
+      {
+        "term": "Private label",
+        "meaning": "Store-brand goods such as Kirkland Signature or Great Value. They carry higher margins than national brands and build loyalty."
+      },
+      {
+        "term": "Shrink",
+        "meaning": "Inventory lost to theft, damage and error. Higher shrink cuts margin directly."
+      },
+      {
+        "term": "LIFO charge",
+        "meaning": "An accounting charge when prices rise under last-in, first-out inventory accounting. Inflation can therefore depress reported margins."
+      },
+      {
+        "term": "Retail media",
+        "meaning": "Advertising sold to suppliers on a retailer's own channels. It is high margin and a growing share of profit for the large players."
+      },
+      {
+        "term": "Inventory turns",
+        "meaning": "How often stock is sold and replaced in a year. Faster turns mean less cash tied up and lower risk of markdowns."
+      },
+      {
+        "term": "Omnichannel",
+        "meaning": "Selling through stores, apps and delivery as one network, so stores double as warehouses for online orders."
+      },
+      {
+        "term": "Basket",
+        "meaning": "What a shopper buys in one trip. Staples pull shoppers in often; higher-margin general merchandise fills the basket."
+      },
+      {
+        "term": "Tariff reinvestment",
+        "meaning": "Using refunded import duties to cut shelf prices or fund wages and charity rather than keeping them as profit."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Traffic and market share",
+        "how": "Stores have high fixed costs, so extra visits spread rent and labour thinly and lift margins. Price perception decides who wins traffic when budgets are tight."
+      },
+      {
+        "name": "Mix and gross margin",
+        "how": "Groceries and fuel earn thin margins; general merchandise, private label, pharmacy and advertising earn more. A shift toward food lowers margin unless offset by higher-margin income."
+      },
+      {
+        "name": "Wage and labour costs",
+        "how": "Labour is the largest store cost. Wage rises or tight labour markets raise operating expenses, and productivity tools such as automation offset them."
+      },
+      {
+        "name": "Tariffs and import costs",
+        "how": "Imported general merchandise costs more when tariffs rise, forcing price increases or margin cuts. Refunds produce one-time profit gains."
+      },
+      {
+        "name": "Low-income consumer health",
+        "how": "Dollar stores and Walmart serve households that feel inflation, rate rises and benefit cuts first, so their sales respond to employment and food assistance changes."
+      },
+      {
+        "name": "Membership and advertising income",
+        "how": "Fees and ad revenue add high-margin profit that grows faster than sales, lifting operating margin over time."
+      },
+      {
+        "name": "Shrink and inventory",
+        "how": "Theft, damage and markdowns cut gross margin; better inventory control raises it."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes mainly from merchandise sales, plus membership fees, advertising and services. Walmart's FY26 net sales were $706.4B [1]. Costco earned $5.9B of membership fees in fiscal 2026 on $297.2B of net sales, about 2% of revenue but about half of operating income (our calculation: $5.907B against $11.685B) [7].",
+      "Customers are mass-market households buying staples, with different slices by format. Dollar General and Dollar Tree target lower-income and rural shoppers, Costco members skew higher income, and Walmart serves both. Walmart cites e-commerce growth of 23% in the US, so it also serves online shoppers [12].",
+      "The largest cost is the goods themselves, then store labour and occupancy. Dollar General's gross margin was 30.6% and SG&A 26.3% of sales in Q3 2026 [4]. Costco's merchandise margin is about 11% of sales (calculated from the release) and SG&A about 9% [7].",
+      "Pricing power is weak per item because shoppers compare prices, but scale gives buying power over suppliers and lets retailers hold margins. Costco's membership fee creates pricing room, and tariffs test pass-through: Dollar Tree booked $103M of tariff-related reinvestment costs in Q3 [5].",
+      "Major assets are stores, distribution centres and inventory; liabilities are payables to suppliers, leases and debt. Dollar General's long-term obligations were $4.56B and inventory $6.7B at cost [4]. Target held $16.1B of inventory, about 8% above a year earlier [3].",
+      "The model is moderately capital intensive. Target expects $5B to $6B of capex in 2027 [3]. Dollar General expects about $1.5B in fiscal 2026 [4]. Growth needs new stores, distribution and technology spending, but sales per dollar of assets are high."
+    ],
+    "overview": [
+      "We found no single sourced market size for the sub-industry. The largest companies show the scale: Walmart's fiscal 2026 net sales were $706.4B [1], Costco's $297.2B [2], and Target's Q3 2026 sales alone $27.1B [3]. Growth is rising roughly in line with nominal consumer spending, with Walmart guiding 4.9% to 5.2% for FY27 [1].",
+      "The main segments are supercenters (Walmart U.S., Target), warehouse clubs (Costco, Sam's Club, BJ's) and dollar and small-box stores (Dollar General with 21,220 stores, Dollar Tree with 9,511) [4][5]. Costco has 939 warehouses worldwide, 647 in the US [2].",
+      "Value chain position: these retailers buy from consumer goods makers and importers and sell to households. Their scale reverses the usual power balance with suppliers, and they increasingly sell advertising to those suppliers, with Walmart's US advertising up 37% in Q3 [1].",
+      "The industry has evolved from stores alone to omnichannel networks. Costco's digitally enabled sales exceeded $33B in fiscal 2026, growing more than 20% [2], and Walmart's US e-commerce contributed about 530 bps of its 2.9% comp [12]. Dollar Tree has converted about 7,400 stores to a multi-price format [5].",
+      "Sales are concentrated in the US, though Walmart International reported net sales of $35.9B in Q3 [12] and Dollar General is expanding in Mexico [4]. Dollar General plans about 450 new US stores in fiscal 2027 [4]."
+    ],
+    "competition": [
+      "A handful of national players dominate: Walmart, Costco, Target, Dollar General and Dollar Tree, plus BJ's and Sam's Club. Beyond the sub-industry, grocers, Amazon and Aldi compete for the same baskets. We could not find a complete count of competitors.",
+      "Walmart is the leader by sales and by consumer packaged goods share. Costco holds second place in CPG per Numerator, with Amazon, including Whole Foods, now 0.1 points behind (data for the 12 months to mid-2026) [11]. Absolute share levels were not available in the opened source.",
+      "The group is consolidated at the top but fragmented locally. A few chains hold large national shares, while rural and urban markets contain many independent grocers and regional chains. Dollar stores rely on density: Dollar General had 21,220 stores in Q3 [4].",
+      "Barriers to entry are substantial: scale in purchasing, logistics and real estate, plus capital for stores and technology. Costco's membership base and 939 warehouses, and Dollar General's 21,220 stores, take years and billions to match [2][4].",
+      "Economies of scale are the core moat: purchasing, distribution and advertising all spread over large volumes. Walmart's advertising grew 25% globally, which only a large reach supports [1].",
+      "Products are largely commoditized, so differentiation comes from price, assortment, convenience and private label. Costco's Kirkland Signature and Walmart's Great Value are examples, as is Dollar Tree's multi-price format with about 7,400 stores converted [5].",
+      "Bargaining power sits mostly with the big retailers over suppliers, but customers can switch easily because switching costs are low. Costco offsets this with fees: its paid-member loyalty gives it more power over its customers than other formats have [7]."
+    ],
+    "drivers": [
+      "Revenue growth comes from comps (traffic plus ticket), new stores, and new income lines. Walmart U.S. comps rose 2.9% on transactions up 1.5% and ticket up 1.4% in Q3, while Dollar General's 3.1% comp split 1.4% traffic and 1.6% ticket [12][4].",
+      "Operating margin depends on gross margin mix, labour productivity and operating leverage. Walmart's gross profit rate rose 28 bps in Q3, but operating expenses deleveraged 45 bps because of depreciation and higher claims costs [1].",
+      "Key cost variables are wages, freight, shrink and depreciation. Dollar General cited higher transportation costs and markdowns, while lower damages helped gross margin [4]. Walmart cited depreciation and claims [1].",
+      "Interest rates matter mainly through the shopper and through borrowing costs for leases and expansion. The Fed raised rates in September and held in October with two dissents favouring another increase, so financing and household budgets are tightening [9]. Debt is modest for most large players.",
+      "Inflation, unemployment and GDP matter: September CPI was 3.7% [9], and Sam's Club's LIFO charge shows inflation reaching margins [12]. Fuel prices swing revenue, as Costco's gasoline comps rose over 30% in fiscal 2026 [2]. We could not source a commodity sensitivity table.",
+      "The group is mostly defensive, with demand for staples steady in downturns and trade-down benefiting the group. Costco's U.S. comp ex fuel was 6.6% for fiscal 2026 [2]. General merchandise and discretionary categories make Target more cyclical, though its Q3 comp was +5.6% [3]."
+    ],
+    "financials": [
+      "Growth is steady single to low double digits. Walmart guides FY27 net sales up 4.9% to 5.2% and adjusted operating income up 8% to 8.6% in constant currency [1]. Costco's fiscal 2026 net income rose about 14% (our calculation from $9.226B versus $8.099B) [7].",
+      "Gross margins are low and operating margins thin. Damodaran's January 2026 data show Retail (General) at 33.2% gross and 8.2% operating margin, and Retail (Grocery and Food) at 26.3% and 2.6% [13]. Walmart's FY26 adjusted operating margin was about 4.4% and Costco's FY26 3.9% (our calculations) [1][7].",
+      "Returns are solid. Damodaran puts Retail (General) ROE at 26.1% and Retail (Grocery and Food) at 12.9% against the total market's 17.2% as of January 2026 [14]. The page we opened did not report ROIC, so we do not quote it.",
+      "Leverage is moderate. Damodaran's market debt to capital is 7.5% for Retail (General) and 33.7% for Retail (Grocery and Food), while book debt to capital is 36.9% and 66.7% [15]. Dollar General carries $4.56B of long-term obligations [4].",
+      "Free cash flow is solid but absorbs heavy reinvestment. Costco ended fiscal 2026 with $20.2B of cash, up from $14.2B [7]. We did not find a sourced free cash flow figure for the group.",
+      "Capex is meaningful: Damodaran shows capex at 191% of depreciation for Retail (General), versus a negative net figure for grocery and food [16]. Target guides to $5B to $6B for 2027 [3].",
+      "Valuation multiples are high for the leaders: Damodaran's January 2026 EV/EBITDA is 17.4x for Retail (General) and 8.9x for grocery and food, and forward P/E 24.0x and 14.3x [17][18]. Walmart's recent forward P/E is about 43x and Costco's 48x [6]."
+    ],
+    "risks": [
+      "Regulation and legislation matter: tariff policy, SNAP cuts and drug-pricing rules all move results. Walmart's pharmacy sales faced about 70 bps of deflation from maximum fair price rules [1], and SNAP lost roughly 2 million households in 2026 [10]. Refunds of earlier tariffs are one-time, as Target's $301M Q3 pretax benefit shows [3].",
+      "Technology and AI cut both ways. E-commerce grew 23% at Walmart U.S. [12] and Amazon is gaining CPG share [11], which pushes incumbents to invest in automation and delivery. We found no sourced estimate of AI's effect on margins.",
+      "Demographics bring a growing cohort of older, price-sensitive consumers and slower household formation. We did not find a sourced figure; low-income households tied to benefits are the most exposed to policy shifts [10].",
+      "Consumer behaviour is shifting toward trade-down, bulk and online. Costco's paid-member base and U.S. comp ex fuel of 7.2% in Q4 show it capturing this shift [2], while healthy-food mixes are rising among SNAP households [10].",
+      "New competitors and models are mainly Amazon and online grocers: Amazon's CPG share rose about one point in a year, with the largest food and beverage gain of any retailer [11]. Dollar Tree's multi-price format is one response [5].",
+      "Geopolitics and supply chains matter through imported general merchandise. Dollar Tree booked $103M of Q3 tariff reinvestment costs [5]. Target's gross margin gain included about 1.1 points of tariff refunds [3], which hides underlying tariff costs.",
+      "Substitutes include traditional grocers, discount grocers and online sellers. Amazon, with Whole Foods, trails Costco by only 0.1 points of CPG share per Numerator [11]. We found no sourced share data for Aldi or restaurants as substitutes for food at home."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Advertising and membership income are growing faster than sales, with Walmart's global advertising up 25% in Q3 and membership fees up 17% [1].",
+        "Share gains from trade-down: Walmart added 0.2 points of CPG share and Costco 0.46 points in the year to mid-2026 [11].",
+        "Store growth: Dollar General plans about 450 new US stores in fiscal 2027 [4].",
+        "E-commerce and delivery lift sales without stores: Costco's digital sales exceeded $33B [2]."
+      ],
+      "threats": [
+        "Tariff and benefit-policy shifts: SNAP participation is down about 2 million households and EBT spending about $10B in 2026 [10].",
+        "Amazon's push into staples, with the largest food and beverage share gain of any retailer in the year to mid-2026 [11].",
+        "Margin pressure as tariff refunds fade and labour, depreciation and claims costs rise [1][3].",
+        "Valuation de-rating risk with Walmart at about 43x forward earnings versus a 26x ten-year average [6]."
+      ],
+      "assessment": "Over three to five years we think scale leaders keep gaining share because they can fund price, delivery and advertising at once, and the sub-industry's earnings should grow roughly high single digits if comps stay near 3% to 6% and margins hold [1][3]. The main risks are policy-driven pressure on lower-income customers [10], Amazon's grocery push [11] and a de-rating from very high multiples [6]. Dollar stores have the most to prove: Dollar Tree's margin fell in Q3 and Dollar General's operating margin is 4.28% [5][4]. Refund gains will not repeat, so underlying growth will matter more."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The staples merchandise group sits late in a cycle where inflation is high and rates are rising. The Fed held rates at about 3.9% on 28 October with two dissents in favour of a hike; September CPI was 3.7%, and the previous month brought the first rate rise in three years [9]. Markets had priced nearly 85% odds of another quarter-point rise at the 8 to 9 December meeting, but we could not find the decision itself [9].",
+        "For this group the effect is mixed. Defensive demand and trade-down help, and traffic is strong: Target's comp traffic rose 5.0%, Dollar Tree's 3.8% and Dollar General's 1.4% [3][5][4]. But inflation pressures lower-income shoppers and costs, and Sam's Club operating income fell 15.8% partly on an inflation-related LIFO charge [12]. Fuel also matters: Costco's gasoline comps rose over 30% in fiscal 2026 [2].",
+        "Fiscal and trade policy add noise. Retailers recognised tariff refunds this year, including Target's $301M pretax in Q3 and Dollar General's roughly $0.25 per share in Q2 [3][4]. We could not source a view on currency effects beyond Walmart's constant-currency guidance of 4.9% to 5.2% net sales growth [1]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Demand for staples is steady and grows with population and nominal spending. We found no single sourced market size for the sub-industry. The leaders' growth rates are the best guide: Walmart's Q3 revenue rose 5.2% [1], Costco's fiscal 2026 net sales rose 10.1% [2], Dollar General's Q3 sales 4.5% [4] and Dollar Tree's revenue 6.9% [5].",
+        "Secular drivers are channel shift and share gains. Costco's digitally enabled sales exceeded $33B and grew over 20% [2], Walmart's US e-commerce grew 23% [12], and Numerator data show Amazon, Costco and Walmart all gaining CPG share in the year to mid-2026 [11]. Health-care spending is another driver, with Costco pharmacy sales up nearly 20% [2].",
+        "Cyclicality is low but not zero. Food assistance is a swing factor: Circana says SNAP lost roughly 2 million households and about $10B of EBT spending compared with 2025, with restrictions on soda and candy in waiver states [10]. Demographics matter little at group level; the question is mostly income. Elasticity is low for food and higher for general merchandise, which makes Target more cyclical than its peers. Long-term prospects rest on share capture rather than market growth."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Using Porter's five forces, rivalry is intense but rational: price perception drives share, and the leaders keep investing. Walmart said it was gaining market share in Q3 [1]. Costco holds second place in CPG per Numerator, with Amazon 0.1 points behind [11].",
+        "Supplier power is low because retailers are the buyers of record for huge volumes. Buyer power is moderate: shoppers switch easily and compare prices, though Costco's 6.6% US comp ex fuel in fiscal 2026 and membership fees show how fees create loyalty [2][7]. The threat of new entrants is low in stores, given purchasing and logistics scale, but the threat of substitutes is higher from online and grocery channels, with Amazon's CPG share up about one point in a year [11].",
+        "Pricing power is limited item by item, but moats are real: scale buying, membership (Costco's $5.9B of fee income), private label and now retail media, with Walmart's advertising up 25% [7][1]. Concentration is high at the top and fragmented locally. Dollar General's 21,220 stores and Dollar Tree's 9,511 give them density that competitors cannot easily copy [4][5]. We could not source exact market shares beyond the relative Numerator data."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Policy is the biggest outside variable. Retailers booked tariff refunds in 2026, with Target at about $1.3B pretax year to date and $2.14 of EPS in its guidance, and Costco citing a $0.15 benefit [3][7]. Dollar Tree is reinvesting refunds in price and wages, which cost it $0.42 of Q3 EPS [5]. The policy path remains uncertain, and we found no sourced forecast of future tariff rates.",
+        "Food assistance and health policy matter too. SNAP participation and spending are falling, with 23 states approved for food-choice waivers although a federal court blocked five in June [10]. Drug pricing rules created about 70 bps of headwind for Walmart's health and wellness sales [1].",
+        "Technology is mostly an opportunity for the leaders: e-commerce, delivery and advertising. Walmart's US e-commerce rose 23% and added about 530 bps to its comp [12]. Dollar Tree has moved about 7,400 stores to multi-price formats [5]. The risk is that Amazon uses the same tools against them [11]. Environmental and labour factors, such as wages and claims costs, show up in operating expense [1]; we found no sourced data on regulatory costs from labour law or environmental rules."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Margins are thin and mix-driven. Damodaran's January 2026 data show gross margin of 33.2% and operating margin of 8.2% for Retail (General), and 26.3% and 2.6% for Retail (Grocery and Food), against 14.4% for the total market [13]. The leaders' own numbers sit between: Walmart's FY26 adjusted operating margin was about 4.4% and Costco's 3.9% (our calculations) [1][7], while Dollar General earned 4.28% in Q3 [4].",
+        "Operating leverage is real: Walmart's FY27 guidance has adjusted operating income growing 8% to 8.6% against sales up 4.9% to 5.2% [1]. But it can reverse, as Walmart's operating expenses deleveraged 45 bps in Q3 and Dollar Tree's operating margin fell 110 bps [1][5]. Costco's fiscal 2026 operating income rose to $11.685B from $10.383B [7].",
+        "Returns are good: Damodaran puts ROE at 26.1% for Retail (General) and 12.9% for grocery and food [14]. Capital intensity is above the market's, with capex at 191% of depreciation for Retail (General) [16]. Free cash flow is solid; Costco's cash rose to $20.2B [7]. Leverage is modest, with market debt to capital of 7.5% for Retail (General) [15]. We could not source ROIC."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Earnings are growing, but reported results are inflated by refunds. Walmart's Q3 adjusted EPS was $0.65, and it raised FY27 adjusted EPS guidance to $2.84 to $2.89 from $2.80 to $2.87 [1]. Target raised 2026 EPS guidance to $10.65 to $11.40, including about $2.14 from tariff refunds [3]. Dollar General now sees $7.90 to $8.00 including about $0.25 of refunds [4], and Dollar Tree $8.05 to $8.25 including about $0.65 [5].",
+        "Excluding refunds the picture is steady rather than dramatic: Target's Q3 adjusted EPS would have risen about 21% [3], while Dollar Tree's adjusted EPS fell 4.1% [5]. Costco's Q4 EPS was $6.75 against $5.87 [7]. FactSet's S&P 500 estimates call for Q4 2026 earnings growth of 29.5% and CY2027 growth of 16.5% [8]; we could not find sector-specific staples consensus figures in the source we opened.",
+        "Our read is that consensus for the leaders already assumes about 11% annual EPS growth for Walmart through January 2029, from $2.64 to $3.61 [6]. That depends on margin expansion from advertising and membership, and on a consumer who holds up. Where we differ from the headline is on quality: with refunds fading, we would anchor on comps and operating margin, not on reported EPS."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "The group trades at a premium to the market. FactSet shows the Consumer Staples sector at a forward 12-month P/E of 23.5 against 17.5 for the S&P 500, which is below its own 10-year average of 19.1 [8]. These are sector figures that include food and beverage makers, not just the retailers; FactSet's page did not give a sector 10-year average.",
+        "The retail leaders are priced well above that. TIKR puts Walmart at about 43x forward earnings against a ten-year average of 26x, and Costco at about 48x against 37x, as of 30 November 2026 [6]. Damodaran's January 2026 dataset had Retail (General) at 24.0x forward earnings and 17.4x EV/EBITDA, and grocery and food at 14.3x and 8.9x [18][17].",
+        "In our view the multiples price in Walmart's roughly 11% a year earnings growth and Costco's membership stability [6]. The sector has the smallest upside to analysts' target price among sectors (+6.9%) and the lowest share of Buy ratings (48%) [8], which suggests the market sees the valuation as full. We did not find a sourced free cash flow yield for the group."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Relative performance data for the sub-industry were not available in the sources we opened. FactSet notes that analysts' targets imply only 6.9% upside for the Consumer Staples sector, the smallest of the eleven sectors, and the sector has the lowest share of Buy ratings at 48% [8]. Those are sector figures that include food and beverage makers. For the S&P 500, the forward EPS estimate rose 4.8% since 30 September while the index fell 3.2% [8].",
+        "We could not find ETF flow, short interest, breadth or price-momentum data for this sub-industry in sources we opened, and we do not estimate them. The one positioning clue is valuation: with Walmart at about 43x and Costco at about 48x forward earnings, well above their ten-year averages [6], the leaders are priced as high-quality compounders.",
+        "Our read, which is judgement and not measured fund data, is that the dollar-store group is the more contested part of the sub-industry, given Dollar Tree's Q3 adjusted EPS decline of 4.1% and Dollar General's modest guidance change [5][4]. Momentum will likely follow comps and the fate of tariff refunds more than rates."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Walmart raises full-year outlook after strong third-quarter sales, ecommerce growth",
+      "publisher": "Supermarket News",
+      "date": "2026-11-19",
+      "url": "https://www.supermarketnews.com/finance/walmart-raises-full-year-outlook-after-strong-third-quarter-sales-ecommerce-growth"
+    },
+    {
+      "n": 2,
+      "title": "Costco earnings, fourth quarter 2026",
+      "publisher": "Grocery Dive",
+      "date": "2026-09-29",
+      "url": "https://www.grocerydive.com/news/costco-earnings-fourth-quarter-2026-food-grocery/831617/"
+    },
+    {
+      "n": 3,
+      "title": "Target Corporation reports third quarter earnings",
+      "publisher": "Target Corporation",
+      "date": "2026-11-18",
+      "url": "https://corporate.target.com/press/releases/2026/11/target-corporation-reports-third-quarter-earnings"
+    },
+    {
+      "n": 4,
+      "title": "Dollar General Corporation reports third quarter 2026 results (Form 8-K, Exhibit 99)",
+      "publisher": "Dollar General / SEC",
+      "date": "2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000029534/000110465926134075/tm2630604d1_ex99.htm"
+    },
+    {
+      "n": 5,
+      "title": "Dollar Tree, Inc. reports third quarter results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Dollar Tree / SEC",
+      "date": "2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000935703/000093570326000136/ex991q3-26earningspressrel.htm"
+    },
+    {
+      "n": 6,
+      "title": "Is the real bubble in Walmart and Costco? They trade at more than 3x Alphabet's multiple",
+      "publisher": "TIKR",
+      "date": "2026-11-30",
+      "url": "https://www.tikr.com/blog/is-the-real-bubble-in-walmart-and-costco-they-trade-at-more-than-3x-alphabets-multiple"
+    },
+    {
+      "n": 7,
+      "title": "Costco Wholesale Corporation reports fourth quarter and fiscal year 2026 operating results",
+      "publisher": "Costco Wholesale (via Finviz)",
+      "date": "2026-09-24",
+      "url": "https://finviz.com/news/395411/costco-wholesale-corporation-reports-fourth-quarter-and-fiscal-year-2026-operating-results"
+    },
+    {
+      "n": 8,
+      "title": "FactSet Earnings Insight, 4 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-04",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+    },
+    {
+      "n": 9,
+      "title": "Federal Reserve keeps interest rates unchanged ahead of midterms despite elevated inflation",
+      "publisher": "AZ Family",
+      "date": "2026-10-28",
+      "url": "https://www.azfamily.com/2026/10/28/federal-reserve-keeps-interest-rates-unchanged-ahead-midterms-despite-elevated-inflation/"
+    },
+    {
+      "n": 10,
+      "title": "Retailers adapt as SNAP participation and spending decline (Circana)",
+      "publisher": "FoodNavigator-USA",
+      "date": "2026-07-24",
+      "url": "https://www.foodnavigator.com/Article/2026/07/24/retailers-adapt-as-snap-participation-and-spending-decline/"
+    },
+    {
+      "n": 11,
+      "title": "Amazon is closing in on No. 2 spot in CPG share (Numerator data)",
+      "publisher": "Supermarket News",
+      "date": "2026-07-29",
+      "url": "https://www.supermarketnews.com/grocery-trends-data/amazon-is-closing-in-on-no-2-spot-in-cpg-share"
+    },
+    {
+      "n": 12,
+      "title": "Walmart U.S. comps rise 2.9% in Q3 as e-commerce grows 23%",
+      "publisher": "The Shelby Report",
+      "date": "2026-11-19",
+      "url": "https://theshelbyreport.com/2026/11/19/walmart-u-s-comps-rise-2-9-in-q3-as-e-commerce-grows-23/"
+    },
+    {
+      "n": 13,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 14,
+      "title": "Return on equity by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 15,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 16,
+      "title": "Capital expenditures by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html"
+    },
+    {
+      "n": 17,
+      "title": "EV/EBITDA multiples by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 18,
+      "title": "PE ratios by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    }
+  ]
+}

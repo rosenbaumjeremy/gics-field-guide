@@ -1,0 +1,459 @@
+{
+ "code": "30201030",
+ "added": "2026-12-09",
+ "asOf": "2026-12-07",
+ "summary": "Soft drinks are a defensive, cash-rich group that is growing through price, energy drinks and emerging markets rather than soda volume. Coca-Cola grew Q3 organic revenue 7% and raised 2026 comparable EPS growth to at least 11% [1][2]. Monster's Q3 sales rose 16.7% but gross margin fell to 54.7% on aluminum and freight [3]. PepsiCo cut its 2026 core EPS outlook to growth of 2.5% to 3.5% [4]. Staples trade at 23.3x forward earnings, the highest sector multiple after Consumer Discretionary, and analysts see the least price upside there [5].",
+ "metrics": [
+  {
+   "label": "Coca-Cola Q3 2026 organic revenue growth",
+   "value": "+7%",
+   "context": "Unit case volume +5%, price/mix +1%; comparable operating margin 32.9%; quarter ended 2 Oct 2026",
+   "source": 1
+  },
+  {
+   "label": "Coca-Cola 2026 comparable EPS growth guidance",
+   "value": "At least 11%",
+   "context": "Includes about a 3% currency tailwind; free cash flow at least $13.0B; raised 27 Oct 2026",
+   "source": 2
+  },
+  {
+   "label": "PepsiCo Q3 2026 organic revenue growth",
+   "value": "+3.1%",
+   "context": "Core EPS $2.34, +2%; 2026 core EPS growth guided to 2.5% to 3.5%; reported 8 Oct 2026",
+   "source": 4
+  },
+  {
+   "label": "Monster Q3 2026 net sales",
+   "value": "$2.56B",
+   "context": "Up 16.7%; gross margin 54.7% vs 55.7%; operating income $718.7M, +6.4%",
+   "source": 3
+  },
+  {
+   "label": "Celsius Q3 2026 revenue",
+   "value": "$847.2M",
+   "context": "Alani Nu $410.1M, Rockstar $80.3M; gross margin 46.8%, down 450 bp; adjusted EBITDA $198.6M",
+   "source": 6
+  },
+  {
+   "label": "Damodaran Beverage (Soft) operating margin",
+   "value": "21.0%",
+   "context": "27 US firms, January 2026; gross margin 54.7%, ROE 30.9%",
+   "source": 7
+  },
+  {
+   "label": "Consumer Staples forward P/E (S&P 500 sector)",
+   "value": "23.3x",
+   "context": "S&P 500 at 17.1x vs 10-year average 19.1x; FactSet, 20 Nov 2026",
+   "source": 5
+  },
+  {
+   "label": "XLP year-to-date NAV return",
+   "value": "19.67%",
+   "context": "To 30 Nov 2026; net assets $16.1B at 7 Dec 2026; Coca-Cola 7.36% of the fund",
+   "source": 8
+  }
+ ],
+ "watch": [
+  "Keurig Dr Pepper still plans to separate its beverage and coffee businesses, but its release gives no timeline and legacy EPS growth guidance fell to 3% to 5% [9].",
+  "Aluminum can costs are the common pressure point: Monster expects them to rise modestly through at least Q1 2027, and the Midwest Premium passed $1 per pound in early 2026 [3][10].",
+  "Coca-Cola will give 2027 guidance with its Q4 report, and PepsiCo's North America beverage volume was flat in Q3 [2][4].",
+  "State SNAP soda restrictions keep spreading, with four more states starting 1 Nov 2026 and a court having vacated waivers in five others [11].",
+  "GLP-1 use is rising, with about 18% of US adults on a drug in FTI's spring 2026 survey, and soft drinks show among the sharpest spending declines [12]."
+ ],
+ "bellwethers": [
+  "Coca-Cola",
+  "PepsiCo",
+  "Monster Beverage",
+  "Keurig Dr Pepper",
+  "Celsius Holdings",
+  "Coca-Cola Europacific Partners",
+  "Coca-Cola FEMSA",
+  "Primo Brands"
+ ],
+ "basics": {
+  "intro": "These companies make and sell non-alcoholic drinks: soda, energy drinks, bottled water, juice, sports drinks and ready-to-drink tea and coffee. The big brand owners often sell concentrate or syrup to bottlers, which add water and sweetener, package the drink and deliver it to shops and restaurants. Others, like Monster and Celsius, use contract canners and distributors. GICS also places the bottlers here. Packaged snacks sit in Packaged Foods, alcoholic drinks in Brewers, Distillers and Wineries, and retailers in Consumer Staples Distribution.",
+  "products": [
+   {
+    "name": "Carbonated soft drinks",
+    "what": "Sparkling drinks sold in cans, bottles and fountain machines. This is the largest and most profitable category for the big brand owners.",
+    "examples": "Coca-Cola, Pepsi, Dr Pepper, Sprite, Fanta"
+   },
+   {
+    "name": "Energy drinks",
+    "what": "Caffeinated drinks sold at a premium price, bought mostly by younger consumers and at convenience stores. It is the fastest-growing part of the group.",
+    "examples": "Monster, Celsius, Alani Nu, Rockstar, Red Bull (private)"
+   },
+   {
+    "name": "Bottled water and enhanced water",
+    "what": "Still, sparkling and flavored water, sold in single-serve bottles or home-delivery formats.",
+    "examples": "Dasani, Aquafina, smartwater, Poland Spring"
+   },
+   {
+    "name": "Sports drinks, tea and coffee RTD",
+    "what": "Ready-to-drink hydration, tea and coffee products, usually sold through the same bottler networks.",
+    "examples": "Gatorade, Powerade, Lipton, Costa, Core"
+   },
+   {
+    "name": "Juice and dairy alternatives",
+    "what": "Packaged juices, value-added dairy and plant-based drinks, usually lower-margin and more exposed to ingredient costs.",
+    "examples": "Minute Maid, Simply, Tropicana"
+   },
+   {
+    "name": "Bottling and distribution",
+    "what": "Companies that buy concentrate, make the finished drink and deliver it to retailers, earning lower margins on higher revenue.",
+    "examples": "Coca-Cola Europacific Partners, Coca-Cola FEMSA, PepsiCo's own bottling"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Concentrate model",
+    "meaning": "The brand owner sells syrup or concentrate to bottlers and keeps the brand, marketing and high margins, while the bottler carries the factories and trucks. It is why Coca-Cola's margins look unlike a manufacturer's."
+   },
+   {
+    "term": "Unit case volume",
+    "meaning": "A measure of finished drinks consumers buy, in 192-ounce cases. It tracks end demand, whereas concentrate sales track what the brand owner ships to bottlers."
+   },
+   {
+    "term": "Organic revenue",
+    "meaning": "Revenue growth excluding currency moves, acquisitions and disposals. Analysts use it to see underlying demand."
+   },
+   {
+    "term": "Price/mix",
+    "meaning": "The part of growth from higher prices and a shift toward pricier products or pack sizes, rather than more units sold."
+   },
+   {
+    "term": "Direct store delivery (DSD)",
+    "meaning": "Bottler or distributor trucks stock shelves directly. It gives control over shelf space but costs more than warehouse delivery."
+   },
+   {
+    "term": "Bottler",
+    "meaning": "A company licensed to make, package and distribute a brand in a territory. Some are independent and listed, others are owned by the brand owner."
+   },
+   {
+    "term": "Refranchising",
+    "meaning": "A brand owner selling its bottling operations to independent partners to become lighter on assets and raise margins."
+   },
+   {
+    "term": "Fountain",
+    "meaning": "Drinks served from machines in restaurants, cinemas and similar sites. Syrup is sold in bulk, and volumes track traffic."
+   },
+   {
+    "term": "Commodity hedging",
+    "meaning": "Locking in future prices of inputs like aluminum, sugar and PET resin so cost spikes show up in profit later."
+   },
+   {
+    "term": "Sugar tax",
+    "meaning": "A levy on drinks with added sugar. It raises shelf prices and can push makers to reformulate with sweeteners."
+   },
+   {
+    "term": "Functional beverage",
+    "meaning": "A drink sold for a benefit such as energy, hydration, protein or gut health, usually at a higher price per ounce than plain soda."
+   },
+   {
+    "term": "Free cash flow conversion",
+    "meaning": "Free cash flow divided by net income. Stable drink brands convert high shares of profit to cash, which funds dividends and buybacks."
+   }
+  ],
+  "drivers": [
+   {
+    "name": "Pricing and mix",
+    "how": "Brand owners raise list prices and push premium or smaller packs. When it works, revenue grows faster than volume and margins hold, but if shoppers trade down, volume falls."
+   },
+   {
+    "name": "Input costs",
+    "how": "Aluminum, PET resin, sweeteners, freight and fuel make up much of the cost of goods. A spike cuts gross margin within a few quarters, unless hedged or passed on."
+   },
+   {
+    "name": "Emerging-market volume",
+    "how": "Rising incomes in markets such as India, Brazil and Southeast Asia lift per-capita consumption from low bases, giving volume growth that mature markets lack."
+   },
+   {
+    "name": "Health trends and regulation",
+    "how": "Sugar taxes, benefit restrictions and appetite-suppressing drugs reduce sugary soda use, so firms shift toward zero-sugar, energy and functional drinks."
+   },
+   {
+    "name": "Currency",
+    "how": "Most big brand owners earn the majority of sales outside the US, so a weak dollar lifts reported revenue and EPS, and a strong dollar cuts both."
+   },
+   {
+    "name": "Distribution and shelf control",
+    "how": "Winning more cooler space and distributor commitments lets a brand grow faster, as Celsius's move into PepsiCo's network shows."
+   }
+  ]
+ },
+ "fundamentals": {
+  "business": [
+   "Coca-Cola reports two lines of business: concentrate operations, which sell concentrates and syrups to bottlers, and finished product operations, which sell packaged drinks to retailers. Finished operations bring more revenue but lower gross margin [13]. PepsiCo, Monster and Celsius sell mostly finished drinks, and Keurig Dr Pepper has both beverage and coffee systems [4][3][6][9].",
+   "Customers are bottlers, distributors, wholesalers and retailers rather than drinkers directly. At Coca-Cola, one bottler accounted for 10% of 2025 revenue, and the five largest independent bottlers made up 44% of unit case volume [13]. Celsius's filing labels $547.4M of Q3 revenue as related-party, and its release credits PepsiCo's network for growth [6].",
+   "The principal costs are ingredients (sweeteners, concentrates), packaging (aluminum, PET, glass), freight and marketing. Coca-Cola names sucrose, HFCS and aluminum cans among its inputs and notes that aluminum cans come from a limited number of suppliers [13]. Monster's Q3 gross margin fell 100 bp on aluminum, geographic mix and freight, and distribution expense rose to 4.5% of sales from 3.8% [3].",
+   "Pricing power rests on brand strength and shelf control. Coca-Cola's Q3 price/mix was +1% overall but +7% in Latin America and -2% in Asia Pacific, so power varies by market [1]. Retailers can push back, and Coca-Cola flags that retailers may seek lower prices [13].",
+   "Main assets are brands, trademarks and distribution networks, plus plants and fleets at bottlers. Liabilities are mostly debt. Damodaran's January 2026 dataset for 27 US soft-drink firms shows book debt at 57.2% of capital but only 16.3% on market values, which reflects how highly brands are valued [14].",
+   "The brand-owner model is asset-light and the bottler model is capital-intensive. Coca-Cola guides to about $2.2B of 2026 capital spending against at least $15.2B of operating cash flow [2], while PepsiCo guides capex below 5% of net revenue [4]."
+  ],
+  "overview": [
+   "Euromonitor valued the global soft drinks market at $1.1 trillion in 2024, up 21% in value over 2019 to 2024, with litre volume up only about 3% over the period. Bottled water alone was $322B [15]. Estimates vary widely with definition, so we treat this as a retail-value estimate rather than the industry's revenue.",
+   "Segments include carbonated soft drinks, bottled water, energy and sports drinks, juice, and ready-to-drink tea and coffee. In the US in 2025, energy drink volume rose 9.7% and water 1.3%, while carbonated soft drinks slipped 0.1% [16]. Euromonitor reports global energy and powder drinks grew 8% in value in 2024 [15].",
+   "The brand owner sits between ingredient and packaging suppliers (sweeteners, aluminum, resin) and bottlers, distributors and retailers. Coca-Cola's bottler network moves its concentrate to more than 200 countries and territories [13].",
+   "The industry has moved from simple soda toward diet, zero-sugar and functional drinks. Euromonitor reports reduced-sugar carbonated drinks grew 7% in value globally in 2024 [15], and Coca-Cola says sparkling soft drinks were 69% of its unit case volume in 2025 [13].",
+   "Sales are spread globally but concentrated by brand. In 2025, Coca-Cola's US volume was 16% of its worldwide unit cases, and Mexico, China, Brazil and India together were 33% [13]. Monster's and Celsius's results are weighted to the US, with Celsius North America revenue $806.2M of $847.2M in Q3 [6]."
+  ],
+  "competition": [
+   "A handful of global players dominate branded sales, with Coca-Cola, PepsiCo, Keurig Dr Pepper and Monster the largest listed names, while Celsius is the fast-growing challenger [1][4][9][3][6]. Bottlers and private labels add many more regional competitors.",
+   "Coca-Cola's trademark products account for 2.2 billion of an estimated 65 billion beverage servings consumed worldwide each day, which is about 3.4% by our calculation [13]. We did not find a verified company-level US carbonated share for PepsiCo and Keurig Dr Pepper, because that data sits behind Beverage Digest's paywall.",
+   "Concentration is high at the top but eroding. Euromonitor says the top five suppliers' global retail volume share fell from 29% in 2019 to 26% in 2024 as shoppers moved to local value brands and private labels [15].",
+   "Barriers to entry are brand awareness and distribution rather than plant cost. A newcomer can get a can filled by a contract packer, but winning cooler space is harder. Celsius's U.S. and Canadian growth has relied on PepsiCo's delivery network [6].",
+   "Economies of scale matter in buying aluminum and sweeteners, media spending and trucking routes. Coca-Cola's 33% operating margin at the brand-owner level contrasts with PepsiCo's 16.9% company-wide core margin, which includes lower-margin foods and bottling [1][4].",
+   "The product is partly commoditized (water, generic cola) and partly differentiated (Coca-Cola, Dr Pepper, Monster). Damodaran's Beverage (Soft) group has a 54.7% gross margin, which indicates substantial brand premium [7].",
+   "Retailers and bottlers hold bargaining power over price and shelf space. Coca-Cola's filing notes consolidation among retailers and the possibility that they demand lower prices, and that it depends on a limited number of packaging suppliers [13]."
+  ],
+  "drivers": [
+   "Revenue growth comes from volume, price/mix, currency and acquisitions. In Q3 2026 Coca-Cola's organic growth of 7% combined volume of +5% and price/mix of +1%, and reported growth also included currency [1]. PepsiCo's organic growth of 3.1% mixed international strength with flat North America beverages [4].",
+   "Operating margin depends on gross margin and marketing spend. Coca-Cola's comparable margin rose to 32.9% from 31.9% [1], while Celsius's gross margin fell 450 bp to 46.8% on aluminum, fuel and a higher mix of delivery sales [6].",
+   "Key cost variables are aluminum (including the US Midwest Premium, which passed $1 per pound in January 2026), PET resin, sweeteners, freight and fuel [10][3]. Section 232 duties of 50% on metal inputs were not rolled back as of March 2026 [10].",
+   "Interest rates matter mostly through valuation and refinancing rather than demand. We did not source a rate path for this brief. The high-debt names matter most: Keurig Dr Pepper's balance sheet carries JDE Peet's financing, though its release gives no leverage ratio [9].",
+   "Inflation lifts input costs but also allows price increases. US non-alcohol volume rose 0.5% in 2025 while retail dollars rose 3.8% [16]. Consumer demand is steady in downturns, but low-income shoppers trade down.",
+   "The group is mostly defensive with pockets of secular growth. FactSet's forward P/E of 23.3x for Consumer Staples reflects that status, yet analysts see only 6.7% target-price upside, the lowest of any sector [5]."
+  ],
+  "financials": [
+   "Growth is mid single digits for the big brand owners and double digits for energy. Coca-Cola's 2026 guidance is organic growth of at least 5% [2], PepsiCo's is about 3% [4], and Monster's nine-month sales rose 20.9% [3].",
+   "Damodaran's January 2026 data for 27 US soft-drink firms shows gross margin 54.7%, operating margin 21.0% and net margin 13.4% [7]. Coca-Cola's comparable Q3 operating margin of 32.9% [1] and Monster's calculated Q3 operating margin of about 28% (operating income $718.7M on $2.56B sales) sit above that group median [3].",
+   "Returns on equity are high because debt is used and brands carry little book value. Damodaran shows ROE of 30.9% for Beverage (Soft) in January 2026 [17]. The dataset page did not give ROIC for this group, so we do not quote one.",
+   "Leverage varies. Damodaran's group shows debt of 3.23x EBITDA [14]. Monster holds about $4.6B of cash and investments by our sum of its cash, short-term and long-term investments, with no debt mentioned in its release [3], while Celsius has $667.8M of long-term debt and large preferred stock [6].",
+   "Free cash flow is strong. Coca-Cola reported $11.4B of free cash flow for nine months [1] and guides to at least $13.0B for 2026 [2]. PepsiCo guides free cash flow conversion of at least 80% and plans $8.9B of shareholder returns [4].",
+   "Capital spending is moderate. PepsiCo guides capex below 5% of net revenue [4]; Coca-Cola's roughly $2.2B is a small fraction of its cash from operations [2].",
+   "Damodaran's January 2026 EV/EBITDA for the group was 16.9x on positive-EBITDA firms and 18.2x on all firms, below his 19.7x for the total market, and forward P/E was 23.7x against 27.7x for the market [18][19]."
+  ],
+  "risks": [
+   "Regulation is moving against sugar. WHO counts at least 116 countries taxing sugary drinks and says median tax is only about 2% of a soda's price, with calls to raise it [20]. In the US, SNAP restrictions on soda are spreading by state waiver, with a court vacating five states' waivers in June [11].",
+   "AI is a minor direct risk. It matters for demand forecasting and marketing, but we did not find a sourced estimate. The larger technology shift is retail and delivery platforms, which give retailers and distributors more data and power than brand owners [13].",
+   "Demographics and health trends are significant. FTI's spring 2026 survey found about 18% of US adults use a GLP-1 drug, up from about 14% in 2025, with soft drinks among the sharpest spending declines [12]. Growing emerging-market middle classes partly offset this [13].",
+   "Consumers are shifting from regular soda to zero-sugar, energy and functional drinks. US carbonated soft drink volume fell 0.1% in 2025 while energy rose 9.7% [16]. Retail volume matters less to brand owners than it does to bottlers.",
+   "New entrants are strongest in energy and wellness. Celsius's Alani Nu brand grew about 24% to $410.1M in Q3 and now exceeds its flagship Celsius brand, which fell 6% [6]. Private labels and local value brands are also taking share [15].",
+   "Supply chain and geopolitical risk centre on aluminum. The Midwest Premium passed $1 per pound, and the Aluminum Association flagged supply-chain effects from the Iran conflict for imports [10]. Currency also moves reported results, with Coca-Cola citing about a 3% EPS tailwind in 2026 [2].",
+   "Substitutes include tap and filtered water, coffee and tea, alcohol-free spirits and supplements. FTI says spending on water filtration and functional drinks is growing [12], and Euromonitor reports bottled water at $322B in 2024 [15]."
+  ],
+  "horizon": {
+   "opportunities": [
+    "Emerging markets still deliver volume growth: Coca-Cola's Q3 volume rose 6% in Latin America and Asia Pacific [1].",
+    "Energy drinks keep taking share, with US volume up 9.7% in 2025 and Monster's nine-month sales up 20.9% [16][3].",
+    "Zero-sugar and functional products can keep price/mix positive, as Euromonitor reports reduced-sugar carbonated drinks grew 7% in 2024 [15].",
+    "Strong free cash flow, with Coca-Cola guiding at least $13.0B for 2026, funds dividends, buybacks and acquisitions [2]."
+   ],
+   "threats": [
+    "Wider adoption of GLP-1 drugs could cut sugary drink use among a growing share of adults [12].",
+    "Sugar taxes and SNAP restrictions could extend from a few jurisdictions to many [20][11].",
+    "Aluminum and tariff-driven packaging costs could keep compressing gross margins for can-heavy brands [10][3].",
+    "Competition for cooler space and distributor loyalty is intensifying as energy brands consolidate behind large bottler networks [6]."
+   ],
+   "assessment": "Our read is that the group's earnings are resilient but growth is coming from fewer places. Coca-Cola and Monster show that pricing, emerging-market volume and energy-drink growth can still deliver high single-digit or better top-line growth [1][3], while PepsiCo's slower North America beverages and Keurig Dr Pepper's coffee weakness show how uneven it can be [4][9]. Health policy and GLP-1 adoption are the long-run threats to sugary soda, but diet, zero-sugar and functional lines give the leaders room to adapt [12][11]. Over three to five years we expect margins to depend more on packaging costs and mix than on volume, and valuations to stay sensitive to any slowdown in price/mix."
+  }
+ },
+ "sections": [
+  {
+   "id": "macro",
+   "paragraphs": [
+    "Soft drinks are a late-cycle defensive group, and this year's evidence is that pricing, currency and emerging-market volume are doing more of the work than US soda demand. Coca-Cola's Q3 organic revenue rose 7% with unit case volume up 5% and price/mix up 1%, and a weaker dollar added about 2 points to both EPS measures [1]. For the full year it guides to about a 3% currency tailwind to comparable EPS [2].",
+    "The consumer is not uniform. Coca-Cola's North America volume was flat in Q3 and PepsiCo's North America beverage organic revenue was roughly flat [1][4]. The US beverage market's volume fell 0.8% in 2025 while retail dollars rose 4.2%, a sign that growth is coming through price rather than units [16].",
+    "The broader market backdrop favours the group: FactSet shows Q3 S&P 500 earnings growth of 32.9% and the index's forward P/E at 17.1x, yet Consumer Staples trade at 23.3x [5]. We did not open a rate-path source for this brief, so we make no call on policy rates. Fiscal and trade policy matter more here through tariffs on aluminum, where Section 232 duties of 50% were not rolled back as of March 2026 [10]."
+   ]
+  },
+  {
+   "id": "demand",
+   "paragraphs": [
+    "The addressable market is large and mostly grows by value rather than volume. Euromonitor valued global soft drinks at $1.1 trillion in 2024, up 21% over five years while litre volume rose only about 3% [15]. Definitions differ widely among market-size reports, so we treat the figure as an order of magnitude.",
+    "Growth is concentrated in functional categories. Euromonitor reports energy drinks and powder concentrates grew 8% in value in 2024 and sports drinks 6% [15]. In the US in 2025, energy volume rose 9.7%, bottled water 1.3% and carbonated soft drinks fell 0.1% [16]. Monster's nine-month 2026 net sales rose 20.9% to $7.45B [3].",
+    "Demographics and health are the structural headwinds in mature markets. FTI's spring 2026 survey of 1,007 US adults found about 18% on a GLP-1 drug, up from about 14%, and soft drinks among the sharpest spending declines [12]. In emerging markets the picture is different: Coca-Cola's Q3 volume rose 6% in both Latin America and Asia Pacific [1]. Its 10-K shows that Mexico, China, Brazil and India account for 33% of unit case volume [13]."
+   ]
+  },
+  {
+   "id": "structure",
+   "paragraphs": [
+    "Rivalry is intense but between a few large brand houses. Coca-Cola, PepsiCo, Keurig Dr Pepper and Monster compete for shelf space, while energy challengers such as Celsius attach themselves to big delivery networks [1][4][9][3][6]. Euromonitor says the top five global suppliers' retail volume share fell from 29% to 26% over 2019 to 2024 [15].",
+    "Threat of entry is moderate. A new brand can be made by contract packers, but cooler space and bottler support are scarce. Celsius's Alani Nu growth came from wider distribution in PepsiCo's network, and its related-party revenue was $547.4M in Q3 [6]. Buyer power is meaningful: Coca-Cola warns retailers may demand lower prices and that one bottler is 10% of its revenue [13].",
+    "Supplier power sits with packaging. Coca-Cola says aluminum cans come from a limited number of suppliers [13], and Monster's Q3 gross margin fell to 54.7% from 55.7% on aluminum, mix and freight, partly offset by pricing [3]. Substitutes are water, coffee, tea and non-branded drinks. Damodaran's 54.7% industry gross margin shows brands still carry substantial pricing power [7]. The best moats are Coca-Cola's global bottler system and Monster's brand and distribution relationships, in our view."
+   ]
+  },
+  {
+   "id": "environment",
+   "paragraphs": [
+    "Regulation is the main political variable. WHO reported on 13 January 2026 that at least 116 countries tax sugary drinks, but the median tax is only about 2% of the price of a soda, and it urged governments to raise them [20]. In the US, soda restrictions in SNAP are spreading by USDA waiver: four more states began on 1 November 2026, and Circana data show soda spending per SNAP household fell 8% in waiver states in Q1 2026 [11].",
+    "The legal path is uncertain. A federal judge in June vacated the waivers in five states, though the ruling does not cover the others, and Kansas, Missouri and Wyoming are due to start in February 2027 [11]. Numerator estimated up to $830M of lost sales across targeted categories, including about $430M in soda [11].",
+    "Trade policy is the economic factor. The Midwest Premium for aluminum passed $1 per pound in late January 2026, and the Can Manufacturers Institute expects larger price increases than in 2025 [10]. Monster says aluminum costs should rise modestly through at least Q1 2027 [3]. On the social side, GLP-1 drugs are changing what people drink [12]. We found no sourced evidence in this research on AI's direct impact, so we leave it out."
+   ]
+  },
+  {
+   "id": "economics",
+   "paragraphs": [
+    "The economics are the best in consumer staples. Damodaran's January 2026 data for 27 US soft-drink firms show a 54.7% gross margin, 21.0% operating margin, 13.4% net margin and 30.9% ROE [7][17]. Debt is 3.23x EBITDA, and book debt is 57.2% of capital versus 16.3% on market values [14].",
+    "The bellwethers differ. Coca-Cola's Q3 comparable operating margin was 32.9%, up from 31.9% [1]. PepsiCo's company core operating margin was 16.9%, down 35 bp, with Foods and bottling mixed in [4]. Monster's gross margin fell to 54.7% and operating income grew 6.4% on 16.7% sales growth, which shows operating deleverage from aluminum, freight and distribution costs [3]. Celsius's gross margin fell 450 bp to 46.8% and adjusted EBITDA fell 3% to $198.6M on revenue up about 17% [6].",
+    "Cash conversion is strong. Coca-Cola generated $11.4B of free cash flow in nine months [1] and guides to at least $13.0B for 2026 on about $2.2B of capex [2]. PepsiCo guides to at least 80% free cash flow conversion [4]. Keurig Dr Pepper's adjusted operating margin fell to 22.7% with JDE Peet's in the mix, since JDE's margin is 18.1% [9]."
+   ]
+  },
+  {
+   "id": "earnings",
+   "paragraphs": [
+    "Guidance this year divides the group. Coca-Cola raised 2026 guidance to organic growth of at least 5% and comparable EPS growth of at least 11%, with about 3 points from currency and a 1-point drag from acquisitions and disposals [2]. PepsiCo cut core EPS growth to 2.5% to 3.5% from a prior low end of 5% to 7%, though it raised organic revenue growth to about 3% [4].",
+    "Keurig Dr Pepper reaffirmed net sales of $25.9B to $26.4B and low-double-digit adjusted EPS growth, but legacy EPS growth is now 3% to 5% constant currency, reflecting revised US Coffee expectations. A $99M tariff refund also flattered Q3 operating income [9]. Monster had Q3 EPS of $0.29 (adjusted $0.30), up 7.8% [3]. Celsius gave no numeric guidance [6].",
+    "We could not obtain consensus EPS for the sub-industry itself, and FactSet's public report gives sector figures only for price targets and valuation, not Consumer Staples EPS growth [5]. Our read is that the market is paying for the Coca-Cola and energy-drink growth profile and that the near-term risk is margin, not volume: aluminum, tariffs and mix. We would watch whether Coca-Cola's 2027 guidance, due with Q4 results, assumes a similar currency tailwind [2]."
+   ]
+  },
+  {
+   "id": "valuation",
+   "paragraphs": [
+    "Staples are expensive against the market. FactSet's 20 November 2026 report shows a Consumer Staples forward P/E of 23.3x versus the S&P 500's 17.1x, which itself is below its 5-year average of 19.8x and 10-year average of 19.1x [5]. We do not have the sector's own 10-year average in the source.",
+    "Damodaran's January 2026 data for Beverage (Soft) show a forward P/E of 23.7x (market 27.7x), a PEG of 1.70 (market 1.90), EV/EBITDA of 16.9x on positive-EBITDA firms and 18.2x on all firms, against a market 19.7x [19][18]. His trailing P/E for the group was 37.1x, which is distorted by one-off items, so we lean on forward measures [19]. Those are January figures and prices have moved since.",
+    "The sector is priced for steady compounding rather than a recovery. FactSet's analysts see only 6.7% price upside for Consumer Staples, the smallest of any sector, and only 49% of ratings are Buy, the lowest [5]. Our read is that, against Coca-Cola's guidance for at least 11% EPS growth, much of which comes from currency [2], the multiple leaves less room for disappointment than the group's defensive reputation suggests."
+   ]
+  },
+  {
+   "id": "positioning",
+   "paragraphs": [
+    "Staples have outperformed in 2026. The Consumer Staples Select Sector SPDR (XLP) returned 19.67% year to date and 18.13% over one year on NAV to 30 November 2026, with net assets of $16.1B at 7 December 2026 and a 0.08% expense ratio [8]. The fund's top holdings include Coca-Cola at 7.36% and PepsiCo at 4.01% [8]. Monster and Keurig Dr Pepper were not in the top ten shown.",
+    "Index context is helpful. The S&P 500's price fell 6.2% from 30 September to 20 November 2026, while its forward EPS estimate rose 4.4%, which shows multiple compression elsewhere [5]. That fits a flight to defensive names, though it is our inference.",
+    "Within the group, reaction to earnings split. Coca-Cola's guidance raise followed a 7% organic rise [2], Monster bought back about $100M of stock in Q3 with $800M still authorized [3], and PepsiCo is returning $8.9B in 2026 despite its cut [4]. We did not find reliable short-interest or flow data for the individual names, so we do not comment on them. Breadth is narrow: the group depends on Coca-Cola and a few energy names."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "Coca-Cola Reports Third Quarter 2026 Results",
+   "publisher": "The Coca-Cola Company",
+   "date": "2026-10-27",
+   "url": "https://www.coca-colacompany.com/media-center/coca-cola-reports-third-quarter-2026-results"
+  },
+  {
+   "n": 2,
+   "title": "Coca-Cola Reports Third Quarter 2026 Results and Raises Full Year Guidance (investor relations release)",
+   "publisher": "The Coca-Cola Company",
+   "date": "2026-10-27",
+   "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1176/coca-cola-reports-third-quarter-2026-results-and-raises-full-year-guidance"
+  },
+  {
+   "n": 3,
+   "title": "Monster Beverage Form 8-K, Q3 2026 results (Exhibit 99.1)",
+   "publisher": "Monster Beverage / SEC",
+   "date": "2026-11-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000865752/000110465926123387/tm2629095d1_ex99-1.htm"
+  },
+  {
+   "n": 4,
+   "title": "PepsiCo Form 8-K, Q3 2026 earnings release (Exhibit 99.1)",
+   "publisher": "PepsiCo / SEC",
+   "date": "2026-10-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000077476/000007747626000050/q320268-kxexhibit991.htm"
+  },
+  {
+   "n": 5,
+   "title": "FactSet Earnings Insight (20 Nov 2026 edition)",
+   "publisher": "FactSet",
+   "date": "2026-11-20",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+  },
+  {
+   "n": 6,
+   "title": "Celsius Holdings Form 8-K, Q3 2026 results (Exhibit 99.1)",
+   "publisher": "Celsius Holdings / SEC",
+   "date": "2026-11-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001341766/000134176626000059/ex9913q2026.htm"
+  },
+  {
+   "n": 7,
+   "title": "Margins by Sector (US), Beverage (Soft)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+  },
+  {
+   "n": 8,
+   "title": "Consumer Staples Select Sector SPDR Fund (XLP) fund page",
+   "publisher": "State Street Investment Management",
+   "date": "2026-12-07",
+   "url": "https://www.ssga.com/us/en/intermediary/etfs/funds/consumer-staples-select-sector-spdr-fund-xlp"
+  },
+  {
+   "n": 9,
+   "title": "Keurig Dr Pepper Form 8-K, Q3 2026 results (Exhibit 99.1)",
+   "publisher": "Keurig Dr Pepper / SEC",
+   "date": "2026-11-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001418135/000141813526000064/ex991-keurigdrpepperreport.htm"
+  },
+  {
+   "n": 10,
+   "title": "Aluminum, steel and tinplate tariffs and the Midwest Premium in 2026",
+   "publisher": "Packaging Dive",
+   "date": "2026-03-04",
+   "url": "https://www.packagingdive.com/news/aluminum-steel-tinplate-tariffs-midwest-premium-2026/813711/"
+  },
+  {
+   "n": 11,
+   "title": "SNAP restrictions expand to four more states",
+   "publisher": "FoodNavigator-USA",
+   "date": "2026-11-03",
+   "url": "https://foodnavigator.com/Article/2026/11/03/snap-restrictions-expand-to-four-more-states"
+  },
+  {
+   "n": 12,
+   "title": "GLP-1 Drugs Are Rewriting the Rules of Food and Beverage",
+   "publisher": "FTI Consulting",
+   "date": "2026-07-02",
+   "url": "https://www.fticonsulting.com/insights/articles/glp-1-drugs-rewriting-rules-food-beverage"
+  },
+  {
+   "n": 13,
+   "title": "Coca-Cola Form 10-K for fiscal year 2025 (Business and Risk Factors)",
+   "publisher": "The Coca-Cola Company / SEC",
+   "date": "2026-02-23",
+   "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001104659-26-028252/0001104659-26-028252.pdf"
+  },
+  {
+   "n": 14,
+   "title": "Debt Fundamentals by Sector (US), Beverage (Soft)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+  },
+  {
+   "n": 15,
+   "title": "Innovation and functionality drive global soft drinks market to USD1.1 trillion",
+   "publisher": "Euromonitor International",
+   "date": "2025-06-01",
+   "url": "https://www.euromonitor.com/newsroom/press-releases/june-2025/innovation-and-functionality-drive-global-soft-drinks-market-to-usd1.1-trillion"
+  },
+  {
+   "n": 16,
+   "title": "Top 100 Beverage Companies of 2025 (US market volume and dollar data from S&D Insights)",
+   "publisher": "Beverage Industry",
+   "date": "2026-06-01",
+   "url": "https://www.bevindustry.com/articles/98406-top-100-beverage-companies-of-2025"
+  },
+  {
+   "n": 17,
+   "title": "Return on Equity by Sector (US), Beverage (Soft)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+  },
+  {
+   "n": 18,
+   "title": "Enterprise Value Multiples by Sector (US), Beverage (Soft)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+  },
+  {
+   "n": 19,
+   "title": "PE Ratios by Sector (US), Beverage (Soft)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+  },
+  {
+   "n": 20,
+   "title": "Cheaper drinks will see a rise in noncommunicable diseases and injuries",
+   "publisher": "World Health Organization",
+   "date": "2026-01-13",
+   "url": "https://www.who.int/news/item/13-01-2026-cheaper-drinks-will-see-a-rise-in-noncommunicable-diseases-and-injuries"
+  }
+ ]
+}
