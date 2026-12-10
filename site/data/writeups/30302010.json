@@ -1,0 +1,210 @@
+{
+  "code": "30302010",
+  "added": "2026-12-10",
+  "asOf": "2026-11-20",
+  "summary": "Personal care is a healthy category with a sharply divided set of winners. Estee Lauder grew organic sales 6% and raised its fiscal 2027 guidance [1], L'Oreal grew 6.9% like-for-like over nine months [2], and e.l.f. Beauty guided to 22% to 24% sales growth [4]. Coty (down 2% like-for-like) [3] and Beiersdorf's Nivea (down 4.9% in Q3) [5] are the laggards, and Kenvue has been absorbed by Kimberly-Clark [7]. Damodaran's US household and personal products group trades at 16.85x forward earnings [12], while FactSet puts the Consumer Staples sector at 23.3x [10]; analysts see the least price upside in staples of any sector [10].",
+  "metrics": [
+    {"label": "Global beauty and personal care sales (2026E)", "value": "$669.8B", "context": "Euromonitor; up 6.1% in current terms; includes categories beyond GICS personal care", "source": 8},
+    {"label": "Estee Lauder organic sales growth (Q1 FY27)", "value": "+6%", "context": "Quarter to 30 Sep 2026; adjusted operating margin 12.1%, up 480 bps", "source": 1},
+    {"label": "L'Oreal sales growth (9M 2026)", "value": "+6.9% LFL", "context": "EUR 35.33B; +7.7% reported; e-commerce up about 17%", "source": 2},
+    {"label": "e.l.f. Beauty net sales (Q2 FY27)", "value": "$520.8M", "context": "Up 51%; FY27 guidance raised to $2.00-2.03B", "source": 4},
+    {"label": "Coty like-for-like revenue (Q1 FY27)", "value": "-2%", "context": "Prestige -1%, Consumer Beauty -3%; net debt to EBITDA 3.1x", "source": 3},
+    {"label": "Operating margin (Damodaran, US household products)", "value": "18.62%", "context": "Pre-tax, 110 firms, as of Jan 2026; gross margin 51.04%", "source": 11},
+    {"label": "Forward P/E (Damodaran, US household products)", "value": "16.85x", "context": "110 firms, as of Jan 2026; trailing 33.07x", "source": 12},
+    {"label": "Consumer Staples sector forward P/E (S&P 500)", "value": "23.3x", "context": "Sector, not sub-industry; S&P 500 at 17.1x; 20 Nov 2026", "source": 10}
+  ],
+  "watch": [
+    "Estee Lauder expects tougher comparisons in Asia travel retail and mainland China in the second half of fiscal 2027, and its outlook assumes no tariff or geopolitical deterioration [1].",
+    "Coty has said it will finish its strategic review by the end of calendar 2026, which could reshape the portfolio and give a fuller outlook [3].",
+    "e.l.f. has raised its guide to 22% to 24% sales growth, which sets a high bar after a 51% quarter [4].",
+    "Beiersdorf expects the factors weighing on Nivea to fade by year-end, but its CFO warned that oil above $100 for long would raise costs significantly [5].",
+    "Kimberly-Clark must now integrate Kenvue and deliver about $2.1B of run-rate synergies [7]."
+  ],
+  "bellwethers": ["L'Oreal", "Estee Lauder", "Beiersdorf", "Coty", "Kenvue (now part of Kimberly-Clark)", "e.l.f. Beauty"],
+  "basics": {
+    "intro": "Personal care companies make and sell cosmetics, skin care, hair care, fragrance and toiletries to consumers through department stores, pharmacies, mass retailers, specialty chains, travel retail and online. They earn money by selling branded products at a large markup over production cost and spending heavily on marketing and innovation to keep the brand desirable. GICS puts household cleaning products in Household Products, and over-the-counter medicines in Health Care or the consumer health group, so a company such as Kenvue straddles the line.",
+    "products": [
+      {"name": "Skin care", "what": "Creams, serums, sunscreen and cleansers, from mass-market moisturizers to premium anti-aging lines and dermatologist-backed brands.", "examples": "Estee Lauder, Nivea, Eucerin, La Roche-Posay, Neutrogena"},
+      {"name": "Makeup", "what": "Foundations, lip and eye products and nail colour, sold at prestige and mass price points. It is trend-led and heavily promoted.", "examples": "e.l.f., CoverGirl, Maybelline, MAC"},
+      {"name": "Fragrance", "what": "Perfumes and colognes, often made under licenses from fashion houses. Typically a high-margin, fast-growing category.", "examples": "Coty (Gucci, Marc Jacobs), Jo Malone London, TOM FORD"},
+      {"name": "Hair care", "what": "Shampoo, conditioner, styling and salon professional products.", "examples": "L'Oreal Professional, Garnier, Aveda"},
+      {"name": "Body, deodorant and toiletries", "what": "Everyday mass products bought frequently at low prices, where scale and distribution matter most.", "examples": "Nivea body care, Neutrogena, Johnson's baby care"}
+    ],
+    "terms": [
+      {"term": "Organic sales growth", "meaning": "Sales growth excluding currency swings, acquisitions and disposals. It is the cleanest read on underlying demand."},
+      {"term": "Like-for-like (LFL)", "meaning": "L'Oreal's and Coty's version of organic growth: same brands, constant exchange rates."},
+      {"term": "Prestige", "meaning": "Premium beauty sold in department stores, specialty chains and online at higher prices, with higher gross margins than mass."},
+      {"term": "Mass", "meaning": "Lower-priced products sold in supermarkets, drugstores and discount chains, where volume and shelf space decide sales."},
+      {"term": "Travel retail", "meaning": "Duty-free sales in airports, on cruise ships and in destination shops such as Hainan. It is a key channel for premium brands and sensitive to tourism and Chinese consumers."},
+      {"term": "Gross margin", "meaning": "Sales minus the cost of making the product, as a share of sales. High gross margins (above 70% at premium houses) fund marketing."},
+      {"term": "A&P (advertising and promotion)", "meaning": "Marketing spend, usually the largest cost after cost of goods. Cutting it lifts margins quickly but can damage the brand."},
+      {"term": "Licensing", "meaning": "A beauty company pays a fashion house to use its name on fragrance and cosmetics. Losing or gaining a license moves sales sharply."},
+      {"term": "Dupe", "meaning": "A cheaper product that copies the look or effect of a prestige one. Dupes pressure premium pricing."},
+      {"term": "Mix", "meaning": "The shift of sales toward higher or lower priced products. Positive mix raises revenue per unit."}
+    ],
+    "drivers": [
+      {"name": "Consumer trade-up and trade-down", "how": "When shoppers trade up to premium, prestige brands gain price and mix; when they chase value, mass and dupe brands gain share and prestige volumes soften."},
+      {"name": "Innovation and social media", "how": "Hit products (viral launches, new fragrances) lift a brand's sales in months; misses leave excess inventory and force discounts."},
+      {"name": "China and travel retail", "how": "Premium brands rely on Chinese consumers at home and abroad, so Asian demand shifts swing their growth and margins."},
+      {"name": "Input costs and tariffs", "how": "Packaging, ingredients, freight and tariffs hit cost of goods; companies offset with price increases and sourcing changes with a lag."},
+      {"name": "Marketing intensity and restructuring", "how": "Cost cuts and cheaper marketing formats can lift operating margin even when sales grow slowly."},
+      {"name": "Mergers and portfolio moves", "how": "Large groups buy fast-growing brands and sell weak ones, changing growth and leverage."}
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes from branded products sold to retailers (wholesale) and directly to shoppers online and in owned stores. Estee Lauder's categories show the mix: skin care $7.3B, makeup $4.3B, fragrance $2.8B and hair care $565M in fiscal 2026 [15].",
+      "Customers are retailers, travel retail operators, e-commerce platforms such as Douyin and TikTok Shop, and ultimately consumers. In China, Douyin overtook Tmall in beauty e-commerce with a 42% share in Q2 2026 [8].",
+      "The principal costs are product and packaging, advertising and promotion, and selling and administrative expenses. Gross margins are high: Estee Lauder reached 75.7% in its latest quarter [1], Coty 63.3% [3].",
+      "Pricing power rests on brand desirability, innovation and distribution. Only 14% of US beauty buyers still think pricier products work better, which limits premium pricing against dupes [9]; e.l.f. tested broad price cuts in May and found 90% of its SKUs appropriately priced [16].",
+      "Major assets are brands, licenses and goodwill, plus inventory and working capital. Liabilities include acquisition debt: Coty's net debt was $2,576M, or 3.1x EBITDA [3], and e.l.f. paid $800M upfront for Rhode, with up to $200M more contingent [4].",
+      "The industry is largely asset-light. Estee Lauder guides capex to about 4% of sales [1], and many players outsource manufacturing. Investment goes to marketing, brand acquisitions and licenses rather than plants."
+    ],
+    "overview": [
+      "Euromonitor expects global beauty and personal care sales of $669.8B in 2026, up 6.1% in current terms [8]. This is a broader scope than the GICS sub-industry, which excludes parts such as pharmacy products and household goods.",
+      "The main segments are skin care, makeup, fragrance, hair care and body care and toiletries. In US retail, Circana tracked prestige sales of $8.1B (up 6%) and mass of $18.1B (up 7%) in Q1 2026 [9].",
+      "Suppliers are ingredient, packaging and contract manufacturing firms; customers are retailers and platforms. Beauty is also about 20% of TikTok Shop dollar spending in the US [9], so social commerce is a growing distribution layer.",
+      "The industry evolved from department store prestige and mass brands toward online sales, dermatology-led skin care, fragrance and Asian beauty brands, which Euromonitor says outgrew non-Asian brands in 2025 [8]. Consolidation continues: Kimberly-Clark closed its Kenvue deal on 2 Nov 2026 [7].",
+      "Sales are concentrated in Asia, North America and Europe. Estee Lauder's regions (Americas, Asia/Pacific, mainland China, EUKEM) show it [1], and Euromonitor describes Asia as a key growth center [8]."
+    ],
+    "competition": [
+      "There are a handful of global leaders and thousands of smaller brands. Public bellwethers include L'Oreal, Estee Lauder, Beiersdorf, Coty and e.l.f. Beauty, with Kenvue's consumer brands now inside Kimberly-Clark [7].",
+      "L'Oreal is the largest, with nine-month 2026 sales of EUR 35.33B [2]; Estee Lauder had fiscal 2026 sales of $15.0B [15]. Shares by market are not in the sources we opened, so we do not quote any.",
+      "The industry is fragmented at the brand level and concentrated among the top groups. Indie and social-media-native brands, and K-beauty and C-beauty, keep entering [8].",
+      "Barriers are brand equity, distribution and marketing scale, but digital channels lower them: e.l.f. grew sales 51% in Q2 [4]. Licenses and retailer shelf space are further barriers.",
+      "Scale helps in procurement, advertising and data, and in global distribution. Estee Lauder is restructuring to take out about $1.2B of gross annual costs [15].",
+      "Products are differentiated by brand but increasingly challenged by dupes at lower prices [9]. Everyday toiletries are closer to commoditized.",
+      "Retailers hold bargaining power over shelf space and promotions, and large platforms hold power over online traffic; suppliers of ingredients and packaging have less. Licensors such as Kering and fashion houses hold power over Coty, which returned the Gucci license for about $400M [17]."
+    ],
+    "drivers": [
+      "Revenue growth comes from volume, price and mix, and from new categories and markets. Kenvue's Q3 organic growth of 2.9% split into price/mix and volume differently by segment, with Self Care volume up 3.4% [6].",
+      "Operating margins depend on gross margin, marketing intensity and overhead leverage. Estee Lauder's adjusted operating margin rose 480 bps to 12.1% in Q1 as restructuring and mix helped [1].",
+      "Key cost variables are packaging, ingredients, freight, labor and advertising. Coty cited higher freight and material costs tied to the Middle East conflict [3], and Beiersdorf's CFO warned about oil above $100 [5].",
+      "Interest-rate sensitivity is moderate: it comes through leverage (Coty at 3.1x [3]) and through discount rates on long-lived brands. We did not find a sourced interest-rate sensitivity measure for the group.",
+      "Beauty is largely defensive but not immune. Makeup unit volumes fell in mass even as dollars rose [9], and Estee Lauder's guidance assumes no deterioration in tariffs or consumer sentiment [1]. Tariffs cost Estee Lauder a gross $102M in fiscal 2026 [15].",
+      "Overall we see it as defensive with secular growth: Euromonitor points to category shifts toward hair, wellness and fragrance [8], while FactSet places Consumer Staples at the bottom for analyst Buy ratings [10]."
+    ],
+    "financials": [
+      "Growth is mid-single-digit for leaders: Estee Lauder grew organic sales 3% in fiscal 2026 [15] and 6% in Q1 FY27 [1], and L'Oreal 6.9% over nine months [2]. Outliers include e.l.f. at 51% [4] and Beiersdorf at -2.8% over nine months [5].",
+      "Damodaran's US household products group (110 firms, which includes personal care) had a gross margin of 51.04%, a pre-tax operating margin of 18.62% and a net margin of 11.68% as of January 2026 [11].",
+      "Returns are high on book capital: Damodaran puts the group's ROE at 27.02%, or 23.80% adjusted for R&D [13], against an industry cost of capital of 7.03% [18]. These are US group figures, not the GICS sub-industry alone.",
+      "Leverage varies. Damodaran shows book debt to capital of 51.06% but market debt to capital of just 15.14%, with interest coverage of 10.43 [14]. Coty sits at 3.1x net debt to EBITDA [3].",
+      "Free cash flow is solid at mature firms but seasonal: Estee Lauder had Q1 free cash flow of -$235M but guides full-year operating cash flow of $1.4B to $1.5B [1]; Coty generated $84.6M of free cash flow in Q1 [3].",
+      "Capital spending is light: Estee Lauder spent $69M in Q1 and guides capex to about 4% of sales [1], and Coty $45.8M [3].",
+      "Multiples: Damodaran shows a forward P/E of 16.85x and a trailing 33.07x for US household products as of January 2026 [12]; the S&P 500 Consumer Staples sector trades at 23.3x [10]. Estee Lauder guides adjusted EPS of $3.20 to $3.45 [1]."
+    ],
+    "risks": [
+      "Regulation includes tariffs, ingredient and product-safety rules and country-specific requirements. Estee Lauder booked $102M of gross tariff costs in fiscal 2026, partly offset by $38M of refunds [15]. Indonesia now requires halal certification for consumer goods from 17 Oct 2026 [8].",
+      "Technology is both opportunity and risk. Beauty accounts for nearly 50% of global product searches from AI platforms, and social commerce has changed discovery [8].",
+      "Demographic shifts such as ageing populations support anti-ageing and longevity-driven products, while younger consumers shape trends; Euromonitor says hair and scalp care is the most underpenetrated opportunity [8].",
+      "Consumer behavior is shifting toward value: Circana found only 14% of US buyers think pricier products work better [9], and Beiersdorf's CEO described demand for premium derma as a complicated phenomenon next to Nivea's weakness [5].",
+      "New competitors include indie brands, K-beauty and C-beauty, and acquirers: e.l.f. bought Rhode [4] and L'Oreal acquired Kering Beaute on 31 March 2026 [17].",
+      "Geopolitical and supply-chain risks are live: Middle East conflict raised freight and material costs at Coty [3], and Estee Lauder's outlook assumes no further deterioration in that region [1].",
+      "Substitutes are lower-priced dupes and private label, plus the possibility that consumers cut beauty spending in a slowdown [9]. Kenvue also showed that Skin Health and Beauty can lag, with organic sales of -0.5% [6]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Fragrance, hair care and dermatologist-led skin care are growing fastest: Estee Lauder fragrance grew 20% organically in Q1 [1] and Beiersdorf's Derma grew 10.6% [5].",
+        "Asian travel retail and mainland China are recovering for Estee Lauder, with China up 9% organically [1].",
+        "Restructuring and portfolio reshaping can lift margins: Estee Lauder targets $1.2B of gross annual benefits [15] and Kimberly-Clark targets $2.1B of synergies from Kenvue [7].",
+        "Social commerce and AI discovery open new low-cost channels for brands [8]."
+      ],
+      "threats": [
+        "Tariffs, freight and geopolitical conflict can raise costs and shake consumer confidence [1][3].",
+        "Dupes and value-seeking consumers pressure premium pricing and mass makeup volumes [9].",
+        "Weak mass brands and leverage, as at Coty's Consumer Beauty with a -3.0% segment operating margin [3], could force asset sales or restructurings.",
+        "Valuation: the staples sector at 23.3x forward earnings leaves little room for disappointment [10]."
+      ],
+      "assessment": "Over the next 3 to 5 years we think personal care stays a growing, high-margin category, with sector growth in the mid single digits and a widening gap between winners and losers. Brands with innovation, strong digital distribution and exposure to fragrance, hair and dermatology look best placed, as the results of L'Oreal, Estee Lauder and e.l.f. show [1][2][4]. Mass makeup and heritage mass brands face the toughest pressure from dupes and value-seeking shoppers [3][5][9]. Consolidation (Kimberly-Clark and Kenvue, L'Oreal and Kering Beaute) and restructuring (Estee Lauder, Coty) will reshape the field [7][15][17]. Tariffs and China remain the biggest swing factors. Analysts see the least price upside in staples [10], so earnings delivery matters more than multiple expansion."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Personal care is a defensive, consumer-spending-linked group, and the 2026 backdrop is mixed rather than weak. FactSet's 20 November 2026 report shows the S&P 500 forward P/E at 17.1x, down from 19.0x at the end of September, as the index price fell 6.2% while forward earnings estimates rose 4.4% [10]. Consumer Staples is the only sector where analysts expect the smallest price gain, +6.7% over twelve months [10].",
+        "For beauty companies the macro transmission runs through consumer sentiment, tariffs, energy and freight, and currency. Estee Lauder said its outlook assumes no deterioration in the geopolitical landscape, including tariffs and consumer sentiment [1]. Coty cited higher freight and material costs tied to the Middle East conflict [3], and Beiersdorf's CFO warned that oil above $100 for an extended period could raise costs significantly [5]. Gross tariff costs reached $102M at Estee Lauder in fiscal 2026, though $38M of IEEPA tariff refunds were booked in the fourth quarter [15], and e.l.f. also noted tariff refunds in its gross margin [4].",
+        "We did not find a sourced interest-rate path in the sources we opened, so we do not quote one. Our read is that beauty demand has held up better than general discretionary spending, with US dollar sales in prestige up 6% and mass up 7% in Q1 2026 [9]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Euromonitor expects global beauty and personal care sales of $669.8B in 2026, up 6.1% in current terms [8]. That scope is wider than the GICS sub-industry, so we treat it as a measure of the pool rather than of this group's revenue.",
+        "Structural drivers are premiumization in skin care and fragrance, health-led and preventive care (Euromonitor calls out longevity, and hair and scalp care as the most underpenetrated opportunity), social commerce and Asian brands [8]. In China, Douyin overtook Tmall in beauty e-commerce with a 42% share in Q2 2026 [8].",
+        "Demand is more resilient than most consumer categories but not immune to price. In the US, growth in Q1 2026 came mostly from dollars rather than units, which Circana ties to premium trade-up and selective spending, and makeup was the softest category [9]. Fragrance and hair were stronger. L'Oreal's nine-month growth was driven by fragrances and haircare, with skincare accelerating [2], and Estee Lauder's fragrance grew 20% organically in Q1 while makeup grew 1% [1].",
+        "Our read is that long-term demand is secular and mid-single-digit, led by Asia and emerging markets, with large differences across categories and brands."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Using Porter's five forces: rivalry is intense but brand-based, among a few global groups such as L'Oreal (nine-month sales EUR 35.33B [2]) and Estee Lauder (fiscal 2026 sales $15.0B [15]) and a long tail of brands. We did not find sourced market shares for the sub-industry, so we avoid quoting them.",
+        "The threat of new entrants is moderate and rising: social media and platforms let new brands scale quickly, as e.l.f. did with net sales up 51% in Q2 [4], and Asian brands outgrew non-Asian ones in 2025 [8]. Brand building, shelf space and licenses remain barriers.",
+        "Buyer power sits with large retailers and platforms and with shoppers who can switch to cheaper products; only 14% of US beauty buyers still believe pricier products work better [9]. Supplier power is limited for commodity ingredients and packaging, but licensors hold power: Coty returned the Gucci Beauty license to Kering for about $400M [17], and extended Marc Jacobs for 40 years [3][17].",
+        "The threat of substitutes is dupes and private label. Moats come from brands, innovation and scale. Consolidation is changing the landscape: Kimberly-Clark completed its acquisition of Kenvue on 2 November 2026 [7], and L'Oreal bought Kering Beaute on 31 March 2026 [17]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Politically, tariffs are the largest policy factor. Estee Lauder reported $102M of gross incremental tariff costs in fiscal 2026 and $38M of IEEPA refunds in the fourth quarter [15]. e.l.f. said tariff refunds added about 30 basis points to Q2 gross margin [4], and its release shows gross margin of 71% [4]. The outlooks of Estee Lauder and Coty do not quantify tariff costs for the current year [1][3].",
+        "Regulation and standards are fragmenting: Indonesia requires halal certification for all consumer goods from 17 October 2026, and consumers want verified ingredient claims backed by testing, with a third of deodorants carrying clean claims in 2026 [8]. Product-liability and safety claims are a standing risk for consumer health products [6].",
+        "Technology shapes discovery and sales. Beauty accounts for nearly 50% of global product searches from AI platforms, and social commerce is now material: beauty held 20% of TikTok Shop dollar spending in Q1 2026 [9], and Douyin has a 42% share of China beauty e-commerce [8]. L'Oreal's e-commerce grew about 17%, ahead of the online market [2].",
+        "Geopolitics matters through the Middle East: Coty and Beiersdorf both flagged freight and logistics costs [3][5], and Estee Lauder assumes no further deterioration there [1]. The environment is a mix of cost pressure and fast-moving channels."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "The economics are attractive. Damodaran's US household products group (110 firms, January 2026, including personal care) shows a gross margin of 51.04%, pre-tax operating margin of 18.62%, EBITDA margin of 22.34% and net margin of 11.68% [11], with ROE of 27.02% [13] against a cost of capital of 7.03% [18]. Company margins are more varied: Kenvue's adjusted operating margin was 21.9% in Q3 [6], Estee Lauder's 12.1% in Q1 (a fiscal 2027 guide of 12.9% to 13.7%) [1], and Coty's 14.2% [3].",
+        "Capital intensity is low, with Estee Lauder guiding capex to about 4% of sales [1], so operating leverage comes from marketing and overhead. Estee Lauder's gross margin rose 230 bps to 75.7% and adjusted operating margin rose 480 bps on only 6% organic growth, showing how much leverage restructuring and mix can provide [1]. Its PRGP program targets $1.2B of gross annual benefits [15].",
+        "Cash generation is strong but lumpy and can be absorbed by acquisitions and debt. Coty's first-quarter free cash flow was $84.6M and net debt to EBITDA 3.1x [3]; Estee Lauder's Q1 free cash flow was -$235M, seasonally, against a guide of $1.4B to $1.5B of operating cash flow [1]. Damodaran's interest coverage of 10.43 [14] suggests balance sheets are manageable on average."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Guidance is being raised at the strong end. Estee Lauder lifted fiscal 2027 organic growth to 4.0% to 5.5%, adjusted operating margin to 12.9% to 13.7% and adjusted EPS to $3.20 to $3.45, up from $3.10 to $3.35, and it beat with adjusted EPS of $0.72 versus $0.32 a year earlier [1]. e.l.f. raised FY27 net sales to $2.00B to $2.03B, adjusted EBITDA to $421M to $427M and adjusted EPS to $3.82 to $3.86 [4].",
+        "At the other end, Coty guided to a low-single-digit like-for-like decline and a high-single-digit adjusted EBITDA decline for Q2 and called fiscal 2027 a transition year with a broader outlook after the strategic review [3]. Beiersdorf kept its full-year view of a low-single-digit organic sales decline for the group [5]. Kenvue gave no guidance because of the pending Kimberly-Clark deal [6].",
+        "We did not find consensus EPS growth figures specifically for this sub-industry, so we cannot say how revisions compare. FactSet shows Consumer Staples with the lowest share of Buy ratings (49%) and the smallest implied price upside (+6.7%) of any sector as of 20 November 2026 [10]. Our view is that the quarter's beats were driven by restructuring and a Chinese and travel-retail rebound, both of which face tougher comparisons in the second half [1], so we would not extrapolate the growth rate."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Valuation depends on which universe is used. Damodaran's US household products group, which contains personal care, traded at a forward P/E of 16.85x, a trailing P/E of 33.07x and a PEG of 2.45 as of January 2026 [12]. The large gap between trailing and forward multiples suggests earnings are expected to rise materially, or that trailing earnings were depressed. FactSet shows the S&P 500 Consumer Staples sector at 23.3x forward earnings on 20 November 2026, against 17.1x for the S&P 500 [10]. That is a sector figure and includes food, beverage and retail names.",
+        "Company-level, the market gives clearer cues. Estee Lauder's guided adjusted EPS of $3.20 to $3.45 [1] reflects earnings still recovering from restructuring, from $2.51 in fiscal 2026 [15]. We could not source free cash flow yields for the group.",
+        "Our read: staples as a whole look priced for stability, with analysts expecting the smallest upside of any sector [10], while the sub-industry's own mix of high-growth names such as e.l.f. and slower names such as Coty and Beiersdorf [3][4][5] justifies wide valuation dispersion. A 2.45 PEG on the Damodaran group suggests that growth is not cheap [12]."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Positioning data specific to personal care is limited in the sources we opened. At the sector level, FactSet shows Consumer Staples with the lowest percentage of Buy ratings (49%) among the eleven S&P 500 sectors and the smallest gap between analyst target price and the closing price (+6.7%) as of 20 November 2026 [10]. That suggests sell-side enthusiasm is low, even as the sector carries one of the higher forward multiples (23.3x) [10].",
+        "Company news flow is dividing the group. Estee Lauder has raised every guidance line again [1], L'Oreal accelerated to 6.9% like-for-like [2], and e.l.f. raised its guidance after 51% growth [4]. Meanwhile Coty is in a strategic review [3] and Beiersdorf's Nivea is in decline [5].",
+        "We did not find sourced ETF flow data, short interest or year-to-date relative performance for the sub-industry; third-party YTD figures for the staples ETF conflicted, so we do not quote one. Capital markets activity is clearly in play: Kimberly-Clark completed its Kenvue acquisition [7], Coty sold its remaining Wella stake for $750M in December 2025 and returned the Gucci license for about $400M [17], and L'Oreal bought Kering Beaute [17]."
+      ]
+    }
+  ],
+  "sources": [
+    {"n": 1, "title": "The Estee Lauder Companies Reports Fiscal 2027 First Quarter Results", "publisher": "The Estee Lauder Companies", "date": "2026-11-02", "url": "https://www.elcompanies.com/en/news-and-media/newsroom/press-releases/2026/11-02-2026-110046663"},
+    {"n": 2, "title": "L'Oreal sales at 30 September 2026", "publisher": "L'Oreal", "date": "2026-10-21", "url": "https://www.loreal.com/it-it/italy/press-release/finance/sales-at-30-september-2026/"},
+    {"n": 3, "title": "Coty Announces First Quarter Fiscal Year 2027 Results (Form 8-K exhibit 99.1)", "publisher": "Coty Inc. / SEC", "date": "2026-11-04", "url": "https://www.sec.gov/Archives/edgar/data/0001024305/000102430526000070/exhibit991-earningsrelease.htm"},
+    {"n": 4, "title": "ELF Beauty sales surge 51% as Rhode boosts growth and FY2027 outlook", "publisher": "Personal Care Insights", "date": "2026-11-06", "url": "https://www.personalcareinsights.com/news/elf-beauty-q2-earnings-rhode.html"},
+    {"n": 5, "title": "Nivea sales drag down Beiersdorf in Q3 2026 amid Middle East war concerns", "publisher": "Cosmetics Business", "date": "2026-10-23", "url": "https://cosmeticsbusiness.com/nivea-sales-drag-down-beiersdorf-in-q3-2026"},
+    {"n": 6, "title": "Kenvue Reports Third Quarter 2026 Results", "publisher": "Kenvue", "date": "2026-10-30", "url": "https://finviz.com/news/412429/kenvue-reports-third-quarter-2026-results"},
+    {"n": 7, "title": "Kimberly-Clark Completes Acquisition of Kenvue (Form 8-K exhibit 99.1)", "publisher": "Kimberly-Clark / SEC", "date": "2026-11-02", "url": "https://www.sec.gov/Archives/edgar/data/0000055785/000110465926120990/tm2628636d1_ex99-1.htm"},
+    {"n": 8, "title": "Top five trends shaping beauty and personal care in 2026 and 2027", "publisher": "Euromonitor International", "date": "2026-11-01", "url": "https://www.euromonitor.com/article/top-five-trends-shaping-beauty-and-personal-care-in-2026-and-2027"},
+    {"n": 9, "title": "US Beauty Market Delivers Steady First Quarter Growth, Circana Reports", "publisher": "Circana", "date": "2026-05-11", "url": "https://www.circana.com/post/us-beauty-market-delivers-steady-first-quarter-growth-circana-reports"},
+    {"n": 10, "title": "Earnings Insight, 20 November 2026", "publisher": "FactSet", "date": "2026-11-20", "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"},
+    {"n": 11, "title": "Margins by Sector (US): Household Products", "publisher": "Aswath Damodaran, NYU Stern", "date": "2026-01-01", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"},
+    {"n": 12, "title": "PE Ratios by Sector (US): Household Products", "publisher": "Aswath Damodaran, NYU Stern", "date": "2026-01-01", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"},
+    {"n": 13, "title": "Return on Equity by Sector (US): Household Products", "publisher": "Aswath Damodaran, NYU Stern", "date": "2026-01-01", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"},
+    {"n": 14, "title": "Debt Fundamentals by Sector (US): Household Products", "publisher": "Aswath Damodaran, NYU Stern", "date": "2026-01-01", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"},
+    {"n": 15, "title": "The Estee Lauder Companies Reports Fiscal 2026 Results", "publisher": "The Estee Lauder Companies", "date": "2026-08-19", "url": "https://www.elcompanies.com/en/news-and-media/newsroom/press-releases/2026/08-19-2026-110037466"},
+    {"n": 16, "title": "e.l.f. Beauty Q2 earnings: sales growth, innovation and pricing power", "publisher": "Retail Dive", "date": "2026-11-05", "url": "https://www.retaildive.com/news/elf-beauty-q2-earnings-sales-growth-innovation-pricing-power/873868"},
+    {"n": 17, "title": "Coty outlines FY2027 reset as sales recover but profitability declines", "publisher": "Personal Care Insights", "date": "2026-08-21", "url": "https://www.personalcareinsights.com/news/coty-sales-growth-profitability-2026.html"},
+    {"n": 18, "title": "Cost of Capital by Sector (US): Household Products", "publisher": "Aswath Damodaran, NYU Stern", "date": "2026-01-01", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wacc.html"}
+  ]
+}

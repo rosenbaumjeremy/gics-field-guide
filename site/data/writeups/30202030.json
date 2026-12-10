@@ -1,0 +1,208 @@
+{
+  "code": "30202030",
+  "added": "2026-12-10",
+  "asOf": "2026-12-08",
+  "summary": "Packaged foods is in a volume recession that companies are managing with cost cuts and portfolio moves. Kraft Heinz's Q3 organic sales fell 1.1% and it guides adjusted operating income down 16% to 18% [1]; General Mills expects fiscal 2027 organic sales of down 1.5% to up 0.5% [3]; Conagra guides down 1% to 3% [6]. Mondelez guides to at least 2% organic growth [2]. Hershey is the outlier, with adjusted EPS guided up 36% to 38.5% as costs ease, though volume fell about 10 points [5]. Tyson lost $654M in Beef in fiscal 2026 [4]. GLP-1 use is a structural headwind [7]. Damodaran's US food processing group trades at 17.23x forward earnings [8], below the staples ETF's 21.60x [9].",
+  "metrics": [
+    {"label": "Kraft Heinz organic net sales (Q3 2026)", "value": "-1.1%", "context": "Volume/mix -1.1 pts, price flat; FY26 adjusted EPS guided to $2.07-$2.13; quarter ended 26 Sep 2026", "source": 1},
+    {"label": "Mondelez 2026 guidance", "value": "At least 2% organic", "context": "Q3 net revenue up 2.3% (volume +1.8 pts, pricing +0.3 pts); adjusted EPS flat to +5% at constant currency; about $3B free cash flow", "source": 2},
+    {"label": "General Mills organic net sales (Q1 FY27)", "value": "Flat", "context": "Volume -1 pt; adjusted operating margin 14.4%, down 130 bps; FY27 adjusted EPS $3.00-$3.20; quarter ended 30 Aug 2026", "source": 3},
+    {"label": "Tyson Beef adjusted operating income (FY26)", "value": "-$654M", "context": "Chicken +$1,859M; company sales $56.4B; FY27 sales guided down 3.5%-5.5%", "source": 4},
+    {"label": "Hershey Q3 2026 adjusted operating margin", "value": "23.0%", "context": "Up 970 bps; price about +11 pts, volume about -10 pts; includes tariff refunds", "source": 5},
+    {"label": "Conagra net leverage (30 Aug 2026)", "value": "3.99x", "context": "Net debt $7.4B; organic net sales -1.1% in Q1 FY27", "source": 6},
+    {"label": "Food Processing forward P/E (Damodaran, US)", "value": "17.23x", "context": "78 firms, as of Jan 2026; trailing 47.97x; industry, not sub-industry, data", "source": 8},
+    {"label": "Consumer Staples Select Sector SPDR forward P/E", "value": "21.60x", "context": "Sector ETF, not sub-industry; as of 8 Dec 2026; YTD NAV return 19.67% to 30 Nov 2026", "source": 9}
+  ],
+  "watch": [
+    "SNAP changes are already in guidance: Kraft Heinz includes about 100 bps of incremental SNAP headwind in its full-year organic sales outlook [1].",
+    "General Mills expects input inflation of about 4% through the third fiscal quarter and roughly 6% in the fourth, which tests its margin guidance [3].",
+    "Tyson's Beef segment is guided anywhere from a $300M loss to a $100M profit in fiscal 2027, so cattle supply and plant restructuring decide the year [4].",
+    "Hershey's earnings recovery leans partly on tariff refunds, which its outlook does not assume will repeat [5].",
+    "GLP-1 adoption keeps spreading: Dunnhumby finds almost one-third of surveyed US households changed what they eat or drink because of it [7]."
+  ],
+  "bellwethers": ["Mondelez", "General Mills", "Kraft Heinz", "Hershey", "Tyson Foods", "Conagra Brands"],
+  "basics": {
+    "intro": "Packaged foods and meats companies buy crops, livestock and ingredients, process them in large plants, and sell branded or private-label products mainly to grocers, warehouse clubs and foodservice distributors. Snacks, cereal, sauces, frozen meals, candy, dairy and packaged meat sit here, as do protein processors that slaughter and process chicken, beef and pork. GICS puts farm products and grain traders in Agricultural Products & Services, soft drinks and beer in Beverages, and retailers in Consumer Staples Distribution.",
+    "products": [
+      {"name": "Snacks and confectionery", "what": "Cookies, crackers, chocolate, candy and salty snacks, usually branded and bought on impulse.", "examples": "Mondelez Oreo and Cadbury, Hershey Reese's, General Mills snack bars"},
+      {"name": "Center-store pantry foods", "what": "Shelf-stable meals, sauces, condiments, cereal and canned food sold in the middle aisles of a supermarket.", "examples": "Kraft Heinz ketchup and Kraft Mac & Cheese, General Mills Cheerios, Conagra Chef Boyardee"},
+      {"name": "Frozen and refrigerated foods", "what": "Frozen meals, pizza, vegetables and chilled prepared foods that need cold-chain distribution.", "examples": "Conagra Birds Eye and Banquet, Kraft Heinz Oscar Mayer"},
+      {"name": "Fresh and packaged meat and poultry", "what": "Chicken, beef and pork processed at scale and sold fresh, frozen or as prepared items, with prices tied to livestock markets.", "examples": "Tyson chicken, beef and pork; Tyson Prepared Foods"},
+      {"name": "Pet food", "what": "Branded dry and wet food for dogs and cats, sold through retail and specialty channels.", "examples": "General Mills Blue Buffalo"},
+      {"name": "Foodservice", "what": "Bulk packs and ingredients sold to restaurants, schools and institutions through distributors.", "examples": "General Mills North America Foodservice, Conagra Foodservice, Tyson foodservice"}
+    ],
+    "terms": [
+      {"term": "Organic net sales", "meaning": "Sales growth excluding currency, acquisitions and divestitures. It is the cleanest read of underlying demand."},
+      {"term": "Volume/mix", "meaning": "The part of sales growth from selling more or fewer units and shifting between products. Negative volume with positive price means customers are buying less at higher prices."},
+      {"term": "Price realization", "meaning": "How much of a list-price increase sticks after promotions and discounts. It shows whether a brand can pass on costs."},
+      {"term": "Price elasticity", "meaning": "How much volume falls when price rises. High elasticity makes price increases self-defeating."},
+      {"term": "Private label", "meaning": "Products sold under a retailer's own name. They compete on price against national brands and gain share when shoppers are stretched."},
+      {"term": "Trade spend", "meaning": "Promotions, slotting fees and discounts paid to retailers. It is deducted from sales and is a major lever on margin."},
+      {"term": "Center store", "meaning": "The shelf-stable aisles of a grocery store, where branded packaged food has been losing ground to the fresh perimeter."},
+      {"term": "Adjusted operating income", "meaning": "Operating profit excluding restructuring, deal costs and mark-to-market hedge gains or losses. Always check what was excluded."},
+      {"term": "Hedging", "meaning": "Locking in commodity prices in advance. It smooths costs but means price changes show up in earnings months later."},
+      {"term": "Net leverage", "meaning": "Net debt divided by adjusted EBITDA. Many food companies carry leverage near 3x to 4x after acquisitions."},
+      {"term": "Spread (protein)", "meaning": "The gap between what a processor pays for livestock or feed and what it sells meat for. It swings widely with the animal cycle."},
+      {"term": "Consumption vs shipments", "meaning": "Retailer scanner data shows what shoppers bought; company shipments can run ahead or behind as retailers change their inventory."}
+    ],
+    "drivers": [
+      {"name": "Input costs", "how": "Cocoa, coffee, wheat, dairy, cattle, feed and packaging make up most of cost of goods. Hedging delays the effect, so margins move months after a commodity moves."},
+      {"name": "Pricing versus volume", "how": "After years of price increases, shoppers trade down or buy fewer units. Revenue growth now depends on how much volume is lost per point of price."},
+      {"name": "Retailer power", "how": "A handful of customers, led by Walmart, decide shelf space and promotions. Private label gains put a ceiling on brand pricing."},
+      {"name": "Consumer health trends", "how": "GLP-1 drugs, protein and lower-sugar preferences shift spending away from some snacks and prepared meals and toward fresh and high-protein foods."},
+      {"name": "Livestock cycle", "how": "For meat processors, herd size, feed costs and disease set the spread. A short cattle supply raises beef costs faster than the plants can pass them on."},
+      {"name": "Portfolio and cost programs", "how": "Divesting slow brands, buying growth brands and cutting costs are the main ways management lifts earnings when volumes are weak."}
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes from selling branded and private-label food and meat to retailers and distributors. Tyson's fiscal 2026 sales of $56.4B split into Beef $21.7B, Chicken $17.6B, Prepared Foods $10.5B and Pork $6.3B [4], while General Mills' first-quarter segments were North America Retail $2.45B, Pet $613M, Foodservice $523M and International $794M [3].",
+      "Customers are concentrated retailers and distributors. Walmart was about 21% of Kraft Heinz's net sales in 2024 and the five largest North America customers were about 46% of that segment [15]; Walmart was 18.7% of Tyson's fiscal 2025 sales [16]. Foodservice is a smaller but growing channel, and General Mills' foodservice sales rose 1% in the latest quarter [3].",
+      "The main costs are ingredients, packaging, freight, labor and trade spend. For Tyson, live cattle and hogs are the primary raw materials and feed is roughly 53% of the cost of growing a live chicken [16]. Kraft Heinz attributes its operating income decline mainly to higher procurement and logistics costs [1].",
+      "Pricing power comes from brand strength and category position, and it is now tested. Hershey took about 11 points of price and lost about 10 points of volume in Q3 [5]; Conagra's Q1 price/mix was +1.0% against volume of -2.1% [6]; Kraft Heinz's price was flat [1]. Protein processors have little pricing power because meat is priced off commodity markets [16].",
+      "Big assets are plants, brands and goodwill from past deals; liabilities are mostly debt. Kraft Heinz had roughly $18.0B of debt against $1.9B of cash at the end of Q3, about $16.1B net by our calculation from its balance sheet [1]. Conagra's net debt was $7.4B at 3.99x [6] and Tyson's was $6.9B at 2.1x adjusted EBITDA [4].",
+      "Moderately capital-intensive. Damodaran's US food processing group spends 134% of depreciation on capex, net capex is 2.29% of sales, and sales are 1.71x invested capital (January 2026) [14]. Conagra plans about $550M of capex in fiscal 2027 [6]; Tyson plans $1.1B to $1.4B, reflecting heavier plant and automation needs in meat [4]."
+    ],
+    "overview": [
+      "We could not source a single global market-size figure for packaged foods and meats, so we use proxies. US grocery prices (food at home) are forecast to rise 2.4% in 2026 and 1.9% in 2027, against a 20-year average of 2.6% a year, so industry sales growth is mostly price, not volume [10].",
+      "The main segments are snacks and confectionery, pantry and center-store foods, frozen and refrigerated meals, pet food, foodservice, and fresh and prepared protein. Tyson's five segments show how large meat is, with Beef and Chicken together worth $39.2B in fiscal 2026 [4].",
+      "Processors sit between farmers and ingredient suppliers upstream and retailers, clubs and distributors downstream. Tyson buys cattle, hogs and feed grains [16]; Kraft Heinz sells to a retail base where Walmart alone is about 21% of sales [15]. The processor's squeeze comes from both sides.",
+      "The industry has shifted from volume growth to price-led growth and then to volume losses. Companies are now pruning portfolios: General Mills sold its US yogurt business in fiscal 2026 for a gain of about $1B and completed the sale of its Brazil business in September 2026 [3], and Kraft Heinz has paused a planned split into two companies [1].",
+      "Sales and production are concentrated in North America. For General Mills, International was $794M of roughly $4.4B of quarterly sales [3], and Tyson's International segment was $2.4B of $56.4B [4]. Emerging markets are a growth lever for Kraft Heinz [1] and the US remains the profit pool."
+    ],
+    "competition": [
+      "There are dozens of significant competitors across categories. The US-listed groups include Mondelez, General Mills, Kraft Heinz, Hershey, Conagra and Tyson, and Damodaran counts 78 US-listed firms in its food processing group as of January 2026 [8].",
+      "Leaders vary by category: Mondelez and Hershey in snacks and chocolate, General Mills in cereal and baked goods, Kraft Heinz in condiments and cheese, Conagra in frozen and shelf-stable meals, and Tyson in protein. We did not find category share figures from a source we opened, so we do not quote any.",
+      "The industry is fragmented overall but concentrated within categories, where two or three brands often hold most of the share. Kraft Heinz says its products are sold in highly competitive marketplaces and compete with both branded and private-label products [15].",
+      "Barriers to entry are real but selective. Brands, shelf-space relationships and distribution scale are hard to replicate, while capital needs for a packaged food start-up are modest. Meat processing is harder to enter because of plant scale, inspection by USDA and FDA, and livestock supply relationships [16].",
+      "Economies of scale are large in purchasing, manufacturing, logistics and trade negotiations. They explain why firms keep consolidating and restructuring networks, as in Tyson's beef plant restructuring that lowers its fiscal 2027 sales outlook by 3.5% to 5.5% [4].",
+      "Branded categories are differentiated, though less so each year as shoppers trade down. Meat is largely commoditized. Kraft Heinz says it must leverage brand value to compete against private label [15], which is the commoditization threat in brief.",
+      "Retailers hold the bargaining power. Walmart is about 21% of Kraft Heinz's sales [15] and 18.7% of Tyson's [16]. Suppliers of commodities hold power in cycles, as cattle owners do when supply is tight; Tyson's Beef segment lost $654M on an adjusted basis in fiscal 2026 [4]."
+    ],
+    "drivers": [
+      "Revenue growth is price plus volume plus portfolio changes. In the latest quarters price was the main source: Hershey +11 points [5], Conagra +1.0% [6], Mondelez +0.3 points with volume +1.8 points [2]. Volume has been the swing factor, and it is negative at Kraft Heinz, General Mills and Conagra [1][3][6].",
+      "Operating margins are set by gross margin after input costs and trade spend, less marketing and overhead. Damodaran's US food processing group has a 23.23% gross margin and a 10.63% pre-tax unadjusted operating margin (January 2026) [11]. Hershey's 23.0% adjusted operating margin shows how a premium brand sits above this [5].",
+      "Key cost variables are cocoa, coffee, wheat, dairy, cattle, feed, packaging, freight and labor. General Mills expects input inflation of about 4% through its third quarter and roughly 6% in the fourth [3]; Kraft Heinz is also absorbing about $700M of incremental investment versus 2025 [1].",
+      "Interest-rate sensitivity runs mainly through debt cost. Conagra expects about $360M of interest expense in fiscal 2027 on 3.99x net leverage [6], and Damodaran shows debt to EBITDA of 3.01 and interest coverage of 5.56 for the group [13]. Lower rates would help refinancing and valuation more than demand.",
+      "Inflation hits costs first and prices later, so margins squeeze when commodities jump. The USDA expects food-at-home prices up 2.4% in 2026, beef up 9.0% and eggs down 29.5% [10]. Unemployment and SNAP matter for lower-income demand: Kraft Heinz includes about 100 bps of SNAP headwind in its outlook [1]. GDP matters little to staples volume.",
+      "The industry is defensive rather than cyclical, but it is no longer a growth compounder. Volumes are flat to falling [1][3][6], so earnings growth comes from price, cost savings, buybacks and portfolio moves. Protein processors are cyclical because their margin depends on the livestock cycle [4]."
+    ],
+    "financials": [
+      "Revenue growth is low or negative. Kraft Heinz's Q3 net sales fell 2.0% and its adjusted operating income fell 15.2% [1]; General Mills' reported net sales fell 3% [3]; Conagra's fell 1.4% [6]. Mondelez and Hershey are exceptions with net revenue up 2.3% and 3.0% [2][5].",
+      "Damodaran's US food processing group shows a 23.23% gross margin, 10.63% pre-tax unadjusted operating margin and 2.82% net margin (78 firms, January 2026) [11]. General Mills' adjusted operating margin was 14.4% in Q1 FY27 [3], Conagra's 11.5% [6] and Hershey's 23.0% [5].",
+      "Returns on equity are low. Damodaran shows an unadjusted ROE of 4.60% for the US group as of January 2026 [12]; it also shows sales of 1.71x invested capital [14], which with a low-teens operating margin implies modest returns on capital, in our estimate. We did not find a sourced ROIC figure for the group.",
+      "Leverage is meaningful. Damodaran's group has book debt to capital of 44.29%, debt to EBITDA of 3.01 and interest coverage of 5.56 [13]. Conagra is at 3.99x net debt to adjusted EBITDA [6] and Tyson at 2.1x [4].",
+      "Free cash flow is steady relative to earnings. Kraft Heinz had $2.36B of year-to-date free cash flow with conversion of 120% [1]; Mondelez guides to about $3B for 2026 [2]; General Mills expects conversion near 95% of adjusted after-tax earnings [3]; Conagra expects conversion above 90% [6].",
+      "Capex needs are moderate. Net capex is 2.29% of sales and capex runs at 134% of depreciation for the US group [14]; Conagra guides to about $550M [6] and Tyson to $1.1B to $1.4B for fiscal 2027 [4].",
+      "Valuation multiples are below the staples sector. Damodaran shows a forward P/E of 17.23x for the group (trailing 47.97x because of depressed trailing earnings) as of January 2026 [8], against 21.60x for the staples ETF at 8 December 2026 [9]. The two dates differ, so the comparison is indicative only."
+    ],
+    "risks": [
+      "Regulatory risk includes tariffs, food-safety rules, labeling and nutrition policy, and SNAP. Meat is inspected by USDA and FDA [16]; Kraft Heinz lists tariffs and trade among input-price factors and says the industry is highly regulated [15]. SNAP changes already cost Kraft Heinz about 100 bps of organic sales growth [1], and tariff refunds boosted Hershey [5].",
+      "AI and technology are more of an efficiency story than a disruption risk. Automation, demand forecasting and plant technology help margins, and Tyson's capex guide of $1.1B to $1.4B includes network changes [4]. The disruption risk is digital commerce and retailer data, which strengthen private label.",
+      "Demographic and health shifts matter. Dunnhumby reports almost one-third of US households changed what they eat or drink because someone uses a GLP-1 drug and that 71% of users cut back on a food or drink category [7]; about 40% of ever-users say they are no longer on the drug [7], so the path is uncertain.",
+      "Consumer behavior is shifting toward value, fresh and protein. Spending is moving away from bakery, alcohol and prepared meals toward fresh produce and fresh meat [7]. Kraft Heinz's North America volume fell in meats, sauces and refreshment beverages in Q3 [1].",
+      "New competitors include private label, retailer brands and small better-for-you brands that large companies buy. Mondelez agreed to buy Undercover Snacks in Q3 [2], and General Mills and Conagra are reshaping portfolios [3][6]. We think this makes M&A a recurring feature.",
+      "Geopolitical and supply-chain risk centers on commodities and trade. Mondelez's guidance excludes possible USMCA tariff changes [2], Hershey's outlook excludes future tariff refunds [5], and livestock disease such as avian influenza or African swine fever is a named risk for Tyson [16].",
+      "Substitutes include plant-based and fresh foods, restaurant meals and cheaper protein. USDA expects beef up 9.0% and eggs down 29.5% in 2026 [10], which shifts consumer choices between proteins. For snacks, the substitute is less eating, as GLP-1 use shows [7]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Cost relief, especially cocoa, is already lifting Hershey's margins, with adjusted operating margin up 970 bps in Q3 [5].",
+        "Portfolio reshaping and divestitures can concentrate capital on faster-growing brands, as General Mills and Mondelez are doing [2][3].",
+        "Products built for GLP-1 users, such as higher-protein, lower-sugar or smaller-portion items, address a market where 92% of cut-back users say they could be won back [7].",
+        "Beef losses at Tyson could narrow if restructuring and a tight cattle cycle ease, with its guide spanning -$300M to +$100M [4]."
+      ],
+      "threats": [
+        "Volume declines are broad: Kraft Heinz, General Mills and Conagra all reported volume decreases in their latest quarters [1][3][6].",
+        "Input inflation is expected to rise again, with General Mills pointing to about 6% in its fourth quarter [3].",
+        "Leverage near 4x at Conagra leaves little room for error [6].",
+        "GLP-1 adoption and SNAP cuts weigh on volumes in the core snack and pantry aisles [1][7]."
+      ],
+      "assessment": "Over the next three to five years we expect packaged food to be a low-growth, high-cash-flow industry that earns its returns from cost control, selective pricing and portfolio choices instead of volume. Company guidance points to flat-to-negative organic sales and falling earnings for several of the large names in 2026 and 2027 [1][3][6], while the USDA sees grocery inflation below its 20-year average [10]. The winners should be companies with premium or health-aligned brands and low leverage; the strained ones are those whose volume is falling alongside a high debt load. Protein processors depend more on the livestock cycle than on consumer demand [4]. We see GLP-1 and retailer power as slow, persistent pressures rather than sudden shocks [7][15]."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Packaged food is defensive, so it is less tied to the business cycle than most sectors, but this cycle has hurt it differently: cost inflation arrived first, then price elasticity. The USDA's November 2026 outlook has food-at-home prices up 2.4% in 2026 and 1.9% in 2027, versus a 20-year average of 2.6% a year, so pricing is no longer a tailwind [10]. Food away from home is forecast up 3.6%, outrunning grocery [10].",
+        "Within the group, inflation is uneven. The USDA sees beef up 9.0% in 2026 and eggs down 29.5% [10], and General Mills said inflation was about 4% in its first quarter and expects it to near 6% in the fourth [3]. That squeezes margins before companies can reprice.",
+        "Policy matters at the margin. Kraft Heinz builds about 100 bps of incremental SNAP headwind into its outlook [1], and tariff costs and refunds show up in company results: Hershey's Q3 adjusted EPS includes about $0.22 of refunds [5]. We did not find a sourced figure linking the interest-rate path to food volumes; our view is that rates matter mainly through debt cost and valuation, given leverage near 3x to 4x [6][13]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "We could not source a global market-size figure for packaged foods and meats, so we use the demand signals we could verify. Food is non-discretionary and population-driven, but the volume trend in the largest US companies is negative: Kraft Heinz's Q3 volume/mix was down 1.1 points [1], General Mills' first-quarter volume was down 1 point [3] and Conagra's was down 2.1% [6]. Mondelez and Hershey show the split between categories: Mondelez grew volume 1.8 points [2], while Hershey's price took 11 points and its volume fell about 10 points [5].",
+        "The main structural pressure is health. Dunnhumby's August 2026 survey of 8,500 adults across the Americas found almost one-third of US households changed their eating because someone uses a GLP-1 drug, 71% of users cut back on at least one category, and 92% of those who cut back could be won back with suitable products [7]. Spending is moving away from bakery, alcohol and prepared meals and toward fresh produce and fresh meat [7]. About 40% of US respondents who have ever taken a GLP-1 are no longer on it [7].",
+        "Our read is that long-term demand is flat-to-slightly-down in volume for center-store brands and stronger for protein, better-for-you snacks and foodservice, where General Mills grew 1% reported in the quarter [3]."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Applying Porter's five forces: buyer power is the strongest force, because Walmart is about 21% of Kraft Heinz's net sales and the five largest North America customers are about 46% of that segment [15]; Walmart is 18.7% of Tyson's sales [16]. Supplier power is high for scarce commodities such as cattle and cocoa, and Tyson's Beef segment lost $654M adjusted in fiscal 2026 when cattle costs outran prices [4].",
+        "Rivalry is intense: Kraft Heinz says it competes with both branded and private-label products on innovation, price and brand recognition [15]. Threat of substitutes comes from private label, fresh food and eating less, which the GLP-1 data highlights [7]. Threat of new entrants is moderate: small brands can emerge, but scale in procurement, distribution and trade negotiation is hard to match, and big companies often buy them, as with Mondelez's agreed Undercover Snacks purchase [2].",
+        "Moats are brand strength, scale and shelf position. They are strongest in confectionery: Hershey's adjusted operating margin of 23.0% [5] is well above the 10.63% industry figure from Damodaran [11]. Moats are weakest in commodity meat, where Tyson's fiscal 2026 adjusted operating income by segment ranged from -$654M in Beef to $1,859M in Chicken [4]. We could not source category market-share data."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation touches nearly every part of the business. Meat and poultry are inspected by USDA and FDA, and plants face environmental laws [16]; Kraft Heinz notes that making and selling consumer food and beverage products is highly regulated at federal, state and foreign levels [15]. Trade policy is the biggest political variable: tariffs are a risk factor in General Mills' release [3], Mondelez's guidance excludes USMCA tariff changes [2], and Hershey's profit recovery includes tariff refunds [5].",
+        "Social policy now matters too. Kraft Heinz folds about 100 bps of incremental SNAP headwind into its organic sales outlook [1], which shows how benefit changes reach lower-income shoppers directly. Animal disease is a standing risk for protein: Tyson names livestock disease, including avian influenza and African swine fever, as a risk [16].",
+        "Technology is mostly an efficiency story. We found no sourced evidence that AI is disrupting demand; its use is in forecasting, plant automation and marketing, and the larger shift is retailer data and private label. The consumer-technology factor is medical: GLP-1 drugs are changing purchases and, in Dunnhumby's data, reach households beyond the user, with each user affecting an average of 2.08 people [7]. Companies respond with new formulations, smaller portions and protein claims."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Industry economics are stable but thin. Damodaran's US food processing group (78 firms, January 2026) has a 23.23% gross margin, a 10.63% pre-tax unadjusted operating margin and a 2.82% net margin [11]. Unadjusted ROE is 4.60% [12], reflecting leverage, write-downs and low-return meat businesses; book debt to capital is 44.29% and debt to EBITDA is 3.01 [13].",
+        "Capital intensity is moderate: net capex is 2.29% of sales and capex runs at 134% of depreciation, with sales of 1.71x invested capital [14]. Operating leverage matters because plants carry fixed costs: when volume falls, margins fall faster. Kraft Heinz's adjusted operating income fell 15.2% on a 2.0% sales decline in Q3 [1], and General Mills' adjusted operating margin fell 130 bps to 14.4% on flat organic sales [3].",
+        "Cash generation is the strength. Kraft Heinz converted 120% of earnings to free cash flow year to date [1], and Mondelez guides to about $3B for 2026 [2]. We did not find a sourced ROIC figure for the group; given the margins and turnover above, our estimate is that returns on capital are mid-single to low-double digits for branded names and lower for meat. Hershey is the high-margin outlier, while Tyson's 2.1x adjusted leverage [4] sits well below Conagra's 3.99x [6]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Company guidance points to a down year for most of the group. Kraft Heinz expects 2026 constant-currency adjusted operating income down 16% to 18% and adjusted EPS of $2.07 to $2.13 [1]. General Mills guides fiscal 2027 adjusted EPS to $3.00 to $3.20 and adjusted operating profit down 8% to 13% [3]. Conagra guides fiscal 2027 adjusted EPS to $1.40 to $1.50 on organic sales down 1% to 3% [6].",
+        "Mondelez and Hershey are the better stories. Mondelez reaffirmed organic growth of at least 2%, adjusted EPS flat to up 5% at constant currency, and about $3B of free cash flow [2]. Hershey raised its 2026 adjusted EPS guidance to $8.58 to $8.74, up 36% to 38.5%, though that includes about $0.25 of tariff refunds and organic growth was trimmed to about 3% [5]. Tyson guides fiscal 2027 sales down 3.5% to 5.5%, with Beef between a $300M loss and a $100M profit [4].",
+        "We could not obtain sourced consensus estimates or revision data for this group; FactSet's weekly report was unreadable in our fetch. Our read, based on guidance alone, is that the earnings declines at Kraft Heinz, General Mills and Conagra are mostly priced and cost-driven, not demand collapses, so the question for 2027 is whether volumes stabilize and inflation of about 6% at General Mills' fiscal fourth quarter [3] can be offset."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Packaged food trades at a lower multiple than the broader staples sector. Damodaran's US food processing group had a forward P/E of 17.23x, a current P/E of 30.97x and a trailing P/E of 47.97x as of January 2026, with a PEG ratio of 6.21 [8]. The high trailing and current figures reflect depressed earnings and write-downs, not high prices, so we weight the forward figure more.",
+        "The Consumer Staples Select Sector SPDR (XLP) trades at 21.60x forward earnings and 25.58x trailing, with a price-to-book of 4.98, as of 8 December 2026 [9]. That is a sector figure, dominated by retailers and household-products companies, and not a clean packaged-food read. The dates differ from Damodaran's, so the comparison is indicative.",
+        "We could not source a clean long-run average for this group or normalized-earnings figures. Our read is that the group is priced for stagnation: with guidance for falling 2026 earnings at several names [1][3][6], a 17x forward multiple implies investors expect earnings to recover. Free cash flow gives support, with Kraft Heinz at 120% conversion [1] and Mondelez guiding about $3B [2], but we did not find a sourced group-wide FCF yield."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Packaged food has lagged the sector it belongs to. The Consumer Staples Select Sector SPDR ETF returned 19.67% year to date through 30 November 2026 on a NAV basis and 18.13% over one year [9]. That return is dominated by large retailers and household-products names, so it does not describe packaged food; Mondelez is only 4.29% of the fund and the other packaged-food bellwethers are not in its top ten [9].",
+        "Fund assets in XLP were $16.02B at 8 December 2026 [9]. We did not find sourced flow, short-interest or breadth data specific to packaged foods and meats, so we cannot say how crowded the group is. The Damodaran multiples [8] and the guidance cuts at Kraft Heinz, General Mills and Conagra [1][3][6] suggest the market has already priced in a weak 2026.",
+        "Our read is that momentum is split inside the group: Hershey's guidance raise and margin recovery [5] and Mondelez's stable guidance [2] sit against shrinking earnings and high leverage at Conagra [6] and Kraft Heinz's paused split [1]. Without flow data, we do not draw a positioning conclusion beyond that dispersion."
+      ]
+    }
+  ],
+  "sources": [
+    {"n": 1, "title": "Kraft Heinz Q3 2026 earnings release (8-K Exhibit 99.1)", "publisher": "SEC / Kraft Heinz", "date": "2026-11-04", "url": "https://www.sec.gov/Archives/edgar/data/0001637459/000163745926000078/ex991-erq32026.htm"},
+    {"n": 2, "title": "Mondelez returns to volume-led growth as Q3 profits surge", "publisher": "Food Manufacture", "date": "2026-10-30", "url": "https://www.foodmanufacture.co.uk/Article/2026/10/30/mondelez-returns-to-volume-led-growth-as-q3-profits-surge/"},
+    {"n": 3, "title": "General Mills fiscal 2027 first-quarter results (8-K Exhibit 99)", "publisher": "SEC / General Mills", "date": "2026-09-23", "url": "https://www.sec.gov/Archives/edgar/data/0000040704/000162828026063141/a20260923ex99.htm"},
+    {"n": 4, "title": "Tyson Foods fourth quarter and fiscal 2026 results (8-K Exhibit 99.1)", "publisher": "SEC / Tyson Foods", "date": "2026-11-16", "url": "https://www.sec.gov/Archives/edgar/data/0000100493/000010049326000077/tsn2026q4exh-991.htm"},
+    {"n": 5, "title": "Hershey reports third-quarter 2026 financial results", "publisher": "Hershey via Finviz/PR Newswire", "date": "2026-10-29", "url": "https://finviz.com/news/411196/hershey-reports-third-quarter-2026-financial-results"},
+    {"n": 6, "title": "Conagra Brands first quarter fiscal 2027 results (8-K Exhibit 99.1)", "publisher": "SEC / Conagra Brands", "date": "2026-09-30", "url": "https://www.sec.gov/Archives/edgar/data/0000023217/000002321726000052/tmb-ex99d1.htm"},
+    {"n": 7, "title": "GLP-1 usage shifts household grocery spending toward fresh (Dunnhumby survey)", "publisher": "Grocery Dive", "date": "2026-11-25", "url": "https://grocerydive.com/news/glp1-usage-grocery-spending-fresh-products-dunnhumby/875684/"},
+    {"n": 8, "title": "Price-earnings ratios by sector (US), Food Processing", "publisher": "Aswath Damodaran, NYU Stern", "date": "2026-01", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"},
+    {"n": 9, "title": "Consumer Staples Select Sector SPDR Fund (XLP)", "publisher": "State Street Global Advisors", "date": "2026-12-08", "url": "https://www.ssga.com/us/en/intermediary/etfs/funds/consumer-staples-select-sector-spdr-fund-xlp"},
+    {"n": 10, "title": "Food Price Outlook: summary findings (November 2026)", "publisher": "USDA Economic Research Service", "date": "2026-11-24", "url": "https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings"},
+    {"n": 11, "title": "Margins by sector (US), Food Processing", "publisher": "Aswath Damodaran, NYU Stern", "date": "2026-01", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"},
+    {"n": 12, "title": "Return on equity by sector (US), Food Processing", "publisher": "Aswath Damodaran, NYU Stern", "date": "2026-01", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"},
+    {"n": 13, "title": "Debt and fundamentals by sector (US), Food Processing", "publisher": "Aswath Damodaran, NYU Stern", "date": "2026-01", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"},
+    {"n": 14, "title": "Capital expenditures by sector (US), Food Processing", "publisher": "Aswath Damodaran, NYU Stern", "date": "2026-01", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html"},
+    {"n": 15, "title": "Kraft Heinz Form 10-K for fiscal year ended 28 Dec 2024", "publisher": "SEC / Kraft Heinz", "date": "2025-02", "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745925000011/khc-20241228.htm"},
+    {"n": 16, "title": "Tyson Foods Form 10-K for fiscal 2025", "publisher": "SEC / Tyson Foods", "date": "2025-11", "url": "https://www.sec.gov/Archives/edgar/data/100493/000010049325000095/tsn-20250927.htm"}
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "code": "30203010",
+  "added": "2026-12-10",
+  "asOf": "2026-12-08",
+  "summary": "Tobacco is a shrinking-volume, rising-price, high-margin business that is being carried by smoke-free products. Philip Morris grew Q3 2026 net revenues 7.1% organically and lifted its adjusted EPS guide to $8.29-$8.44 [1], while Altria's cigarette volume fell 2.9% and its 2026 EPS guide of $5.66-$5.74 leans on pricing and duty refunds [2][7]. BAT's new categories grew 18% but heated products fell 11.7% [3]. US tobacco earned a 43.5% operating margin in Damodaran's January data [8] and traded at 17.6x forward earnings [9], below the staples ETF's 21.6x [12].",
+  "metrics": [
+    {
+      "label": "PMI Q3 2026 net revenues",
+      "value": "$11.4B",
+      "context": "Up 7.1% organically; smoke-free above 40% of revenue; adjusted EPS $2.36",
+      "source": 1
+    },
+    {
+      "label": "PMI 2026 adjusted EPS guidance",
+      "value": "$8.29-$8.44",
+      "context": "Up 9.9% to 11.9% from $7.54 in 2025; released 21 Oct 2026",
+      "source": 1
+    },
+    {
+      "label": "Altria domestic cigarette volume (Q3 2026)",
+      "value": "15.7B sticks",
+      "context": "Down 2.9% reported; Marlboro retail share 39.5%, down 1.0 pt",
+      "source": 2
+    },
+    {
+      "label": "Altria 2026 adjusted EPS guidance",
+      "value": "$5.66-$5.74",
+      "context": "Up 4.5% to 6.0% from $5.42; adjusted smokeable OCI margin 64.5%",
+      "source": 2
+    },
+    {
+      "label": "BAT New Categories revenue (H1 2026)",
+      "value": "+18%",
+      "context": "Constant currency, to GBP 1.95B; heated products down 11.7%",
+      "source": 3
+    },
+    {
+      "label": "Tobacco operating margin (Damodaran, US)",
+      "value": "43.54%",
+      "context": "Pre-tax unadjusted, 10 firms, as of Jan 2026; net margin 26.65%",
+      "source": 8
+    },
+    {
+      "label": "Tobacco forward P/E (Damodaran, US)",
+      "value": "17.64x",
+      "context": "10 firms, as of Jan 2026; trailing 23.21x",
+      "source": 9
+    },
+    {
+      "label": "Consumer Staples ETF (XLP) forward P/E",
+      "value": "21.6x",
+      "context": "Sector fund, not tobacco alone; PM 5.83% and MO 4.65% weights; as of 8 Dec 2026",
+      "source": 12
+    }
+  ],
+  "watch": [
+    "Altria said duty refunds on imported cigarettes added about $124 million to Q3 smokeable profit and expects a similar benefit in Q4, so underlying cigarette earnings look roughly flat [7].",
+    "PMI plans to keep US commercial spending elevated behind ZYN, which management says will weigh on near-term US profitability [6].",
+    "Heated tobacco competition in Japan is intensifying, with JT's Ploom reaching an 18.3% heated-products share in June 2026 while BAT's glo revenue fell [3].",
+    "The EU's proposed tobacco tax overhaul would add minimum excise on nicotine pouches and e-liquids, and ministers have not yet agreed it [16].",
+    "The FDA nicotine-reduction proposal for cigarettes is still pending and unscheduled, with no public action from the current administration [15]."
+  ],
+  "bellwethers": [
+    "Philip Morris International",
+    "Altria",
+    "British American Tobacco",
+    "Imperial Brands",
+    "Japan Tobacco"
+  ],
+  "basics": {
+    "intro": "Tobacco companies make and sell cigarettes and a growing range of other nicotine products: heated tobacco, nicotine pouches and e-vapor. Customers are adult smokers, reached through wholesalers and convenience stores rather than directly. Revenue comes from selling a habit-forming, heavily taxed product at prices that rise every year, which offsets falling volumes. GICS places leaf merchants and cigar makers here too, while vape shops and convenience retailers sit in retail sub-industries.",
+    "products": [
+      {
+        "name": "Cigarettes",
+        "what": "The core product: branded combustible cigarettes sold in premium and discount tiers. Volumes fall each year, but price increases and low manufacturing costs produce very high margins.",
+        "examples": "Marlboro, Camel, Lucky Strike, Winston"
+      },
+      {
+        "name": "Heated tobacco",
+        "what": "Devices that heat tobacco sticks instead of burning them, marketed as lower-risk than smoking. Sold as a device plus recurring consumables.",
+        "examples": "PMI IQOS, BAT glo, JT Ploom"
+      },
+      {
+        "name": "Nicotine pouches",
+        "what": "Tobacco-free pouches placed under the lip, with no smoke or spit. The fastest-growing nicotine category in the US.",
+        "examples": "ZYN, Velo, on!"
+      },
+      {
+        "name": "E-vapor",
+        "what": "Electronic cigarettes in closed pod systems or disposables, sold as cigarette alternatives and exposed to flavor rules and illicit supply.",
+        "examples": "Vuse, NJOY, VEEV"
+      },
+      {
+        "name": "Oral and other tobacco",
+        "what": "Smokeless products such as moist snuff, plus cigars and loose leaf. Smaller than cigarettes but profitable.",
+        "examples": "Copenhagen, Skoal, Black and Mild"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Smoke-free",
+        "meaning": "The industry label for heated tobacco, pouches and vapor. Companies report it as a share of revenue to show how far they have moved away from cigarettes."
+      },
+      {
+        "term": "Combustibles",
+        "meaning": "Cigarettes and other products that burn tobacco. They still produce most of the profit."
+      },
+      {
+        "term": "Excise tax",
+        "meaning": "A per-pack or per-stick tax that governments add on top of the price. It is often the largest part of a pack's price and why revenue is also quoted net of excise."
+      },
+      {
+        "term": "Net revenues",
+        "meaning": "Sales after excise taxes in some companies' reports, and before them in others, so compare carefully across companies."
+      },
+      {
+        "term": "OCI",
+        "meaning": "Operating companies income, Altria's segment profit measure before corporate costs and amortization."
+      },
+      {
+        "term": "Price/mix",
+        "meaning": "Revenue growth from raising prices and selling more premium products, as distinct from selling more units. It is the main growth lever for cigarettes."
+      },
+      {
+        "term": "Discount segment",
+        "meaning": "Low-priced cigarette brands. A rising discount share means smokers are trading down, which squeezes the premium leader's mix."
+      },
+      {
+        "term": "Illicit trade",
+        "meaning": "Smuggled, counterfeit or untaxed products. It grows when taxes or flavor bans push prices far above what smokers will pay."
+      },
+      {
+        "term": "PMTA",
+        "meaning": "Premarket tobacco product application, the FDA review a new US nicotine product must clear before sale."
+      },
+      {
+        "term": "MSA payments",
+        "meaning": "Annual payments US cigarette makers owe states under the 1998 Master Settlement Agreement, a cost per cigarette sold."
+      },
+      {
+        "term": "Heated tobacco unit (HTU)",
+        "meaning": "One heated tobacco stick, the counting unit for products like IQOS."
+      },
+      {
+        "term": "Free cash flow conversion",
+        "meaning": "Free cash flow as a share of earnings. It is high in tobacco because little capital is needed, and it funds dividends and buybacks."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Pricing versus volume",
+        "how": "Cigarette volumes decline every year, so earnings growth depends on price rises larger than the volume loss. If smokers trade down or quit faster, revenue growth stalls."
+      },
+      {
+        "name": "Smoke-free adoption",
+        "how": "Each smoker who moves to heated tobacco or pouches replaces a declining cigarette profit stream with a growing one, but the new products carry launch spending and lower margins at first."
+      },
+      {
+        "name": "Regulation and tax",
+        "how": "Flavor bans, nicotine limits, plain packaging and excise increases change what can be sold and at what price, and different tax on different products can speed or slow switching."
+      },
+      {
+        "name": "Currency",
+        "how": "Companies with sales mostly outside the US, such as PMI, BAT and Imperial, report in dollars or sterling, so a stronger home currency cuts reported profit."
+      },
+      {
+        "name": "Capital returns",
+        "how": "Low capital needs mean most cash goes to dividends and buybacks, so share prices respond to dividend growth and buyback pace as well as earnings."
+      },
+      {
+        "name": "Litigation",
+        "how": "Settlements and legal charges can swing reported profit, as seen in BAT's Canadian settlement items and Imperial's Delaware settlement."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes from selling cigarettes, which still produce most of the profit, plus a growing set of smoke-free products: heated tobacco, nicotine pouches and e-vapor. PMI said smoke-free products were above 40% of Q3 2026 net revenues [1]. BAT reported New Categories revenue of GBP 1.95B in H1 2026, up 18% at constant rates [3].",
+      "Customers are adult smokers, but the direct customers are wholesalers, distributors and convenience and grocery retailers, who buy in bulk and sell on. That makes the industry concentrated in who it sells to, and sensitive to retailer shelf space and trade inventory movements, as Altria noted when adjusting its Q3 volume decline from 2.9% reported to about 4% [2][7].",
+      "The main costs are excise taxes in some reporting bases, leaf, manufacturing, marketing and, increasingly, the cost of launching and supporting new products. PMI said it would keep US commercial spending elevated behind ZYN [6]. Manufacturing is cheap relative to price, which is why gross margins are so high. Damodaran's US tobacco gross margin was 64.31% [8].",
+      "Pricing power rests on brand loyalty, the addictive nature of nicotine, and few legal substitutes. Altria's adjusted smokeable operating margin of 64.5% in Q3 2026 shows what annual price rises achieve [2]. The limit is affordability: the industry discount share rose 2.0 points to 34.1% as smokers traded down [2].",
+      "Major assets are brands, distribution relationships and intangibles from acquisitions, plus equity stakes such as Altria's holding in ABI, which contributed $228 million of equity income in Q3 [2]. Liabilities are mostly bonds, plus legal and settlement obligations. Altria's total debt was $24.1B at 30 Sep 2026 [2].",
+      "The business is asset-light relative to its profit. Damodaran's US tobacco group showed net capex at -0.91% of sales, meaning depreciation exceeded capital spending [11]. PMI guided 2026 capex of $1.4B to $1.6B against operating cash flow of about $13.5B [1]. Capital goes mainly into smoke-free manufacturing capacity."
+    ],
+    "overview": [
+      "We could not find a single audited figure for global tobacco industry revenue. The WHO says about 1.2 billion people used tobacco in 2024, down from 1.38 billion in 2000, so the customer base is shrinking in number [13]. Revenue still grows because of price: Japan Tobacco expects tobacco volume to fall 0.5% in 2026 while tobacco adjusted operating profit rises 21.2% [5].",
+      "The main segments are cigarettes, oral and smokeless, and the smoke-free group of heated tobacco, pouches and vapor. Altria reports smokeable and oral segments [2]; BAT splits Combustibles from New Categories, where Modern Oral grew 65.9% and heated products fell 11.7% in H1 2026 [3].",
+      "In the value chain, leaf growers and merchants and packaging suppliers sit upstream. Manufacturers sell to wholesalers and retailers, then to consumers, with governments taking a large share through excise. Heated and vapor products add device and electronics supply chains, which cigarettes never needed [1][3].",
+      "The industry evolved from state monopolies and family firms into a few global groups after decades of consolidation, litigation and regulation. The recent shift is from cigarettes to smoke-free. PMI's smoke-free share was around 42% of revenue year to date in 2026 [1]; PMI's reported shipments were 158.0 billion cigarettes in Q3, flat, against 41.5 billion IQOS heated units [1].",
+      "Sales are global but regionally distinct. Altria sells only in the US, PMI and BAT sell across many international markets, and Japan Tobacco has a large home market in Japan [2][1][5]. WHO data show Europe with the highest adult prevalence at 24.1% and Africa the lowest at 9.5% in 2024 [13]."
+    ],
+    "competition": [
+      "A small number of global groups dominate: Philip Morris International, British American Tobacco, Imperial Brands and Japan Tobacco, plus Altria in the US. State-owned China National Tobacco is the largest by volume but is not an investable competitor; we did not find a sourced volume figure for it. The five companies named here report publicly [1][2][3][4][5].",
+      "Among the leaders, Marlboro held 39.5% of the US cigarette market in Q3 2026 [2]. On heated tobacco, PMI said IQOS held about 68% of Japan's heated market at the end of Q2 2026, while JT's Ploom reached 18.3% in June [3]. In US nicotine pouches, BAT's Velo reached 31.0% share in May 2026 [3].",
+      "The market is consolidated at the top and fragmented in the tail. Premium cigarettes are held by a few brands, but discount brands took 34.1% of US retail share in Q3 2026, up 2.0 points [2]. Illicit and unregulated products add further competition at the bottom of the price range [7].",
+      "Barriers to entry are high: brand loyalty, restrictions on advertising, retailer distribution, and regulatory approval. A new US product needs FDA authorization through the PMTA process, and Altria noted that Helix and NJOY sued the FDA after which the agency signaled new PMTA rulemaking [7]. These barriers protect incumbents but also slow their own launches.",
+      "Economies of scale are strong in manufacturing, distribution and leaf purchasing, and in absorbing regulatory costs. BAT raised its Fit2Win savings target to about GBP 700m by end-2028, and PMI reported over $2B of gross cost savings since 2024 [3][6]. Scale also funds the research needed for smoke-free devices.",
+      "Cigarettes are branded and differentiated in perception, but chemically close to a commodity, so brand and price tier matter more than product. Smoke-free products are more differentiated by technology and flavor, which is why regulators focus on flavors and device authorization [6][7].",
+      "Bargaining power sits mostly with the manufacturers against retailers, because Marlboro and a few brands drive traffic, and against leaf suppliers. Governments hold the greatest power through excise, which can exceed the manufacturer's net revenue per pack. Retailer trade programs and discount competition have pushed some power back to consumers [2][16]."
+    ],
+    "drivers": [
+      "Revenue growth is driven by price rises on cigarettes and volume growth in smoke-free products. PMI's Q3 2026 net revenues rose 7.1% organically with cigarette volume flat [1], and Altria's adjusted OCI grew 3.9% on higher pricing with volume down [2]. Currency also moves reported figures materially, as PMI's guidance shows a $0.18 currency effect [1].",
+      "Operating margins depend on pricing against cost inflation and on the mix between cigarettes and newer, lower-margin smoke-free products. PMI's adjusted operating margin rose to 44.7% in Q3 2026 from 43.1% [1], while BAT's New Categories contribution margin was only 13.8% [3]. That gap means mix shift can dilute margins.",
+      "Key cost variables are leaf prices, energy and shipping, marketing for new categories, and litigation. PMI management expects energy and shipping inflation tied to Middle East and Ukraine tensions to weigh on operating income near term [6]. Excise taxes are a cost for companies that report revenue gross of them, and the sales mix by country matters.",
+      "Interest rate sensitivity runs through debt and valuation. Damodaran's data show US tobacco debt to EBITDA of 2.88 and interest coverage of 9.15 [10], so higher rates raise interest cost modestly. The larger effect is on valuation: high-dividend defensive stocks tend to compete with bonds, and we think that lowers multiples when yields rise.",
+      "Inflation can be passed on through price, but only up to a point. Altria's industry discount share rose 2.0 points to 34.1% and Marlboro share fell 1.0 point, which management linked to smokers' discretionary income pressure [2][7]. Commodity exposure is limited to leaf, energy and packaging. GDP and unemployment matter little for volume.",
+      "We would call tobacco defensive with a secular volume decline offset by price. Nicotine demand is steady across the cycle, but the long-run user base is shrinking: Gallup found 11% of US adults smoked in the past week in 2024, versus 41% in 1944 [14]. Growth depends on smoke-free adoption replacing lost cigarette profit [1][13]."
+    ],
+    "financials": [
+      "Revenue and earnings growth are mid single digit for the US-centred model and higher for the smoke-free leaders. Altria guides 2026 adjusted EPS growth of 4.5% to 6.0% [2], PMI guides 9.9% to 11.9% [1], and Imperial reported adjusted EPS up 8.8% to 341.0p for the year to September 2026 [4]. These are company guidance and reported figures.",
+      "Margins are exceptionally high. Damodaran's US tobacco group, 10 firms as of January 2026, showed a gross margin of 64.31%, pre-tax operating margin of 43.54% and net margin of 26.65% [8]. PMI's Q3 adjusted operating margin was 44.7% [1]. Imperial's adjusted operating profit was GBP 4,130m on adjusted net revenue of GBP 8,506m, about 48.6% (our calculation) [4].",
+      "We could not find an industry ROIC; Damodaran's January 2026 ROE table showed no figure for tobacco, which fits the group's negative or tiny book equity after years of buybacks. Book debt to capital in his data is 113.80%, above 100%, which says book equity is negative in aggregate [10]. ROIC is therefore best judged on cash flow, not book returns.",
+      "Leverage is moderate on earnings and high on book value. Damodaran shows market debt to capital of 18.36%, debt to EBITDA of 2.88 and interest coverage of 9.15 [10]. Imperial reports leverage of 2.0x EBITDA [4], and PMI targets net debt to adjusted EBITDA of close to 2.0x by end-2026 [1].",
+      "Free cash flow generation is very strong. PMI guides 2026 operating cash flow of about $13.5B [1]. Imperial targets at least GBP 2.2bn of free cash flow in FY27 [4]. Altria paid $5.3B of dividends in the first nine months of 2026 and bought back $400M of stock in Q3 [2]. Most free cash flow is paid out.",
+      "Capital expenditure needs are low. Damodaran's data put net capex at -0.91% of sales, meaning capex is below depreciation [11], and PMI expects $1.4B to $1.6B of capex in 2026 against $13.5B of operating cash flow, about 10% to 12% (our calculation) [1]. Smoke-free capacity adds some spend, but not the heavy investment of most industries.",
+      "Valuation multiples are below the broader staples sector. Damodaran's tobacco forward P/E was 17.64x and trailing 23.21x as of January 2026 [9], against 21.6x forward for the Consumer Staples Select Sector SPDR on 8 Dec 2026 [12]. The two dates differ, so the comparison is indicative. Dividend yield for the staples fund was 2.39% [12]."
+    ],
+    "risks": [
+      "Regulation is the largest risk. The FDA's nicotine-reduction proposal, published 16 Jan 2025, remains open with no public action, while the menthol ban was withdrawn from OMB review on 21 Jan 2025 [15]. In Europe, the Commission's July 2025 proposal would extend minimum excise to pouches and e-liquids and is not agreed [16].",
+      "Technology disruption is limited for cigarettes but central for smoke-free. Heated devices, pouch formulations and vapor technology change fast. Altria noted that NJOY completed a patent workaround for its ACE device, and that its guidance assumes ACE does not return to market in 2026 [2][7]. AI plays almost no role in the economics here.",
+      "Demographic change works against volume. WHO data show tobacco users falling from 1.38 billion in 2000 to 1.2 billion in 2024, and women's prevalence down from 11% to 6.6% since 2010 [13]. In the US, Gallup found only 6% of adults under 30 smoked over three years, versus 35% in 2001 to 2003 [14].",
+      "Consumer behavior is changing in two ways: smokers quit or switch, and remaining smokers trade down. US industry discount share rose 2.0 points to 34.1% in Q3 2026 [2]. Altria said its own on! pouch shipments rose 13.3% but retail share in the pouch category fell to 13.5%, which analysts read as shipments running ahead of consumer demand [2][7].",
+      "New competitors include tobacco-free nicotine pouch brands and vapor makers, and new rivals in heated tobacco. JT's Ploom heated volume rose 43.5% in H1 2026 [3], and the business models differ: pouches and vapes are cheaper to enter than cigarettes. Illicit disposable vapes remain a competitor, though Altria said enforcement appears to be working [7].",
+      "Geopolitical and supply-chain risk comes from energy, shipping and currency. PMI management expects Middle East and Ukraine related energy and shipping inflation to weigh on operating income [6], and currency moved PMI's EPS guidance by $0.18 [1]. Japan is a concentrated exposure for heated tobacco: IQOS held about 68% there [3].",
+      "The main substitutes are the smoke-free products the companies themselves sell, plus unregulated nicotine and cessation. WHO counted over 100 million vapers in 2024, including at least 15 million adolescents aged 13 to 15 [13]. The risk is that the cigarette profit pool declines faster than smoke-free profit rises, since BAT's New Categories contribution margin is 13.8% [3]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Smoke-free growth can replace cigarette profit, as seen in PMI's smoke-free share of over 40% of revenue and BAT's 18% New Categories growth [1][3].",
+        "US nicotine pouches are scaling quickly, with BAT's US Modern Oral revenue up 220% in H1 2026 and ZYN shipments up 4.2% in Q3 [3][1].",
+        "Cost savings and cash generation support dividends and buybacks, with Imperial starting a GBP 1.5bn FY27 buyback and targeting at least GBP 2.2bn of free cash flow [4].",
+        "Japan Tobacco's tobacco profit is forecast up 21.2% in 2026 on pricing and reduced-risk demand, showing pricing power remains intact [5]."
+      ],
+      "threats": [
+        "A final FDA nicotine-reduction rule would change the economics of combustible cigarettes, though it is unscheduled today [15].",
+        "Tax changes in the EU and elsewhere could raise prices on pouches and vapor and slow switching [16].",
+        "Cigarette earnings may be flatter than headline growth, since Altria's Q3 smokeable profit included a duty-refund benefit of about $124 million [7].",
+        "Heated tobacco competition is intensifying in Japan and Europe, and BAT's heated revenue fell 11.7% [3]."
+      ],
+      "assessment": "Over three to five years, we think the cigarette profit pool keeps shrinking in volume and holding up in price, with the key question whether smoke-free products replace it fast enough. The leaders' guidance for 2026 shows growth in EPS of mid single digits for Altria and about 10% for PMI [1][2], so the transition is working for some and slower for others. Regulation is the largest swing factor, since it can change both tax and product rules [15][16]. We expect returns to remain dominated by dividends, buybacks and the pace of smoke-free adoption, not by volume. Heavy US pouch competition and discount trading-down are the clearest threats to margins [2][3]."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Tobacco is among the more defensive parts of the market, because nicotine demand holds through downturns, but that does not make it immune to the cycle. Altria said US adult smokers faced discretionary-income pressure, and the discount segment rose 2.0 points to 34.1% of industry retail share in Q3 2026 [2][7]. Industry cigarette volume fell an estimated 5% in the quarter [2] and Marlboro lost 1.0 point of share to 39.5% [2].",
+        "Rates and currency matter in different ways. Companies with overseas sales report a currency effect: PMI said currency is now a $0.18 headwind to 2026 EPS, down from $0.24 previously [1]. Leverage is moderate, with Damodaran's January 2026 data showing debt to EBITDA of 2.88 and interest coverage of 9.15 for US tobacco [10]. Our read is that the macro risk is less about demand and more about consumers trading down and about energy and shipping inflation, which PMI management expects to weigh on operating income near term [6]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "The addressable base of tobacco users is shrinking slowly. The WHO estimated about 1.2 billion users in 2024, down from 1.38 billion in 2000, a 27% relative reduction since 2010 that fell about 50 million users short of the 2025 target [13]. Prevalence is 24.1% in Europe and 9.5% in Africa [13]. In the US, Gallup found 11% of adults smoked in the past week in 2024, a tie for the record low, against 41% in 1944 [14].",
+        "Demand is inelastic over the short term but eroded over the long term by quitting and by switching. The age pattern is stark: Gallup's under-30 reading averaged 6% over three years versus 35% in 2001 to 2003 [14]. Vaping has grown, with WHO counting more than 100 million vapers [13]. Within the industry, growth has shifted to smoke-free. PMI's smoke-free share was around 42% of revenue year to date [1], and BAT's Modern Oral revenue rose 65.9% in H1 2026 [3]. We think the long-term picture is a smaller user base and a profit pool that moves between products."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Rivalry among the global leaders is moderate, because there are few of them and they compete mainly on brand, price tier and new categories. Philip Morris, BAT, Imperial, Japan Tobacco and Altria report publicly [1][2][3][4][5]. The threat of new entrants is low in cigarettes because of advertising limits, distribution and regulatory approval, and higher in pouches and vapor, where Velo took 31.0% of US pouch volume in May 2026 from a 7.3% base in December 2024 [3].",
+        "Buyer power is limited: wholesalers and retailers need the leading brands, but discount competition lets smokers push back, with the discount segment at 34.1% [2]. Supplier power is limited, since leaf is widely sourced. Substitutes are the real force: heated tobacco, pouches and vapor are substitutes for cigarettes, but the companies mostly own them. IQOS holds about 68% of Japan's heated category, while JT's Ploom reached 18.3% [3]. Our read is that pricing power is intact in cigarettes, with Altria's 64.5% adjusted smokeable margin as evidence [2], but moats in new categories are thinner and still being contested [3][7]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation is the defining factor. In the US, the FDA nicotine-reduction proposal was published on 16 Jan 2025 and remains pending with no public action from the current administration, while the menthol ban was withdrawn from OMB review on 21 Jan 2025 [15]. Altria noted that Helix and NJOY sued the FDA, after which the agency signaled new PMTA rulemaking [7]. Our read is that US federal risk is lower than a few years ago but not gone.",
+        "Outside the US, tax is the lever. The European Commission proposed on 16 July 2025 to revise the Tobacco Taxation Directive, aiming to align taxation with health goals, cover new products and reduce national disparities, and the proposal was still in the Council process at last report [16]. Social and technological factors point the same way: WHO data show falling prevalence and over 100 million vapers [13], and devices such as IQOS, Ploom and glo are changing the product [3]. Illicit trade is a related risk, and Altria said enforcement against illicit disposable vapes appears to be working [7]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "The economics are exceptional on a margin basis. Damodaran's US tobacco group, 10 firms as of January 2026, showed a 64.31% gross margin, 43.54% pre-tax operating margin and 26.65% net margin [8]. Company results fit: PMI's adjusted operating margin was 44.7% in Q3 2026 [1], Altria's adjusted smokeable margin was 64.5% [2], and Imperial's adjusted operating profit was GBP 4,130m on adjusted net revenue of GBP 8,506m [4].",
+        "Operating leverage is moderate. Costs are mostly fixed manufacturing and distribution, so price increases drop through to profit, but smoke-free growth brings launch spending. BAT's New Categories contribution margin was 13.8% [3], and PMI plans elevated US spending behind ZYN [6]. Capital intensity is low, with net capex at -0.91% of sales [11] and PMI guiding capex of $1.4B to $1.6B against operating cash flow of about $13.5B [1]. We could not find an industry ROIC; book debt to capital of 113.80% shows book equity is negative in aggregate, so book returns are not meaningful [10]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Management guidance is positive but uneven. PMI cut the dollar value of its 2026 adjusted EPS range to $8.29-$8.44 because the currency effect fell, which is a currency-only update, and the range is still up 9.9% to 11.9% on 2025's $7.54 [1]. Altria raised its range to $5.66-$5.74, up 4.5% to 6.0% from $5.42 [2]. Imperial grew adjusted EPS 8.8% to 341.0p and targets low single-digit tobacco and double-digit next-generation product growth in FY27 [4]. JT raised its 2026 adjusted operating profit forecast to JPY 1,079bn, up 21.9% [5].",
+        "We could not find public consensus estimates for the group as a whole, so we do not compare to consensus. Where our read differs from the headlines is in quality. Altria's Q3 smokeable profit rose 3.9%, but a duty refund of about $124 million helped, and one analyst said cigarette earnings excluding it were roughly flat [7]. PMI beat adjusted EPS consensus of $2.32 with $2.36, according to StockStory [6], yet management guided to elevated US spending. We think earnings growth depends on pricing holding up and smoke-free adoption continuing [1][2][6]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "On Damodaran's January 2026 data, US tobacco traded at 17.64x forward earnings and 23.21x trailing, with a PEG ratio of 3.24 [9]. That is lower than the 21.6x forward P/E of the Consumer Staples Select Sector SPDR on 8 Dec 2026 [12], though the dates differ and the ETF holds 34 staples stocks, not only tobacco [12]. The PEG of 3.24 says investors are paying a high multiple per unit of expected growth.",
+        "The multiple reflects low growth and high payout rather than cheapness. Altria's annualized dividend is $4.44 per share after a 4.7% increase [2], and the staples ETF yields 2.39% [12]. Imperial raised its dividend 4% to 166.72p and began a GBP 1.5bn FY27 buyback [4]. We think the market is pricing a stable cigarette profit pool for several years, with smoke-free growth as upside; if volume declines accelerate or regulation bites, the multiple has less cushion. We did not find a sourced free cash flow yield for the group."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Tobacco names are large components of the staples sector. In the Consumer Staples Select Sector SPDR, Philip Morris International was 5.83% and Altria 4.65% of the fund as of 8 Dec 2026 [12]. The fund had net assets of about $16.0B and returned 19.67% year to date through 30 Nov 2026, in line with its benchmark's 19.77% [12]. We do not have a sourced tobacco-only index return for the same period.",
+        "We could not find sourced short interest or fund flow data for the sub-industry. The price reaction around results is some evidence of positioning: PMI shares traded at $197.76 after its Q3 report, from $199.90 before, despite an EPS beat [6]. Altria's results were called a near-miss against a whisper number even as guidance rose [7]. Our read is that investors treat the group as income and defensive exposure, so relative performance tends to track yields and staples rotation more than company-level news."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Philip Morris International Reports 2026 Third-Quarter and First Nine Months Results (Form 8-K Ex. 99.1)",
+      "publisher": "Philip Morris International / SEC",
+      "date": "2026-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001413329/000162828026066596/earningsreleasepm-ex991xq3.htm"
+    },
+    {
+      "n": 2,
+      "title": "Altria Reports 2026 Third-Quarter Results (Form 8-K Ex. 99.1)",
+      "publisher": "Altria Group / SEC",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000764180/000076418026000112/exhibit991erq32026.htm"
+    },
+    {
+      "n": 3,
+      "title": "BAT New Categories Revenue Rises 18% in H1 2026",
+      "publisher": "2Firsts",
+      "date": "2026-07-30",
+      "url": "https://www.2firsts.com/news/bat-new-categories-revenue-rises-18-in-h1-2026-as-broad-portfolio-offers-more-ways-to-winand-lose"
+    },
+    {
+      "n": 4,
+      "title": "Imperial Brands Final Results FY26",
+      "publisher": "Investegate (RNS)",
+      "date": "2026-11",
+      "url": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/final-results/9878188"
+    },
+    {
+      "n": 5,
+      "title": "Japan Tobacco (2914) Q3 2026 earnings summary",
+      "publisher": "Quartr",
+      "date": "2026-10-29",
+      "url": "https://quartr.com/events/japan-tobacco-inc-2914-q3-2026_o0XjsBS2"
+    },
+    {
+      "n": 6,
+      "title": "PM Q3 Deep Dive: Smoke-Free Growth and US Investment Shape Outlook",
+      "publisher": "StockStory",
+      "date": "2026-10",
+      "url": "https://stockstory.org/us/stocks/nyse/pm/news/earnings-call/pm-q3-deep-dive-smoke-free-growth-and-us-investment-shape-outlook"
+    },
+    {
+      "n": 7,
+      "title": "Altria Raises Guidance Again But a Near-Miss Quarter Leans on Duty Refunds and ABI While Oral Slips",
+      "publisher": "Finviz",
+      "date": "2026-10",
+      "url": "https://finviz.com/news/411864/altria-raises-guidance-again-but-a-near-miss-quarter-leans-on-duty-refunds-and-abi-while-oral-slips"
+    },
+    {
+      "n": 8,
+      "title": "Margins by Sector (US), Tobacco",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 9,
+      "title": "PE Ratios by Sector (US), Tobacco",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 10,
+      "title": "Debt Fundamentals by Sector (US), Tobacco",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 11,
+      "title": "Capital Expenditures by Sector (US), Tobacco",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html"
+    },
+    {
+      "n": 12,
+      "title": "Consumer Staples Select Sector SPDR Fund (XLP)",
+      "publisher": "State Street Global Advisors",
+      "date": "2026-12-08",
+      "url": "https://www.ssga.com/us/en/intermediary/etfs/funds/consumer-staples-select-sector-spdr-fund-xlp"
+    },
+    {
+      "n": 13,
+      "title": "WHO tobacco trends report: 1 in 5 adults still addicted to tobacco",
+      "publisher": "World Health Organization",
+      "date": "2025-10-06",
+      "url": "https://www.who.int/news/item/06-10-2025-who-tobacco-trends-report-1-in-5-adults-still-addicted-to-tobacco"
+    },
+    {
+      "n": 14,
+      "title": "Cigarette Smoking Rate Ties Record Low",
+      "publisher": "Gallup",
+      "date": "2024-08",
+      "url": "https://news.gallup.com/poll/648521/cigarette-smoking-rate-ties-year-low.aspx"
+    },
+    {
+      "n": 15,
+      "title": "FDA nicotine-reduction proposed rule and menthol ban status",
+      "publisher": "Food and Drug Law Institute",
+      "date": "2025",
+      "url": "https://www.fdli.org/?p=55965"
+    },
+    {
+      "n": 16,
+      "title": "Revision of the Tobacco Taxation Directive: proposal",
+      "publisher": "European Commission",
+      "date": "2025-07-16",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/excise-duties/excise-duties-tobacco/revision-tobacco-taxation-directive-proposal_en"
+    }
+  ]
+}
