@@ -1,0 +1,493 @@
+{
+  "code": "30101030",
+  "added": "2026-12-11",
+  "asOf": "2026-12-04",
+  "summary": "Grocers are in a low-growth, margin-defence phase. Kroger's Q3 identical sales ex fuel rose just 0.1% and it expects the full year near the low end of its 0.2% to 0.8% range [1]. Albertsons' Q2 identical sales fell 0.8% and it withdrew its outlook [2], and Sprouts guides to a 2% to 4% comp decline in Q4 [3]. Pharmacy price rules, SNAP cuts and a produce outbreak weighed on results [4]. Grocery and food retail traded at 14.3x forward earnings in January 2026 [5]; we found no current multiples for the leaders.",
+  "metrics": [
+    {
+      "label": "Kroger Q3 2026 identical sales ex fuel",
+      "value": "+0.1%",
+      "context": "Versus +2.6% a year earlier, including a 143 bp Inflation Reduction Act drag; sales $34.9B; quarter to 7 Nov 2026",
+      "source": 1
+    },
+    {
+      "label": "Kroger 2026 adjusted EPS guidance",
+      "value": "$5.20 to $5.35",
+      "context": "Raised from $5.10 to $5.30 on lower LIFO; identical sales and FIFO profit now expected near the low end; 3 Dec 2026",
+      "source": 1
+    },
+    {
+      "label": "Albertsons Q2 2026 identical sales ex fuel",
+      "value": "-0.8%",
+      "context": "12 weeks to 12 Sep 2026; adjusted EBITDA margin 4.1% versus 4.5%; fiscal 2026 outlook withdrawn",
+      "source": 2
+    },
+    {
+      "label": "Sprouts Q3 2026 comparable sales",
+      "value": "-0.9%",
+      "context": "13 weeks to 27 Sep 2026; net sales $2.3B, up 5%; Q4 comps guided to -2% to -4%; 504 stores",
+      "source": 3
+    },
+    {
+      "label": "Ahold Delhaize US Q3 2026 comps ex gasoline",
+      "value": "+0.5%",
+      "context": "SNAP, cyclospora and egg deflation cost about 1.5 points; pharmacy pricing 0.6 points; US online sales +14.2%",
+      "source": 4
+    },
+    {
+      "label": "Grocery Outlet Q3 2026 comparable sales",
+      "value": "+0.5%",
+      "context": "First positive quarter after three declines; fiscal 2026 comp guidance raised to +0.2% to +0.4%; quarter to 3 Oct 2026",
+      "source": 6
+    },
+    {
+      "label": "USDA food-at-home price forecast, 2026",
+      "value": "+2.4%",
+      "context": "Interval 2.2% to 2.6%; 2027 forecast +1.9% with a very wide interval of -3.4% to +7.8%; November 2026 outlook",
+      "source": 7
+    },
+    {
+      "label": "Grocery and food retail forward P/E",
+      "value": "14.3x",
+      "context": "US industry group of 15 firms versus 27.7x for the total market; January 2026 data, now about 11 months old",
+      "source": 5
+    }
+  ],
+  "watch": [
+    "The Delaware Chancery ruling in the Albertsons and Kroger merger-breach case is pending: Albertsons seeks at least $8B including a $600M termination fee, and we found no decision yet [8].",
+    "Pharmacy price rules under the Inflation Reduction Act cut Kroger's identical sales by about 143 bp in Q3 [1], and Weis lost about $14.6M of pharmacy sales [9].",
+    "SNAP is shrinking, with roughly 2 million fewer households and about $10B less EBT spending in 2026 than in 2025, and food-choice waivers are in legal limbo in some states [10].",
+    "Albertsons plans a refreshed financial framework with its Q4 call and an investor day in spring 2027, after withdrawing its 2026 outlook [2].",
+    "Ahold Delhaize expects its October cyber incident to cut Q4 net sales by about $225M to $282M and operating income by about $85M to $113M [4].",
+    "Food inflation is moderating but the 2027 USDA forecast is very uncertain, at +1.9% with an interval of -3.4% to +7.8% [7]."
+  ],
+  "bellwethers": [
+    "Kroger",
+    "Albertsons",
+    "Ahold Delhaize",
+    "Sprouts Farmers Market",
+    "Weis Markets",
+    "Grocery Outlet",
+    "Aldi",
+    "Loblaw",
+    "Tesco",
+    "Carrefour"
+  ],
+  "basics": {
+    "intro": "These companies run supermarkets and grocery stores that sell food and household goods to people who shop weekly. They earn a thin margin on each item and make money through volume, buying scale, private-label products, pharmacy, fuel and, increasingly, advertising sold to food brands. Kroger alone operated 2,697 supermarkets at the end of January 2026 [11]. GICS puts warehouse clubs, supercenters and dollar stores in a separate group, Consumer Staples Merchandise Retail, so this group is mostly traditional grocers, natural-food chains and discount grocers.",
+    "products": [
+      {
+        "name": "Conventional supermarkets",
+        "what": "Full-service stores selling fresh food, packaged goods, a pharmacy and often fuel. They compete on selection, price promotions and loyalty programs.",
+        "examples": "Kroger, Albertsons (Safeway, Vons), Ahold Delhaize (Food Lion, Stop & Shop), Weis"
+      },
+      {
+        "name": "Natural and specialty grocers",
+        "what": "Stores built around fresh produce and health-oriented products, with a narrower range and higher margins on fresh and private label.",
+        "examples": "Sprouts Farmers Market, Whole Foods"
+      },
+      {
+        "name": "Discount and extreme-value grocers",
+        "what": "Small stores with limited selection, heavy private label or closeout goods, and very low prices to win price-sensitive shoppers.",
+        "examples": "Aldi, Grocery Outlet, No Frills (Loblaw)"
+      },
+      {
+        "name": "Pharmacy and fuel centers",
+        "what": "In-store pharmacies and gas stations bring in frequent visits, though both earn lower margins and can swing reported sales.",
+        "examples": "Kroger (2,250 pharmacies, 1,731 fuel centers), Albertsons pharmacies"
+      },
+      {
+        "name": "Online ordering and delivery",
+        "what": "Pickup and home delivery from store inventory. It builds convenience and loyalty but fulfillment costs can eat margin.",
+        "examples": "Kroger delivery, Albertsons Drive Up and Go, Ahold's Peapod and Food Lion To Go"
+      },
+      {
+        "name": "Retail media and loyalty data",
+        "what": "Food brands pay to advertise on a grocer's site and app and to reach shoppers using its loyalty data. It earns far higher margins than food.",
+        "examples": "Kroger Precision Marketing, Albertsons Media Collective"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Identical sales",
+        "meaning": "Sales growth in stores open at least a year, excluding fuel. It shows whether the existing store base is growing through traffic or ticket."
+      },
+      {
+        "term": "Comparable sales (comps)",
+        "meaning": "Similar to identical sales, but each company defines it a little differently, for example with or without fuel or new formats."
+      },
+      {
+        "term": "Basket and traffic",
+        "meaning": "Basket is average spend per trip and traffic is the number of trips. Growth from traffic is considered healthier than growth from price."
+      },
+      {
+        "term": "Gross margin",
+        "meaning": "Sales less the cost of goods, as a share of sales. Mix matters: pharmacy, fuel and delivery change it without any change in food pricing."
+      },
+      {
+        "term": "LIFO charge",
+        "meaning": "An accounting charge when prices rise under last-in, first-out inventory accounting. Kroger reports profit on a FIFO basis to strip it out."
+      },
+      {
+        "term": "Private label",
+        "meaning": "Store-brand goods such as Kroger's Our Brands. They carry higher margins than national brands and build loyalty."
+      },
+      {
+        "term": "Shrink",
+        "meaning": "Inventory lost to theft, damage and spoilage. Higher shrink cuts gross margin directly."
+      },
+      {
+        "term": "Retail media",
+        "meaning": "Advertising sold to suppliers on a grocer's own channels. It is high margin and a growing share of profit."
+      },
+      {
+        "term": "Inflation Reduction Act (IRA) pharmacy effect",
+        "meaning": "Federal drug price changes lower the price of some prescriptions, which reduces pharmacy sales dollars at grocers even when volumes hold."
+      },
+      {
+        "term": "SNAP and EBT",
+        "meaning": "The US food-assistance program and the card used to spend it. Changes to benefits and eligibility move sales at stores serving lower-income shoppers."
+      },
+      {
+        "term": "Net debt to EBITDA",
+        "meaning": "Debt less cash divided by operating cash earnings. Grocers set a target range for it and use it to decide on buybacks and acquisitions."
+      },
+      {
+        "term": "Hard discount",
+        "meaning": "A format with very low prices from a small range and mostly private label, such as Aldi. It pulls shoppers from conventional supermarkets."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Traffic and share",
+        "how": "Stores have high fixed costs, so extra visits lift margins. Share moves to whoever shoppers see as cheapest or most convenient."
+      },
+      {
+        "name": "Food price inflation",
+        "how": "Rising food prices lift sales dollars but strain shoppers and can trigger LIFO charges. Falling prices, like egg deflation, hold back sales."
+      },
+      {
+        "name": "Mix: pharmacy, fuel, fresh, private label",
+        "how": "Pharmacy and fuel carry low margins, while fresh and private label carry more. A shift in mix can change margin more than pricing does."
+      },
+      {
+        "name": "Labour and union costs",
+        "how": "Labour is the largest store cost and many employees sit under union contracts, so wage deals and strike risk drive profit."
+      },
+      {
+        "name": "Government benefits and drug-pricing policy",
+        "how": "SNAP changes alter spending at lower-income shoppers' stores, and pharmacy price rules change sales dollars."
+      },
+      {
+        "name": "Online costs and retail media income",
+        "how": "Delivery costs weigh on margin while advertising income adds high-margin profit, so the net effect shapes earnings."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes mostly from selling food and household goods in stores, plus pharmacy, fuel, online orders and advertising. Kroger's fiscal 2025 sales were $147.6B [12]. At Albertsons pharmacy sales were $2,667.6M, or 14.1% of Q2 sales [13]. Kroger's retail media revenue grew 27% in Q3, though we found no dollar size for that line [1].",
+      "Customers are households doing everyday shopping, a broad mass market rather than a niche. Kroger says it serves over 11 million customers daily [12]. Sprouts targets a fresh and natural shopper and Grocery Outlet a bargain hunter, while lower-income households matter because one figure cited in a FoodNavigator article puts SNAP at roughly 8% of household food purchases [10].",
+      "The largest cost is the food itself, then labour, then occupancy, fuel and delivery. Kroger's gross margin was 22.7% in Q3 [1] and Albertsons' 26.8% in Q2, with higher delivery costs and shrink pressing it down [2]. Kroger has over 403,000 employees, more than two-thirds covered by about 350 collective bargaining agreements [11].",
+      "Pricing power is limited because shoppers compare prices. Kroger says it is running fewer promotions, pressing suppliers to hold prices and investing in everyday prices, with its customer value plan in over 240 stores [14]. Private label helps: Kroger's Our Brands exceeded $39B of sales in 2025 [11].",
+      "The main assets are stores, distribution centres, food plants and inventory, funded by supplier credit, leases and debt. Kroger operated 2,697 supermarkets, about 51% in company-owned facilities, plus 33 food production plants [11]. Albertsons had $9,328.2M of debt and finance lease obligations on 12 Sep 2026 [13]. Kroger also flags underfunded multi-employer pensions [11].",
+      "The model is moderately capital intensive. Kroger guides capex of $3.8B to $4.0B against free cash flow of $2.7B to $2.9B for 2026, about 2.6% of fiscal 2025 sales at the midpoint (our calculation) [1][12]. Albertsons spent about $900M in 28 weeks on 38 remodels and seven new stores [13], and Sprouts plans about $310M net [3]."
+    ],
+    "overview": [
+      "We found no single sourced market size for US food retail. The scale of the players is visible: Kroger's fiscal 2025 sales were $147.6B [12], Albertsons' 12-week Q2 revenue was $18.9B [13], and Numerator data cited in January 2026 put Walmart at about 21% of US grocery and Aldi at 2.8% [15]. USDA expects food-at-home prices up 2.4% in 2026 [7], so volume growth is near zero.",
+      "The segments are conventional supermarkets (Kroger with 2,697 stores, Albertsons with 2,240 in 35 states and D.C.) [11][13], natural grocers (Sprouts, 504 stores in 25 states) [3], extreme-value (Grocery Outlet, 561 stores) [16] and hard discount (Aldi, 2,614 US stores at end of 2025) [15]. We did not find sourced segment sizes.",
+      "Grocers sit between food manufacturers and households. They buy from suppliers, run their own distribution and sell at thin margins, and they now also sell advertising back to suppliers: Kroger's retail media revenue rose 27% in Q3 [1]. Input costs flow through quickly: October's CPI showed fresh vegetables up more than 2% in a month [17].",
+      "The industry has moved from stores toward omnichannel. Kroger's online sales grew 16% and sub-one-hour deliveries drove half of that growth, while more than 2 million customers tried its AI shopping assistant [1][14]. Not all of it worked: Kroger took a $2.5B impairment on its automated fulfillment network in fiscal 2025 [12]. Ahold Delhaize's US online sales rose 14.2% [4].",
+      "The big chains are US-centred, but Ahold Delhaize's US business had net sales of about $15.3B in Q3 [4]. As global context, Loblaw in Canada grew revenue 4.2% to $14.48B in Q1 2026, with hard-discount stores opened since 2023 averaging double-digit same-store sales growth [18]. We did not find sourced current figures for Tesco or Carrefour."
+    ],
+    "competition": [
+      "Competition is intense and spans types: Kroger's 10-K lists online retailers, mass merchants, club stores, deep discounters, dollar stores and specialty and natural stores [11]. The listed grocers are Kroger, Albertsons, Ahold Delhaize's US banners, Weis, Sprouts and Grocery Outlet. We could not find a complete count of competitors.",
+      "Walmart leads US grocery with about 21% share per Numerator, and Aldi holds 2.8% [15]. We did not find sourced shares for Kroger or Albertsons. A Grocery Dive note citing Numerator says Costco, Amazon and Walmart gained grocery share while major supermarket chains, including Kroger, lost it [14].",
+      "Nationally the group is split among a few large chains, but markets are local, so many stores face only a few direct rivals. In our view the blocked Kroger and Albertsons deal showed regulators saw local overlaps as the issue. We found no concentration index for the group.",
+      "Barriers are meaningful in stores but low at the edges. Scale in buying, distribution and real estate is hard to copy: Kroger has 2,697 stores and 33 plants [11]. Yet Aldi plans 180 or more US openings in 2026 [15] and Amazon with Whole Foods gained 1.0 point of CPG share in a year [19].",
+      "Moats are narrow. Private label (Kroger's Our Brands, over $39B of sales) [11], loyalty data and retail media (+27%) [1] help, but Kroger's identical sales of 0.1% and reported share loss suggest the moat did not stop trade-down in 2026 [1][14]. This is our read.",
+      "Food is largely commoditized, so differentiation comes from price, freshness, private label and convenience. Grocery Outlet's CEO described moving from broad promotions to deploying price investments more precisely [6]. Sprouts's CEO said it will increase investments in affordability and engagement as comps fall [3].",
+      "Customers have strong power because switching costs are low. Suppliers have less, as Kroger says it is pressing them to hold prices [14]. Labour has power too: more than two-thirds of Kroger's employees are under collective agreements [11], and Albertsons lists pending union negotiations as a risk [13]."
+    ],
+    "drivers": [
+      "Revenue growth comes from identical sales (traffic and ticket), new stores, pharmacy, fuel and online. Weis's comps were +1.3% but -1.2% excluding fuel [9]. Sprouts's sales rose 5% with comps down 0.9% and a record 15 openings in the quarter, so new stores did the work [3].",
+      "Operating margin depends on mix, shrink, delivery costs and labour. Kroger's gross margin slipped to 22.7% from 22.8% [1], Grocery Outlet's to 30.0% from 30.4% [16], and Albertsons' to 26.8% from 27.0% [2]. Weis improved to 25.5% from 24.8% [9].",
+      "Key costs are wages, utilities and energy. Ahold Delhaize's US underlying margin fell 0.3 points to 4.3% on pricing investment, utilities and energy-related costs [4]. Kroger is cutting structural costs with technology and an India capability centre [14], and Albertsons is reviewing its cost structure and banners [2].",
+      "Interest rates matter through borrowing costs and shoppers' budgets. The Fed raised rates in September 2026 and held at about 3.9% on 28 October with two dissents for another hike [20]. Kroger's net debt to EBITDA is 2.06 [1] and Albertsons' 2.42x [2]. We could not find the 9 December Fed decision.",
+      "Inflation, GDP and commodities act through food prices and consumer strength. USDA expects food-at-home up 2.4% in 2026 [7], and September CPI was 3.7% overall [20]. Kroger said lower inflation and produce reluctance after the cyclospora outbreak weighed on Q3 sales [14]. We found no sourced commodity sensitivity table.",
+      "Demand is defensive but not immune. Kroger's identical sales slowed from +2.9% in fiscal 2025 [12] to +0.1% in Q3 [1], helped or hurt by policy and share shifts more than the economy. SNAP lost about 2 million households in 2026 [10]. Our read: this is a low-beta group with idiosyncratic shocks."
+    ],
+    "financials": [
+      "Growth is slow. Kroger's fiscal 2025 sales were $147.6B against $147.1B (about 0.3% growth, our calculation) [12]. Albertsons' Q2 revenue was $18,894.7M against $18,915.8M [13]. Weis's year-to-date revenue rose 4.1% [9] and Sprouts guides about 4.3% growth for 2026 on a 52-week basis [3].",
+      "Margins are thin. Damodaran's January 2026 data show 26.31% gross, 2.55% operating and 1.32% net margins for Retail (Grocery and Food), against 37.76%, 14.39% and 9.74% for the total market [21]. Kroger's Q3 adjusted FIFO operating profit of $1,121M was about 3.2% of $34.9B sales (our calculation) [1], and Albertsons' adjusted EBITDA margin was 4.1% [2].",
+      "Returns are modest. Damodaran puts Retail (Grocery and Food) ROE at 12.90% against 17.21% for the total market as of January 2026; the page did not report ROIC [22]. Reported figures can be distorted: Kroger's fiscal 2025 GAAP EPS was $1.54 against adjusted $4.85 after a $2.5B fulfillment-network impairment [12].",
+      "Leverage is moderate and lower than the market's by some measures. Damodaran shows market debt to capital of 33.73%, debt to EBITDA of 3.27 and interest coverage of 3.93 for the group versus 6.52 and 6.90 for the market [23]. Kroger's net debt to adjusted EBITDA is 2.06 against a 2.30 to 2.50 target [1], and Albertsons' is 2.42x [2].",
+      "Free cash flow is solid at the leaders. Kroger's fiscal 2025 free cash flow was $3.4B, or $3.9B adjusted [12], and 2026 guidance is $2.7B to $2.9B [1]. Sprouts generated $555M of operating cash flow year to date against $275M of net capex [3].",
+      "Reinvestment and payouts are both large. Kroger authorised a new $2B buyback to run to the end of fiscal 2027 [1]. Albertsons repurchased $387.6M of stock in 28 weeks and pays a $0.17 quarterly dividend [2], and Sprouts bought back $89M in Q3 [3]. Grocery Outlet plans about $170M of capex [16].",
+      "Valuation multiples for the group were low in January 2026: Damodaran shows a forward P/E of 14.34, current 17.46 and trailing 20.54 for 15 US grocery and food retailers, against 27.66 forward for the total market [5]. FactSet's Consumer Staples sector, which includes non-retailers, was at 23.5 forward on 4 December 2026 [24]. We found no current multiples for Kroger or Albertsons."
+    ],
+    "risks": [
+      "Regulation and policy are the biggest risks. Drug-pricing changes cut Kroger's identical sales by 143 bp in Q3 [1], and Weis lost about $14.6M of pharmacy sales [9]. SNAP lost about 2 million households and $10B of EBT spending [10]. Antitrust blocked the Kroger and Albertsons merger, and litigation continues [8].",
+      "Technology cuts both ways. Kroger's 10-K warns AI shopping agents could disintermediate grocers from customers [11], and its $2.5B fulfillment impairment shows automation risk [12]. Cyber incidents are real: Ahold Delhaize's October incident hit online operations and will cost Q4 sales of about $225M to $282M [4].",
+      "Demographics are a slow variable and we found no sourced population data for this group. The relevant demographic shift is the rise of GLP-1 use: about 10% of US adults have taken one, and each user influences about 2.08 people in a household, per a dunnhumby survey from August 2026 [25].",
+      "Consumer behaviour is shifting. Among GLP-1 users, 71% have cut back at least one food or drink category, with spending moving from bakery, alcohol and prepared meals to fresh produce, fresh meat and health care [25]. Loblaw says Canadians keep trading down to discount [18], and produce demand weakened after the cyclospora outbreak [4].",
+      "New competition is mostly Amazon, Costco, Walmart and Aldi. Amazon with Whole Foods added 1.0 point of CPG share and has over $16B of CPG spending [19]. Aldi plans more than 180 US openings in 2026 [15]. Kroger flags the same set of rivals in its filing [11].",
+      "Geopolitics and supply chains matter through tariffs and food costs. Kroger and Albertsons both list tariffs among risk factors [1][13], but we found no sourced estimate of their cost to grocers. Kroger also notes risk from food-safety recalls [11].",
+      "Substitutes include restaurants and delivery apps. USDA forecasts food-away-from-home up 3.6% in 2026 against 2.4% for food at home [7], which favours cooking at home. GLP-1 households are shifting spending to fresh food and health care [25]. We found no sourced share data for meal kits or delivery apps."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Retail media and online: Kroger's retail media revenue grew 27% and its online sales grew 16% in Q3 [1].",
+        "Pharmacy and health: pharmacy is 14.1% of Albertsons' sales, and GLP-1 households are moving spending toward fresh food and health care [13][25].",
+        "Self-help: Kroger's customer value plan reached over 240 stores and Albertsons is reviewing costs and banners [14][2].",
+        "Balance-sheet room: Kroger's net debt to EBITDA of 2.06 sits below its 2.30 to 2.50 target, alongside a new $2B buyback [1]."
+      ],
+      "threats": [
+        "Policy: SNAP is shrinking and drug-pricing rules keep cutting pharmacy sales dollars [10][1].",
+        "Share loss to Amazon, Costco, Walmart and Aldi, with Aldi opening more than 180 US stores in 2026 [19][15].",
+        "Litigation: Albertsons seeks at least $8B from Kroger, with a ruling still pending [8].",
+        "Weak demand and trade-down: Sprouts guides Q4 comps down 2% to 4% and Albertsons withdrew its outlook [3][2]."
+      ],
+      "assessment": "Over three to five years we think this group is a slow-growth, cash-generative industry where earnings growth comes from cost savings, retail media and buybacks more than from sales. Kroger guides 2026 EPS about 9% above its fiscal 2025 base at the midpoint while identical sales are near zero (our calculation) [1][12]. The main risks are share loss to Amazon, Costco, Walmart and Aldi [19][15], policy pressure on pharmacy and SNAP [1][10], and an unresolved merger lawsuit [8]. Winners will likely be those that fix price perception and fund it with advertising and cost cuts, while weaker chains such as Albertsons, which withdrew its outlook, face a harder turnaround [2]."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The backdrop is firm inflation and a tightening Fed, which is unusual for a defensive group. The Fed raised rates in September 2026, its first increase in three years, then held at about 3.9% on 28 October with two dissents in favour of another hike; September CPI was 3.7% [20]. The next meeting was 8 to 9 December, with markets pricing nearly 85% odds of a hike, and we could not find the outcome [20].",
+        "Food itself is inflating less than the headline. USDA's 24 November outlook has food-at-home prices up 2.4% in 2026 and 1.9% in 2027, though the 2027 interval runs from -3.4% to +7.8% [7]. Monthly data are noisy: Retail Dive reports food-at-home up 0.4% in October in the CPI, led by fresh vegetables, and says BLS did not collect October 2025 data because of the federal shutdown, so no clean year-over-year figure exists [17]. Kroger said lower inflation weighed on its Q3 comps [14]. Food away from home is forecast to rise faster, 3.6% in 2026 [7].",
+        "For the group the effect is mixed. Higher rates raise financing costs for the more leveraged names, with Albertsons' net debt ratio at 2.42x against 2.02x a year earlier [2] and Kroger at 2.06x [1]. Demand for food stays steady, but identical sales are near zero at the largest chains [1][2]. We found no sourced currency or global GDP read for this group."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Grocery demand is steady in volume terms and tracks population and food prices rather than the economic cycle. We did not find a single sourced market size for US food retail. The best guide is growth at the chains: Kroger's Q3 sales rose to $34.9B from $33.9B but identical sales ex fuel were only +0.1% [1], Albertsons' fell 0.8% [2], and Weis's comps were -1.2% ex fuel [9].",
+        "Two forces are changing the mix. Circana says SNAP lost roughly 2 million households and about $10B of EBT spending in 2026 versus 2025 [10]. GLP-1 drugs are the second: a dunnhumby survey in August 2026 found almost a third of US households changing food and drink purchases because someone uses one, and 71% of users cut at least one category, mostly bakery, alcohol and prepared meals in favour of fresh produce, fresh meat and health care [25].",
+        "Channel shift is the long-run driver. Online grew 16% at Kroger, 14.2% at Ahold Delhaize's US business and 11% at Albertsons [1][4][2], and Numerator shows Amazon plus Whole Foods up 1.0 point of consumer packaged goods share in a year [19]. Cyclicality is low, but one-off shocks such as the cyclospora outbreak that cut produce demand move quarterly comps [4][14]. Our read is that market volume growth is near zero, so growth means taking share."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Rivalry is intense and comes from many formats. Kroger's 10-K lists online retailers, mass merchants, club stores, deep discounters, dollar stores and specialty and natural stores [11]. Numerator data put Walmart at about 21% of US grocery and Aldi at 2.8% [15]. A Grocery Dive note citing Numerator says Costco, Amazon and Walmart gained share while major supermarket chains, including Kroger, lost it [14].",
+        "Buyer power is high because switching costs are low, and supplier power is lower: Kroger says it is pressing suppliers to hold prices [14]. The threat of entry is real at the edges. Aldi plans more than 180 US openings in 2026 from 2,614 stores [15], and Grocery Outlet had 561 stores after opening 14 in Q3 [16]. Substitutes include restaurants, whose prices are forecast to rise faster than grocery prices [7].",
+        "Consolidation is blocked for now. The Kroger and Albertsons merger ended in December 2024 after court injunctions, and Albertsons is suing Kroger for the $600M termination fee [13]. The trial began 19 October in Delaware Chancery, with Albertsons seeking at least $8B including the fee, and we found no ruling [8]. Moats are narrow: private label (Kroger's Our Brands, over $39B of sales) and density [11]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Policy is the largest outside variable. Drug-pricing changes under the Inflation Reduction Act cut Kroger's identical sales by about 143 bp in Q3 [1], Ahold Delhaize's US comps by 0.6 points [4], and Weis's pharmacy sales by about $14.6M, roughly 1.2 points of revenue growth [9]. Albertsons said pharmacy margins improved mainly because of the same rules, even as sales were pressured [2].",
+        "SNAP is the second policy force. USDA approved food-choice waivers in 23 states, but a federal court blocked five of them in June 2026, leaving others uncertain; Circana says soda trips with SNAP fell 8 percentage points [10]. Kroger responded with a verified savings program for SNAP, WIC and Medicaid recipients [10]. Tariffs are listed as a risk by Kroger and Albertsons, and we found no sourced cost estimate [1][13].",
+        "Technology is both opportunity and risk. More than 2 million Kroger customers have tried its AI shopping assistant [14], while the 10-K warns AI shopping agents could cut grocers off from customers [11]. Cyber risk is concrete: Ahold Delhaize's October incident will cut Q4 operating income by about $85M to $113M [4]. Labour matters too, with Albertsons citing union negotiations as a risk [13]. Food safety also bites: the cyclospora outbreak hurt produce sales at Kroger and Ahold Delhaize [14][4]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Margins are thin. Damodaran's January 2026 data show 26.31% gross, 2.55% operating and 1.32% net margins for 15 US grocery and food retailers, against 37.76%, 14.39% and 9.74% for the total market [21]. Company data sit nearby but are not comparable across chains: Kroger's Q3 gross margin was 22.7% and adjusted FIFO operating profit about 3.2% of sales (our calculation from $1,121M over $34.9B) [1], Albertsons' adjusted EBITDA margin was 4.1% [2], and Grocery Outlet's was 5.0% [16].",
+        "Operating leverage is weak with sales near flat. Ahold Delhaize's US underlying operating margin fell 0.3 points to 4.3% [4], and Albertsons' adjusted EBITDA margin dropped from 4.5% to 4.1% [2]. Weis is the exception, with operating income up 38.6% to $28.5M on gross margin of 25.5% [9]. Reported and adjusted results diverge: Kroger's fiscal 2025 GAAP EPS was $1.54 versus $4.85 adjusted after a $2.5B fulfillment impairment [12].",
+        "Returns are middling. Damodaran puts ROE at 12.90% for the group against 17.21% for the market; the page did not give ROIC [22]. Cash generation is good: Kroger's fiscal 2025 free cash flow was $3.4B [12], and Sprouts produced $555M of operating cash flow in nine months against $275M of net capex [3]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Results this season were soft on sales and mixed on profit. Kroger's Q3 adjusted EPS rose 17% to $1.23 from $1.05, and it raised 2026 EPS guidance to $5.20 to $5.35 mainly because it expects lower LIFO charges, while identical sales and FIFO operating profit are expected near the low end of their ranges [1]. In our view that is a lower-quality raise than a sales-led one.",
+        "Others were weaker. Albertsons' Q2 adjusted EPS fell to $0.36 from $0.44, and it withdrew its 2026 outlook [2]. Sprouts's Q3 EPS was $1.21 against $1.22, with 2026 EPS guided to about $4.80 and Q4 comps to -2% to -4% [3]. Ahold Delhaize cut its 2026 underlying EPS growth outlook to low single digits from mid to high single digits [4]. Weis's EPS was $0.90 against $0.69 [9], and Grocery Outlet narrowed its adjusted EBITDA range to $225M to $229M [16].",
+        "We could not extract sector earnings growth estimates from FactSet's 4 December report and found no grocery-specific consensus [24]. Kroger's guidance midpoint implies about 9% EPS growth over fiscal 2025's $4.85 (our calculation) [1][12], which depends on LIFO, cost savings and buybacks rather than sales. Albertsons will give a refreshed framework with its Q4 call [2]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "The latest sourced market-level data come from FactSet's 4 December report. The S&P 500 forward 12-month P/E was 17.5, below its five-year average of 19.7 and ten-year average of 19.1, and the Consumer Staples sector, which includes food, beverage and household product makers as well as retailers, was at 23.5, among the highest sectors [24]. These are sector figures, not grocery figures.",
+        "For the sub-industry, Damodaran's January 2026 dataset shows Retail (Grocery and Food), 15 US firms, at a forward P/E of 14.34, current 17.46 and trailing 20.54, versus 27.66 forward for the total market [5]. That is a discount to the market, but the data are about eleven months old and predate Q3 results.",
+        "We could not find current multiples, free cash flow yields or ten-year ranges for Kroger, Albertsons, Sprouts or Ahold Delhaize in sources we opened. Our read is only directional: with Kroger guiding identical sales and profit to the low end [1] and Albertsons withdrawing its outlook [2], grocers look priced for low growth. FactSet notes Consumer Staples has the smallest upside to analyst target prices (+6.9%) and the lowest share of Buy ratings (48%) among sectors, again a sector-level measure [24]."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Relative performance, ETF flow, short interest and breadth data for this sub-industry were not available in the sources we opened, and we do not estimate them. At sector level, FactSet shows Consumer Staples with the smallest upside to target prices (+6.9%) and the lowest Buy share (48%), while the S&P 500 fell 3.2% since 30 September as its forward EPS rose 4.8% [24].",
+        "Competitive positioning is clearer. Numerator data show Amazon plus Whole Foods, Costco and Walmart gaining CPG share [19], and Grocery Dive's note says Kroger and other major chains lost share [14]. Aldi is the fastest grower in stores, with more than 180 US openings planned for 2026 [15]. Capital return is another signal: Kroger announced a $2B buyback [1], Albertsons repurchased $387.6M in 28 weeks [2] and Sprouts $89M in Q3 [3].",
+        "Our read is that the group shows wide dispersion. Grocery Outlet returned to positive comps and raised its comp outlook [6], Weis is steady [9], while Sprouts guides negative [3], Albertsons withdrew guidance [2] and Ahold Delhaize faces a cyber hit [4]. Globally, Loblaw's discount banners drove its Q1 revenue growth of 4.2% [18], which suggests the discount shift is not only a US story. This is judgement, not measured fund data."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Kroger Reports Third Quarter 2026 Results and Updates Guidance for 2026 (Form 8-K, Exhibit 99.1)",
+      "publisher": "Kroger / SEC",
+      "date": "2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000056873/000110465926134087/tm2630942d1_ex99-1.htm"
+    },
+    {
+      "n": 2,
+      "title": "Albertsons Companies second quarter fiscal 2026 earnings release (Form 8-K)",
+      "publisher": "Albertsons / SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001646972/000164697226000059/aciq226earningsrelease.htm"
+    },
+    {
+      "n": 3,
+      "title": "Sprouts Farmers Market reports lower comparable sales in third quarter",
+      "publisher": "Supermarket News",
+      "date": "2026-10-29",
+      "url": "https://www.supermarketnews.com/finance/sprouts-farmers-market-reports-lower-comparable-sales-in-third-quarter"
+    },
+    {
+      "n": 4,
+      "title": "Ahold Delhaize U.S. sales rise 1.1% as cyberattack weighs on Q4 outlook",
+      "publisher": "Supermarket News",
+      "date": "2026-11-05",
+      "url": "https://www.supermarketnews.com/finance/ahold-delhaize-u-s-sales-rise-1-1-as-cyberattack-weighs-on-q4-outlook"
+    },
+    {
+      "n": 5,
+      "title": "PE ratios by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 6,
+      "title": "Grocery Outlet third quarter 2026 earnings",
+      "publisher": "Grocery Dive",
+      "date": "2026-11-11",
+      "url": "https://www.grocerydive.com/news/grocery-outlet-third-quarter-2026-earnings/874330/"
+    },
+    {
+      "n": 7,
+      "title": "Food Price Outlook: summary findings (November 2026 forecast)",
+      "publisher": "USDA Economic Research Service",
+      "date": "2026-11-24",
+      "url": "https://ers.usda.gov/data-products/food-price-outlook/summary-findings"
+    },
+    {
+      "n": 8,
+      "title": "Albertsons-Kroger merger trial begins",
+      "publisher": "Grocery Dive",
+      "date": "2026-10-19",
+      "url": "https://www.grocerydive.com/news/albertsons-kroger-trial-merger-supermarket-grocery/833261/"
+    },
+    {
+      "n": 9,
+      "title": "Weis Markets has solid Q3 despite challenges",
+      "publisher": "Supermarket News",
+      "date": "2026-11-04",
+      "url": "https://www.supermarketnews.com/finance/weis-markets-has-solid-q3-despite-challenges"
+    },
+    {
+      "n": 10,
+      "title": "Retailers adapt as SNAP participation and spending decline (Circana)",
+      "publisher": "FoodNavigator-USA",
+      "date": "2026-07-24",
+      "url": "https://www.foodnavigator.com/Article/2026/07/24/retailers-adapt-as-snap-participation-and-spending-decline/"
+    },
+    {
+      "n": 11,
+      "title": "Kroger Co. Form 10-K for the fiscal year ended 31 January 2026",
+      "publisher": "Kroger / SEC (mirror: BoardroomAlpha)",
+      "date": "2026-03-31",
+      "url": "https://www.boardroomalpha.com/sec/kr-10-k-2026-03-31-0001104659-26-037723"
+    },
+    {
+      "n": 12,
+      "title": "Kroger Reports Fourth Quarter and Full-Year 2025 Results and Announces Guidance for 2026",
+      "publisher": "Kroger",
+      "date": "2026-03-05",
+      "url": "https://www.thekrogerco.com/ir-feed-item/kroger-reports-fourth-quarter-and-full-year-2025-results-and-announces-guidance-for-2026-2/"
+    },
+    {
+      "n": 13,
+      "title": "Albertsons Companies Form 10-Q for the period ended 12 September 2026",
+      "publisher": "Albertsons / SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001646972/000164697226000065/aci-20260912.htm"
+    },
+    {
+      "n": 14,
+      "title": "Kroger earnings, third quarter 2026",
+      "publisher": "Grocery Dive",
+      "date": "2026-12-03",
+      "url": "https://www.grocerydive.com/news/kroger-earnings-third-quarter-2026-grocery-supermarkets/876291/"
+    },
+    {
+      "n": 15,
+      "title": "Discount grocer Aldi to open 180+ stores in US in 2026",
+      "publisher": "Total Retail",
+      "date": "2026-01-13",
+      "url": "https://www.mytotalretail.com/article/discount-grocer-aldi-to-open-180-stores-in-us-in-2026/"
+    },
+    {
+      "n": 16,
+      "title": "Grocery Outlet third quarter fiscal 2026 results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Grocery Outlet / SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001771515/000177151526000073/a2026q3exhibit991.htm"
+    },
+    {
+      "n": 17,
+      "title": "Grocery inflation, October 2026: meat, produce, coffee",
+      "publisher": "Retail Dive",
+      "url": "https://www.retaildive.com/news/grocery-inflation-october-2026-meat-produce-coffee/874599/"
+    },
+    {
+      "n": 18,
+      "title": "Loblaw says Canadians continue trading down as discount growth accelerates",
+      "publisher": "Retail Insider",
+      "date": "2026-05-07",
+      "url": "https://retail-insider.com/retail-insider/2026/05/loblaw-says-canadians-continue-trading-down-as-discount-growth-accelerates/"
+    },
+    {
+      "n": 19,
+      "title": "Amazon is closing in on No. 2 spot in CPG share (Numerator data)",
+      "publisher": "Supermarket News",
+      "date": "2026-07-29",
+      "url": "https://www.supermarketnews.com/grocery-trends-data/amazon-is-closing-in-on-no-2-spot-in-cpg-share"
+    },
+    {
+      "n": 20,
+      "title": "Federal Reserve keeps interest rates unchanged ahead of midterms despite elevated inflation",
+      "publisher": "AZ Family",
+      "date": "2026-10-28",
+      "url": "https://www.azfamily.com/2026/10/28/federal-reserve-keeps-interest-rates-unchanged-ahead-midterms-despite-elevated-inflation/"
+    },
+    {
+      "n": 21,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 22,
+      "title": "Return on equity by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 23,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 24,
+      "title": "FactSet Earnings Insight, 4 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-04",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+    },
+    {
+      "n": 25,
+      "title": "GLP-1s shift entire household spending toward fresh products (dunnhumby research)",
+      "publisher": "Food Dive",
+      "date": "2026-12-04",
+      "url": "https://www.fooddive.com/news/glp-1s-shift-entire-household-spending-toward-fresh-products-research-find/876421/"
+    }
+  ]
+}

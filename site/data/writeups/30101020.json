@@ -1,0 +1,450 @@
+{
+  "code": "30101020",
+  "added": "2026-12-11",
+  "asOf": "2026-12-07",
+  "summary": "Foodservice distributors are growing volume faster than restaurant traffic, but they earn thin margins and fuel costs and deal risk now matter as much as demand. Sysco's local US cases rose 2.7% and it now expects sales growth at the low end of 6% to 7% because inflation is only 0.3% [1]. US Foods trimmed its 2026 guidance, citing fuel and a slower economy [2], while Performance Food Group held its outlook after independent cases rose 7.8% [3]. Sysco's $29.1B Restaurant Depot purchase awaits regulatory approval [1][4]. Damodaran's 13 food wholesalers trade near 11x EV/EBITDA [5].",
+  "metrics": [
+    {
+      "label": "Sysco Q1 FY27 sales",
+      "value": "$21.7B",
+      "context": "Up 2.8%; US Foodservice local cases +2.7%, enterprise inflation 0.3%; quarter reported early Nov 2026",
+      "source": 1
+    },
+    {
+      "label": "US Foods Q3 FY26 independent restaurant cases",
+      "value": "+5.0%",
+      "context": "Total cases +1.3%; adjusted EBITDA margin 5.3%, up 38 bp; quarter to 26 Sep 2026",
+      "source": 2
+    },
+    {
+      "label": "Performance Food Group Q1 FY27 net sales",
+      "value": "$18.0B",
+      "context": "Up 5.5%; total cases +4.2%, independent cases +7.8%; quarter to 26 Sep 2026",
+      "source": 3
+    },
+    {
+      "label": "US foodservice market (Technomic, via Sysco)",
+      "value": "$377B",
+      "context": "Calendar 2025; projected about $390B in 2026; Sysco says it serves about 18%",
+      "source": 6
+    },
+    {
+      "label": "Food Wholesalers after-tax operating margin",
+      "value": "2.31%",
+      "context": "Damodaran, 13 US firms, January 2026; return on capital 17.84%",
+      "source": 7
+    },
+    {
+      "label": "Food Wholesalers EV/EBITDA",
+      "value": "11.08x",
+      "context": "Damodaran, 13 US firms (positive-EBITDA firms only), January 2026; 12.32x including all firms",
+      "source": 5
+    },
+    {
+      "label": "US on-highway diesel",
+      "value": "$5.286/gal",
+      "context": "Week of 7 Dec 2026, down from $6.292 on 2 Nov 2026",
+      "source": 8
+    },
+    {
+      "label": "Chefs' Warehouse Q3 2026 net sales",
+      "value": "$1.14B",
+      "context": "Up 11.2% (organic +10.3%); gross margin 25.0%; quarter to 25 Sep 2026",
+      "source": 9
+    }
+  ],
+  "watch": [
+    "Regulators must clear Sysco's $29.1B Jetro Restaurant Depot purchase, which Sysco expects to close by the end of its fiscal third quarter of 2027 [1][4].",
+    "Fuel is the swing cost: US Foods cut its 2026 outlook partly on elevated fuel [2], Sysco hedges about 80% of next year's bulk fuel [1], and diesel has eased to $5.286 a gallon from $6.292 five weeks earlier [8].",
+    "Restaurant traffic was down about 2% according to Black Box data cited by Sysco [1], and 60% of operators reported softer traffic last year [10], so volume growth depends on share gains.",
+    "About 26% of Sysco's US union employees are under agreements up for renegotiation in fiscal 2027 [6].",
+    "Analysts cut Q4 2026 EPS estimates for the Consumer Staples sector by 4.0% during October, the largest cut of any sector (sector-wide, not this sub-industry) [11]."
+  ],
+  "bellwethers": [
+    "Sysco",
+    "US Foods",
+    "Performance Food Group",
+    "United Natural Foods",
+    "Chefs' Warehouse",
+    "SpartanNash (now owned by C&S)"
+  ],
+  "basics": {
+    "intro": "Food distributors buy products from thousands of manufacturers and farms, store them in refrigerated, frozen and dry warehouses, and deliver them on their own trucks to restaurants, hospitals, schools, hotels and grocery stores. They earn a small markup on a very large volume of sales, so success depends on volume, route efficiency and cost control. GICS also places grocery wholesalers such as United Natural Foods here. Stores that sell directly to the public sit in food retail or staples merchandise retail, and the food makers that supply distributors sit in packaged foods.",
+    "products": [
+      {
+        "name": "Broadline foodservice distribution",
+        "what": "One-stop delivery of food, supplies and equipment to restaurants and institutions from regional warehouses, usually several times a week.",
+        "examples": "Sysco, US Foods, Performance Food Group Foodservice"
+      },
+      {
+        "name": "Specialty and center-of-the-plate",
+        "what": "Higher-value categories such as meat, seafood, cheese and imported items sold to chefs who want quality and speed.",
+        "examples": "Chefs' Warehouse, Sysco specialty businesses"
+      },
+      {
+        "name": "Customized chain distribution",
+        "what": "Dedicated supply of a restaurant chain's own menu items, often priced at cost plus a fixed fee per case.",
+        "examples": "Sysco SYGMA, Performance Food Group chain business"
+      },
+      {
+        "name": "Convenience store distribution",
+        "what": "Supplies tobacco, candy, snacks, drinks and prepared foods to convenience stores.",
+        "examples": "Performance Food Group Convenience (including Core-Mark)"
+      },
+      {
+        "name": "Grocery and natural foods wholesale",
+        "what": "Supplies supermarkets and natural food stores with branded and private label goods, and may also operate some stores.",
+        "examples": "United Natural Foods, C&S Wholesale Grocers (SpartanNash)"
+      },
+      {
+        "name": "Cash-and-carry",
+        "what": "Warehouse stores where small restaurants buy for themselves and pay at the till, avoiding delivery cost.",
+        "examples": "Jetro Restaurant Depot (being acquired by Sysco)"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Broadline",
+        "meaning": "A distributor that carries a full range of food, paper goods and kitchen supplies, rather than one category."
+      },
+      {
+        "term": "Case volume",
+        "meaning": "The number of cases shipped. It is the cleanest read on real demand because it strips out price inflation."
+      },
+      {
+        "term": "Independent restaurants",
+        "meaning": "Single or small-group operators. They pay higher prices and use more services than chains, so distributors target them for growth and margin."
+      },
+      {
+        "term": "Chain or national accounts",
+        "meaning": "Large restaurant groups and institutions that buy at scale and negotiate prices, often cost-plus."
+      },
+      {
+        "term": "Cost-plus pricing",
+        "meaning": "A contract where the customer pays the distributor's product cost plus an agreed fee, which protects margin per case when food prices change."
+      },
+      {
+        "term": "Gross profit per case",
+        "meaning": "What the distributor keeps per case after product cost. Mix, private label and pricing discipline move it."
+      },
+      {
+        "term": "Operating expense per case",
+        "meaning": "Warehouse, delivery and sales cost divided by cases. Productivity programs aim to hold it flat while volume grows."
+      },
+      {
+        "term": "Fuel surcharge",
+        "meaning": "A fee added to invoices when diesel rises. It recovers part of fuel cost, usually with a lag."
+      },
+      {
+        "term": "Adjusted EBITDA",
+        "meaning": "Earnings before interest, tax, depreciation and amortization, adjusted for one-offs. It is the main profit measure for these companies."
+      },
+      {
+        "term": "Private label",
+        "meaning": "A distributor's own brand. It earns higher margins than national brands and builds customer loyalty."
+      },
+      {
+        "term": "Net leverage",
+        "meaning": "Net debt divided by trailing adjusted EBITDA. It shows how much room a distributor has for acquisitions and buybacks."
+      },
+      {
+        "term": "Drop size and route density",
+        "meaning": "The amount delivered per stop and the number of stops per route. Higher density lowers delivery cost per case."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Restaurant traffic and share of independents",
+        "how": "Distributors only grow volume if restaurants sell more or the distributor takes customers from rivals. Independent restaurant cases carry better margins, so a rising mix lifts profit faster than sales."
+      },
+      {
+        "name": "Food inflation",
+        "how": "Higher food prices lift sales per case and can widen gross profit, while deflation shrinks reported sales even when volume grows. Fast inflation can also reduce restaurant traffic."
+      },
+      {
+        "name": "Fuel and labor costs",
+        "how": "Drivers, warehouse selectors, trucks and diesel make up most operating cost. Surcharges and cost-plus contracts recover some of it, but with a lag."
+      },
+      {
+        "name": "Productivity and cost programs",
+        "how": "Because margins are thin, a small saving per case moves earnings sharply. Routing software, automation and warehouse consolidation lift profit without any extra sales."
+      },
+      {
+        "name": "Acquisitions and consolidation",
+        "how": "Buying rivals adds volume, purchasing power and cost synergies, but needs debt that raises interest expense and invites antitrust review."
+      },
+      {
+        "name": "Product mix and private label",
+        "how": "Specialty items, meat and private brands earn higher margins per case than commodity goods, so mix shifts change gross margin."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "The main revenue stream is selling food and supplies by the case, with small amounts from services. Sysco's fiscal 2026 sales were $84.6B, about 70% from US Foodservice, with the rest from International, SYGMA (chain distribution) and hotel supply [6]. Specialty distributors such as Chefs' Warehouse sell higher-value goods and reported 25.0% gross margin in Q3 2026 [9].",
+      "Customers are restaurants and institutions. Sysco's fiscal 2026 sales were 59% restaurants, 8% education and government, 8% healthcare, 7% travel and leisure and 18% other, and no customer reached 10% of sales [6]. US Foods grows through independent restaurants, whose cases rose 5.0% in Q3 FY26 [2]. UNFI instead sells to grocers, including natural and organic retailers [12].",
+      "Product cost is by far the largest cost, so gross margin is low: Sysco's was 18.6% in its latest quarter, with adjusted operating expenses of 14.4% of sales [1]. Our calculation puts Performance Food Group's gross margin at about 12.1% ($2,187.5M on $18,018.4M) [3] and UNFI's FY2026 at about 13.5% [13]. Labor, fuel, insurance and benefits fill most of the rest [1].",
+      "Pricing power is weak. Sysco's 10-K says there are few barriers to market entry and customer switching costs are very low [6]. Distributors protect margin through cost-plus contracts and surcharges, and through differentiation: specialty, private brands and service. Chefs' Warehouse's gross margin sits well above the broadline players [9][1].",
+      "The major assets are warehouses, refrigerated trucks, inventory and customer receivables, funded partly by debt. Net leverage was 2.4x at Sysco [1], 2.4x at US Foods (net debt $5.05B) [2] and 2.2x at UNFI (net debt $1.54B) [13]. Sysco's network is 337 distribution centers and more than 19,000 delivery vehicles [14].",
+      "These are moderately capital-intensive: heavier than a typical service business but lighter than manufacturers. Sysco invested $700M in fiscal 2026, $524M net of asset sales or 0.6% of sales [6], and US Foods' cash capex was $266M over 39 weeks [2]. Damodaran's food wholesalers turn over invested capital 7.71 times a year, which shows the asset base is small against sales [7]."
+    ],
+    "overview": [
+      "Technomic, quoted in Sysco's 10-K, sizes the US foodservice market at about $377B for calendar 2025 and projects about $390B in 2026, roughly 3.4% growth on our calculation [6]. The wider restaurant and foodservice industry is forecast by the National Restaurant Association at $1.55T of sales in 2026, with real growth of 1.3% [10].",
+      "Main segments are broadline distribution, specialty and center-of-the-plate, customized chain distribution, convenience store supply, cash-and-carry and grocery wholesale. Sysco reports US Foodservice, International, SYGMA and Other [6]. Performance Food Group reports foodservice and convenience cases separately [15]. UNFI splits natural from conventional products, which rose over 7% and fell over 11% in FY2026 [12].",
+      "Distributors sit between manufacturers and farms on one side and restaurants, institutions and grocers on the other. Supply is fragmented: no single supplier exceeded 10% of Sysco's purchases in fiscal 2026 [6]. On the other side they supply operators whose own margins are squeezed, as 42% of operators reported they were not profitable last year [10].",
+      "The industry has consolidated through acquisitions. C&S Wholesale Grocers acquired SpartanNash in September 2025 [16], Performance Food Group bought Cheney Brothers [15], and Sysco agreed to buy Restaurant Depot in March 2026 [4]. Performance Food Group and US Foods explored a merger and ended talks on 24 to 25 November 2025 [14].",
+      "Sales and production are concentrated in the United States. Sysco has about 52,000 of its 75,000 employees in the US, with the rest in Canada, the Caribbean, the UK, France, Ireland and Sweden [6]. US Foods and Performance Food Group report US results only in the releases we opened [2][3]."
+    ],
+    "competition": [
+      "There are many competitors. Sysco's 10-K says a large number of companies distribute to foodservice, including local and regional distributors, plus specialty distributors, club stores, cash-and-carry and online sellers [6]. Damodaran's January 2026 dataset counts 13 US-listed food wholesalers, which is only the public tip [17].",
+      "Sysco leads: fiscal 2026 sales were $84.6B and it says it serves about 18% of the $377B US market [6]. Performance Food Group guides fiscal 2027 net sales to $72.5B to $73.0B [3]. US Foods had $10.4B of sales in its latest quarter [2]. Combined, Performance Food Group and US Foods would have exceeded $100B a year [14].",
+      "In our read it is consolidated at the top and fragmented below. If Sysco has about 18% [6] and the next two national players are of similar scale [14][3], a long tail of local and regional distributors still holds a large share, though we could not find a sourced share table for them.",
+      "Entry barriers are low in law but high in scale. Sysco says there are few barriers to entry [6], yet a national network is large: Sysco runs 337 distribution centers, Performance Food Group about 155 and US Foods over 70 [14]. Our judgment is that a new entrant can win a local niche, not a national account.",
+      "Economies of scale come from purchasing, route density and fixed overhead. Sysco expects $250M of annual net cost synergies within three years of buying Restaurant Depot, mainly from procurement and inbound supply chain [4], and targets $500M of net cost savings by fiscal 2029 [1].",
+      "Broadline distribution is largely commoditized, with differentiation through service, private brands and specialty. Chefs' Warehouse earns a 25.0% gross margin, against 18.6% at Sysco [9][1]. UNFI's natural segment grew over 7% in fiscal 2026 while conventional fell over 11%, showing the value of differentiated assortments [12].",
+      "Customers hold most of the bargaining power because switching costs are very low [6] and chain accounts negotiate cost-plus terms. Suppliers are spread out, with none above 10% of Sysco's purchases [6]. Our view is that distributors have the most leverage over small independents, who value delivery and credit."
+    ],
+    "drivers": [
+      "Revenue growth is case volume plus inflation. At Sysco, local cases rose 2.7% and enterprise inflation was 0.3%, giving sales growth of 2.8% [1]. At US Foods total cases rose 1.3% and independent cases 5.0% [2]. Share gains and acquisitions add more, for example 0.4 points at Sysco [1].",
+      "Operating margins depend on gross profit per case against delivery and warehouse cost. US Foods' adjusted EBITDA margin rose 38 bp to 5.3% [2]. Sysco's gross margin was 18.6% with adjusted operating expenses at 14.4% of sales [1]. At UNFI, operating expense fell to 12.9% of sales from 13.6% on network optimization [13].",
+      "Key cost variables are fuel, labor and insurance. Sysco hedges about 80% of next year's bulk fuel and says retention of drivers and selectors is the best since COVID [1]. Diesel fell from $6.292 on 2 Nov 2026 to $5.286 on 7 Dec 2026 [8]. About 14% of Sysco employees are unionized [6].",
+      "Rates matter through debt cost and leverage. Sysco guides fiscal 2027 interest expense to $680M and raised debt at an effective 5.8% for the Restaurant Depot deal [1]. Damodaran shows book debt at 69.33% of capital but market debt at 31.66% [18]. We found no sourced figure for floating-rate exposure.",
+      "Inflation lifts sales but can hurt restaurant traffic; BLS reported food away from home up 0.5% in October 2026, with 12-month figures unavailable [19]. Sysco sees traffic down about 2% [1]. The National Restaurant Association expected real sales growth of 1.3% in 2026 [10]. We did not open a source on unemployment, so we do not quantify it.",
+      "The industry is defensive on volume but not immune. People keep eating out, and case volumes kept growing even with traffic down [1][2], but cost inflation, fuel and weak traffic hit earnings, as US Foods' guidance cut shows [2]. Our read is that it is defensive in demand and cyclical in margin."
+    ],
+    "financials": [
+      "Growth is mid single digit in sales and faster in earnings. Sysco guides fiscal 2027 adjusted EPS up 9% to 11% and sales growth at the low end of 6% to 7%, including about two points from a 53rd week [1]. US Foods guides 2026 net sales up 4% to 5% and adjusted EPS up 18% to 20% [2]. UNFI's FY2026 sales fell 2.0% [13].",
+      "Damodaran's January 2026 data for 13 food wholesalers shows a 15.44% gross margin, 2.61% pre-tax operating margin and 1.17% net margin [17]. Operating margins are thin, so a small change in cost per case moves earnings sharply.",
+      "Damodaran's January 2026 figures show an after-tax operating margin of 2.31% and return on capital of 17.84%, on 7.71 of sales per dollar of invested capital [7]. High capital turnover rather than margin produces the return. We did not find a sourced return on equity for the group.",
+      "Leverage is moderate to high. Net debt to adjusted EBITDA was 2.4x at Sysco [1] and US Foods [2], and 2.2x at UNFI [13]. Sysco raised about $11.75B of senior notes and $5B of hybrid debt for Restaurant Depot, so leverage is set to rise [1][4].",
+      "Free cash flow is positive but uneven because of working capital. Sysco generated $230M in its latest quarter [1], UNFI $323M in FY2026 [13], and US Foods' operating cash flow less capex was about $894M over 39 weeks (our calculation) [2]. Buybacks are material: US Foods repurchased $690M in 39 weeks [2].",
+      "Capital spending is modest relative to sales: Sysco's was 0.6% of sales net of asset sales in fiscal 2026 [6], UNFI guides about $300M of capital and cloud spending for fiscal 2027 [13], and US Foods spent $266M in 39 weeks [2].",
+      "Valuation multiples from Damodaran for January 2026 are 11.08x EV/EBITDA for positive-EBITDA firms and 12.32x for all firms, and 17.94x EV/EBIT [5]. These are trailing group multiples; we did not find reliable forward multiples for the individual companies."
+    ],
+    "risks": [
+      "Regulation is a live risk. The Sysco and Restaurant Depot deal needs regulatory approval [4], and Performance Food Group and US Foods cited regulatory considerations when they ended merger talks [14]. Trade rules, tariffs and import duties also apply to Sysco [6]. About 26% of its US union employees face renegotiation in fiscal 2027 [6].",
+      "Technology is more a cost tool than a threat. UNFI says automation and AI can keep shelves stocked and cut cost [12], and Sysco targets $500M of net cost savings by fiscal 2029 [1]. We did not find a sourced case of AI displacing distributors, though online sellers are named as competitors [6].",
+      "Demographics matter modestly. Education and healthcare make up 16% of Sysco's sales and are steadier than restaurants [6]. We think an ageing population supports healthcare demand, but we have no sourced estimate. Restaurant employment of 15.8M shows the scale of the customer base [10].",
+      "Consumer behaviour is the biggest swing factor. Restaurant traffic was down about 2% by Black Box data cited by Sysco [1], and 60% of operators saw softer traffic last year [10]. UNFI's data show shoppers shifting toward natural products and away from conventional [12].",
+      "New competitors include cash-and-carry, club, grocery and online sellers [6]. Restaurant Depot serves more than 725,000 independent operators [4], which is why Sysco is buying it. Larger rivals are also forming: C&S now owns SpartanNash [16].",
+      "Geopolitical and supply-chain risk shows up in fuel and tariffs. Diesel moved between $5.286 and $6.292 a gallon in five weeks [8], and Sysco says it is subject to tariff and import-duty rules [6]. Foodborne illness is another shock: Sysco said Cyclospora weighed on August traffic [1].",
+      "Substitutes are direct delivery from manufacturers, club and grocery stores, and cash-and-carry, all named by Sysco as options for customers [6]. In our read a restaurant can substitute some purchasing, but few can replace a full broadline service for fresh and frozen items."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Independent restaurants keep taking share to larger distributors, with independent cases up 5.0% at US Foods and 7.8% at Performance Food Group [2][3].",
+        "Restaurant Depot gives Sysco a cash-and-carry channel with annual cost synergies of $250M expected within three years [4].",
+        "Productivity programs target $500M of net cost savings at Sysco by fiscal 2029 [1].",
+        "The US foodservice market is projected to grow from about $377B in 2025 to about $390B in 2026 [6]."
+      ],
+      "threats": [
+        "Regulators could delay or limit the Sysco deal and further consolidation [4][14].",
+        "Fuel swings and labor costs can erase thin margins; diesel moved by about $1 a gallon in five weeks [8].",
+        "Traffic is weak, down about 2% by Black Box data cited by Sysco [1].",
+        "Low entry barriers and customer switching costs limit pricing power [6]."
+      ],
+      "assessment": "Over three to five years we expect volume growth of a few percent a year, with earnings growing faster through productivity, share gains among independents and buybacks, as the 2026 and 2027 guidance implies [1][2]. Consolidation continues to reshape the group, with Sysco's Restaurant Depot deal the test for regulators [4][14]. The main risks are weak restaurant traffic [1][10], fuel and labor cost swings [8][6], and the higher leverage that large deals bring [1]. Because margins are thin, we think earnings are more sensitive to execution than to the economy."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The distribution group sits in a slow, inflationary patch for its customers. BLS reported CPI up 0.4% in October 2026 after 0.6% in September, with energy up 5.2% in September and 0.7% in October; food away from home rose 0.5% in October, but BLS could not publish 12-month changes because it did not collect October 2025 data during the funding lapse [19]. We did not open a source on the interest-rate path, so we do not describe it.",
+        "Food inflation at the distributor level is mild. Sysco's enterprise inflation was 0.3%, US broadline was about 0.3% deflation, and it expects 1% to 1.5% for the full fiscal year [1]. That holds sales growth down: Sysco moved to the low end of its 6% to 7% sales range while keeping its EPS growth outlook [1].",
+        "Consumers are the weak link. Sysco cited restaurant traffic down about 2% by Black Box data and said early October was soft, possibly from election noise or fuel [1]. US Foods blamed a sustained slower macro environment and elevated fuel for lowering its 2026 guidance [2]. Diesel peaked at $6.292 on 2 Nov and fell about 16% to $5.286 by 7 Dec, our calculation [8]. Higher debt service also matters: Sysco put its effective cost of new debt at 5.8% [1]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Structural demand tracks eating away from home. Technomic, quoted in Sysco's 10-K, sizes the US foodservice market at about $377B in 2025 and about $390B in 2026, which we calculate as 3.4% growth [6]. The National Restaurant Association forecast total restaurant and foodservice sales of $1.55T in 2026, with real growth of only 1.3%, and nearly all operators cited cost pressure [10]. Much of nominal growth is price, not volume.",
+        "Demand is resilient but not strong. Sysco's local cases rose 2.7% and it guides about 2.5% for the year [1]. US Foods independent restaurant cases rose 5.0% and Performance Food Group independent cases 7.8%, against restaurant traffic down about 2% [2][3][1]. In our read, this is share gain by distributors from smaller rivals and other channels, not market growth.",
+        "Customer mix gives some stability. Education, government and healthcare were 16% of Sysco's fiscal 2026 sales, and restaurants 59% [6]. Long-term prospects rest on stable eating out and consolidation of purchasing. In grocery wholesale, UNFI shows a split: natural products up over 7% and conventional down over 11% in fiscal 2026 [12]. We did not find a sourced estimate of long-run demographic effects."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces point to a competitive, low-margin industry. Rivalry is intense among Sysco, US Foods and Performance Food Group, with Sysco at about 18% of a $377B market [6]. Buyer power is high because switching costs are very low [6]. Supplier power is low because no supplier exceeds 10% of Sysco's purchases [6].",
+        "The threat of new entrants is limited by the scale of a national network, with 337 Sysco distribution centers against about 155 at Performance Food Group and over 70 at US Foods [14], even though Sysco says formal barriers are few [6]. The threat of substitutes comes from club stores, cash-and-carry, grocery stores and online sellers [6].",
+        "Consolidation reshapes this map. C&S took SpartanNash private in September 2025 [16], US Foods and Performance Food Group ended merger talks in November 2025 after weighing synergies and regulatory considerations [14], and Sysco's deal brings 166 Restaurant Depot stores serving more than 725,000 operators [4]. The moats we see are route density, purchasing scale, private brands and specialty. Chefs' Warehouse earns a 25.0% gross margin [9], well above broadline's 18.6% at Sysco [1]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation is the key policy factor. Sysco's Restaurant Depot deal needs regulatory approval, with closing expected by the end of Sysco's fiscal third quarter of 2027 [1][4]. Performance Food Group and US Foods cited regulatory considerations when they dropped their merger [14]. Sysco's 10-K also notes exposure to tariffs, import duties and customs rules, and to environmental compliance costs [6].",
+        "Labor policy matters because delivery is people-intensive. About 14% of Sysco's employees are unionized, mainly with the Teamsters, and about 26% of US union employees are under agreements up for renegotiation in fiscal 2027 [6]. Insurance and benefit cost inflation was described by Sysco as transitory [1].",
+        "Technology is a cost lever. UNFI sees automation as a major opportunity and uses technology including AI to keep retailers in stock [12]. Sysco targets $100M of net cost savings in fiscal 2027 and $500M by fiscal 2029 [1]. Food-safety events are an emerging risk: Cyclospora weighed on August restaurant traffic [1]. We did not find a sourced assessment of AI as a threat to distributors."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Economics are thin margin, high turnover. Damodaran's January 2026 data for 13 US food wholesalers shows a 15.44% gross margin, 2.61% pre-tax operating margin and 1.17% net margin [17], and an after-tax operating margin of 2.31% with return on capital of 17.84% [7]. Sales per dollar of invested capital are 7.71, so returns come from turnover [7].",
+        "Company margins vary with mix. Sysco's gross margin was 18.6% and adjusted operating expenses 14.4% of sales [1]. US Foods' adjusted EBITDA margin was 5.3% [2]. Our calculation gives Performance Food Group an adjusted EBITDA margin of about 2.9% ($528.0M on $18,018.4M) [3] and UNFI about 2.3% for FY2026 ($701M on $31,152M) [13]. Chefs' Warehouse earned a 25.0% gross margin [9].",
+        "Operating leverage is real. US Foods' adjusted EBITDA grew 9.9% on 2.1% sales growth [2], and UNFI's adjusted EBITDA rose 27.0% in FY2026 while sales fell 2.0%, helped by network optimization [13]. Cash conversion is positive: Sysco's quarterly free cash flow was $230M [1] and UNFI's FY2026 free cash flow was $323M [13]. Capital intensity is low to moderate: Sysco's net capex was 0.6% of sales [6]. We did not find a sourced return on equity."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Management guidance points to solid earnings growth despite flat pricing. Sysco guides fiscal 2027 adjusted EPS up 9% to 11% and kept it after Q1 adjusted EPS of $1.19, up 3.5% [1]. US Foods lowered 2026 adjusted EPS growth to 18% to 20% from 18% to 24%, and adjusted EBITDA growth to 9% to 11% [2]. Performance Food Group left fiscal 2027 adjusted EBITDA at $2.125B to $2.225B and guides Q2 to $490M to $510M [3].",
+        "UNFI guides fiscal 2027 adjusted EPS to $3.00 to $3.50 against $2.65 in fiscal 2026, and adjusted EBITDA to $730M to $780M against $701M [13]. Chefs' Warehouse raised its 2026 adjusted EBITDA outlook to $317M to $321M [9].",
+        "Consensus for the sub-industry was not publicly available to us. At sector level, FactSet reported that analysts cut Consumer Staples Q4 2026 EPS estimates by 4.0% in October, the largest cut among sectors [11]. Our read is that the guidance is flattered by a 53rd week, worth about two points of reported growth at Sysco in fiscal 2027 and about 1% of case and EBITDA growth at US Foods in 2026 [1][2], and that fuel, not demand, drove the one cut we saw. The merger and financing costs add uncertainty for Sysco."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Valuation data are limited. Damodaran's January 2026 dataset puts 13 US food wholesalers at 11.08x EV/EBITDA for positive-EBITDA firms, 12.32x for all firms, and 17.94x EV/EBIT [5]. These are group multiples and may be stale. We did not find reliable forward P/E or free cash flow yield figures for the individual companies.",
+        "For context, FactSet's 30 October 2026 report put the S&P 500 forward 12-month P/E at 18.7, below its 5-year average of 19.8 and 10-year average of 19.1, and Consumer Staples (the sector, not this sub-industry) at 22.9, among the highest of the eleven sectors [11]. Staples also had the lowest share of Buy ratings, at 48% [11].",
+        "Our read is that the low margin means the market pays for earnings growth from cost savings and consolidation rather than from volume. A trailing EV/EBIT near 18x on a business with 2.4x leverage looks fair rather than cheap, but we cannot test that against forward estimates [5][1]. Sysco's deal adds a further variable: Restaurant Depot holders will own about 16% of the combined company [4]."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "We could not source share-price momentum, ETF flows or short interest for the group, so we do not describe them. What we can say comes from sector and company data.",
+        "FactSet reported that Consumer Staples had the lowest share of Buy ratings among sectors at 48%, and one of the smallest gaps between bottom-up target price and the share price at 7.4%, against 20.8% for the S&P 500 (sector figures as of 30 October 2026) [11].",
+        "Companies are returning capital, a sign of management confidence. US Foods repurchased $191M in Q3 and $690M in 39 weeks, with $450M authorization left [2]. Sysco's financing for Restaurant Depot includes $1B of equity and about $1B of dividends a year is planned [1]. Deal-related selling or buying pressure on Sysco's stock is a factor we could not quantify. Performance Food Group's net debt of about $5.1B (excluding finance leases, our calculation) limits similar capacity [3]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Sysco Q1 fiscal 2027 earnings call transcript",
+      "publisher": "Webull (earnings call transcript)",
+      "date": "2026-11-04",
+      "url": "https://www.webull.com/news/15860735739665408"
+    },
+    {
+      "n": 2,
+      "title": "US Foods Holding Corp. Form 8-K, Q3 fiscal 2026 earnings release",
+      "publisher": "US Foods / SEC",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001665918/000166591826000053/usfd09262026ex991.htm"
+    },
+    {
+      "n": 3,
+      "title": "Performance Food Group reports first-quarter fiscal 2027 results",
+      "publisher": "Performance Food Group via Webull",
+      "date": "2026-11-04",
+      "url": "https://www.webull.com/news/15865380617217024"
+    },
+    {
+      "n": 4,
+      "title": "Sysco to acquire Jetro Restaurant Depot",
+      "publisher": "Verdict Food Service via Yahoo Finance",
+      "date": "2026-03-31",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sysco-acquire-jetro-restaurant-depot-093335081.html"
+    },
+    {
+      "n": 5,
+      "title": "Enterprise value multiples by sector (US), Food Wholesalers",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 6,
+      "title": "Sysco Corporation Form 10-K for fiscal 2026",
+      "publisher": "Sysco / SEC",
+      "date": "2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000096021/000009602126000033/syy-20260627.htm"
+    },
+    {
+      "n": 7,
+      "title": "Margin and ROIC by sector (US), Food Wholesalers",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/mgnroc.html"
+    },
+    {
+      "n": 8,
+      "title": "Weekly retail on-highway diesel prices",
+      "publisher": "U.S. Energy Information Administration",
+      "date": "2026-12-07",
+      "url": "https://www.eia.gov/dnav/pet/pet_pri_gnd_dcus_nus_w.htm"
+    },
+    {
+      "n": 9,
+      "title": "The Chefs' Warehouse reports third quarter 2026 financial results (Form 8-K)",
+      "publisher": "The Chefs' Warehouse / SEC",
+      "date": "2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001517175/000151717526000034/pressreleaseex99109252026.htm"
+    },
+    {
+      "n": 10,
+      "title": "Persistent cost increases and enduring demand will shape the restaurant industry in 2026",
+      "publisher": "National Restaurant Association",
+      "date": "2026-02-12",
+      "url": "https://restaurant.org/research-and-media/media/press-releases/persistent-cost-increases-and-enduring-demand-will-shape-the-restaurant-industry-in-2026/"
+    },
+    {
+      "n": 11,
+      "title": "Earnings Insight, 30 October 2026",
+      "publisher": "FactSet",
+      "date": "2026-10-30",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_103026.pdf"
+    },
+    {
+      "n": 12,
+      "title": "UNFI earnings, fourth quarter 2026",
+      "publisher": "Grocery Dive",
+      "date": "2026-09-08",
+      "url": "https://www.grocerydive.com/news/unfi-earnings-fourth-quarter-2026-grocery-wholesale-retail/829758/"
+    },
+    {
+      "n": 13,
+      "title": "United Natural Foods fourth quarter and full year fiscal 2026 results (Form 8-K)",
+      "publisher": "United Natural Foods / SEC",
+      "date": "2026-09-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001020859/000102085926000022/f26q4earningsrelease.htm"
+    },
+    {
+      "n": 14,
+      "title": "Performance Food Group, US Foods end merger talks",
+      "publisher": "FreightWaves",
+      "date": "2025-11-25",
+      "url": "https://www.freightwaves.com/news/performance-food-group-us-foods-end-merger-talks"
+    },
+    {
+      "n": 15,
+      "title": "Performance Food Group third-quarter fiscal 2026 results (Form 8-K exhibit 99.1)",
+      "publisher": "Performance Food Group / SEC",
+      "date": "2026",
+      "url": "https://sec.gov/Archives/edgar/data/1618673/000119312526207521/pfgc-ex99_1.htm"
+    },
+    {
+      "n": 16,
+      "title": "SpartanNash completes merger with C&S Wholesale Grocers, delists from Nasdaq",
+      "publisher": "Investing.com (Form 8-K report)",
+      "date": "2025-09-22",
+      "url": "https://ng.investing.com/news/sec-filings/spartannash-completes-merger-with-cs-wholesale-grocers-delists-from-nasdaq-93CH-2113787"
+    },
+    {
+      "n": 17,
+      "title": "Margins by sector (US), Food Wholesalers",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 18,
+      "title": "Debt to capital by sector (US), Food Wholesalers",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 19,
+      "title": "Consumer Price Index news release, October 2026",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "date": "2026-11-10",
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm"
+    }
+  ]
+}
