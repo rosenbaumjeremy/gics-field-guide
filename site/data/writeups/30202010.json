@@ -1,0 +1,398 @@
+{
+  "code": "30202010",
+  "added": "2026-12-12",
+  "asOf": "2026-12-11",
+  "summary": "Agricultural processors and traders are having a strong earnings year, helped by new US biofuel rules, while the farmers upstream are earning less. ADM lifted 2026 adjusted EPS guidance to $5.50 to $5.80 after crushing profit jumped to $311M from $13M [1]. Bunge held $9.25 to $9.75 [2]. EPA's final rule set record biomass-based diesel volumes for 2026 and 2027 [5], while USDA expects 2026 net farm income to fall 11.8% to $143.6B [3]. China's buying of US soybeans remains politically driven [6].",
+  "metrics": [
+    {
+      "label": "ADM Q3 2026 adjusted EPS",
+      "value": "$1.77",
+      "context": "Vs $0.92 a year earlier; quarter to 30 Sep 2026; 2026 guide raised to $5.50-$5.80 from $5.15-$5.60",
+      "source": 1
+    },
+    {
+      "label": "ADM Q3 2026 crushing operating profit",
+      "value": "$311M",
+      "context": "Vs $13M a year earlier; total segment operating profit $1.38B, +64%; trailing ROIC 8.9%",
+      "source": 1
+    },
+    {
+      "label": "Bunge Q3 2026 adjusted EPS",
+      "value": "$2.56",
+      "context": "Vs $2.27; adjusted segment EBIT $997M vs $924M; 2026 guide held at $9.25-$9.75",
+      "source": 2
+    },
+    {
+      "label": "US net farm income, 2026 forecast",
+      "value": "$143.6B",
+      "context": "Down $19.2B, or 11.8%, from 2025; USDA ERS, 2 Dec 2026",
+      "source": 3
+    },
+    {
+      "label": "US 2026/27 soybean ending stocks",
+      "value": "300M bu",
+      "context": "Corn 1,758M bu; season-average price $12.10 soybeans and $4.60 corn; USDA WASDE, Nov 2026",
+      "source": 4
+    },
+    {
+      "label": "EPA biomass-based diesel requirement 2026-2027",
+      "value": "8.86B / 8.95B RINs",
+      "context": "9.07B and 9.20B including exempt-volume reallocation; rule released 27 Mar 2026",
+      "source": 5
+    },
+    {
+      "label": "Damodaran Farming/Agriculture operating margin",
+      "value": "5.7%",
+      "context": "35 firms, January 2026; gross margin 13.1%; ROE 12.0%; EV/EBITDA 16.0x",
+      "source": 7
+    },
+    {
+      "label": "Consumer Staples forward P/E (S&P 500 sector)",
+      "value": "23.1x",
+      "context": "S&P 500 at 16.6x vs 10-year average 19.1x; FactSet, 11 Dec 2026",
+      "source": 10
+    }
+  ],
+  "watch": [
+    "ADM expects year-over-year operating profit improvement in all segments in Q4, and its capex guide was cut to $1.2B to $1.3B [1].",
+    "Brazil's delayed biofuel policy changes pressured South American crush margins, and Bunge lowered its tropical oils outlook while raising grain merchandising [1][2].",
+    "China booked 8.3 million tonnes of US soybeans through May against a White House-stated pledge of 25 million tonnes a year through 2028 that Beijing has not confirmed [6].",
+    "USDA cut its 2026/27 US corn yield to 179.6 bushels per acre and ending stocks to 1,758 million bushels, while soybean stocks fell to 300 million [4].",
+    "EPA's half-RIN penalty on imported biofuel feedstocks is delayed to 2028 rather than dropped, so the policy edge for US crushers could still shift [5]."
+  ],
+  "bellwethers": [
+    "Archer-Daniels-Midland",
+    "Bunge",
+    "Wilmar International",
+    "Darling Ingredients",
+    "The Andersons",
+    "Cal-Maine Foods",
+    "Dole",
+    "Fresh Del Monte"
+  ],
+  "basics": {
+    "intro": "These companies grow, buy, store, ship and process crops and livestock products, and sell services to farmers. The biggest earn money by moving grain and oilseeds from farm to customer and by crushing soybeans into meal and oil, rather than by owning farmland. Other members grow fruit, eggs or sugar. Fertilizer and crop chemicals sit in a neighbouring sub-industry, packaged foods and meats in another, and farm equipment under industrials.",
+    "products": [
+      {
+        "name": "Grain and oilseed merchandising",
+        "what": "Buying crops from farmers or other traders, storing them and shipping them to buyers worldwide, earning a margin on logistics and price spreads.",
+        "examples": "ADM Ag Services, Bunge Grain Merchandising"
+      },
+      {
+        "name": "Oilseed crushing and refining",
+        "what": "Crushing soybeans and other seeds into protein meal for animal feed and oil for food and biofuel.",
+        "examples": "ADM Crushing, Bunge Soybean Processing"
+      },
+      {
+        "name": "Carbohydrate processing",
+        "what": "Turning corn into sweeteners, starches and ethanol.",
+        "examples": "ADM Starches and Sweeteners, Vantage Corn Processors"
+      },
+      {
+        "name": "Nutrition and specialty ingredients",
+        "what": "Making ingredients and animal feed additives for food and pet makers.",
+        "examples": "ADM Human and Animal Nutrition"
+      },
+      {
+        "name": "Fresh produce and eggs",
+        "what": "Growing and selling fruit, vegetables and eggs, with revenue tied to weather and market prices.",
+        "examples": "Dole, Fresh Del Monte, Cal-Maine"
+      },
+      {
+        "name": "Biofuel feedstocks",
+        "what": "Supplying vegetable oils and fats that refiners turn into biodiesel and renewable diesel.",
+        "examples": "Darling Ingredients, ADM, Bunge"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Crush margin",
+        "meaning": "The value of soybean meal and oil minus the cost of the beans. It is the main profit measure for processors."
+      },
+      {
+        "term": "Merchandising",
+        "meaning": "Buying, storing, shipping and selling physical crops. Profits come from spreads between locations and times, not from the crop price itself."
+      },
+      {
+        "term": "Biomass-based diesel",
+        "meaning": "Biodiesel and renewable diesel made from oils and fats. US blending rules create demand for soybean oil."
+      },
+      {
+        "term": "RIN",
+        "meaning": "Renewable Identification Number, a credit that proves a gallon of renewable fuel was blended. Obligations are set in RINs under the Renewable Fuel Standard."
+      },
+      {
+        "term": "RVO",
+        "meaning": "Renewable Volume Obligation, the volume of renewable fuel EPA requires refiners to blend each year."
+      },
+      {
+        "term": "Stocks-to-use",
+        "meaning": "Ending stocks divided by use. A low ratio means tight supply and higher or more volatile prices."
+      },
+      {
+        "term": "Basis",
+        "meaning": "The local cash price of a crop minus the futures price. Merchants watch it to value storage and logistics."
+      },
+      {
+        "term": "Net farm income",
+        "meaning": "What US farms keep after expenses, a gauge of how much farmers can spend on inputs and land."
+      },
+      {
+        "term": "Hedging",
+        "meaning": "Offsetting price risk with futures or contracts so processors can lock in a margin between buying crops and selling products."
+      },
+      {
+        "term": "Equity earnings",
+        "meaning": "A share of profit from partly owned companies. ADM books earnings from its stake in Wilmar this way."
+      },
+      {
+        "term": "Working capital",
+        "meaning": "Cash tied up in inventory and receivables. Traders hold large amounts, so cash flow swings with crop prices."
+      },
+      {
+        "term": "Leverage",
+        "meaning": "Debt relative to earnings. Traders borrow short term to finance inventory, so interest costs matter."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Crop size and prices",
+        "how": "Large crops lower prices and raise volumes to handle, while short crops raise prices and tighten margins and farm demand for inputs."
+      },
+      {
+        "name": "Biofuel policy",
+        "how": "Higher blending mandates raise demand for vegetable oils, lifting crush margins for processors with oilseed capacity."
+      },
+      {
+        "name": "Trade policy and China",
+        "how": "Tariffs and purchase pledges redirect crop flows between the US and Brazil, which changes merchandising and crushing profit by region."
+      },
+      {
+        "name": "Energy prices",
+        "how": "Higher fuel prices lift ethanol and biodiesel margins, and raise the cost of freight and fertilizer."
+      },
+      {
+        "name": "Farm incomes",
+        "how": "Strong farm incomes lift spending on inputs and land, while weak incomes and government support change farmer behavior and storage selling."
+      },
+      {
+        "name": "Working capital and interest rates",
+        "how": "Processors finance large inventories with short-term debt, so higher rates and higher crop prices increase interest costs."
+      },
+      {
+        "name": "Weather",
+        "how": "Drought, floods and heat change yields and regional supply, shifting where crops are bought and how much processors earn."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes from selling crops, processed products and ingredients, with processors and traders earning thin margins on very large revenue. ADM's Q3 2026 revenue was $22.3B, yet segment operating profit was $1.38B, and Bunge reported segments for soybean, softseed, tropical oils and grain merchandising [1][2].",
+      "Customers are food and feed makers, biofuel refiners, exporters and other traders, and farmers who buy services. ADM reports three segments, Agricultural Services and Oilseeds, Carbohydrate Solutions and Nutrition, and Bunge reports soybean, softseed, tropical oils and grain merchandising segments [1][2].",
+      "The principal cost is the crop itself, followed by energy, freight, labor and financing. Bunge's net interest expense is guided at $640M to $670M for 2026, which shows how financing inventory weighs on profit [2].",
+      "Pricing power is low in commodities and comes from location, logistics and processing scale. Policy can create it temporarily: ADM said the March 2026 RVO policy lifted its crushing margin environment, with crushing profit $311M against $13M a year earlier [1].",
+      "Major assets are plants, elevators, ports, ships and inventory, financed with debt. Bunge's balance sheet at 30 Sep 2026 showed $524M of cash against debt we calculate at $16.7B, nearly half of it due within a year, and ADM's debt was about $8.7B on the same method [1][2].",
+      "Capital-intensive: Bunge guides $1.5B to $1.7B of capex and about $975M of depreciation for 2026, and ADM guides $1.2B to $1.3B of capex [1][2]."
+    ],
+    "overview": [
+      "A global market size was not publicly available in the sources we opened. For scale, USDA forecasts US net farm income at $143.6B for 2026, and ADM and Bunge each report tens of billions of dollars of quarterly or annual revenue [1][3].",
+      "Segments are grain merchandising, oilseed crushing and refining, corn processing, tropical oils, nutrition and ingredients, fresh produce and eggs. ADM's Q3 split was $778M for Ag Services and Oilseeds, $470M for Carbohydrate Solutions and $134M for Nutrition [1].",
+      "Processors and traders sit between farmers and food, feed and fuel customers, with fertilizer and seed suppliers upstream. USDA forecasts 2026/27 US soybean crush of 2,780 million bushels and soybean oil use for biofuel of 17,800 million pounds [4].",
+      "The industry has shifted from exporting raw crops toward processing for biofuels, with the EPA final rule setting record biomass-based diesel volumes in March 2026 [5]. Consolidation also continues, as Bunge's 2025 acquisition spending of $4.1B in the first nine months shows [2].",
+      "Production is concentrated in the US, Brazil and Argentina for oilseeds and in Southeast Asia for tropical oils. China imported 8.3 million tonnes of US soybeans through May 2026 against 26.4 million tonnes from Brazil and Argentina, per the cited customs data [6]."
+    ],
+    "competition": [
+      "A few global traders and processors lead: ADM, Bunge, Cargill (private), Louis Dreyfus (private) and Wilmar, plus many regional firms. ADM holds an equity stake in Wilmar that earned $77M in Q3 2026 [1].",
+      "Reliable global market share figures were not publicly available to us. ADM's Q3 revenue was $22.3B, and Bunge's adjusted segment EBIT was $997M, which show their scale [1][2].",
+      "Trading and crushing are concentrated among a few multinationals, while farming, eggs and produce are more fragmented. Damodaran's January 2026 data count 35 firms in Farming/Agriculture in the US dataset [7].",
+      "Barriers to entry are large: port access, storage, plants and the working capital to finance inventory. Bunge's acquisition of Viterra, which cost $4.1B in the first nine months of 2025, shows that scale is bought rather than built [2].",
+      "Economies of scale matter in logistics and processing. Bunge says it advanced Viterra-related synergies, but gave no dollar figure in its release, and its integration costs fell to $21M in Q3 from $101M a year earlier [2].",
+      "Most products are commodities, so competition is on cost, location and logistics. Differentiation comes through specialty ingredients: ADM's Nutrition segment earned $134M, up 3%, with far steadier results than crushing [1].",
+      "Farmers and big food and fuel buyers hold bargaining power over processors, and weather and policy hold power over everyone. Policy-created demand matters: EPA's 70% reallocation of exempted volumes added about one billion gallons a year to the targets [5]."
+    ],
+    "drivers": [
+      "Revenue growth depends on crop prices and volumes. ADM's revenue rose to $22.3B from $20.4B in Q3 2026, and global crush volumes rose 1.6% [1].",
+      "Operating margins depend on processing spreads, which can swing. ADM's crushing profit rose to $311M from $13M on a constructive North American biofuels margin environment, and Vantage Corn Processors rose to $146M from $43M [1].",
+      "Key cost variables are crop purchase prices, energy, freight and interest. Bunge's net interest expense is guided up to $640M to $670M for 2026 [2].",
+      "Interest-rate sensitivity is high because of large short-term borrowing. Bunge had $6.5B of short-term debt at 30 Sep 2026, so the cost of financing inventory moves with rates [2].",
+      "Sensitivity to GDP and unemployment is limited because food and feed demand is stable, but commodity and energy prices matter greatly. ADM cited higher global energy prices as helping crush margins [1]. USDA expects farm income to fall 11.8% in 2026 [3].",
+      "The group is cyclical on crop and energy cycles, defensive in demand, and has a policy-driven secular theme in renewable fuels. EPA's rule requires biodiesel and renewable diesel volumes of 9.07B and 9.20B RINs for 2026 and 2027 [5]."
+    ],
+    "financials": [
+      "Revenue is large and earnings volatile. ADM's adjusted EPS rose 92% to $1.77 in Q3 2026 and 69% to $4.33 for nine months, while Bunge's adjusted EPS rose to $2.56 from $2.27 [1][2].",
+      "Margins are thin. Damodaran's January 2026 data show Farming/Agriculture at a 13.1% gross margin and 5.7% operating margin across 35 firms, and Food Processing at 23.2% and 11.0% [7].",
+      "ROIC for ADM was 8.9% on a trailing four-quarter basis (adjusted 9.0%), while Damodaran's January 2026 ROE for Farming/Agriculture was 12.0% against 4.6% for Food Processing [1][8].",
+      "Leverage is meaningful: Bunge's total debt was about $16.7B on our sum of its balance sheet lines against $17.8B of equity, and ADM's was about $8.7B [1][2]. Bunge's release did not report a leverage ratio.",
+      "Free cash flow is lumpy because of working capital. ADM's operating cash flow was $1.79B in nine months against $5.77B a year earlier, even though cash flow before working capital rose to $3.0B from $2.1B, and Bunge's operating cash flow was negative $2.3B [1][2].",
+      "Capex requirements are steady: ADM guides $1.2B to $1.3B and Bunge $1.5B to $1.7B for 2026, with Bunge's depreciation about $975M [1][2].",
+      "Damodaran's January 2026 EV/EBITDA is 16.0x for Farming/Agriculture and 10.0x for Food Processing, while Consumer Staples as a sector trade at 23.1x forward earnings [9][10]."
+    ],
+    "risks": [
+      "Regulatory risk is mainly biofuel and trade policy. EPA set record volumes but delayed an import half-RIN penalty to 2028 rather than dropping it, and Bunge lists biofuels regulation among its risk factors [2][5].",
+      "Technology disruption includes precision agriculture, digital trading platforms and alternative proteins, though we did not source specific exposure data. The effect on processors is likely slower than for seed and equipment makers.",
+      "Demographic change affects food demand slowly, and we have no sourced figures. The nearer effect is the shift in demand toward vegetable oils for fuel [5].",
+      "Changing consumer behavior, such as plant-based proteins or sugar reduction, can shift demand for ingredients, and ADM's Human Nutrition profit was $93M, down 3% in Q3 [1].",
+      "New competitors include biofuel producers and refiners integrating backward into feedstock supply, and policy changes can shift who captures the margin. Bunge lists biofuels regulation among its risk factors, and we found no sourced data on new entrants [2].",
+      "Geopolitical risk is large. China booked 8.3 million tonnes of US soybeans through May, and its pledge of 25 million tonnes a year is not confirmed by Beijing, while Brazil's biofuel policy delays pressured South American crush [1][6].",
+      "Substitutes include other vegetable oils, waste fats and non-biofuel energy, which could reduce soybean oil demand. USDA's soybean oil biofuel use estimate of 17,800 million pounds is unchanged for 2026/27 [4]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Record US renewable diesel volumes through 2027 support soybean oil demand and crush margins [5].",
+        "Strong ethanol margins and policy incentives lifted ADM's Vantage Corn Processors profit to $146M from $43M in Q3 [1].",
+        "Cost synergies from the Viterra integration and lower capex could lift returns, though Bunge gave no synergy figure [2]."
+      ],
+      "threats": [
+        "Policy can reverse: EPA's import penalty is only delayed, and trade deals with China are politically exposed [5][6].",
+        "Falling farm incomes, down 11.8% in 2026, could reduce farm spending on inputs and services, and ADM's Ag Services profit already fell 9% in Q3 [1][3].",
+        "Debt and working capital risks are high for traders, with Bunge's short-term debt at $6.5B and ADM's operating cash flow down sharply [1][2]."
+      ],
+      "assessment": "Over the next three to five years we expect processors to do better than farmers. US biofuel mandates through 2027 are a durable support for crushing, and ADM and Bunge have raised or held 2026 guidance [1][2][5]. The weak spots are farm incomes, down 11.8% in 2026 on USDA's forecast, and trade, where the China pledge is unconfirmed [3][6]. Returns look middling: ADM's ROIC of 8.9% shows even a strong quarter does not make this a high-return business [1]. The main swing factors are policy durability after 2027, Brazil's biofuel rules, and crop sizes. We think earnings will stay volatile, with strong policy-driven years followed by weaker ones."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The group sits in a split cycle. Processors are enjoying strong margins from biofuel policy and higher global energy prices, while farmers face lower incomes: USDA forecasts 2026 net farm income at $143.6B, down $19.2B, or 11.8%, from 2025, and down 14.8% after inflation [1][3].",
+        "We did not source a current rate or inflation forecast for this note. The visible rate effects are in company filings: Bunge guides net interest expense of $640M to $670M for 2026, and it held $6.5B of short-term debt at 30 Sep 2026 [2]. ADM's total debt was about $8.7B on our sum of its balance sheet lines [1].",
+        "Trade and currency are important in this group. ADM said trade, tariff and geopolitical factors continue to be monitored, and Bunge cited shifting trade flows hurting tropical oils [1][2]. The wider market is cheaper than staples, with the S&P 500 at 16.6x forward earnings against 23.1x for the sector [10]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Demand for crops and processed products is steady and tied to population, feed use and, increasingly, fuel policy. USDA's November 2026 report projects US 2026/27 soybean crush of 2,780 million bushels, soybean oil use for biofuel of 17,800 million pounds, and soybean exports of 1,720 million bushels [4].",
+        "Policy is the main structural driver. EPA's final rule requires 8.86 billion RINs of biomass-based diesel in 2026 and 8.95 billion in 2027, or 9.07 billion and 9.20 billion with the reallocation of exempted volumes [5]. ADM described a constructive biofuels margin environment and global crush volumes up 1.6% [1].",
+        "Supply is ample, which caps prices. USDA's November report puts the US corn season-average price at $4.60 and soybeans at $12.10, with world ending stocks of 281.94 million tonnes of corn and 123.50 million of soybeans [4]. Export demand relies on China, which booked 8.3 million tonnes of US soybeans through May against a stated 25 million tonne annual pledge [6]. Our read is that demand is stable, with growth concentrated in renewable fuel."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Rivalry among the large traders and processors is intense but disciplined by scale: ADM, Bunge, Cargill, Louis Dreyfus and Wilmar compete on logistics and margins, and ADM's Wilmar stake earned $77M in Q3 2026 [1]. Market share data were not publicly available to us.",
+        "Barriers to entry are high at the global level because of ports, storage and financing needs, and Bunge's Viterra acquisition shows that scale is bought through deals, with $4.1B of acquisition spending in the first nine months of 2025 [2]. Buyer power is strong, since food, feed and fuel customers can switch suppliers, and the farm side has power in tight supply years. Supplier power is limited, though farm incomes matter: USDA expects them to fall 11.8% [3].",
+        "The threat of substitutes comes from other fats and oils and from policy changes that reduce demand for soybean oil. Pricing power is low in commodities and arises mainly from policy and location, as ADM's crushing profit of $311M against $13M shows [1]. Moats rest on logistics networks and processing scale, and returns confirm they are modest: ADM's trailing ROIC is 8.9% [1]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Political and regulatory forces dominate. EPA's March 2026 final rule set record biomass-based diesel volumes, with a 70% partial reallocation of exempted 2023 to 2025 volumes, and delayed an import half-RIN penalty to 2028 [5]. ADM credited the policy for higher domestic biofuel demand, while Brazil's delayed biofuel changes hurt South American crush [1].",
+        "Trade policy is the second force. The White House says China agreed to buy at least 25 million tons of soybeans a year through 2028, but Beijing has not confirmed it, and China took 8.3 million tonnes of US soybeans through May against 26.4 million from Brazil and Argentina [6]. Farm incomes also matter, with USDA forecasting a fall of 11.8% in 2026 [3].",
+        "Technological and environmental factors include Bunge's new processing capacity and Viterra integration, with integration costs down to $21M in Q3 from $101M [2]. Weather shows up in yields: USDA cut its corn yield to 179.6 bushels per acre in November [4]. Social pressure on sugar and animal protein is a slower-moving factor that we did not quantify."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Economics are thin-margin and capital-heavy. Damodaran's January 2026 data show Farming/Agriculture at a 13.1% gross margin, 5.7% operating margin and 12.0% ROE across 35 firms, against 23.2%, 11.0% and 4.6% for Food Processing [7][8].",
+        "ADM's trailing ROIC was 8.9%, with adjusted EBITDA of $4.78B over four quarters [1]. Bunge did not report ROIC in its release [2]. Segment profits swing widely: ADM's crushing profit rose from $13M to $311M and Bunge's tropical oils EBIT fell from $77M to $13M, so operating leverage to spreads is high [1][2].",
+        "Capital intensity is high: Bunge guides $1.5B to $1.7B of capex and ADM $1.2B to $1.3B for 2026 [1][2]. Free cash flow is distorted by working capital: ADM's nine-month operating cash flow was $1.79B against $5.77B, while Bunge's was negative $2.3B, even though ADM's cash flow before working capital rose to $3.0B [1][2]. ADM returned $764M in dividends and $358M in buybacks in nine months [1]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Guidance moved up at ADM and held at Bunge. ADM raised 2026 adjusted EPS to $5.50 to $5.80 from $5.15 to $5.60, and expects operating profit improvement in every segment in Q4 [1]. Bunge held $9.25 to $9.75, with soybean outlook slightly lower, tropical oils lower and grain merchandising higher [2].",
+        "FactSet's 11 Dec 2026 report does not break out agricultural products; at the sector level Consumer Staples has the lowest percentage of Buy ratings, at 48% [10]. We did not open sourced consensus estimates for ADM or Bunge.",
+        "Our read differs from a straight-line view: the earnings jump is policy-dependent, as crushing profit rose to $311M from $13M on North American biofuel margins [1]. It could fade if soybean oil supply grows or EPA policy changes, and USDA's price estimates, with soybeans at $12.10 and corn at $4.60, leave limited room for crop-price-led upside [4]. Farmer weakness may also reduce Ag Services profit, which fell 9% at ADM in Q3 [1][3]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "FactSet puts Consumer Staples at a forward 12-month P/E of 23.1x on 11 Dec 2026, against 16.6x for the S&P 500 and a 10-year average of 19.1x [10]. We could not source a forward P/E for ADM and Bunge in the documents we opened.",
+        "Damodaran's January 2026 data put Farming/Agriculture at 16.0x EV/EBITDA across 35 firms and Food Processing at 10.0x across 78 firms [9]. The agricultural figure is elevated relative to the thin margins in the same dataset, which we read as reflecting depressed or volatile EBITDA across many small growers rather than a premium for ADM and Bunge.",
+        "On the evidence we have, ADM's guided adjusted EPS of $5.50 to $5.80 and Bunge's $9.25 to $9.75 are the earnings base that investors are valuing [1][2]. The question for valuation is how much of that is normal: crushing profit at ADM was $13M a year earlier and $311M now, so we would treat current earnings as policy-boosted rather than mid-cycle."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "The Consumer Staples Select Sector SPDR (XLP) had net assets of $15.8 billion on 10 Dec 2026 and a year-to-date NAV return of 19.67% to 30 Nov 2026, with food products 15.05% of the fund [11]. Agricultural processors are not in its top ten, which are led by Walmart, Costco, Procter & Gamble and Coca-Cola [11].",
+        "Analyst sentiment on staples is lukewarm: 48% of ratings are Buy, the lowest of any sector, and bottom-up price targets imply 9.5% upside, the smallest of any sector [10].",
+        "We did not find sourced short-interest, flow or breadth data for ADM and Bunge. Our read is that positioning follows policy headlines on biofuels and China trade, and that farm-income weakness is a counterweight that investors in processors have mostly looked past [3][5][6]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "ADM reports third quarter 2026 results (Form 8-K)",
+      "publisher": "ADM / SEC EDGAR",
+      "date": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000007084/000000708426000054/adm-ex991_20260930xq3.htm"
+    },
+    {
+      "n": 2,
+      "title": "Bunge reports third quarter 2026 results (Form 8-K)",
+      "publisher": "Bunge Global SA / SEC EDGAR",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001996862/000162828026068051/epr09302026.htm"
+    },
+    {
+      "n": 3,
+      "title": "Highlights from the farm income forecast",
+      "publisher": "USDA Economic Research Service",
+      "date": "2026-12-02",
+      "url": "https://ers.usda.gov/topics/farm-economy/farm-sector-income-finances/highlights-from-the-farm-income-forecast"
+    },
+    {
+      "n": 4,
+      "title": "World Agricultural Supply and Demand Estimates, November 2026",
+      "publisher": "USDA",
+      "date": "2026-11-10",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.txt"
+    },
+    {
+      "n": 5,
+      "title": "Rewriting the RFS playbook: final 2026-2027 RVOs for biomass-based diesel",
+      "publisher": "farmdoc daily, University of Illinois",
+      "date": "2026-04-16",
+      "url": "https://farmdocdaily.illinois.edu/2026/04/rewriting-the-rfs-playbook-final-2026-2027-rvos-for-biomass-based-diesel.html"
+    },
+    {
+      "n": 6,
+      "title": "China resumes soybean purchases as trade thaw continues",
+      "publisher": "farmdoc / Farm Policy News, University of Illinois",
+      "date": "2026-07-08",
+      "url": "https://farmpolicynews.illinois.edu/?p=34725"
+    },
+    {
+      "n": 7,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 8,
+      "title": "Return on equity by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 9,
+      "title": "EV/EBITDA multiples by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 10,
+      "title": "Earnings Insight, 11 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-11",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
+    },
+    {
+      "n": 11,
+      "title": "Consumer Staples Select Sector SPDR Fund (XLP)",
+      "publisher": "State Street Global Advisors",
+      "date": "2026-12-10",
+      "url": "https://www.ssga.com/us/en/intermediary/etfs/the-consumer-staples-select-sector-spdr-fund-xlp"
+    }
+  ]
+}

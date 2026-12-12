@@ -1,0 +1,398 @@
+{
+  "code": "30201020",
+  "added": "2026-12-12",
+  "asOf": "2026-12-11",
+  "summary": "Spirits and wine makers are in a post-boom hangover: US demand is soft, China is destocking and tariffs still cloud trade. Brown-Forman's first-half organic sales fell 2% and it guides flat sales with operating income down 3% to 5% [1]. Diageo grew organic sales 1.4% in its September quarter but North America fell by a mid-single-digit rate [3]. Pernod Ricard's organic sales fell 0.9%, with the US down 10% and China down 25% [4]. US adults who drink sit at a record-low 54% [6]. Staples as a sector trade at 23.1x forward earnings [10].",
+  "metrics": [
+    {
+      "label": "Brown-Forman H1 FY2027 organic net sales",
+      "value": "-2%",
+      "context": "Six months to 31 Oct 2026; Q2 organic -3%; FY guide: organic sales about flat, organic operating income -3% to -5%",
+      "source": 1
+    },
+    {
+      "label": "Brown-Forman Q2 gross margin",
+      "value": "58.4%",
+      "context": "Down from 59.3%; Q2 operating margin 30.4%, up from 29.4%",
+      "source": 1
+    },
+    {
+      "label": "Diageo Q1 FY2027 organic net sales",
+      "value": "+1.4%",
+      "context": "+0.6% excluding East African Breweries; North America down mid-single-digit; quarter to 30 Sep 2026",
+      "source": 3
+    },
+    {
+      "label": "Pernod Ricard Q1 FY2027 organic sales",
+      "value": "-0.9%",
+      "context": "US -10% and China -25% on destocking; India +19%; reported 15 Oct 2026",
+      "source": 4
+    },
+    {
+      "label": "US spirits supplier revenue, 2025",
+      "value": "$36.4B",
+      "context": "Down 2.2%; volume 318.1M nine-liter cases, up 1.9%; spirits 42.4% of US alcohol revenue (DISCUS)",
+      "source": 5
+    },
+    {
+      "label": "US adults who drink alcohol",
+      "value": "54%",
+      "context": "Ties the record low; 62% in 2023; Gallup survey 1-19 Jul 2026",
+      "source": 6
+    },
+    {
+      "label": "Damodaran Beverage (Alcoholic) operating margin",
+      "value": "23.4%",
+      "context": "14 firms, January 2026; gross margin 47.0%; EV/EBITDA 8.6x; group includes brewers",
+      "source": 7
+    },
+    {
+      "label": "Consumer Staples forward P/E (S&P 500 sector)",
+      "value": "23.1x",
+      "context": "S&P 500 at 16.6x vs 10-year average 19.1x; FactSet, 11 Dec 2026",
+      "source": 10
+    }
+  ],
+  "watch": [
+    "Brown-Forman and Diageo both lean on a second-half recovery in the US, with Diageo assuming the US market is down about 3% in fiscal 2027 [1][3].",
+    "Pernod Ricard's finance chief expects US and China inventory adjustments to continue through the full year, so reported sales may lag consumer depletions [4].",
+    "US tariffs on EU goods stand at 15% and on UK goods at 10%, and DISCUS flags the risk of the EU reimposing retaliatory duties on American whiskey [5].",
+    "Diageo's fiscal 2027 free cash flow is guided to about $2bn against $3.2bn in fiscal 2026 and it targets leverage of 2.5x to 3.0x [3].",
+    "Staples carry the smallest analyst price upside of any S&P 500 sector, at 9.5% [10]."
+  ],
+  "bellwethers": [
+    "Diageo",
+    "Pernod Ricard",
+    "Brown-Forman",
+    "Constellation Brands",
+    "Campari",
+    "Rémy Cointreau",
+    "Treasury Wine Estates",
+    "Suntory"
+  ],
+  "basics": {
+    "intro": "These companies make and sell spirits (whiskey, vodka, tequila, gin, rum, cognac) and wine. They own brands, distill or ferment and age the product, then sell mostly through distributors, who sell to shops, bars and restaurants. Profit comes from premium brands that cost little to make relative to their shelf price. Brewers sit in their own sub-industry, as do retailers. Constellation Brands is mainly a beer company, but its wine and spirits arm belongs to this theme.",
+    "products": [
+      {
+        "name": "Whiskey and bourbon",
+        "what": "Grain spirits aged in oak, often for years. The ageing ties up cash but supports high prices.",
+        "examples": "Jack Daniel's, Johnnie Walker, Crown Royal, Jameson"
+      },
+      {
+        "name": "Tequila and agave spirits",
+        "what": "Spirits made from agave, a fast-growing premium category in the US over the last decade.",
+        "examples": "Casamigos, Don Julio, Patron, Herradura"
+      },
+      {
+        "name": "Vodka, gin and rum",
+        "what": "Clear spirits that are cheaper to make and need no ageing, sold at a wide range of prices.",
+        "examples": "Smirnoff, Absolut, Tanqueray, Captain Morgan"
+      },
+      {
+        "name": "Cognac and other luxury spirits",
+        "what": "Aged grape brandy and other luxury spirits, bought heavily as gifts and in nightlife settings, especially in Asia.",
+        "examples": "Hennessy, Martell, Remy Martin"
+      },
+      {
+        "name": "Wine",
+        "what": "Still and sparkling wine from owned vineyards or bought grapes, lower margin and more tied to harvests than spirits.",
+        "examples": "Treasury Wine's Penfolds, Constellation's wine brands"
+      },
+      {
+        "name": "Ready-to-drink cocktails",
+        "what": "Pre-mixed canned drinks built on a spirit brand, a newer way to reach younger drinkers.",
+        "examples": "Jack Daniel's & Coca-Cola, Smirnoff Ice, New Mix"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Depletions",
+        "meaning": "Cases that distributors sell on to retailers and bars. It tracks real demand better than shipments from the producer."
+      },
+      {
+        "term": "Shipments",
+        "meaning": "Cases the producer sends to distributors. They can run ahead of or behind depletions when distributors build or cut stock."
+      },
+      {
+        "term": "Destocking",
+        "meaning": "Distributors and retailers cutting inventory, so a producer's sales fall faster than consumer purchases."
+      },
+      {
+        "term": "Organic growth",
+        "meaning": "Sales growth excluding currency, acquisitions and disposals, used to see underlying trends."
+      },
+      {
+        "term": "Price/mix",
+        "meaning": "The part of growth from price rises and from selling more expensive brands, rather than extra volume."
+      },
+      {
+        "term": "Premiumization",
+        "meaning": "Consumers trading up to pricier brands. It powered margins for years and can reverse when shoppers cut spending."
+      },
+      {
+        "term": "Three-tier system",
+        "meaning": "US law that separates producers, distributors and retailers. It limits direct selling and gives distributors real bargaining power."
+      },
+      {
+        "term": "Aged inventory",
+        "meaning": "Spirits maturing in barrels or tanks. It is a large asset on the balance sheet and takes years to turn into sales."
+      },
+      {
+        "term": "Ready-to-drink (RTD)",
+        "meaning": "Pre-mixed canned cocktails sold in beer and soft drink aisles, usually at lower margins than bottled spirits."
+      },
+      {
+        "term": "Travel retail",
+        "meaning": "Sales in airport and duty-free shops, a premium channel that follows international travel."
+      },
+      {
+        "term": "Net debt to EBITDA",
+        "meaning": "Debt after cash divided by operating cash earnings. Brands with long ageing cycles tend to carry moderate leverage."
+      },
+      {
+        "term": "Tariff",
+        "meaning": "A tax on imported goods. Spirits cross borders heavily, so duties change shelf prices and margins quickly."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Consumer demand and drinking habits",
+        "how": "Fewer people drinking, or drinking less often, lowers volume. Companies rely on price and mix to hold revenue when volume stalls."
+      },
+      {
+        "name": "Distributor inventory",
+        "how": "When distributors stock up, producer sales run ahead of demand. When they cut, sales drop even if consumers buy as before."
+      },
+      {
+        "name": "Tariffs and trade policy",
+        "how": "Duties raise landed cost or force price cuts, and retaliation can shut export markets entirely."
+      },
+      {
+        "name": "Premium brand mix",
+        "how": "Luxury and super-premium bottles have higher gross margins, so a shift toward or away from them moves profit more than sales."
+      },
+      {
+        "name": "Agave, grain and glass costs",
+        "how": "Raw materials, packaging and energy make up a large part of cost of goods and can move gross margin within a few quarters."
+      },
+      {
+        "name": "China and emerging-market demand",
+        "how": "Luxury spirits like cognac and Scotch depend on Chinese gifting and nightlife, and rising incomes in India lift volumes from low bases."
+      },
+      {
+        "name": "Currency",
+        "how": "Most revenue is earned in many currencies, so a stronger home currency lowers reported sales and profit."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes mostly from selling branded spirits and wine to distributors, plus smaller streams such as travel retail, bulk or used-barrel sales and ready-to-drink cocktails. Brown-Forman, for example, reports whiskey, tequila, ready-to-drink, a New Mix category and a rest-of-portfolio line [1].",
+      "Customers are distributors and importers, who sell on to retailers, bars and restaurants, so the true end customer is a consumer the producer reaches through marketing. In the US the legal three-tier structure keeps distributors between producer and shop [5].",
+      "Principal costs are grain, agave and grapes, packaging, ageing and distillation, then advertising and distribution. Brown-Forman's gross margin of 58.4% in its October 2026 quarter means roughly 42 cents of each sales dollar goes to production before marketing [1].",
+      "Pricing power rests on brand and scarcity, with age statements and heritage supporting premium prices. It is real but not unlimited: Diageo's September quarter showed price/mix of only +0.7% outside East Africa, and its North America sales fell [3].",
+      "The big assets are brands, aged inventory in barrels, distilleries and vineyards, while liabilities are mostly bonds. Diageo targets net debt of 2.5x to 3.0x adjusted EBITDA, which shows how much borrowing these businesses carry [3].",
+      "Moderately capital-intensive: distilleries, cooperage and warehouses need steady investment, but less than heavy industry. Brown-Forman guides fiscal 2027 capex at only $60M to $70M, while Diageo guides about $1.25bn [1][3]."
+    ],
+    "overview": [
+      "Market size is best shown by US spirits supplier revenue of $36.4B in 2025, down 2.2%, on 318.1M nine-liter cases, up 1.9% [5]. Global wine and spirits market estimates were not sourced for this note.",
+      "Segments are whiskey, tequila, vodka, gin and rum, cognac, liqueurs, wine and ready-to-drink. DISCUS data show that, excluding cocktails and RTDs, US spirits revenue fell $1.4B (4%) and volume fell 2.7% in 2025, so RTDs flattered the total [5]. Constellation's small wine and spirits arm had net sales of $159.4M in its August 2026 quarter, up 17% [2].",
+      "Producers sit in the middle of the chain: farmers, glass and packaging makers and cooperages supply them, and distributors, retailers and on-premise venues are their customers. Spirits made up 42.4% of US alcohol revenue in 2025, so they compete with beer and wine for the same spend [5].",
+      "The industry boomed in the pandemic and the post-pandemic restocking, then cooled. US spirits revenue fell 2.2% in 2025 even as volume rose 1.9%, and the share of US adults who drink has dropped to a record-low 54% from 62% in 2023 [5][6].",
+      "Production is concentrated in Scotland, the US, Ireland, Mexico and France, while big consumption markets are the US, China, India and Europe. Pernod Ricard's September quarter shows the weight of the US and China, which fell 10% and 25% [4]."
+    ],
+    "competition": [
+      "A handful of global groups dominate: Diageo, Pernod Ricard, Brown-Forman, Campari, Rémy Cointreau and Suntory, plus private Bacardi, with thousands of craft distillers beneath them [3][4]. Wine is far more fragmented.",
+      "Diageo and Pernod Ricard are the two largest listed pure-play groups by sales. Diageo reported $4.93bn of net sales for one quarter, against Pernod's €2.23bn [3][4]. Reliable global share figures were not publicly available to us.",
+      "Spirits are consolidated at the top but fragmented in the tail, and wine is fragmented. Individual categories such as bourbon, tequila and cognac are each led by two or three brand owners.",
+      "Barriers are brand equity, distribution agreements, ageing time and, for whiskey, years of cash tied in barrels. A new brand can launch quickly, but building a global premium name takes decades.",
+      "Economies of scale appear in distribution, purchasing and marketing. Diageo's plan to deliver about $850m of operating framework savings and about $150m of supply chain savings in fiscal 2027 shows how scale is used [3].",
+      "Premium brands are differentiated, while entry-level vodka, rum and bulk wine are close to commodity. Brown-Forman's bulk and non-branded sales fell 55% in the first half because used-barrel sales dropped, a reminder that commodity-like sales are volatile [1].",
+      "Distributors and large retailers hold real bargaining power because of the three-tier system and concentrated retail. Suppliers, such as glass, agave growers and grain, have less, apart from in tight supply years."
+    ],
+    "drivers": [
+      "Revenue growth comes from volume, price and mix. Diageo's September quarter had volume +1.1% and price/mix +0.3% including East Africa, and Pernod Ricard's fell 0.9% with the US and China down [3][4].",
+      "Operating margin depends on gross margin, marketing and overhead. Brown-Forman's operating margin rose to 30.4% in Q2 while gross margin slipped to 58.4%, because advertising was cut 8% in the half [1].",
+      "Key cost variables are agave and grain, glass, aluminum for cans, energy and freight, plus advertising, which companies can flex in a weak year, as Brown-Forman did [1].",
+      "Interest rates matter through debt costs and distributor financing. Diageo guides an effective interest rate of about 4.0% [3]. The aged inventory also makes financing costs visible, because cash sits in barrels for years.",
+      "Inflation and GDP matter through consumer spending, since spirits are discretionary and trade-down is common. Brown-Forman's CEO said conditions remain soft in the US and several developed international markets [1].",
+      "Defensive in the sense that spirits are habitual purchases, but cyclical on the premium end and exposed to a structural drop in drinking. Gallup found only 54% of US adults drink, a record-low tie [6]."
+    ],
+    "financials": [
+      "Revenue growth has stalled: Brown-Forman's first-half net sales fell 2% organically, Pernod's September quarter fell 0.9%, and Diageo guides broadly flat organic net sales for fiscal 2027 [1][3][4].",
+      "Gross margins are high. Damodaran's January 2026 data show Beverage (Alcoholic) at 47.0% gross and 23.4% operating margin across 14 firms, which includes brewers; Brown-Forman's own gross margin was 59.2% for the half [7][1].",
+      "Return on equity in the same Damodaran dataset was only 0.57% for the alcoholic beverage group, which we read as the effect of write-downs rather than normal profitability [8]. Brown-Forman's operating margin of 29.1% for the half is a better sign of brand economics [1].",
+      "Debt is moderate: Diageo targets 2.5x to 3.0x net debt to adjusted EBITDA and expects to end fiscal 2027 near the midpoint, assuming its announced transactions complete [3]. We did not source Brown-Forman's leverage, though its small capex and positive free cash flow suggest a lighter load [1].",
+      "Free cash flow is solid: Brown-Forman generated $311M in the half, up $75M, and Diageo expects about $2bn in fiscal 2027 after about $850m of exceptional costs [1][3].",
+      "Capex needs are modest for brand owners such as Brown-Forman at $60M to $70M, and heavier for the largest groups. Diageo guides about $1.25bn [1][3].",
+      "Damodaran's January 2026 data show Beverage (Alcoholic) at 8.6x EV/EBITDA, a modest multiple for a high-margin group, while staples overall trade at 23.1x forward earnings [9][10]."
+    ],
+    "risks": [
+      "Regulation is a live risk: tariffs affect trade, with the US at 15% on EU goods and 10% on UK goods, and health policy and taxes on alcohol can lower use [5]. DISCUS flags a threat of the EU reimposing retaliatory tariffs on American whiskey [5].",
+      "Technology disruption is limited at the product level, but data and e-commerce shift distribution, and AI-driven marketing changes how brands reach consumers. This is our read; no sourced AI exposure data exist for the group.",
+      "Demographics and attitudes matter: Gallup found 51% of US adults say one or two drinks a day is bad for health, and drinking among adults is at a record-low 54% [6]. Younger cohorts drink less than older ones.",
+      "Consumer behavior is shifting to moderation, other categories and lower-alcohol options: 17% of Americans said they had a non-alcoholic drink in place of alcohol in the past year [6]. Liquor, at 32%, is the preferred drink of more Americans than a decade ago [6].",
+      "New competitors include celebrity and craft spirits, and canned cocktails. Excluding RTDs, DISCUS data show US spirits revenue would have fallen 4% in 2025, so cocktails are both a growth area and a margin question [5].",
+      "Geopolitical and supply-chain risks include China demand and trade policy. Pernod's China sales fell 25% in the September quarter, and Diageo cited Middle East conflict effects on energy, supply and distribution [3][4].",
+      "Substitutes include cannabis-infused drinks, non-alcoholic spirits and beer or wine. We have no sourced figures for cannabis drinks, but Gallup's 17% non-alcoholic substitution rate shows the pull of alternatives [6]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Emerging markets such as India are growing, with Pernod's India sales up 19% and Diageo reporting low-single-digit growth in India and EMEA [3][4].",
+        "Cost programs can lift margins even with flat sales, with Diageo targeting about $850m of operating savings [3].",
+        "Ready-to-drink cocktails and new mixes are growing, with Brown-Forman's New Mix depletions up 17% in the half [1]."
+      ],
+      "threats": [
+        "A lasting fall in the share of adults who drink would cap volume, with Gallup showing 54% now drinking against 62% in 2023 [6].",
+        "Trade barriers, including tariffs on EU and UK goods, could widen again, and DISCUS warns of retaliation risk [5].",
+        "Prolonged destocking in the US and China could keep reported sales below consumer demand, as Pernod's finance chief expects through the year [4]."
+      ],
+      "assessment": "Over the next three to five years we expect the group to grow slowly. Brands and cost programs are strong, but the starting point is weak, with the US soft, China destocking and fewer people drinking [1][4][6]. Diageo guides flat organic sales for fiscal 2027 and Pernod expects growth near the low end of its 3% to 6% range through fiscal 2029, which suggests recovery will be gradual [3][4]. Margins and cash flow look sturdier than sales, as Brown-Forman's higher operating margin shows, so earnings may grow faster than revenue if costs stay in check [1]. The main swing factors are consumer health attitudes and tariffs."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The group sits late in a post-boom cycle rather than in a classic recession. Brown-Forman's chief executive described conditions as still soft in the US and several developed international markets, and its fiscal 2027 outlook assumes flat organic sales and operating income down 3% to 5% [1]. Diageo's guidance assumes the US market is down about 3% in fiscal 2027 [3].",
+        "We did not source a current rate path or inflation forecast for this note. The visible rate effects are in company guidance: Diageo expects an effective interest rate of about 4.0% and a tax rate near 25% [3]. Currency also shows up in the numbers: Brown-Forman cited foreign exchange among the reasons its half-year gross margin slipped [1].",
+        "The wider equity market is cheaper than staples: FactSet puts the S&P 500 at 16.6x forward earnings, against 23.1x for Consumer Staples as of 11 Dec 2026 [10]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Structural demand is the central debate. US spirits supplier revenue was $36.4B in 2025, down 2.2%, though volume rose 1.9% to 318.1M nine-liter cases, and spirits took 42.4% of US alcohol revenue [5]. Excluding cocktails and ready-to-drink, revenue fell $1.4B, or 4% [5].",
+        "The consumer base is shrinking. Gallup found that 54% of US adults drank in 2026, tying a record low and down from 62% in 2023, and 51% think one or two drinks a day is bad for health [6]. Beer was the preferred drink for 36%, liquor 32% and wine 30%, with liquor up 12 points since 2016 [6]. That suggests spirits are taking share within a smaller pool.",
+        "Demand is more elastic than the category's habit-forming image suggests: premium and gifting spirits are bought less when spending tightens. Growth is coming from outside the US, with Pernod's India sales up 19% and Diageo's Latin America and Asia Pacific up at mid-single-digit rates [3][4]. In wine and spirits, Constellation's depletions rose 10.2% in its August 2026 quarter, though from a small base [2]. Our read is that long-term volume will be flat to slightly down in developed markets, with growth coming from price, mix and emerging markets."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Rivalry among existing firms is moderate at the top: a handful of global groups, including Diageo, Pernod Ricard, Brown-Forman and Campari, own most of the premium brands, while many small craft producers compete at the edges [3][4]. We could not source market-share figures.",
+        "Barriers to entry are high at scale and low at the fringe. Brand equity, distributor relationships and years of ageing are hard to copy, but new labels launch easily, and the three-tier system protects distributors rather than producers [5]. Buyer power sits with distributors and large retailers, who control shelf space and can pass on inventory cuts, as the US and China destocking shows [4]. Supplier power is limited for grain and glass but can rise in tight supply years for agave.",
+        "The threat of substitutes is the most important force today. Gallup found 17% of Americans substituted a non-alcoholic drink for alcohol in the past year, and liquor competes with beer and wine within a shrinking category [6]. Pricing power is intact for top brands but weaker than before, with Diageo's price/mix at +0.7% outside East Africa [3]. Moats rest on brand and distribution scale: Diageo is using its size to deliver about $850m of operating savings [3]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Political factors dominate. DISCUS says the US tariff on EU goods is 15% and on UK goods 10%, with the EU's 30% retaliatory tariff suspended, and that talks continue [5]. It also notes the US-Canada and US-Mexico flows are tariff-free under USMCA, and that US spirits importers paid more than $200 million in tariffs in 2025 through October [5]. The same briefing warns of the threat of the EU reimposing retaliatory duties on American whiskey [5].",
+        "Social factors matter as much: health perceptions have turned, with 51% of Americans saying that one or two drinks a day is bad for health [6]. Regulation of alcohol advertising, labeling and taxes varies by country and is a persistent risk, though we did not source specific pending rules for this note.",
+        "Technology changes distribution and marketing rather than the product. Ready-to-drink cocktails are the most visible innovation, and Brown-Forman's New Mix depletions rose 17% in the half [1]. Environmental factors include agave, grain and water supply, and Diageo's mention of Middle East conflict effects on energy, supply and distribution shows geopolitical exposure [3]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Economics are attractive when brands hold. Damodaran's January 2026 dataset shows Beverage (Alcoholic), which includes brewers, with a 47.0% gross margin and 23.4% operating margin across 14 firms, and EV/EBITDA of 8.6x [7][9]. Brown-Forman's own gross margin was 59.2% in the half, and its operating margin 29.1% [1].",
+        "Returns are harder to read. The same Damodaran dataset shows alcoholic-beverage ROE of only 0.57%, which we read as distorted by write-downs rather than a sign of poor brand economics [8]. We did not source a ROIC figure for the group.",
+        "Operating leverage is high, since advertising and overhead are semi-fixed, so a small change in sales moves profit. Brown-Forman cut advertising 8% in the half and its operating margin rose 20 basis points even as net sales fell 2% [1]. Capital intensity is modest: Brown-Forman guides capex of $60M to $70M, and its half-year free cash flow was $311M, up $75M [1]. Diageo guides about $1.25bn of capex and about $2bn of free cash flow in fiscal 2027, down from $3.2bn [3]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Company guidance points to flat sales and uneven profit. Brown-Forman guides fiscal 2027 organic net sales about flat and organic operating income down 3% to 5%, and reaffirmed that on 3 Dec 2026 [1]. Diageo guides broadly flat organic net sales and low to mid single-digit organic operating profit growth, helped by savings [3]. Pernod Ricard expects fiscal 2027 net sales broadly stable and growth near the low end of its 3% to 6% range across fiscal 2027 to 2029 [4].",
+        "Sector-wide estimates are less encouraging. In the 11 Dec 2026 FactSet report, Consumer Staples had the lowest percentage of Buy ratings of any sector, at 48%, and the smallest upside to analyst price targets, at 9.5% [10]. We could not source consensus EPS growth for spirits and wine specifically.",
+        "Our read differs in one way: cost programs and lower advertising mean profit can hold up better than sales, as Brown-Forman's higher Q2 operating margin shows [1]. But with US and China inventory adjustments expected to continue, we think reported sales may remain below consumer demand for several quarters [4]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "FactSet puts the Consumer Staples sector at a forward 12-month P/E of 23.1x on 11 Dec 2026, against 16.6x for the S&P 500, which is below its own 10-year average of 19.1x [10]. That sector multiple is among the highest in the index, so staples are priced for stability. We could not source a forward multiple specific to spirits and wine.",
+        "Damodaran's January 2026 data show Beverage (Alcoholic) at 8.6x EV/EBITDA across 14 firms [9]. The two measures are not comparable: one is an enterprise multiple for a global industry group, the other a forward P/E for US-listed staples as a whole. We read the gap as a sign that spirits and wine are priced for less growth than the broader staples group, though the datasets differ in date and scope.",
+        "With flat sales guided at Brown-Forman and Diageo, any growth implied by price relies on recovery in the US and China rather than on current trends [1][3]. Brown-Forman's dividend rise, to $0.2356 per share quarterly, its 43rd consecutive annual increase, adds to the case for stable cash returns [1]."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "The Consumer Staples Select Sector SPDR (XLP) had net assets of $15.8 billion on 10 Dec 2026 and a year-to-date NAV return of 19.67% to 30 Nov 2026, with beverages 19.42% of the fund and food products 15.05% [11]. The fund holds no major spirits names in its top ten, which are led by Walmart, Costco, Procter & Gamble and Coca-Cola [11]. That means spirits exposure is limited in this ETF.",
+        "Analyst sentiment on the sector is lukewarm: only 48% of ratings on staples are Buy, the lowest of any sector, and the bottom-up price target implies 9.5% upside, the smallest [10]. We did not find sourced short-interest or flow data for spirits and wine stocks.",
+        "We did not find sourced price momentum, breadth or short-interest data for spirits and wine shares. Our read is that investors are waiting for evidence of stabilization in US depletions and China demand before paying up for the group, a view that rests on the soft guidance cited above [1][3][4]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Brown-Forman reports fiscal 2027 first-half results (Form 8-K)",
+      "publisher": "Brown-Forman / SEC EDGAR",
+      "date": "2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000014693/000001469326000055/fy27_q2xer-wdataevergreen.htm"
+    },
+    {
+      "n": 2,
+      "title": "Constellation Brands: Q2 revenue rises 6% to $2.63 billion",
+      "publisher": "Pulse 2.0",
+      "date": "2026-10-11",
+      "url": "https://pulse2.com/constellation-brands-q2-revenue-rises-6-to-2-63-billion-as-beer-and-wine-and-spirits-sales-grow/"
+    },
+    {
+      "n": 3,
+      "title": "Diageo issues fiscal 27 Q1 trading statement",
+      "publisher": "Diageo",
+      "date": "2026-11-05",
+      "url": "https://www.diageo.com/en/news-and-media/press-releases/2026/diageo-issues-fiscal-27-q1-trading-statement"
+    },
+    {
+      "n": 4,
+      "title": "Pernod Ricard Q1 sales fall less than expected, cautious optimism on China",
+      "publisher": "ESM Magazine",
+      "date": "2026-10-15",
+      "url": "https://www.esmmagazine.com/retail/pernod-ricard-q1-sales-fall-less-than-expected-cautious-optimism-on-china-323836"
+    },
+    {
+      "n": 5,
+      "title": "DISCUS Annual Economic Briefing 2026",
+      "publisher": "Distilled Spirits Council of the United States",
+      "date": "2026-02-05",
+      "url": "https://distilledspirits.org/wp-content/uploads/2026/02/FINAL-DISCUS-Annual-Economic-Briefing-Presentation-2026-2.5.2026-11-AM.pdf"
+    },
+    {
+      "n": 6,
+      "title": "Americans' drinking remains at record low",
+      "publisher": "Gallup",
+      "date": "2026-08-20",
+      "url": "https://news.gallup.com/poll/713534/americans-drinking-remains-record-low.aspx"
+    },
+    {
+      "n": 7,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 8,
+      "title": "Return on equity by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 9,
+      "title": "EV/EBITDA multiples by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 10,
+      "title": "Earnings Insight, 11 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-11",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
+    },
+    {
+      "n": 11,
+      "title": "Consumer Staples Select Sector SPDR Fund (XLP)",
+      "publisher": "State Street Global Advisors",
+      "date": "2026-12-10",
+      "url": "https://www.ssga.com/us/en/intermediary/etfs/the-consumer-staples-select-sector-spdr-fund-xlp"
+    }
+  ]
+}

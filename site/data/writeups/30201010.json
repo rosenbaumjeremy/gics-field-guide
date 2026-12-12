@@ -1,0 +1,398 @@
+{
+  "code": "30201010",
+  "added": "2026-12-12",
+  "asOf": "2026-12-11",
+  "summary": "Brewers are a low-growth, cash-generating group where the US is shrinking and results depend on premium brands, emerging markets and cost control. US brewers shipped about 5% less beer in January to September 2026 [5]. Molson Coors cut its 2026 outlook, now guiding underlying EPS down 16% to 19% [1]. AB InBev grew normalized EBITDA 3.9% in the third quarter despite China volumes down 16.8% [2], and Heineken's volume rose 4.8% [3]. Staples trade at 23.1x forward earnings [10].",
+  "metrics": [
+    {
+      "label": "US brewer shipments, Jan-Sep 2026",
+      "value": "-5%",
+      "context": "About 5.4 million fewer barrels than a year earlier; every month below prior year (Beer Institute)",
+      "source": 5
+    },
+    {
+      "label": "Molson Coors Q3 2026 brand volume",
+      "value": "-4.9%",
+      "context": "Net sales $2.93B, -1.6%; underlying EPS $1.46, -12.6%; quarter to 30 Sep 2026",
+      "source": 1
+    },
+    {
+      "label": "Molson Coors 2026 underlying EPS guidance",
+      "value": "-16% to -19%",
+      "context": "Cut from -11% to -15%; net debt 2.53x underlying EBITDA at 30 Sep 2026",
+      "source": 1
+    },
+    {
+      "label": "AB InBev Q3 2026 normalized EBITDA",
+      "value": "$5.96B",
+      "context": "+3.9%; margin 36.1%, down 34 bp; total volume +0.4%, beer -0.1%; US volume -2.5%, China -16.8%",
+      "source": 2
+    },
+    {
+      "label": "Heineken Q3 2026 organic volume",
+      "value": "+4.8%",
+      "context": "Heineken brand +9.7%; nine-month volume +2.7%; 2026 organic operating profit guide +2% to +6%",
+      "source": 3
+    },
+    {
+      "label": "Constellation Q2 FY2027 beer depletions",
+      "value": "-0.6%",
+      "context": "Beer net sales $2.47B, +5%, on shipments +5.5%; beer operating margin 39% vs 40.6%; quarter to 31 Aug 2026",
+      "source": 4
+    },
+    {
+      "label": "Damodaran Beverage (Alcoholic) operating margin",
+      "value": "23.4%",
+      "context": "14 firms, January 2026; gross margin 47.0%; EV/EBITDA 8.6x; group includes spirits and wine makers",
+      "source": 7
+    },
+    {
+      "label": "Consumer Staples forward P/E (S&P 500 sector)",
+      "value": "23.1x",
+      "context": "S&P 500 at 16.6x vs 10-year average 19.1x; FactSet, 11 Dec 2026",
+      "source": 10
+    }
+  ],
+  "watch": [
+    "Molson Coors expects Midwest Premium aluminum costs about $130M above last year for 2026, and it lowered its profit guidance again in November [1].",
+    "AB InBev's China volumes fell 16.8% and EBITDA 30.5% in the third quarter, the sharpest drag in its footprint [2].",
+    "Constellation's beer shipments rose 5.5% in its August 2026 quarter while depletions fell 0.6%, so shipments may have to realign with demand [4].",
+    "Heineken holds its 2% to 6% organic operating profit growth guide for 2026 despite a stronger third quarter [3].",
+    "US adults who drink are at a record-low 54%, and beer's favorite-drink share is 36%, down 7 points since 2016 [6]."
+  ],
+  "bellwethers": [
+    "Anheuser-Busch InBev",
+    "Heineken",
+    "Constellation Brands",
+    "Molson Coors",
+    "Carlsberg",
+    "Asahi",
+    "Kirin",
+    "Boston Beer"
+  ],
+  "basics": {
+    "intro": "Brewers make and sell beer, cider and increasingly malt-based and non-alcoholic drinks. They buy barley, hops, aluminum and glass, brew in large plants, and sell through distributors to shops, bars and restaurants. Profit comes from scale in brewing and distribution and from premium brands that earn more per pint. Distillers and wine makers sit in their own sub-industry, as do soft drink makers. Constellation Brands is classified by its mix of beer, wine and spirits, with beer dominant.",
+    "products": [
+      {
+        "name": "Mainstream lager",
+        "what": "Light, affordable beers sold in cans, bottles and kegs. This is the volume base of the industry and the part most exposed to consumers trading down.",
+        "examples": "Budweiser, Coors Light, Miller Lite, Heineken"
+      },
+      {
+        "name": "Premium and imported beer",
+        "what": "Higher-priced lagers, often imported or positioned as lifestyle brands, which earn higher margins.",
+        "examples": "Modelo, Corona, Michelob Ultra, Stella Artois"
+      },
+      {
+        "name": "Craft and specialty beer",
+        "what": "Smaller-batch ales, IPAs and seasonal beers sold at higher prices, now a shrinking part of the US market.",
+        "examples": "Sam Adams, Blue Moon, Sierra Nevada (private)"
+      },
+      {
+        "name": "Non-alcoholic and low-alcohol beer",
+        "what": "Beer brewed or processed to cut alcohol, a growing way to keep drinkers who cut back.",
+        "examples": "Heineken 0.0, Corona Cero, Athletic Brewing"
+      },
+      {
+        "name": "Beyond beer",
+        "what": "Seltzers, canned cocktails, energy and other drinks made through brewers' distribution systems.",
+        "examples": "Cutwater, Vizzy, Topo Chico hard seltzer"
+      },
+      {
+        "name": "Kegs and on-premise supply",
+        "what": "Beer sold to bars and restaurants, where margins and brand visibility are high but volumes follow foot traffic.",
+        "examples": "Draught Heineken, Guinness, Carlsberg"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Depletions",
+        "meaning": "Cases that distributors sell to retailers. They show end demand more reliably than shipments from the brewer."
+      },
+      {
+        "term": "Shipments",
+        "meaning": "Beer the brewer sends to distributors. They can run ahead of or behind depletions as distributors change stock."
+      },
+      {
+        "term": "Hectoliter",
+        "meaning": "A volume unit equal to 100 liters, used by global brewers to compare volume across countries."
+      },
+      {
+        "term": "Premiumization",
+        "meaning": "Drinkers buying pricier brands. It lifts revenue per hectoliter and margins even when volumes fall."
+      },
+      {
+        "term": "Mix",
+        "meaning": "The balance of brands, packages and channels sold in a period. A shift to premium or cans changes revenue and margin per unit."
+      },
+      {
+        "term": "Three-tier system",
+        "meaning": "US law separating producers, distributors and retailers. It gives distributors real power and limits direct sales."
+      },
+      {
+        "term": "Midwest Premium",
+        "meaning": "A surcharge on US aluminum over the world price. It raises the cost of cans for brewers that buy aluminum in the US."
+      },
+      {
+        "term": "Underlying earnings",
+        "meaning": "Profit adjusted for one-off items such as impairments and restructuring, used to compare quarters."
+      },
+      {
+        "term": "Normalized EBITDA",
+        "meaning": "AB InBev's profit before interest, tax, depreciation and amortization, adjusted for one-off items. It is the group's main profit measure."
+      },
+      {
+        "term": "Beyond beer",
+        "meaning": "Drinks other than traditional beer sold by brewers, such as canned cocktails, seltzers and energy drinks."
+      },
+      {
+        "term": "Share of market",
+        "meaning": "A brand's or company's portion of category volume or sales. Gains matter most when the category is shrinking."
+      },
+      {
+        "term": "Net debt to EBITDA",
+        "meaning": "Borrowings after cash divided by operating cash earnings. Brewers use it to gauge flexibility for dividends and buybacks."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Volume and consumer health",
+        "how": "Fewer drinkers or fewer occasions lowers volume, and brewing plants have high fixed costs, so small volume falls cut margins."
+      },
+      {
+        "name": "Premium mix",
+        "how": "Selling more premium and imported brands raises revenue per hectoliter and can offset weak volume."
+      },
+      {
+        "name": "Aluminum, barley and energy costs",
+        "how": "These inputs make up a large share of cost of goods. A spike cuts gross margin within quarters unless hedged or passed through."
+      },
+      {
+        "name": "Distributor inventory",
+        "how": "When distributors cut stock, shipments fall faster than consumer demand, and when they restock, the reverse."
+      },
+      {
+        "name": "Emerging-market growth",
+        "how": "Rising incomes in Latin America, Africa and Asia lift volumes and margins from low bases, though currency swings add noise."
+      },
+      {
+        "name": "Currency",
+        "how": "Global brewers report in dollars or euros but earn in many currencies, so strength in the reporting currency lowers reported profit."
+      },
+      {
+        "name": "Tariffs and trade",
+        "how": "Duties on imported beer and on aluminum change landed cost, and imported brands from Mexico depend on trade terms with the US."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes mainly from selling beer by volume at a price per hectoliter, plus non-beer drinks. AB InBev's third-quarter 2026 revenue was $16.5B, with beer and non-beer volumes reported separately and a growing beyond-beer line [2].",
+      "Customers are distributors and, outside the US, wholesalers and on-premise venues, who sell to retailers and bars. In the US the three-tier system keeps distributors between brewers and shops, though Constellation reports separate shipments to distributors and depletions to retailers [4].",
+      "Principal costs are aluminum and glass, barley and hops, energy, brewing labor, freight and marketing. Molson Coors says Midwest Premium aluminum costs will be about $130M higher than last year and cost about $30M in the third quarter alone [1].",
+      "Pricing power rests on brand and distribution. It is strongest for premium brands and weakest in mainstream lager: AB InBev's Michelob Ultra gained volume share for eight straight quarters, while Molson Coors' brand volume fell 4.9% [1][2].",
+      "Major assets are breweries, brands, distribution networks and goodwill from acquisitions. Molson Coors had total debt of $5.99B and net debt of $5.39B at 30 Sep 2026, so leverage is a central balance-sheet fact [1].",
+      "Brewing is capital-intensive: large plants and packaging lines run most efficiently at high volumes. AB InBev guides net capex of $3.5B to $4.0B for 2026, and Molson Coors guides $650M [1][2]."
+    ],
+    "overview": [
+      "A precise global market size was not publicly available to us. AB InBev's third-quarter revenue of $16.5B and Heineken's nine-month volume growth of 2.7% show the scale of the two largest listed brewers [2][3].",
+      "Segments are mainstream, premium and super-premium lager, craft, imports, non-alcoholic beer and beyond-beer. AB InBev's beyond-beer revenue rose 19%, non-alcohol beer revenue grew 35%, and US craft output fell 4% in the first half [2][5].",
+      "Brewers sit between farmers and packaging suppliers on one side and distributors, retailers and venues on the other. Aluminum is a major supplier input, and in the US three-tier law gives distributors a gatekeeper role [1][4].",
+      "The industry has consolidated into a few global groups through decades of mergers, and has recently faced shrinking volume in the US and China. US shipments fell about 5% in January to September 2026, every month below the prior year [5].",
+      "Production is spread across the Americas, Europe and Asia, with AB InBev reporting the US, China, Brazil, Mexico and Europe as key markets. Constellation's beer is brewed in Mexico for US sale [2][4]."
+    ],
+    "competition": [
+      "A few global leaders dominate: AB InBev, Heineken, Carlsberg, Molson Coors and Asahi, with Constellation strong in US imports, and thousands of small craft breweries beneath them [2][3][4].",
+      "AB InBev's third-quarter 2026 revenue was $16.5B, several times Molson Coors' $2.93B, which indicates the scale gap [1][2]. Market share figures by company were not publicly available to us.",
+      "The industry is consolidated at the top globally but fragmented locally, especially in craft. US craft output fell 4% in the first half of 2026, and closures such as Heavy Seas' parent filing for bankruptcy show the strain on small brewers [5].",
+      "Barriers to entry are scale in brewing, distribution contracts and brand equity. New craft brands enter easily, but building national distribution is costly, as the closures of Heavy Seas' parent and others show [5].",
+      "Economies of scale are large in brewing, purchasing and distribution. AB InBev's EBITDA margin of 36.1% shows what scale can earn, against Molson Coors' gross margin of 35.2% on our calculation [1][2].",
+      "Mainstream beer is close to a commodity, with price competition and trading down, while premium brands such as Michelob Ultra, Modelo and Heineken are differentiated. Heineken's flagship brand volume rose 9.7% in the third quarter, well ahead of the group's 4.8% [3].",
+      "Distributors and large retailers hold strong bargaining power over brewers, while aluminum suppliers have pricing power too, as Molson Coors' Midwest Premium costs show [1]."
+    ],
+    "drivers": [
+      "Revenue growth comes from volume, price and mix. Constellation's beer net sales rose 5% on shipments up 5.5% even as depletions fell 0.6%, a reminder that shipments can diverge from demand [4].",
+      "Operating margin depends on gross margin, which fell at Molson Coors to 35.2% from 39.5% on our calculation from its release, and on marketing, which lowered Constellation's beer operating margin to 39% from 40.6% [1][4].",
+      "Key cost variables are aluminum, barley, energy, transportation and labor. AB InBev cited commodity and transport cost headwinds in the quarter, and Molson Coors cited materials, logistics and manufacturing inflation [1][2].",
+      "Interest rates matter through debt cost and leverage: Molson Coors' net debt to underlying EBITDA rose to 2.53x from 2.28x a year earlier, and net interest expense is guided at about $260M [1].",
+      "Inflation hits both costs and consumers' wallets. Beer is more defensive than discretionary goods, but US shipments fell about 5% and drinkers at record lows show demand is not immune [5][6].",
+      "Beer is mostly defensive in its habits, with secular headwinds in the US and cyclical exposure in emerging markets. AB InBev's beer volumes were flat in Q3 as growth elsewhere offset China [2]."
+    ],
+    "financials": [
+      "Revenue growth is low: AB InBev's third-quarter revenue grew 4.9% organically, Heineken's net revenue 4.6% organically, and Molson Coors' net sales fell 1.6% [1][2][3].",
+      "Gross margins are around a third to a half of sales. Damodaran's January 2026 data show Beverage (Alcoholic) at 47.0% gross margin and 23.4% operating margin across 14 firms, including spirits makers, while Molson Coors' gross margin was 35.2% on our calculation [1][7].",
+      "Return on equity was only 0.57% for the alcoholic beverage group in Damodaran's January 2026 data, which we read as the effect of write-downs across the group rather than normal returns [8]. Molson Coors' US GAAP and underlying EPS were close in Q3 2026 at $1.45 and $1.46 [1].",
+      "Debt is meaningful: Molson Coors' net debt was 2.53x underlying EBITDA at 30 Sep 2026, up from 2.28x a year earlier [1]. AB InBev's net debt to EBITDA was not in the release we opened [2].",
+      "Free cash flow is the payoff: Molson Coors generated $852M of underlying free cash flow in nine months and guides about $1.0B for 2026, while Constellation guides $1.6B to $1.7B for fiscal 2027 [1][4].",
+      "Capex requirements are high relative to sales: AB InBev guides net capex of $3.5B to $4.0B, and Molson Coors $650M [1][2].",
+      "Damodaran's January 2026 EV/EBITDA for Beverage (Alcoholic) is 8.6x across 14 firms, while Consumer Staples as a sector trade at 23.1x forward earnings, so brewers are valued below the sector [9][10]."
+    ],
+    "risks": [
+      "Regulation includes alcohol taxes, advertising limits and trade rules. Molson Coors cites cost inflation and tariffs among its risks, and Constellation noted lower tariff costs helped its beer margin, so trade policy matters directly [1][4].",
+      "Technology and AI affect marketing, forecasting and logistics more than brewing itself. No sourced evidence of AI changing industry economics was available to us, so we treat it as a modest factor.",
+      "Demographics and health attitudes weigh on demand: 54% of US adults drink, a record low, and beer's favorite-drink share is 36%, down 7 points since 2016 [6].",
+      "Consumers are moderating and switching to other drinks. AB InBev's non-alcohol beer revenue rose 35% and Heineken's low and no alcohol grew at double digits, while US shipments fell about 5% [2][3][5].",
+      "New competitors include canned cocktails, spirits-based RTDs, seltzers and non-alcoholic brands. AB InBev's Cutwater grew revenue in the high thirties in percent, showing brewers are also moving in [2].",
+      "Geopolitical and supply-chain risks include China's weak industry, with AB InBev's China volume down 16.8%, and aluminum tariffs and premiums that raised Molson Coors' costs [1][2].",
+      "Substitutes include spirits, wine, cannabis drinks and non-alcoholic beverages. Gallup found liquor preferred by 32% of drinkers, up 12 points since 2016, while beer fell 7 points [6]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Premium and imported brands keep gaining, as Heineken's flagship brand rose 9.7% and Michelob Ultra gained share [2][3].",
+        "Non-alcohol and beyond-beer lines are growing quickly, with AB InBev's non-alcohol beer revenue up 35% [2].",
+        "Cost programs and pricing can protect margins, and Molson Coors guides about $1.0B of underlying free cash flow for 2026 [1]."
+      ],
+      "threats": [
+        "A structural fall in US drinking could keep shipments shrinking, as they did about 5% in January to September 2026 [5][6].",
+        "Aluminum premiums and tariffs can compress margins, with Midwest Premium adding about $130M to Molson Coors' 2026 costs [1].",
+        "China weakness and currency swings can overwhelm gains elsewhere, as China's 16.8% volume fall did at AB InBev [2]."
+      ],
+      "assessment": "Over the next three to five years we expect brewers to grow slowly, with earnings driven more by premium mix, cost control and emerging markets than by volume. The US is shrinking, with shipments down about 5% in the first nine months of 2026 and fewer drinkers [5][6]. The strongest groups, AB InBev and Heineken, are growing profit through premium brands and geographic spread, with AB InBev guiding EBITDA growth of 4% to 8% and Heineken 2% to 6% operating profit growth [2][3]. Mainstream-heavy, US-weighted brewers such as Molson Coors face the hardest path, with guidance already cut to a 16% to 19% EPS decline [1]. Leverage and aluminum costs will decide how much cash is left."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Brewers are exposed to a soft consumer rather than an outright recession. US shipments fell about 5% in January to September 2026, with every month below the prior year [5]. Molson Coors cited cost inflation and tariffs as risks and lowered its 2026 profit guidance in November [1].",
+        "We did not source a current interest-rate or inflation forecast for this note. The visible effects are in company figures: Molson Coors guides net interest expense of about $260M and an underlying tax rate of 22% to 24%, and its net debt rose to 2.53x underlying EBITDA [1]. AB InBev guides net finance costs of $190M to $220M a quarter and a normalized tax rate of 26% to 28% [2].",
+        "Currency matters for global groups: AB InBev's reported revenue grew 9.1% against 4.9% organically, a gap of currency translation, and its underlying EPS rose 22.4% reported against 13.9% in constant currency [2]. The wider market is cheaper than staples, with the S&P 500 at 16.6x forward earnings against 23.1x for the sector [10]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Structural demand is mixed. In the US, Beer Institute data show shipments about 5% lower in January to September 2026, and Brewers Association data show craft output down 4% in the first half [5]. Gallup found that 54% of US adults drink, a record-low tie, and beer is the favorite of 36% of drinkers, down 7 points since 2016, with liquor up 12 [6].",
+        "Outside the US demand is steadier. Heineken's third-quarter volume rose 4.8%, with growth in all four regions, and its flagship brand rose 9.7% [3]. AB InBev's Brazil volume rose 1.4%, Europe's 2.5% and Mexico's mid-single digits, while China fell 16.8% [2].",
+        "Beer demand is less elastic than spirits, but premium brands are more sensitive to consumer spending and trade-down. Growth is coming from non-alcohol, up 35% at AB InBev, and beyond-beer, up 19% [2]. Constellation's beer depletions fell 0.6% in its August 2026 quarter [4]. Our read is that US volume will keep drifting lower while premium and non-alcohol offset part of it."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Rivalry is moderate but intense in mainstream lager. A handful of global brewers lead, with AB InBev the largest, and share shifts are slow but visible: AB InBev says Michelob Ultra led US volume share gains for eight straight quarters, while Molson Coors' brand volume fell 4.9% [1][2].",
+        "Barriers to entry are high at national scale because of distribution, brand and brewery investment, and low at the craft fringe, where Heavy Seas' parent filed for bankruptcy and other breweries have closed [5]. Buyer power is strong: US distributors and large retailers control shelf space, and the three-tier system limits direct sales. Supplier power is notable in aluminum, where Midwest Premium costs added roughly $30M to Molson Coors' third quarter [1].",
+        "The threat of substitutes is rising: Gallup shows liquor gaining on beer, and AB InBev, Heineken and others are pushing non-alcohol and beyond-beer products themselves [2][3][6]. Pricing power exists for premium brands but not for mainstream lager. The moat is scale and brand, and AB InBev's 36.1% EBITDA margin shows what it earns [2]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Political and trade factors matter because beer and aluminum cross borders. Molson Coors lists cost inflation and tariffs among its risks, with Midwest Premium aluminum costs about $130M higher for 2026 [1]. Constellation said lower tariff costs helped its beer margin in the August 2026 quarter, so duties are an active cost line for Mexican imports [4].",
+        "Social factors are the largest force: 51% of Americans say one or two drinks a day is bad for health, and the share of adults who drink has fallen to 54% [6]. Regulation of alcohol taxes, labeling and marketing varies by market, though we did not source specific pending rules.",
+        "Technology reshapes products more than brewing. Non-alcohol beer is the visible innovation, with AB InBev's revenue up 35% and Heineken reporting double-digit growth in low and no alcohol [2][3]. Environmental and supply factors include aluminum, barley and energy costs, which AB InBev described as commodity and transportation headwinds [2]. The geopolitical risks in China are shown by a 16.8% volume decline there [2]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Economics depend on scale. AB InBev's normalized EBITDA margin was 36.1% in the third quarter, down 34 basis points on higher marketing and commodity costs [2]. Molson Coors' gross margin fell to 35.2% from 39.5% on our calculation from its release, and its operating margin was 13.3% [1].",
+        "Industry data from Damodaran's January 2026 dataset show Beverage (Alcoholic), which includes spirits makers, at 47.0% gross margin and 23.4% operating margin, with ROE of 0.57% that we read as distorted by write-downs [7][8]. We did not source a ROIC figure for brewers.",
+        "Operating leverage is high because breweries have large fixed costs: Molson Coors' brand volume fell 4.9% and underlying pretax income fell 17.4% in constant currency [1]. Capital intensity is high, with AB InBev guiding net capex of $3.5B to $4.0B and Molson Coors $650M [1][2]. Free cash flow remains healthy, with Molson Coors generating $852M in nine months and Constellation guiding $1.6B to $1.7B for fiscal 2027 [1][4]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Guidance is diverging. Molson Coors now expects 2026 underlying EPS down 16% to 19%, a cut from a decline of 11% to 15%, and underlying pretax income down 21% to 24% in constant currency [1]. AB InBev expects 2026 EBITDA growth within its 4% to 8% medium-term range, and Heineken kept its 2% to 6% organic operating profit guide [2][3].",
+        "Constellation reaffirmed comparable fiscal 2027 EPS of $11.20 to $11.90, with operating cash flow of $2.4B to $2.5B and free cash flow of $1.6B to $1.7B [4]. Its beer operating margin of 39% was down from 40.6% [4].",
+        "On the sector level, Consumer Staples has the lowest percentage of Buy ratings, at 48%, and the smallest bottom-up price target upside, at 9.5%, in FactSet's 11 Dec 2026 report [10]. We could not source consensus EPS for individual brewers. Our read is that the market is separating the winners with premium and international exposure from the US-weighted mainstream names, and that further estimate cuts for Molson Coors are plausible given it has already lowered guidance."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "FactSet puts Consumer Staples at a forward 12-month P/E of 23.1x on 11 Dec 2026, among the highest of any sector, against 16.6x for the S&P 500 and a 10-year average of 19.1x [10]. We could not source a forward P/E specific to brewers.",
+        "Damodaran's January 2026 dataset shows Beverage (Alcoholic) at 8.6x EV/EBITDA across 14 firms, which includes spirits and wine makers [9]. The two datasets differ in scope and date, so we do not compare them directly, but a single-digit enterprise multiple signals that alcohol makers are priced for low growth.",
+        "Molson Coors' leverage of 2.53x net debt to EBITDA and its profit decline limit its room for error, while AB InBev's higher margin and growth in premium brands may deserve a higher multiple [1][2]. We could not source the share prices needed to calculate free cash flow yields, so we do not estimate them."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "The Consumer Staples Select Sector SPDR (XLP) had net assets of $15.8 billion on 10 Dec 2026 and a year-to-date NAV return of 19.67% to 30 Nov 2026, with beverages 19.42% of the fund [11]. Its top ten holdings are retailers, household products, tobacco and soft drinks, with no brewer among them, so brewers have little weight in the ETF [11].",
+        "Analyst sentiment on staples is lukewarm: 48% of ratings are Buy, the lowest of any sector, and the bottom-up price target implies 9.5% upside, the smallest [10].",
+        "We did not find sourced short-interest, flow or breadth data for brewers. Our read is that investors are rewarding premium and emerging-market exposure and penalizing US mainstream volume, a view that rests on the divergent guidance cited above [1][2][3]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Molson Coors reports third quarter 2026 results (Form 8-K)",
+      "publisher": "Molson Coors / SEC EDGAR",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000024545/000002454526000078/tapex99120260930-earningsr.htm"
+    },
+    {
+      "n": 2,
+      "title": "AB InBev reports third quarter 2026 results (Form 6-K)",
+      "publisher": "Anheuser-Busch InBev / SEC EDGAR",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001668717/000119312526437051/d159047dex991.htm"
+    },
+    {
+      "n": 3,
+      "title": "Heineken N.V. reports on 2026 third quarter trading",
+      "publisher": "Heineken N.V.",
+      "date": "2026-10-28",
+      "url": "https://stockanalysis.com/news/pr/104853-heineken-n-v-reports-on-2026-third-quarter-trading/"
+    },
+    {
+      "n": 4,
+      "title": "Constellation Brands: Q2 revenue rises 6% to $2.63 billion",
+      "publisher": "Pulse 2.0",
+      "date": "2026-10-11",
+      "url": "https://pulse2.com/constellation-brands-q2-revenue-rises-6-to-2-63-billion-as-beer-and-wine-and-spirits-sales-grow/"
+    },
+    {
+      "n": 5,
+      "title": "U.S. brewers shipped 5% less beer in the first nine months of 2026",
+      "publisher": "Vinetur (citing Beer Institute)",
+      "date": "2026-11-30",
+      "url": "https://www.vinetur.com/en/20261130112218/us-brewers-shipped-5-less-beer-in-the-first-nine-months-of-2026.html"
+    },
+    {
+      "n": 6,
+      "title": "Americans' drinking remains at record low",
+      "publisher": "Gallup",
+      "date": "2026-08-20",
+      "url": "https://news.gallup.com/poll/713534/americans-drinking-remains-record-low.aspx"
+    },
+    {
+      "n": 7,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 8,
+      "title": "Return on equity by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 9,
+      "title": "EV/EBITDA multiples by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 10,
+      "title": "Earnings Insight, 11 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-11",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
+    },
+    {
+      "n": 11,
+      "title": "Consumer Staples Select Sector SPDR Fund (XLP)",
+      "publisher": "State Street Global Advisors",
+      "date": "2026-12-10",
+      "url": "https://www.ssga.com/us/en/intermediary/etfs/the-consumer-staples-select-sector-spdr-fund-xlp"
+    }
+  ]
+}
