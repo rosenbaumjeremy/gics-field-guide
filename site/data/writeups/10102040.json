@@ -1,0 +1,441 @@
+{
+  "code": "10102040",
+  "added": "2026-12-13",
+  "asOf": "2026-12-12",
+  "summary": "Midstream is posting record fee-based earnings as US gas demand from LNG exports and power builds out. Williams, Kinder Morgan, Energy Transfer, ONEOK, Targa and Cheniere all raised or held 2026 guidance in Q3, with Energy Transfer lifting adjusted EBITDA guidance to $19.7B to $19.9B [3], Cheniere to $8.75B to $9.25B [5] and Kinder Morgan's backlog at a record $14.4B [2]. Consensus expects only 4% Q4 earnings growth for the sub-industry against 152.5% for the Energy sector [8], and EIA sees Henry Hub averaging $2.91 in 2027 [7]. Growth capex is heavy and leverage sits near 3.5x to 3.8x [1][2].",
+  "metrics": [
+    {
+      "label": "Energy Transfer 2026 adjusted EBITDA guide",
+      "value": "$19.7B-$19.9B",
+      "context": "Raised from $18.8B-$19.1B; Q3 adjusted EBITDA $5.03B, +31%; 2026 growth capex $5.4B-$5.6B, about $7B in 2027",
+      "source": 3
+    },
+    {
+      "label": "Kinder Morgan expansion backlog",
+      "value": "$14.4B",
+      "context": "$13.2B natural gas; Q3 adjusted EBITDA $2.18B, +9%; net debt to adjusted EBITDA 3.5x; quarter to 30 Sep 2026",
+      "source": 2
+    },
+    {
+      "label": "Williams 2026 adjusted EBITDA guide",
+      "value": "$8.3B-$8.5B",
+      "context": "Tracking toward the upper half; Q3 adjusted EBITDA $2.039B, +6%; debt to adjusted EBITDA 3.80x",
+      "source": 1
+    },
+    {
+      "label": "Cheniere 2026 adjusted EBITDA guide",
+      "value": "$8.75B-$9.25B",
+      "context": "Raised from $7.90B-$8.40B; Q3 adjusted EBITDA $1.90B; 188 cargoes exported in the quarter",
+      "source": 5
+    },
+    {
+      "label": "ONEOK 2026 adjusted EBITDA guide",
+      "value": "$8.5B-$8.6B",
+      "context": "Q3 adjusted EBITDA $2.238B, +6%; 2026 capex about $3.5B; Q3 EPS includes a $336M noncash tax benefit",
+      "source": 4
+    },
+    {
+      "label": "US LNG gross exports (EIA forecast)",
+      "value": "19.2 Bcf/d in 2027",
+      "context": "17.7 Bcf/d in 2026 and 15.1 in 2025; three Gulf Coast plants start in 2027; STEO December 2026",
+      "source": 7
+    },
+    {
+      "label": "Oil & Gas Storage & Transportation Q4 2026 earnings growth",
+      "value": "4%",
+      "context": "Revenue growth 14%; Energy sector earnings growth 152.5%; forward P/E for Energy 12.0x; FactSet, 11 Dec 2026",
+      "source": 8
+    },
+    {
+      "label": "Damodaran Oil/Gas Distribution operating margin",
+      "value": "26.6%",
+      "context": "23 US firms, January 2026; gross margin 43.4%, EBITDA/sales 32.7%, ROE 18.0%, EV/EBITDA 13.4x",
+      "source": 9
+    }
+  ],
+  "watch": [
+    "Energy Transfer's Vaquero Midstream deal of about $2.6B is expected to close in Q4 2026, and Hugh Brinson Phase II is due in Q1 2027 [3].",
+    "Henry Hub is forecast at $2.91 in 2027 against $3.42 in 2026, and Brent at $85 against $96, so producer activity assumptions are worth tracking [7].",
+    "FERC's May 2026 proposal would roughly double blanket certificate cost limits to $30 million and $86 million, but it is a proposal and not a final rule [14].",
+    "Cheniere's Sabine Pass and Corpus Christi expansions still await permits and final investment decisions [5].",
+    "Growth capex is heavy: Williams guides $7.3B to $7.9B and Targa about $5.0B for 2026, so leverage and returns on new projects matter [1][6]."
+  ],
+  "bellwethers": [
+    "Energy Transfer",
+    "Enterprise Products Partners",
+    "Kinder Morgan",
+    "Williams",
+    "ONEOK",
+    "Cheniere Energy",
+    "Targa Resources",
+    "MPLX"
+  ],
+  "basics": {
+    "intro": "These companies own the pipes, plants, tanks, terminals and ships that move oil, natural gas and natural gas liquids between wells, processing plants, refineries, power stations and export docks. They mostly charge fees for use of the assets, often under multi-year contracts, instead of owning the commodity. GICS also places LNG exporters such as Cheniere here. Producers sit in Exploration & Production and refiners in Refining & Marketing, while gas and electric utilities that deliver to homes sit under Utilities.",
+    "products": [
+      {
+        "name": "Gas transmission and storage",
+        "what": "Large-diameter interstate pipelines and underground storage that carry gas from supply basins to utilities, power plants and export terminals under long-term capacity contracts.",
+        "examples": "Williams Transco, Kinder Morgan Tennessee Gas, Energy Transfer Transwestern"
+      },
+      {
+        "name": "Gathering and processing",
+        "what": "Small pipelines collect gas and oil at the wellhead and plants strip out natural gas liquids to make pipeline-quality gas. Volumes depend on drilling nearby.",
+        "examples": "Targa Permian, ONEOK Rockies and Permian, Williams Northeast G&P"
+      },
+      {
+        "name": "NGL pipelines and fractionation",
+        "what": "Systems move mixed liquids to fractionators that split them into ethane, propane and butanes for petrochemical plants, heating and export.",
+        "examples": "Enterprise NGL system, ONEOK NGL, Targa Mont Belvieu"
+      },
+      {
+        "name": "Crude and refined products pipelines",
+        "what": "Pipelines and terminals that move crude to refineries and fuels to markets, usually for a regulated or contracted per-barrel tariff.",
+        "examples": "Energy Transfer crude, Kinder Morgan Products Pipelines, ONEOK refined products"
+      },
+      {
+        "name": "Terminals and export docks",
+        "what": "Tanks and docks that store products and load ships, earning storage and handling fees.",
+        "examples": "Kinder Morgan Terminals, Enterprise export docks"
+      },
+      {
+        "name": "LNG liquefaction",
+        "what": "Plants cool gas to liquid for shipping overseas and sell it under long-term contracts with a fixed fee per unit plus a margin on gas.",
+        "examples": "Cheniere Sabine Pass and Corpus Christi"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Midstream",
+        "meaning": "The middle of the energy chain between production (upstream) and refining or end use (downstream). It is mostly transport, processing and storage."
+      },
+      {
+        "term": "Fee-based",
+        "meaning": "Revenue earned per unit moved or per unit of capacity reserved, not from commodity price. It makes earnings steadier than producers'."
+      },
+      {
+        "term": "Take-or-pay",
+        "meaning": "A contract where the customer pays for reserved capacity whether or not it ships. It protects the pipeline's cash flow when volumes fall."
+      },
+      {
+        "term": "Reservation rate",
+        "meaning": "The fixed charge on firm pipeline capacity, as opposed to the variable charge on gas actually moved."
+      },
+      {
+        "term": "Gathering and processing",
+        "meaning": "Collecting raw gas and removing liquids and impurities. It is more tied to producer volumes than long-haul pipelines are."
+      },
+      {
+        "term": "NGLs",
+        "meaning": "Natural gas liquids: ethane, propane, butanes and heavier. They are split out of gas and sold to petrochemical and heating customers."
+      },
+      {
+        "term": "Fractionator",
+        "meaning": "A plant that separates mixed NGLs into individual products. Mont Belvieu, Texas, is the main hub."
+      },
+      {
+        "term": "Distributable cash flow",
+        "meaning": "Cash left for owners after interest, taxes and maintenance capex. Partnerships quote it as the base for distributions."
+      },
+      {
+        "term": "Distribution coverage",
+        "meaning": "Cash flow divided by the payout. Above 1.0x means the payout is covered with room to retain cash."
+      },
+      {
+        "term": "Backlog",
+        "meaning": "Approved growth projects not yet in service, usually quoted with a target build multiple of cost to expected EBITDA."
+      },
+      {
+        "term": "Build multiple",
+        "meaning": "Project cost divided by the EBITDA it should earn. Lower means better returns on new pipelines."
+      },
+      {
+        "term": "MLP",
+        "meaning": "Master limited partnership, a tax structure that passes income to unit holders, who receive a K-1. Several large operators have converted to corporations."
+      },
+      {
+        "term": "FERC",
+        "meaning": "The Federal Energy Regulatory Commission, which sets rates and approves new interstate gas pipelines and LNG terminals."
+      },
+      {
+        "term": "Bcf/d",
+        "meaning": "Billion cubic feet per day, the usual unit for gas flows."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Producer volumes",
+        "how": "Gathering, processing and NGL systems earn more when drilling raises basin output. Long-haul pipelines are less sensitive because capacity is reserved."
+      },
+      {
+        "name": "Gas demand growth",
+        "how": "LNG exports, power generation and industry pull gas to the Gulf Coast and the Southeast, which creates new pipeline and plant projects under multi-year contracts."
+      },
+      {
+        "name": "Contract renewals and tariffs",
+        "how": "Regulators and customers set rates. Renewal terms and any rate case decide earnings from existing pipes."
+      },
+      {
+        "name": "Capital spending and returns",
+        "how": "Projects cost billions, and build multiples set future returns. Cost overruns or delays cut returns and raise debt."
+      },
+      {
+        "name": "Commodity exposure",
+        "how": "Some contracts pay in a share of NGLs or gas, and marketing arms earn from price spreads, so a minority of earnings moves with commodity prices."
+      },
+      {
+        "name": "Interest rates and funding",
+        "how": "Companies carry large debt and compete for investor income, so higher rates raise interest costs and lower unit values."
+      },
+      {
+        "name": "Permitting and approvals",
+        "how": "Faster FERC and environmental approvals bring in-service dates forward and reduce cost."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue is mainly fees for moving, processing, storing and exporting commodities. Williams reports natural gas transmission, gathering and processing and marketing, and about 93 percent of its 2025 NGL production volumes were under fee-based contracts [15]. Cheniere earns fees and margins on LNG [5].",
+      "Customers are producers, utilities, power generators, industrial users, refiners and exporters. Williams serves about 800 customers, and Transco's three largest customers were about 22 percent of its 2025 revenue [15].",
+      "The principal costs are depreciation, interest, labor, compression fuel and maintenance, because the assets are long-lived. Damodaran's January 2026 data show an EBITDA margin of 32.7% and operating margin of 26.6% for 23 US Oil/Gas Distribution firms, so the margin left after operating costs is wide [9].",
+      "Pricing power comes from location and regulation. Williams' interstate pipelines set rates through FERC, which fixes an allowed return in each rate case, and most are fully contracted under long-term firm reservation contracts [15]. Gathering fees are negotiated, and scarce basin capacity can raise them.",
+      "Major assets are pipelines, plants, storage and terminals financed with debt. Williams owns interests in more than 32,000 miles of pipeline and 423 Bcf of gas storage [15], and Targa carried $19.8B of debt at 30 Sep 2026 [6]. Damodaran shows book debt at 62.7% of capital [12].",
+      "It is highly capital-intensive. Damodaran's January 2026 data show capex at 212.5% of depreciation and net capex at 19.6% of sales [13], and Energy Transfer plans $5.4B to $5.6B of growth capex in 2026 [3]."
+    ],
+    "overview": [
+      "A global market size was not publicly available in the sources we opened. For scale, Energy Transfer guides to 2026 adjusted EBITDA of $19.7B to $19.9B, Kinder Morgan budgeted about $8.6B, $8.3B to $8.5B at Williams and $8.5B to $8.6B at ONEOK [1][2][3][4].",
+      "The segments are gas transmission and storage, gathering and processing, NGL transport and fractionation, crude and refined products pipelines, terminals and LNG. Kinder Morgan's Q3 EBDA was $1,501M for natural gas pipelines, $172M for products pipelines, $385M for terminals and $172M for CO2 [2].",
+      "Midstream links producers upstream with refiners, petrochemical plants, utilities and exporters downstream. EIA forecasts US natural gas to be 40% of electricity generation in 2026 and expects 3% more domestic gas consumption in 2027 [7].",
+      "The industry has moved from oil pipelines to gas and NGL systems for export. Energy Transfer's Q3 adjusted EBITDA was $5.03B, up 31%, with NGL and refined products at $1,224M and crude at $871M [3]. Cheniere completed its CCL Stage 3 expansion in 2026 [5].",
+      "Activity is concentrated in the Permian Basin and the Gulf Coast. Targa's Permian inlet volumes were 7,537 MMcf/d in Q3, up 14%, and EIA expects three Gulf Coast LNG plants to start in 2027 [6][7]."
+    ],
+    "competition": [
+      "There are a few dozen large listed operators and many private and utility-owned ones. This sub-industry's large names include Energy Transfer, Enterprise Products, Kinder Morgan, Williams, ONEOK, Targa and Cheniere, and all of them except Enterprise reported Q3 2026 results that we opened [1][2][3][4][5][6].",
+      "Leaders differ by segment: Energy Transfer is the largest by Q3 adjusted EBITDA at $5.03B, followed by Kinder Morgan at $2.18B, Williams at $2.039B and ONEOK at $2.238B, but we did not find sourced market-share figures [1][2][3][4].",
+      "The group is consolidating but regionally fragmented. Energy Transfer is buying Vaquero Midstream for about $2.6B, ONEOK has completed Brazos Midstream's Permian assets, and Williams closed its Momentum Midstream acquisition [1][3][4].",
+      "Barriers to entry are high because pipelines need rights of way, FERC certificates and billions in capital. FERC's May 2026 proposal would double blanket certificate limits to $30 million from $14.5 million, which would ease small projects but not major ones [14].",
+      "Economies of scale are large. Adding capacity to existing systems is cheaper than building new ones: Kinder Morgan expects a first-full-year build multiple of about 5.7x on most of its $14.4B backlog [2].",
+      "Services are mostly commodity transport, but the network position is differentiated. Pipelines connecting to LNG plants or growing basins can price higher. Williams' Transco and NWP depend on a small number of customers, with Duke at about 9 percent of Transco revenue [15].",
+      "Customers hold bargaining power where there are alternative routes, and producers hold it in the field. Suppliers are largely steel and equipment makers. Williams' top ten gathering customers were about 55 percent of fee revenues and NGL margins, a concentration that gives them leverage on renewals [15]."
+    ],
+    "drivers": [
+      "Revenue growth follows volumes and new capacity. Targa's Permian inlet rose 14% year on year in Q3 2026 and ONEOK's NGL raw feed throughput rose 6% to 1,661 MBbl/d [4][6].",
+      "Operating margins depend on contract mix and utilisation. Kinder Morgan's Q3 adjusted EBITDA was up 9% while its net income rose 22% [2]. Williams' adjusted EBITDA rose 6% while AFFO rose 10% [1].",
+      "Key costs are interest, depreciation, power and fuel, and labor. Williams' Gas Integrity Management program alone is estimated to cost about $210 million in 2026 [15].",
+      "Interest-rate sensitivity is meaningful because of leverage: Damodaran shows debt at 5.0 times EBITDA for the group [12]. We did not source a current rate path, and yield-oriented unit holders also compare payouts with bond yields.",
+      "Sensitivity to GDP and unemployment is limited by contracts. Commodity prices matter indirectly through drilling, and EIA's forecasts of Brent at $85 and Henry Hub at $2.91 in 2027 would test producer activity [7].",
+      "The group is defensive on contracts and secular on gas demand, with cyclical edges in processing and marketing. EIA expects LNG exports to reach 19.2 Bcf/d in 2027 from 15.1 in 2025 [7]."
+    ],
+    "financials": [
+      "Earnings are growing faster than revenue. Energy Transfer's Q3 adjusted EBITDA rose 31% and Targa's 18%, while FactSet's consensus for Q4 2026 earnings growth for the sub-industry is only 4% on 14% revenue growth [3][6][8].",
+      "Damodaran's January 2026 data for 23 US Oil/Gas Distribution firms show a 43.4% gross margin, 26.6% operating margin and 13.4% net margin [9].",
+      "Damodaran's January 2026 ROE is 18.0% for the group, but it does not show ROIC on that page [11]. Returns on new projects are described by build multiples: Kinder Morgan's backlog has a multiple of about 5.7x [2].",
+      "Leverage is high but managed. Damodaran shows book debt at 62.7% of capital and 5.0x debt to EBITDA, while Kinder Morgan reports 3.5x and Williams 3.80x at 30 Sep 2026 [1][2][12].",
+      "Free cash flow is thin when growth is high. Kinder Morgan's nine-month free cash flow after dividends was $226M on $2.21B of free cash flow, and Williams' AFFO covered its dividend 2.42x [1][2].",
+      "Capex requirements are large: Williams guides growth capex of $7.3B to $7.9B for 2026, Targa about $5.0B, ONEOK about $3.5B and Energy Transfer $5.4B to $5.6B [1][3][4][6].",
+      "Damodaran's January 2026 EV/EBITDA is 13.4x for all firms (11.6x for those with positive EBITDA), against FactSet's forward P/E of 12.0 for the Energy sector and 16.6 for the S&P 500 [8][10]."
+    ],
+    "risks": [
+      "Regulatory risk is rate cases and permitting. Williams' 10-K lists Transco's rate case and says successful complaints or protests against rates can affect results, while FERC's May 2026 proposal would ease permitting [14][15].",
+      "Technology and AI are, so far, a demand tailwind: Williams is building 1.9 GW of on-site power for data center customers in Ohio and Utah, though its 10-K warns of the difficulty of predicting data center power needs [15].",
+      "Demographic change matters little here. Demand depends on power, industry and exports. EIA expects residential and commercial gas use to grow in 2027 with colder weather, and does not tie it to population [7].",
+      "Changing consumer behavior and climate policy could reduce fossil fuel demand over time. Williams' 10-K says stakeholder pressure and greenhouse gas regulation could raise capital costs and reduce demand for its services [15].",
+      "New competitors include utilities and producers building their own infrastructure, and power developers building on-site generation. Williams notes its power innovation projects face execution risks, and we found no sourced data on new entrants [15].",
+      "Geopolitical and supply-chain risk is high. EIA's December outlook notes Middle East oil production outages and a 2.3 million b/d fall in global liquid fuels consumption in 2026, and Cheniere's expansions depend on permits and long-lead equipment [5][7].",
+      "Substitutes include renewables and nuclear for power, which EIA expects to take solar to 10% of US generation in 2027 from 8% in 2026, and electrification of heating [7]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Record backlogs of gas projects, such as Kinder Morgan's $14.4B and Williams' growth capex of $7.3B to $7.9B, support multi-year fee growth [1][2].",
+        "US LNG exports are forecast by EIA to reach 19.2 Bcf/d in 2027 from 17.7 in 2026, with Cheniere's expansions still to be sanctioned [5][7].",
+        "Faster FERC approvals and data center demand could widen the project pipeline [14][15]."
+      ],
+      "threats": [
+        "Lower Henry Hub and Brent prices in 2027 could slow drilling and volumes in gathering systems [7].",
+        "High capex and debt, with Targa's debt at $19.8B and Williams at 3.80x, leave less room if projects slip or returns fall [1][6].",
+        "Rate cases, litigation and climate policy could reduce returns or demand over time [15]."
+      ],
+      "assessment": "Over the next three to five years we expect midstream to keep growing fee-based earnings faster than the economy, because gas demand from LNG, power and industry is rising and companies have already funded multi-billion-dollar backlogs [2][7]. The big risk is that these are costly projects financed with debt in an industry where the Damodaran data show debt at about 5 times EBITDA and net capex at 20% of sales [12][13]. Our read is that returns will depend on build multiples, on producers keeping volumes growing as prices fall in 2027, and on permits arriving on time [7][14]. We think earnings will be steadier than the Energy sector's, with less upside in strong oil years and more protection in weak ones."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Midstream sits late in an unusual energy cycle. EIA's December 2026 outlook has Brent averaging $96 a barrel in 2026 and $85 in 2027, with Middle East oil production outages in 2026 and global stocks building by more than 1 million barrels a day in Q4 [7]. FactSet puts the Q4 average oil price at $90.67, 53% above a year earlier, which is why the Energy sector's consensus earnings growth is 152.5% [8].",
+        "Midstream is largely insulated from that swing. FactSet expects only 4% earnings growth for Oil & Gas Storage & Transportation in Q4 2026, on 14% revenue growth, because fees are contracted and not tied to price [8]. The gas outlook is softer than oil: Henry Hub averages $3.42 in 2026 and $2.91 in 2027, with winter prices 33% lower than last winter [7].",
+        "We did not source a current interest-rate path or inflation forecast for this note. Rates matter through leverage and through the income appeal of units: Williams ended Q3 at 3.80x debt to adjusted EBITDA and Kinder Morgan at 3.5x [1][2]. EIA forecasts US GDP growth of 2.4% in 2026 and 2.5% in 2027 [7]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Structural demand is for moving more gas to power plants, factories and export terminals. EIA expects US gas consumption to rise almost 1% in 2026 and almost 3% in 2027, with the electric power sector consuming 37.5 Bcf/d in 2027, 1.7 Bcf/d more than in 2025 [7].",
+        "LNG is the largest single driver. EIA forecasts gross LNG exports of 17.7 Bcf/d in 2026 and 19.2 Bcf/d in 2027, up from 15.1 in 2025, with three Gulf Coast plants starting in 2027 [7]. Cheniere exported 188 cargoes in Q3, about 56 mtpa is operating and 5 mtpa is under construction, with up to 20 mtpa at Sabine Pass and 24 mtpa at Corpus Christi proposed [5].",
+        "Supply-side growth drives gathering and NGL volumes. Targa's Permian inlet rose 14% to 7,537 MMcf/d, and ONEOK's NGL raw feed throughput rose 6% [4][6]. Kinder Morgan's backlog rose $4.7B in a quarter to $14.4B, with the Southeast Connector and Permian Link each designed to move over 2.5 Bcf/d [2]. Demand is not elastic to price in the short run, but long-run growth depends on gas supply keeping pace."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Rivalry is moderate. The large operators mostly compete on adjacent systems, and the leaders' Q3 adjusted EBITDA ranged from $1.50B at Targa to $5.03B at Energy Transfer [3][6]. We did not find sourced market-share data.",
+        "Barriers to entry are high, which limits the threat of new entrants: rights of way, FERC certificates and capital of billions per project. FERC's May 2026 proposal would raise blanket certificate cost limits from $14.5M to $30M and from $41.1M to $86M, helping smaller expansions [14]. Existing owners also have scale advantages: Kinder Morgan's backlog carries a first-full-year build multiple of about 5.7x [2].",
+        "Buyer power is concentrated where customers can switch or shippers are few, as in Williams' gathering business, where the top ten customers were about 55 percent of fee revenues [15]. Supplier power is low, because main inputs are steel, compression and labor, but project costs have been rising. The threat of substitutes is limited for gas and NGLs in the near term. Pricing power is regulated for interstate gas pipelines and negotiated elsewhere, and moats come from contracted capacity and connections [15]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation is turning more favorable to builders. FERC voted 5-0 on 21 May 2026 to propose raising blanket certificate limits and extending them to some LNG facility work, but the rule is not final and may face challenges over environmental review and landowner protections [14]. Cheniere reports the FERC final environmental impact statement for Sabine Pass was issued in September 2026, with permits and a final investment decision still pending [5].",
+        "Rates are still regulated: Williams' 10-K describes FERC rate cases for Transco and NWP, with revenues collected subject to refund during cases [15]. Williams also notes that Washington State's cap-and-invest program applies to NWP's emissions [15].",
+        "Technology is a demand opportunity. Williams is building 1.9 GW of on-site power for data center customers in Ohio and Utah, backed by long-term agreements, and warns that predicting data center power needs is difficult [15]. Geopolitics is the larger swing: EIA notes Middle East production outages in 2026 [7]. Social and legal pressure over greenhouse gases is a long-run risk to financing costs and demand [15]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Midstream economics combine high margins with heavy capital. Damodaran's January 2026 data for 23 US Oil/Gas Distribution firms show a 43.4% gross margin, 26.6% operating margin, 13.4% net margin and 18.0% ROE [9][11]. Capex is 212.5% of depreciation and net capex is 19.6% of sales [13].",
+        "Operating leverage is strong once capacity is in place. Kinder Morgan's Q3 adjusted EBITDA rose 9% while net income rose 22% and adjusted EPS rose 21% [2]. Williams' adjusted EBITDA rose 6% and its AFFO rose 10% [1]. ONEOK's Q3 EPS of $2.13 included a $336M noncash tax benefit, so we use its adjusted EBITDA of $2.238B, up 6%, for comparison [4].",
+        "Free cash flow is limited by growth spending. Kinder Morgan's nine-month free cash flow was $2.21B, but only $226M after dividends [2]. Williams' growth capex of $7.3B to $7.9B compares with 2026 adjusted EBITDA of $8.3B to $8.5B, and Targa's net growth capex is about $5.0B against EBITDA of at least $6.0B [1][6]. We did not source ROIC for the group."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Guidance is rising. Energy Transfer raised 2026 adjusted EBITDA to $19.7B to $19.9B from $18.8B to $19.1B[3]. Cheniere moved to $8.75B to $9.25B from $7.90B to $8.40B, ONEOK raised to $8.5B to $8.6B, Targa to at least $6.0B, and Williams expects the upper half of $8.3B to $8.5B [1][4][5][6].",
+        "Kinder Morgan expects adjusted EBITDA more than 6% above its $8.6B budget and adjusted EPS more than 13% above its $1.36 budget [2]. FactSet's consensus is for Q4 2026 earnings growth of just 4% for Oil & Gas Storage & Transportation, against 152.5% for the Energy sector, and the Energy sector had the largest upward revisions since 30 Sep [8].",
+        "Our read is that sub-industry consensus looks low against company guidance, because Q3 growth ran 6% to 31% at the large names [1][2][3][4][6]. Part of the gap may be one-offs and marketing gains that fade: Targa's Q3 EBITDA fell 6% sequentially as marketing margins eased [6]. We would watch whether 2027 guidance in January holds up with Henry Hub forecast at $2.91 [7]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "We could not source a forward P/E for the sub-industry. FactSet puts the Energy sector at a forward 12-month P/E of 12.0, the lowest of the eleven sectors, against 16.6 for the S&P 500 and a 10-year average of 19.1 [8].",
+        "Damodaran's January 2026 data put Oil/Gas Distribution at 13.4x EV/EBITDA for all 23 firms and 11.6x for those with positive EBITDA [10]. Compared with a 26.6% operating margin and 18.0% ROE in the same dataset, the multiple looks undemanding rather than stretched, though it is a US-only January snapshot and partnership structures complicate comparison [9][11].",
+        "Yield is a larger part of the return here. Kinder Morgan's dividend is $0.2975 a quarter and Energy Transfer's distribution $0.3425, and Targa plans a 20% dividend increase for 2027 to $6.00 a year [2][3][6]. Free cash flow after dividends is thin at Kinder Morgan, at $226M for nine months [2]. Growth implied by price rests on projects reaching the build multiples, such as about 5.7x at Kinder Morgan, and on volumes holding as prices fall [2][7]."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "The Alerian MLP ETF (AMLP) had net assets of about $11.9 billion on 12 Dec 2026 and a year-to-date total return of 12.86% to 11 Dec, with a yield of 8.32% and a net expense ratio of 1.01% [16]. AMLP holds partnerships only, so it is a partial view of the sub-industry.",
+        "On analyst sentiment, FactSet shows 63% of ratings on Energy sector stocks as Buy, the third highest of the sectors, and Energy has the largest estimate increase of any sector since 30 Sep [8]. The S&P 500 price has fallen 7.9% since 30 Sep while Energy fell 0.2% [8].",
+        "We did not find sourced short-interest, fund-flow or breadth data for the group. Our read is that positioning is income-driven and defensive, with units held for yield of 8.32% at AMLP and for contracted gas demand growth, while the risk is a fall in gas prices that would hit producers first [7][16]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Williams reports third-quarter 2026 results (Form 8-K)",
+      "publisher": "The Williams Companies / SEC EDGAR",
+      "date": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000107263/000010726326000035/wmb_20260930xer.htm"
+    },
+    {
+      "n": 2,
+      "title": "Kinder Morgan reports record third quarter 2026 financial results (Form 8-K)",
+      "publisher": "Kinder Morgan / Last10K",
+      "date": "2026-10-21",
+      "url": "https://last10k.com/sec-filings/kmi/0001506307-26-000130.htm"
+    },
+    {
+      "n": 3,
+      "title": "Energy Transfer reports third quarter 2026 results (Form 8-K)",
+      "publisher": "Energy Transfer LP / SEC EDGAR",
+      "date": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001276187/000127618726000066/ex991eterq32026.htm"
+    },
+    {
+      "n": 4,
+      "title": "ONEOK announces higher third-quarter 2026 earnings and increases 2026 financial guidance (Form 8-K)",
+      "publisher": "ONEOK / SEC EDGAR",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001039684/000103968426000036/okeq32026earningsrelease.htm"
+    },
+    {
+      "n": 5,
+      "title": "Cheniere reports third quarter 2026 results (Form 8-K)",
+      "publisher": "Cheniere Energy / SEC EDGAR",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000003570/000000357026000040/cei20263rdqtrerex991.htm"
+    },
+    {
+      "n": 6,
+      "title": "Targa Resources reports third quarter 2026 financial results (Form 8-K)",
+      "publisher": "Targa Resources / SEC EDGAR",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001389170/000119312526448401/trgp-ex99_1.htm"
+    },
+    {
+      "n": 7,
+      "title": "Short-Term Energy Outlook, December 2026",
+      "publisher": "US Energy Information Administration",
+      "date": "2026-12-08",
+      "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf"
+    },
+    {
+      "n": 8,
+      "title": "Earnings Insight, 11 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-11",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
+    },
+    {
+      "n": 9,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 10,
+      "title": "EV/EBITDA multiples by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 11,
+      "title": "Return on equity by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 12,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 13,
+      "title": "Capital expenditures by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html"
+    },
+    {
+      "n": 14,
+      "title": "FERC just rewrote the rules for natural gas infrastructure: here's what it means",
+      "publisher": "Foley & Lardner",
+      "date": "2026-05",
+      "url": "https://www.foley.com/insights/publications/2026/05/ferc-just-rewrote-the-rules-for-natural-gas-infrastructure-heres-what-it-means/"
+    },
+    {
+      "n": 15,
+      "title": "Williams Form 10-K for the fiscal year ended 31 December 2025",
+      "publisher": "The Williams Companies / Transco / NWP",
+      "date": "2025-12-31",
+      "url": "https://investor.williams.com/static-files/d1e0b557-6672-4547-9650-f899b2b50e1c"
+    },
+    {
+      "n": 16,
+      "title": "Alerian MLP ETF (AMLP) quote and fund data",
+      "publisher": "Yahoo Finance",
+      "date": "2026-12-12",
+      "url": "https://finance.yahoo.com/quote/AMLP?ltr=1"
+    }
+  ]
+}

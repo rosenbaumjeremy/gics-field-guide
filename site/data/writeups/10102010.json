@@ -1,0 +1,449 @@
+{
+  "code": "10102010",
+  "added": "2026-12-13",
+  "asOf": "2026-12-11",
+  "summary": "The integrated majors have just reported their best quarter in years, because disruption to Middle East supply pushed refining margins to records. ExxonMobil earned $17.5B adjusted in Q3 [1], Chevron $10.4B [2], Shell $10.81B [3], TotalEnergies $9.1B [4] and BP $8.5B underlying [5]. The cycle now looks set to turn: EIA sees Brent falling from $96 in 2026 to $85 in 2027 as inventories rebuild [6]. FactSet expects integrated oil and gas earnings up 177% in Q4 [7], yet the energy sector trades at 12.0x forward earnings against 16.6x for the S&P 500 [7].",
+  "metrics": [
+    {
+      "label": "ExxonMobil Q3 2026 adjusted earnings",
+      "value": "$17.5B",
+      "context": "$4.23 per share; GAAP $15.4B vs $7.5B a year earlier; Energy Products $9.1B vs $4.1B in Q2; quarter to 30 Sep 2026",
+      "source": 1
+    },
+    {
+      "label": "Chevron Q3 2026 return on capital employed",
+      "value": "17.7%",
+      "context": "21.4% in Q2 2026 and 7.6% in Q3 2025; adjusted earnings $10.4B; net debt to operating cash flow 0.4x",
+      "source": 2
+    },
+    {
+      "label": "Shell indicative global refining margin, Q3 2026",
+      "value": "$42/bbl",
+      "context": "$24/bbl in Q2 2026; Chemicals & Products adjusted earnings $3.86B",
+      "source": 3
+    },
+    {
+      "label": "EIA Brent forecast",
+      "value": "$96 (2026), $85 (2027)",
+      "context": "Q4 2027 about $77; global stocks rebuilding above 1.2M b/d in Q4 2026; STEO of 8 Dec 2026",
+      "source": 6
+    },
+    {
+      "label": "Integrated Oil & Gas Q4 2026 earnings growth (S&P 500 sub-industry)",
+      "value": "+177%",
+      "context": "Revenue +46%; Energy sector earnings +152.5%; Q4-to-date oil $90.67 vs $59.14; FactSet, 11 Dec 2026",
+      "source": 7
+    },
+    {
+      "label": "Energy sector forward P/E (S&P 500)",
+      "value": "12.0x",
+      "context": "S&P 500 at 16.6x vs 10-year average 19.1x; Energy is the lowest of 11 sectors; 11 Dec 2026",
+      "source": 7
+    },
+    {
+      "label": "Damodaran Oil/Gas (Integrated) operating margin",
+      "value": "11.56%",
+      "context": "4 US firms, January 2026 (before the 2026 price spike); net margin 8.30%, ROE 9.96%, EV/EBITDA 8.1x",
+      "source": 8
+    },
+    {
+      "label": "Energy Select Sector SPDR (XLE) year-to-date NAV return",
+      "value": "41.85%",
+      "context": "To 30 Nov 2026; net assets $39.4B at 10 Dec; forward P/E 10.72; ExxonMobil and Chevron 42.3% of the fund",
+      "source": 9
+    }
+  ],
+  "watch": [
+    "BP sets out its longer-term strategy, capital framework and targets on 15 December, the first big reset among the majors since the price spike [5].",
+    "EIA expects Brent to slide to about $77 by Q4 2027 as inventories build by 3.4M b/d in H1 2027, which would erase much of this year's refining and price windfall [6].",
+    "OPEC+ deferred 2027 production baselines to its 6 June 2027 meeting, so supply policy is unresolved just as Gulf output recovers [10].",
+    "Hormuz remains a swing factor: EIA says Middle East flows through the strait and alternative routes stay vulnerable to disruption, and Brent fell to $89.70 on 9 Dec on a US stock build despite shipping attacks [6][11].",
+    "ExxonMobil plans $20B of buybacks in 2027 and Chevron guides 2027 organic capex of $18.5B to $19.5B, so the capital-return versus growth balance will be tested if prices fall [1][12]."
+  ],
+  "bellwethers": [
+    "ExxonMobil",
+    "Chevron",
+    "Shell",
+    "BP",
+    "TotalEnergies",
+    "Equinor",
+    "Eni",
+    "Suncor Energy"
+  ],
+  "basics": {
+    "intro": "Integrated oil and gas companies, known as the majors, do every step of the oil and gas chain: they find and pump crude and gas, process it in refineries and chemical plants, and sell fuels, lubricants and plastics to drivers, airlines, factories and utilities. They earn money from the price of what they pump, plus the margin between crude cost and product prices. GICS puts companies here that are large and mixed across the chain; pure producers sit in Exploration & Production, pure refiners in Refining & Marketing, and pipelines in Storage & Transportation.",
+    "products": [
+      {
+        "name": "Upstream oil and gas",
+        "what": "Finding and producing crude oil and natural gas onshore and offshore. Profit rises and falls with the market price of crude and gas.",
+        "examples": "ExxonMobil Guyana and Permian, Chevron Permian and Tengiz, Shell deepwater"
+      },
+      {
+        "name": "Liquefied natural gas and gas marketing",
+        "what": "Cooling gas into liquid so it can be shipped worldwide, then selling it under long contracts or on the spot market.",
+        "examples": "Shell Integrated Gas, LNG Canada, Golden Pass, TotalEnergies LNG"
+      },
+      {
+        "name": "Refining",
+        "what": "Turning crude into petrol, diesel, jet fuel and other products. Earnings depend on the gap between crude cost and product prices, called the refining margin.",
+        "examples": "ExxonMobil Baytown and Beaumont, Chevron US refineries, Shell Pernis"
+      },
+      {
+        "name": "Chemicals",
+        "what": "Turning oil and gas liquids into plastics, resins and industrial chemicals sold to manufacturers.",
+        "examples": "ExxonMobil Chemical Products, Chevron Phillips Chemical, Shell Chemicals"
+      },
+      {
+        "name": "Marketing, retail and lubricants",
+        "what": "Selling fuel through service stations and to airlines and fleets, and selling lubricants and specialty products.",
+        "examples": "Shell and BP service stations, Castrol, ExxonMobil Mobil lubricants"
+      },
+      {
+        "name": "Trading",
+        "what": "Buying, shipping and selling crude, products and gas for profit, using storage and ships to exploit price gaps.",
+        "examples": "Shell, BP and TotalEnergies trading desks"
+      },
+      {
+        "name": "Low-carbon and power",
+        "what": "Newer businesses such as biofuels, hydrogen, carbon capture and renewable power, which several majors have scaled back or reshaped.",
+        "examples": "Shell Renewables and Energy Solutions, BP transition businesses"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Upstream, midstream, downstream",
+        "meaning": "Upstream is finding and producing oil and gas, midstream is moving it through pipelines and ships, downstream is refining and selling. Integrated companies span all three."
+      },
+      {
+        "term": "Refining margin",
+        "meaning": "The value of the products a refinery makes minus the cost of the crude. It can move sharply when supply of fuels is disrupted."
+      },
+      {
+        "term": "Crack spread",
+        "meaning": "A shorthand for refining margin: the price of a refined product such as diesel minus the price of crude."
+      },
+      {
+        "term": "Brent and WTI",
+        "meaning": "The two main crude oil price benchmarks, Brent for oil priced at sea and WTI for US inland oil. Most oil revenue is tied to one of them."
+      },
+      {
+        "term": "Realization",
+        "meaning": "The average price a company actually receives per barrel or per unit of gas after location and quality adjustments."
+      },
+      {
+        "term": "Production entitlement",
+        "meaning": "Under production-sharing contracts the company's share of output falls when prices rise, so reported volumes can drop in a high-price quarter."
+      },
+      {
+        "term": "Free cash flow",
+        "meaning": "Cash from operations minus capital spending. It funds dividends, buybacks and debt reduction, and is the main yardstick for the majors."
+      },
+      {
+        "term": "Buyback",
+        "meaning": "Using cash to repurchase shares, which lifts earnings per share. The majors set buyback levels as a share of cash flow."
+      },
+      {
+        "term": "Gearing",
+        "meaning": "Net debt as a share of net debt plus equity. Shell and BP use it or net debt to judge balance-sheet strength."
+      },
+      {
+        "term": "ROCE",
+        "meaning": "Return on capital employed: earnings before financing costs divided by the capital invested. It shows whether huge projects earn their cost of capital."
+      },
+      {
+        "term": "Reserve replacement",
+        "meaning": "Whether new discoveries and purchases offset the oil and gas produced in the year. Without it the company shrinks."
+      },
+      {
+        "term": "Timing effects",
+        "meaning": "Short-term accounting gains or losses from derivatives and inventory when prices move. Chevron and others report earnings with and without them."
+      },
+      {
+        "term": "Energy transition",
+        "meaning": "The shift away from fossil fuels toward electricity and low-carbon fuels. Pace and policy drive how much the majors invest in new businesses."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Crude oil and gas prices",
+        "how": "Upstream earnings move almost one for one with Brent and gas prices, so a price fall cuts profit and cash flow quickly while costs stay fixed."
+      },
+      {
+        "name": "Refining margins",
+        "how": "Fuel supply disruptions or low inventories widen the gap between crude and products, lifting downstream profit. The effect fades when supply returns."
+      },
+      {
+        "name": "Volumes and project delivery",
+        "how": "New fields and LNG plants lift output and cash flow, while delays and field decline cut them. Output growth is slow and capital heavy."
+      },
+      {
+        "name": "Capital discipline and payouts",
+        "how": "Spending cuts and buybacks raise returns per share, but if capital falls too far future production is put at risk."
+      },
+      {
+        "name": "Geopolitics and sanctions",
+        "how": "Wars, sanctions and shipping attacks remove supply and raise prices, but they also stop production in affected countries and raise risk."
+      },
+      {
+        "name": "Policy and energy transition",
+        "how": "Carbon rules, fuel standards and subsidies change demand and project returns. Investor pressure shapes how much is spent on low-carbon work."
+      },
+      {
+        "name": "Balance sheet and interest rates",
+        "how": "Low debt lets companies keep paying through weak years. Higher rates raise financing costs and lower the value of long-dated projects."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes from selling crude oil and gas, refined fuels, chemicals and lubricants, plus trading. ExxonMobil's Q3 2026 adjusted earnings split into Upstream $7.3B, Energy Products $9.1B, Chemical Products $725M and Specialty Products $1.3B, which shows how large the downstream pieces are [13].",
+      "Customers are refiners and utilities, airlines, motorists and fleets, chemical users and other traders, mostly on market-linked prices. Shell's Q3 2026 segments included Integrated Gas at $3.04B and Marketing at $1.16B of adjusted earnings, alongside Chemicals & Products and Upstream [3].",
+      "The main costs are field operating and development spending, crude purchases for refineries, taxes and royalties. ExxonMobil reported cash operating expenses, excluding energy and production taxes, of $33.0B for the first nine months of 2026, against $31.8B a year earlier [1].",
+      "Pricing power is low: crude, gas and fuels are commodities priced in global markets. Advantage comes from low-cost fields, refining complexity and scale; ExxonMobil cited $16.9B of structural cost savings since 2019, and Chevron's upstream earnings of $5.7B show leverage to realized prices [1][2].",
+      "Major assets are oil and gas fields, LNG plants, refineries and chemical complexes, financed by modest debt. At 30 Sep 2026 ExxonMobil had total debt of $34.3B and cash of $12.2B, and Shell had net debt of $39.73B, gearing 16.6% [1][3].",
+      "Very capital-intensive. ExxonMobil's cash capex was $20.0B for nine months of 2026, Shell guides $23B to $25B for the year and Chevron has set 2027 organic capex of $18.5B to $19.5B [1][3][12]."
+    ],
+    "overview": [
+      "A single market size for integrated oil and gas was not publicly available in the sources we opened. For scale, the IEA estimates global upstream investment at about $550B in 2026, and its stated-policies scenario has oil demand near 103M b/d in 2030 [14].",
+      "Segments are upstream oil, upstream gas and LNG, refining, chemicals, marketing and trading. FactSet counts Integrated Oil & Gas as one of five sub-industries in the S&P 500 Energy sector, and its Q4 2026 revenue is expected up 46% [7].",
+      "The majors sit in the middle of the chain: upstream they buy rigs and services from oilfield contractors, and downstream they sell to refiners, utilities, motorists, airlines and manufacturers. Chevron's Q3 2026 earnings were $5.7B upstream and $4.9B downstream, almost evenly split [2].",
+      "The industry has moved from growth at any price to disciplined spending and payouts, with more weight on gas and LNG. Shell's roughly $14B ARC Resources purchase added about 370,000 boe/d, and LNG Canada Phase 2 will double capacity to 28Mt/yr [3].",
+      "Production is global but concentrated: the US, Guyana, Australia and West Africa matter for the majors. EIA expects US crude output of 13.9M b/d in 2026 and 14.3M b/d in 2027, while Middle East shut-ins were 3.2M b/d in November, down from a May peak of 10.9M b/d [6]."
+    ],
+    "competition": [
+      "Five western supermajors dominate the sub-industry: ExxonMobil, Chevron, Shell, BP and TotalEnergies, followed by Eni, Equinor and others. They compete with state-owned national oil companies, which we found no sourced figures for, and with independents.",
+      "ExxonMobil and Chevron are the largest by profit: Q3 2026 adjusted earnings were $17.5B and $10.4B, against $10.81B for Shell, $9.1B for TotalEnergies and $8.5B for BP. Reliable market-share figures were not publicly available to us [1][2][3][4][5].",
+      "The group is concentrated at the top but not a cartel. In the Energy Select Sector SPDR, ExxonMobil is 23.74% and Chevron 18.55% of the 21-stock fund, so two firms are 42.3% of the fund [9].",
+      "Barriers to entry are very high: large fields, LNG and refining need tens of billions of dollars, technical skill and government access. Shell's ARC Resources acquisition cost about $14B, which shows how scale is bought [3].",
+      "Economies of scale matter in refining, LNG, trading and project procurement. ExxonMobil attributes $16.9B of structural cost savings since 2019 to scale and efficiency, while Chevron's Bakken midstream costs are set to fall by about half [1][2].",
+      "Crude and fuels are commodities, so competition is on cost and access; differentiation comes from integration, chemicals and specialty products. ExxonMobil's Specialty Products earned $1.3B in Q3 2026 on stronger basestock margins [13].",
+      "Governments and national oil companies hold much of the supply power, as OPEC+ shows: it kept its production policy unchanged on 29 Nov 2026 and deferred 2027 decisions to 6 June 2027 [10]. Customers have little pricing power in a commodity market, though large contract buyers negotiate LNG terms."
+    ],
+    "drivers": [
+      "Revenue growth follows oil and gas prices far more than volumes. Brent averaged $97 in Q3 2026 against $69 a year earlier, and Chevron's production fell to 3,980 MBOED from 4,086 even as its earnings rose from $3.5B to $9.9B [2].",
+      "Operating margins depend on crude price, refining margin and costs. Shell's indicative refining margin was $42/bbl in Q3 2026 against $24/bbl in Q2, and ExxonMobil's Energy Products earnings more than doubled to $9.1B from $4.1B [3][13].",
+      "Key cost variables are field development and operating costs, crude purchased for refining, energy and taxes. ExxonMobil's cash operating costs ex energy and production taxes were $33.0B for nine months, up from $31.8B, and the IEA expects its upstream cost index to rise about 8% [1][14].",
+      "Interest rates matter through financing costs, project returns and share valuation; the majors carry modest debt, Chevron at 0.4x net debt to operating cash flow. The Fed raised rates by a quarter point on 9 Dec 2026 and signalled more in 2027 [2][11].",
+      "Commodity prices and geopolitics dominate, with GDP second. EIA expects 2026 global liquid fuels demand to fall 2.3M b/d on weaker consumption in China and lower activity and air travel in the Middle East, then rise 1.9M b/d in 2027 [6].",
+      "The group is cyclical, with defensive features in dividends and balance sheets. FactSet's Q4 2026 earnings growth for Integrated Oil & Gas is 177%, but the average price of oil in Q4 to date of $90.67 is 53% above $59.14 a year earlier, a base that will not repeat [7]."
+    ],
+    "financials": [
+      "Revenue and earnings swing with prices. ExxonMobil's GAAP earnings doubled to $15.4B in Q3 2026 from $7.5B, and Chevron's rose to $9.9B from $3.5B, while FactSet expects Q4 earnings growth of 177% for the sub-industry [1][2][7].",
+      "Damodaran's January 2026 US data, covering four integrated firms before this year's price spike, show a 36.08% gross margin, 11.56% operating margin, 21.67% EBITDA margin and 8.30% net margin; exploration and production firms earned 26.32% operating margin [8].",
+      "Damodaran's January 2026 return on equity for the integrated group was 9.96% [15]. Chevron's Q3 2026 ROCE was 17.7%, up from 7.6% a year earlier, which shows how far returns rise in a high-price quarter [2].",
+      "Leverage is modest. Damodaran's January 2026 data put book debt to capital at 17.53% and market debt to capital at 11.07% [16]. At 30 Sep 2026 ExxonMobil's net debt was $22.1B, Chevron's net debt to operating cash flow was 0.4x and BP's net debt was $13.9B [1][2][5].",
+      "Free cash flow is large in high-price periods. ExxonMobil generated $19.1B in Q3 2026 and $39.0B in nine months, Chevron $12.0B in Q3, and Shell $16.32B, funding dividends and buybacks [1][2][3].",
+      "Capex is steady and high. Damodaran shows capital spending at 6.04% of total assets for the group, and ExxonMobil's was $7.0B in Q3 2026 and $20.0B year to date [16][1].",
+      "Valuation is low for the sector: Damodaran's January 2026 EV/EBITDA was 8.09x for the integrated group, and FactSet's forward P/E for the whole Energy sector is 12.0x against 16.6x for the S&P 500 [17][7]. These are sector or four-firm figures, not company multiples."
+    ],
+    "risks": [
+      "Regulatory and legislative risk is mainly climate policy, windfall taxes and permitting. ExxonMobil's release lists changes in laws, taxes and permitting, including European energy taxes, and emissions-reduction policy uncertainty [1].",
+      "Technological disruption comes from electric vehicles, efficiency and cheaper renewables, and AI is mostly a cost tool for the majors, not a threat. The IEA's low-demand scenario puts oil demand at 85M b/d in 2050 against 96M b/d in its stated-policies case [14].",
+      "Demographic change drives demand growth in developing countries, while demand in rich countries is flat; we found no sourced population figures. EIA's expected 1.9M b/d demand rise in 2027 follows a 2.3M b/d fall in 2026 [6].",
+      "Consumer behavior is shifting slowly to electric vehicles and less travel. EIA says reduced air travel in the Middle East and weaker consumption in China hit 2026 demand, and the IEA sees the November 2026 decline of about 2.7M b/d as the first since 2020 [6][14].",
+      "New competitors include national oil companies, the UAE, which left OPEC in May 2026 and plans 5M b/d of capacity by 2027, and low-cost US independents. A supply wave could cap prices and returns [14].",
+      "Geopolitical risk is acute. The IEA estimates cumulative Gulf losses of 2.8 billion barrels of oil, a peak supply loss of 16.1M b/d, and a 400 million barrel emergency stock release, while ExxonMobil and Chevron both cited Middle East output impacts [14][13][2].",
+      "Substitutes include electrification, biofuels, hydrogen and gas-for-oil switching. The IEA expects about 350 bcm of new LNG supply between 2025 and 2035, which would push gas prices toward marginal cost and squeeze LNG returns [14]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Record refining margins and strong LNG prices have rebuilt cash flows, with ExxonMobil planning $20B of 2027 buybacks and Chevron's net debt to cash flow at 0.4x [1][2].",
+        "Growth projects such as Guyana, Golden Pass, LNG Canada Phase 2 and Venezuela add volumes in the second half of the decade [13][3][2].",
+        "The IEA says fields decline 8% to 9% a year, so existing supply must be replaced and upstream spending stays needed even in a slow-demand case [14]."
+      ],
+      "threats": [
+        "EIA expects Brent to fall to about $77 by Q4 2027 as inventories rebuild, which would shrink upstream profit and the refining windfall [6].",
+        "The IEA sees a possible period of more abundant oil and LNG supply and lower prices as Gulf disruption eases [14].",
+        "Energy transition policy, trade and sanctions risks remain unresolved, and OPEC+ 2027 supply policy is deferred to June 2027 [1][10]."
+      ],
+      "assessment": "Over the next three to five years we think the majors move from windfall to mid-cycle. The 2026 conflict gave record refining margins and strong cash generation, which has already cut debt at Chevron, BP and Shell [2][5][3]. EIA's path from $96 Brent in 2026 to $85 in 2027 and about $77 by late 2027 implies lower upstream earnings, while the IEA expects abundant supply and an LNG surplus once Gulf flows normalise [6][14]. Capital discipline, low gearing and buybacks give a cushion, and long-run oil demand in the IEA's stated-policies case stays near 102M b/d through 2035 [14]. Our read is that returns will fall back toward the 10% ROE Damodaran showed before the spike [15]."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The sub-industry is at the top of a price cycle created by supply disruption rather than demand strength. EIA expects global liquid fuels consumption to fall 2.3M b/d in 2026 yet Brent to average $96, after a November average of $96 that was $28 below October [6]. Brent settled at $89.70 on 9 Dec 2026, down 1.16% on a US stock build [11].",
+        "Rates have turned against risk assets: the Fed raised its policy rate by a quarter point on 9 Dec 2026 and signalled further increases in 2027, and the dollar rose at first before giving up its gains [11]. Higher rates matter less to the majors than commodity prices because their debt is modest; Chevron's net debt to operating cash flow is 0.4x [2].",
+        "Fiscal and policy effects work through energy security: the IEA coordinated a 400 million barrel emergency stock release on 11 Mar 2026 [14]. We did not source inflation or currency data for this note. Our read is that the macro risk is a faster-than-expected supply recovery, which would take the windfall away."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Oil demand is large and slow-growing. The IEA's stated-policies scenario has demand near 103M b/d in 2030, 102M b/d in 2035 and 96M b/d in 2050, while its current-policies case has 106M b/d in 2035 and 114M b/d in 2050 [14]. We think long-term demand is more likely to plateau than collapse, but the range is wide.",
+        "Near-term demand is weak: the IEA's November 2026 report expects a fall of about 2.7M b/d in 2026, the first annual decline since 2020, and EIA expects a 2.3M b/d fall followed by a 1.9M b/d rise in 2027 [14][6]. Demand is price inelastic in the short run, but a price spike and war disruption have cut use.",
+        "Gas is the growth leg: the IEA expects about 350 bcm of new LNG supply between 2025 and 2035, led by the US, and gas demand levelling near 4,800 bcm from the 2030s in its stated-policies scenario [14]. Shell's LNG Canada Phase 2 decision doubles capacity to 28Mt/yr [3]. Demographics and income growth in Asia support volumes; we found no sourced population data."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Rivalry is intense but among a handful of giants. ExxonMobil, Chevron, Shell, BP and TotalEnergies reported adjusted or underlying Q3 2026 earnings of $17.5B, $10.4B, $10.81B, $8.5B and $9.1B [1][2][3][5][4]. Exact market-share data were not publicly available to us.",
+        "Barriers to entry are very high because projects need tens of billions of dollars, and the threat of new entrants is low among integrated firms. Shell paid about $14B for ARC Resources, and the UAE's plan for 5M b/d of capacity shows state producers are the real new supply [3][14].",
+        "Supplier power sits with governments and OPEC+ on one side and oilfield service firms on the other; OPEC+ decided on 29 Nov 2026 to defer 2027 baselines to 6 June 2027 [10]. Buyer power is limited for crude but higher for LNG contracts. Substitutes, electric vehicles and renewables, are a long-run threat. Pricing power is nil on commodities; moats are low-cost fields and integration, which let ExxonMobil cut $16.9B of costs since 2019 [1]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Political and geopolitical factors dominate. Conflict in the Middle East has cut Gulf output, and the IEA puts cumulative losses at 2.8 billion barrels of oil and 60 bcm of gas, and a peak loss of 16.1M b/d [14]. EIA says flows through Hormuz and alternative routes stay vulnerable, with overland bypasses and new UAE pipeline capacity due in 2027 [6].",
+        "Regulatory exposure covers taxes, permitting, sanctions and climate rules. ExxonMobil's release lists geopolitical events, sanctions, trade and tariff changes, European energy taxes and emissions-reduction policy uncertainty [1]. Chevron plans about $7B in Venezuela over five years, which depends on political conditions [2].",
+        "Technological change comes from lower-cost shale, LNG, carbon capture and efficiency; Chevron expects its Bakken midstream cost to fall about 50% [2]. BP's Q3 2026 impairments of $4.0B after tax were largely tied to transition businesses, a sign that the low-carbon pivot has been costly [5]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Economics are strong at high prices and thinner in the mid-cycle. Damodaran's January 2026 data for four US integrated firms show gross margin 36.08%, operating margin 11.56%, net margin 8.30% and ROE 9.96% [8][15]. Our read is that Q3 2026 results sit far above those numbers.",
+        "Q3 2026 showed the upside: ExxonMobil's operating cash flow was $25.7B and free cash flow $19.1B, Chevron's ROCE was 17.7%, and Shell's free cash flow was $16.32B [1][2][3]. Operating leverage is high: Chevron's production fell to 3,980 MBOED from 4,086 yet earnings nearly tripled to $9.9B [2].",
+        "Capital intensity is heavy but flexible. ExxonMobil's nine-month cash capex was $20.0B, Shell guides $23B to $25B for 2026, and Chevron's 2027 organic budget of $18.5B to $19.5B includes a 15% cut in shale spending [1][3][12]. Damodaran shows capex at 6.04% of assets for the group [16]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Consensus expects another very strong quarter. FactSet's 11 Dec 2026 report projects Q4 2026 earnings growth of 152.5% for Energy and 177% for Integrated Oil & Gas, with Integrated revenue up 46%, helped by oil averaging $90.67 in Q4 to date against $59.14 a year earlier [7].",
+        "Revisions have been sharply positive: Energy sector estimated Q4 earnings are up 21.9% since 30 Sep to $61.8B, the largest increase of any sector, with ExxonMobil's EPS estimate rising to $4.03 from $3.36 and Chevron's to $5.54 from $4.41 [7]. Management signals are supportive: ExxonMobil raised its dividend to $1.07 and plans $20B of 2027 buybacks, and Shell started a new $5B buyback [1][3].",
+        "Our view is more cautious on 2027. EIA's forecast of $85 Brent for 2027 and $77 by Q4 2027 implies lower upstream earnings, and refining margins that Shell put at $42/bbl against $24/bbl in Q2 are unlikely to persist [6][3]. FactSet's sector-level 2027 figures were not broken out for this sub-industry in the pages we opened."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "The market is not paying for the peak. FactSet puts the Energy sector at 12.0x forward earnings on 11 Dec 2026, the lowest of the 11 sectors, against 16.6x for the S&P 500 and its 10-year average of 19.1x [7]. The Energy Select Sector SPDR shows a forward P/E of 10.72 and a trailing 13.58 on 10 Dec [9].",
+        "Damodaran's January 2026 EV/EBITDA for the integrated group was 8.09x (8.16x for firms with positive EBITDA) and EV/EBIT 15.16x, from a four-firm US sample [17]. Those figures predate the 2026 earnings jump, so we would not read them as current.",
+        "The low multiple looks like the market treating current earnings as temporary, which is our judgment. A forward P/E near 12x on earnings that FactSet expects to be up 177% in Q4 implies investors expect profits to fall back as EIA's forecast of $85 Brent in 2027 plays out [7][6]. We could not source forward free cash flow yields for the majors."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "The sector has been a strong performer: the Energy Select Sector SPDR returned 41.85% year to date on NAV to 30 Nov 2026 and 17.36% over one year, with net assets of $39.4B at 10 Dec [9]. Concentration is high: ExxonMobil is 23.74% and Chevron 18.55% of the 21 holdings [9].",
+        "Recent momentum is flat: the FactSet report says the Energy sector's price fell 0.2% since 30 Sep even as estimated earnings rose 21.9%, and 63% of ratings on Energy stocks are Buy, the third-highest share among sectors [7]. Our read is that positioning has run ahead of the oil price outlook.",
+        "We did not find sourced short-interest, fund-flow or breadth data for the majors. Capital returns are the visible support: ExxonMobil distributed $9.4B in Q3 and plans $20B of buybacks in 2027, Shell announced $5B, and BP is expected to reset its strategy on 15 December [1][3][5]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "ExxonMobil third-quarter 2026 results (Form 8-K)",
+      "publisher": "ExxonMobil / SEC EDGAR",
+      "date": "2026-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002115436/000211543626000018/livef8k3q26991.htm"
+    },
+    {
+      "n": 2,
+      "title": "Chevron reports third quarter 2026 results",
+      "publisher": "Chevron / Oil & Gas 360",
+      "date": "2026-10-30",
+      "url": "https://www.oilandgas360.com/chevron-reports-third-quarter-2026-results/"
+    },
+    {
+      "n": 3,
+      "title": "Shell's third-quarter earnings rise on record refining margins, stronger gas results",
+      "publisher": "Oil & Gas Journal",
+      "date": "2026-10-29",
+      "url": "https://www.ogj.com/general-interest/companies/news/55415305/shells-third-quarter-earnings-rise-on-record-refining-margins-stronger-gas-results"
+    },
+    {
+      "n": 4,
+      "title": "TotalEnergies profit doubles as war boosts refining and trading",
+      "publisher": "OilPrice.com",
+      "date": "2026-10-29",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Profit-Doubles-as-War-Boosts-Refining-and-Trading.amp.html"
+    },
+    {
+      "n": 5,
+      "title": "bp third quarter 2026 results",
+      "publisher": "bp",
+      "date": "2026-10-30",
+      "url": "https://www.bp.com/press-and-publications/press-releases/third-quarter-2026-results"
+    },
+    {
+      "n": 6,
+      "title": "EIA: Brent to average $85/bbl in 2027 as global oil inventories build (December 2026 STEO)",
+      "publisher": "Oil & Gas Journal / EIA",
+      "date": "2026-12-08",
+      "url": "https://www.ogj.com/general-interest/economics-markets/news/55423792/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build"
+    },
+    {
+      "n": 7,
+      "title": "Earnings Insight, 11 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-11",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
+    },
+    {
+      "n": 8,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 9,
+      "title": "Energy Select Sector SPDR Fund (XLE)",
+      "publisher": "State Street Global Advisors",
+      "date": "2026-12-10",
+      "url": "https://www.ssga.com/us/en/intermediary/etfs/the-energy-select-sector-spdr-fund-xle"
+    },
+    {
+      "n": 10,
+      "title": "42nd OPEC and non-OPEC Ministerial Meeting",
+      "publisher": "OPEC",
+      "date": "2026-11-29",
+      "url": "https://opec.org/pr-detail/2063628-29-november-2026.html"
+    },
+    {
+      "n": 11,
+      "title": "Brent falls 1.16% on December 9 as US crude stocks rise",
+      "publisher": "The Nation Thailand",
+      "date": "2026-12-09",
+      "url": "https://www.nationthailand.com/news/world/40074465"
+    },
+    {
+      "n": 12,
+      "title": "Chevron sets 2027 capital spending budget at $18.5-19.5 billion",
+      "publisher": "Oil & Gas Journal",
+      "date": "2026-12-03",
+      "url": "https://www.ogj.com/general-interest/economics-markets/news/55422818/chevron-sets-2027-capital-spending-budget-at-185-195-billion"
+    },
+    {
+      "n": 13,
+      "title": "ExxonMobil third-quarter profit doubles as refining margins surge",
+      "publisher": "Oil & Gas Journal",
+      "date": "2026-10-30",
+      "url": "https://www.ogj.com/general-interest/companies/news/55415606/exxonmobil-third-quarter-profit-doubles-as-refining-margins-surge"
+    },
+    {
+      "n": 14,
+      "title": "IEA sees potential for looser oil, LNG markets after Hormuz crisis (World Energy Outlook 2026)",
+      "publisher": "Oil & Gas Journal / IEA",
+      "date": "2026-11-19",
+      "url": "https://www.ogj.com/general-interest/economics-markets/news/55420309/iea-sees-potential-for-looser-oil-lng-markets-after-hormuz-crisis"
+    },
+    {
+      "n": 15,
+      "title": "Return on equity by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 16,
+      "title": "Debt and capital spending by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 17,
+      "title": "EV/EBITDA multiples by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    }
+  ]
+}
