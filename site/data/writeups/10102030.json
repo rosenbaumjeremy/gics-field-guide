@@ -1,0 +1,435 @@
+{
+ "code": "10102030",
+ "added": "2026-12-14",
+ "asOf": "2026-12-04",
+ "summary": "Refiners just posted record profits because disruption to Middle East exports and Ukrainian strikes on Russian refineries left diesel scarce. Valero earned $23.90 per share adjusted [1], Marathon Petroleum $26.93 [3], Phillips 66 $14.08 [4] and HF Sinclair $11.75 [6] in Q3 2026. FactSet expects Refining & Marketing earnings up 352% in Q4 [8], while EIA sees Brent falling from $96 in 2026 to $85 in 2027 as supply recovers [9]. The group is priced as a cyclical peak, so the question is how fast margins normalise.",
+ "metrics": [
+  {
+   "label": "Valero Q3 2026 refining margin",
+   "value": "$39.24/bbl",
+   "context": "vs $13.14 a year earlier; adjusted EPS $23.90; reported 22 Oct 2026",
+   "source": 1
+  },
+  {
+   "label": "Marathon Petroleum Q3 2026 R&M margin",
+   "value": "$45.70/bbl",
+   "context": "vs $17.60; crude utilization 100%; adjusted EBITDA $11.7B; 3 Nov 2026",
+   "source": 3
+  },
+  {
+   "label": "Phillips 66 Q3 2026 realized refining margin",
+   "value": "$38.00/bbl",
+   "context": "$24.08 in Q2; utilization 98%; refining adjusted pre-tax earnings $6.06B",
+   "source": 4
+  },
+  {
+   "label": "HF Sinclair Q3 2026 adjusted refinery gross margin",
+   "value": "$54.22/bbl",
+   "context": "vs $19.16 a year earlier; 28 Oct 2026",
+   "source": 6
+  },
+  {
+   "label": "Refining & Marketing Q4 2026 expected earnings growth (S&P 500 sub-industry)",
+   "value": "+352%",
+   "context": "Revenue +39%; Energy sector +156.9%; FactSet, 4 Dec 2026",
+   "source": 8
+  },
+  {
+   "label": "US refinery utilization",
+   "value": "97.8%",
+   "context": "Week to 27 Nov 2026; runs 17.4M b/d; distillate stocks 8% below five-year average",
+   "source": 11
+  },
+  {
+   "label": "Energy sector forward P/E (S&P 500)",
+   "value": "12.0x",
+   "context": "S&P 500 at 17.5x vs 10-year average 19.1x; sector, not sub-industry; 4 Dec 2026",
+   "source": 8
+  },
+  {
+   "label": "US operable refining capacity",
+   "value": "18.2M b/cd",
+   "context": "130 refineries at 1 Jan 2026; down about 1% in a year",
+   "source": 10
+  }
+ ],
+ "watch": [
+  "Whether Brent follows EIA's path from $96 in 2026 to $85 in 2027 as Middle East output recovers and global stocks build above 1 million b/d [9].",
+  "Russian refinery repair or further Ukrainian strikes: Russian crude runs fell below 3.8M b/d and its diesel export ban runs through end-2026 [12][13].",
+  "Closing of Marathon's $4.2B sale of the St. Paul Park and Mandan refineries, expected at end-2026, and how it redeploys the proceeds [3].",
+  "Winter distillate stocks, already 8% below the five-year average, and whether deferred maintenance pushes outages into 2027 [11].",
+  "EPA's reallocation of small refinery exemptions under the 2026-27 biofuel rule, which sets what obligated refiners must buy in credits [14]."
+ ],
+ "bellwethers": [
+  "Valero Energy",
+  "Marathon Petroleum",
+  "Phillips 66",
+  "HF Sinclair",
+  "PBF Energy",
+  "Reliance Industries"
+ ],
+ "basics": {
+  "intro": "Refiners buy crude oil and turn it into gasoline, diesel, jet fuel and other products, then sell them through wholesale, pipelines, exports and branded retail stations. They earn the spread between product prices and crude cost, not the oil price itself. GICS puts oil producers in Exploration & Production, pipelines in Storage & Transportation, and the integrated majors in their own group; here sit the pure downstream refiners and fuel marketers, including their ethanol and renewable diesel arms.",
+  "products": [
+   {
+    "name": "Refining",
+    "what": "Plants that heat crude and split it into fuels, using upgrading units to turn heavy, cheap oil into higher-value diesel and gasoline.",
+    "examples": "Valero, Marathon Petroleum, PBF Energy refineries"
+   },
+   {
+    "name": "Wholesale and export",
+    "what": "Selling fuel by pipeline, barge and ship to distributors, airlines, truckers and foreign buyers; exports soak up output the US does not burn.",
+    "examples": "Gulf Coast diesel shipped to Europe and Latin America"
+   },
+   {
+    "name": "Retail and branded marketing",
+    "what": "Fuel stations and brand licensing. Margins are steadier than refining but smaller.",
+    "examples": "Phillips 66 and Marathon branded networks"
+   },
+   {
+    "name": "Renewable diesel and ethanol",
+    "what": "Fuels made from fats, oils and corn, driven by blending mandates and credits rather than crude spreads alone.",
+    "examples": "Valero's Diamond Green Diesel and ethanol plants"
+   },
+   {
+    "name": "Lubricants and specialties",
+    "what": "Base oils, lubricants and other niche products that smooth earnings.",
+    "examples": "HF Sinclair lubricants, Phillips 66 specialties"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Crack spread",
+    "meaning": "The gap between product prices and crude, named for 'cracking' crude into fuels. The 3-2-1 version assumes three barrels of crude give two of gasoline and one of diesel; it is the industry's main profit gauge."
+   },
+   {
+    "term": "Refining margin per barrel",
+    "meaning": "Revenue minus feedstock cost for each barrel processed. Companies report it differently, so compare trends, not levels."
+   },
+   {
+    "term": "Utilization",
+    "meaning": "Crude actually processed as a share of capacity. Profit rises quickly near 95% because fixed costs are spread over more barrels."
+   },
+   {
+    "term": "Complexity",
+    "meaning": "How many upgrading units a refinery has. Complex plants can run cheap heavy crude and make more diesel."
+   },
+   {
+    "term": "Turnaround",
+    "meaning": "A planned shutdown, often every few years, to inspect and repair units. It cuts output and costs cash."
+   },
+   {
+    "term": "Distillate",
+    "meaning": "Diesel and heating oil. Low stocks make diesel margins spike."
+   },
+   {
+    "term": "RIN",
+    "meaning": "A renewable identification number, a credit proving biofuel was blended. Refiners that do not blend must buy them, so their price is a cost."
+   },
+   {
+    "term": "Small refinery exemption",
+    "meaning": "Relief from biofuel obligations granted to small plants; it matters because exemptions shift the burden onto others."
+   },
+   {
+    "term": "PADD",
+    "meaning": "The five US regions used by the Energy Information Administration to track fuel supply."
+   },
+   {
+    "term": "Crude differential",
+    "meaning": "The discount of a given crude grade to benchmark prices. Wide discounts help refiners that can process cheap grades."
+   },
+   {
+    "term": "Merchant refiner",
+    "meaning": "A refiner that buys crude and sells products without producing oil of its own, so it is exposed to the spread alone."
+   }
+  ],
+  "drivers": [
+   {
+    "name": "Crack spreads",
+    "how": "Product prices rise faster than crude when fuel stocks are low or supply is cut, and the extra goes straight to profit because crude cost does not change."
+   },
+   {
+    "name": "Utilization and outages",
+    "how": "Plants running near capacity earn more per barrel; unplanned outages or turnarounds cut volume and raise repair cost."
+   },
+   {
+    "name": "Crude quality and freight",
+    "how": "Cheap, heavy or landlocked crude widens the margin for refiners built to run it."
+   },
+   {
+    "name": "Export demand",
+    "how": "Foreign shortages of diesel pull US product abroad, tightening the home market and lifting prices."
+   },
+   {
+    "name": "Biofuel rules",
+    "how": "Blending mandates set the cost of credits and the profit from renewable diesel and ethanol."
+   },
+   {
+    "name": "Capital returns",
+    "how": "In good years refiners return cash by buyback, which lifts per-share earnings and the stock price."
+   },
+   {
+    "name": "Capacity closures",
+    "how": "Shuttered plants tighten supply and support margins for those that remain."
+   }
+  ]
+ },
+ "fundamentals": {
+  "business": [
+   "Refiners earn money by processing crude into fuels and selling them, so revenue is mostly product sales and profit is the spread, as in Marathon's $45.70 per barrel refining margin in Q3 2026 [3]. Smaller streams come from renewable diesel (Valero's Diamond Green Diesel earned $353M in Q3) [2], ethanol, retail and midstream.",
+   "Customers are fuel distributors, airlines, truckers, utilities, retailers and export buyers; a large share of the product is sold into wholesale markets at prices set elsewhere [4]. Marathon, Phillips 66 and HF Sinclair also own branded retail, lubricants and pipeline operations that diversify the base [3][6].",
+   "The biggest cost is crude, which is passed through in price, so the real costs are operating expenses, energy, maintenance and compliance. Marathon reported refining operating costs of $5.60 per barrel in Q3 2026, against a margin of $45.70 [3]. Biofuel credits are a further cost for those who do not blend [14].",
+   "Pricing power is weak in normal times: product prices are set by global markets and crude cost is outside the refiner's control. Power comes from location, complexity and access to cheap crude, and shows up when supply is short, as in 2026 when HF Sinclair's adjusted margin reached $54.22 per barrel [6] .",
+   "The main assets are refineries, pipelines, terminals and cash; liabilities are debt, environmental and decommissioning obligations. Marathon held $13.6B of cash against $33.0B consolidated debt at 30 Sep 2026, most of it at its pipeline unit MPLX [3]. Phillips 66 reported net debt of $12.7B [4]. Valero booked decommissioning costs for its Benicia refinery [2].",
+   "The business is capital intensive. Marathon spent $1.44B in Q3 2026 alone [3] and Phillips 66 $680M [4], and a large part of that is sustaining capital to keep plants safe and legal. Asset-light retail and licensing parts help only at the margin."
+  ],
+  "overview": [
+   "US operable refining capacity was 18.2 million barrels per calendar day on 1 Jan 2026, across 130 refineries [10]. We could not find a single public estimate of the combined global refining and marketing market in revenue that we trust, so we size the industry by capacity and throughput rather than dollars.",
+   "The main segments are fuel production (gasoline, diesel, jet), wholesale and export, retail marketing, and renewable fuels and lubricants. Marathon's refining and marketing arm produced adjusted EBITDA of $9.9B in Q3 2026 versus $254M in its midstream segment [3], showing how dominant refining is in earnings.",
+   "Refiners sit between crude suppliers and fuel buyers. Upstream producers and importers supply crude, pipelines and tankers move it, and refiners sell onward to distributors and exporters. In 2026 the chain broke upstream: Russian crude runs fell below 3.8 million barrels a day and Europe leaned on US exports [12].",
+   "The industry has been shrinking in the US. LyondellBasell's 263,776 b/cd Houston plant closed in March 2025, Phillips 66's 138,700 b/cd Los Angeles plant in October 2025, and Valero's 145,000 b/d Benicia plant has since stopped [10]. Marathon is also selling St. Paul Park and Mandan for $4.2B [3].",
+   "Production is concentrated on the Gulf Coast, where the US makes more fuel than it uses; the West Coast is short and hard to supply by pipeline [10]. The largest single refinery is Motiva's Port Arthur at 656,000 b/cd [10]. Elsewhere, we note Russia and the Middle East as key export sources that went offline in 2026 [12][13]."
+  ],
+  "competition": [
+   "There are about 130 operable US refineries [10], but a handful of companies own most of the capacity. Marathon, Valero and ExxonMobil are the largest, and Chevron has overtaken PBF Energy as the fifth-largest [10]. Globally, many state-owned and Asian plants compete too.",
+   "Among independents, Marathon ran about 3.2 million b/d of throughput in Q3 2026 at 100% utilization [3], and Phillips 66 ran at 98% [4]. We could not find sourced market-share percentages for the group, so we do not quote any.",
+   "The US industry is moderately concentrated but not a monopoly: no single refiner controls pricing, and plants compete on regional markets. Global competition from export refineries in the Middle East, India and Asia sets the marginal price [13].",
+   "Barriers to entry are very high. A new refinery needs billions of dollars, permits and decades of payback, and the US has built almost no large new plants; capacity has declined as closures outnumber expansions [10]. Environmental rules and public opposition add to the barrier.",
+   "Economies of scale matter: bigger, more complex plants spread fixed costs and can run cheap crude. Marathon's operating cost was $5.60 per barrel on 3.2 million b/d of throughput [3]. Scale also helps buy crude and negotiate logistics.",
+   "Gasoline and diesel are commodities, so price differences come from location and logistics rather than brand. Differentiation exists in retail brands, lubricants, renewable fuels and the ability to make high-value diesel; Phillips 66 reached a record 41% distillate yield in Q3 2026 [5].",
+   "Bargaining power sits with whoever is scarce. In a normal year customers and crude suppliers set terms; in 2026 supply was short and refiners held it, with the diesel crack spread hitting a record $93.84 per barrel on 10 Aug [7]. Over time, buyers regain power as supply recovers."
+  ],
+  "drivers": [
+   "Revenue growth follows fuel demand and, mainly, prices. Product prices follow crude and the supply situation: EIA expects Brent to average $96 in 2026 and $85 in 2027, with global liquid fuels demand falling 2.3 million b/d in 2026 before growing 1.9 million b/d in 2027 [9].",
+   "Operating margins are set by the crack spread, utilization and crude discounts. In Q3 2026 the 3-2-1 crack averaged more than 150% above a year earlier [1], and Marathon ran at 100% utilization [3]. When spreads normalise, margins fall much faster than revenue.",
+   "Key costs are crude, natural gas and electricity for process energy, labour, maintenance turnarounds and credits under the biofuel mandate. Marathon guided to $230M of turnaround costs and $5.60 per barrel of operating cost for Q4 2026 [3]. The 2026-27 rule sets renewable fuel volumes at 26.81 and 27.02 billion RINs [14].",
+   "Interest rates matter less for operations than for financing capital projects and the valuation of long-lived assets. Phillips 66 cut net debt by $3.8B to $12.7B in Q3 [4], which means the sector is not rate-sensitive at present. We did not find a sourced sensitivity estimate.",
+   "GDP growth and employment lift diesel and jet use, while high prices curb demand: EIA forecasts retail gasoline at $3.84 a gallon in 2026 and $3.52 in 2027 [9]. Inflation helps nominal margins but also raises costs; crude price spikes can compress margins when product prices lag.",
+   "The group is cyclical, with an unusually sharp swing: Valero's refining margin went from $13.14 per barrel a year earlier to $39.24 [1]. Demand for fuel is defensive, but profit depends on supply shocks and is not secular growth."
+  ],
+  "financials": [
+   "Earnings are volatile rather than steadily growing. Valero's refining operating income rose from $1.61B to $8.78B between Q3 2025 and Q3 2026 [2], and FactSet expects sub-industry earnings up 352% in Q4 2026 [8]. Such growth reflects the cycle, not a trend.",
+   "Margins are thin in normal years and spike in shortages. Damodaran's January 2026 dataset has no refining category; its nearest, Oil/Gas Distribution (23 firms), shows a gross margin of 43.37% and net margin of 13.35% [15], which we think is dominated by pipelines and so overstates refiners' typical margins.",
+   "Returns follow the same cycle. Damodaran's Oil/Gas Distribution group had an ROE of 18.03% in January 2026 [17]; we could not find an ROIC for refiners in that data, so we do not estimate one. In 2026 returns are far higher: Marathon earned $7.5B adjusted in a single quarter [3].",
+   "Leverage is moderate and falling. Damodaran's Oil/Gas Distribution has debt to EBITDA of 4.97 and book debt to capital of 62.67% [18], again a midstream-heavy proxy. Marathon's consolidated debt was $33.0B but only $6.4B sat at the parent [3]; Phillips 66's net debt was $12.7B [4].",
+   "Free cash flow is strong in upcycles. Valero generated $6.93B of operating cash flow in Q3 2026 [2] and Phillips 66 $7.28B [4]. The companies returned $2.8B (Phillips 66) [4], $3.3B (Marathon) [3] and $572M (HF Sinclair) [6] in the quarter.",
+   "Capex is substantial but stable. Marathon guided 2026 spending of $1.5B excluding MPLX, about 65% value-enhancing and 35% sustaining [3]; Phillips 66 spent $680M in Q3 [4]. Sustaining spending is the part that cannot be cut.",
+   "Multiples compress at peak earnings. Damodaran's Oil/Gas Distribution forward P/E was 42.52 and trailing 23.72 in January 2026 [16], distorted by that group's earnings. For the energy sector FactSet shows 12.0x forward earnings against 17.5x for the S&P 500 [8]; refining-only multiples were not available to us."
+  ],
+  "risks": [
+   "Regulation cuts both ways: EPA's 2026-27 rule raised renewable fuel volumes to 26.81 and 27.02 billion RINs and reallocated 70% of 2023-25 small refinery exemptions [14]. Refiners without blending capacity face higher credit costs. California-style closure pressure also shows in the Benicia and Los Angeles shutdowns [10].",
+   "AI is not a core threat; the larger technology risk is electrification and efficiency eroding gasoline demand over time. We did not find a sourced projection for refiners' gasoline demand loss, so we describe it as a long-run risk rather than a near-term one. Automation helps plant operating costs.",
+   "Demographics matter little for fuel demand over five years. EIA expects global liquid fuels demand to fall 2.3 million b/d in 2026 and rise 1.9 million b/d in 2027, which is a price effect and recovery rather than a demographic trend [9].",
+   "Consumers respond to price: US gasoline averaged above $4 a gallon at end-March 2026, the first time in over three years [7], and EIA expects $3.52 in 2027 [9]. Remote work, efficient cars and electric vehicles reduce use slowly.",
+   "New competitors come mainly from export refineries abroad and from biofuel makers. Renewable diesel and ethanol, such as Valero's, are a growing business with a $353M Q3 profit [2], but depend on policy support [14].",
+   "Geopolitics is the dominant risk in 2026: Ukraine has carried out at least 100 strikes on Russian refineries since August 2025 [12], Russia has banned diesel exports through end-2026 [13], and Middle East exports are constrained. Reversal of these would remove the margin windfall.",
+   "Substitutes are electricity, natural gas, biofuels and, for aviation, sustainable fuel. Substitution is slow, so the nearer risk is a fast price swing. Refiners also depend on crude supply: Hormuz-related disruptions tighten feedstock [13]."
+  ],
+  "horizon": {
+   "opportunities": [
+    "Elevated margins could persist if Russian and Middle East supply recovers slowly, with Russian diesel exports banned through end-2026 [13].",
+    "Cash returns are large: Marathon added a $5B repurchase authorization and raised its dividend 10% [3], and Phillips 66's board lifted its authorization by $10B in July [7].",
+    "Capacity closures in the US, including Houston, Los Angeles and Benicia, tighten supply for the plants that remain [10].",
+    "Projects such as Phillips 66's Coastal Bend expansion, ramping to 350,000 b/d in early 2027, add volume [4]."
+   ],
+   "threats": [
+    "EIA expects Brent to fall to $85 in 2027 and global stocks to build, which would narrow cracks [9].",
+    "Distillate shortages could ease as Russian refineries are repaired and Middle East exports resume [12][13].",
+    "Biofuel credit costs and regulatory changes can raise operating expenses [14].",
+    "Closures and sales reduce scale for those exposed to the West Coast and Midwest [3][10]."
+   ],
+   "assessment": "Our read is that the next three to five years return refiners toward mid-cycle: the 2026 windfall came from a supply shock that EIA expects to unwind as Middle East production recovers and stocks rebuild [9]. Even so, the structural story is supportive: US capacity is shrinking [10], new plants are almost impossible to build, and companies have used the windfall to cut debt and return cash [3][4]. The principal uncertainty is timing. If Russian refining stays impaired and distillate stocks stay low [11][13], margins can remain elevated into 2027; if peace and repairs come sooner, earnings could fall faster than the market expects, since FactSet's 352% growth estimate [8] reflects the peak."
+  }
+ },
+ "sections": [
+  {
+   "id": "macro",
+   "paragraphs": [
+    "Refiners are at a cyclical peak driven by supply, not by a strong economy. EIA expects Brent to average $96 a barrel in 2026 and $85 in 2027, with global oil stocks building by more than 1 million b/d in Q4 2026 as Middle East production recovers [9]. It forecasts global liquid fuels demand falling 2.3 million b/d in 2026 and rising 1.9 million b/d in 2027 [9].",
+    "The effect on refiners has been the opposite of a demand slump: when product supply is cut faster than crude, margins widen. The 3-2-1 crack spread averaged more than 150% above a year earlier in July-September [1], and US retail gasoline passed $4 a gallon at the end of March, the first time in over three years [7]. EIA sees gasoline averaging $3.84 in 2026 and $3.52 in 2027 [9]. We did not find a sourced interest-rate or currency view specific to refiners, and we think rates matter little to near-term earnings."
+   ]
+  },
+  {
+   "id": "demand",
+   "paragraphs": [
+    "Demand for fuel is large and mature. US operable refining capacity was 18.2 million barrels per calendar day at 1 Jan 2026, 1% lower than a year before [10], and weekly data show refineries running at 97.8% of capacity and processing 17.4 million b/d in the week to 27 Nov 2026 [11]. We could not find a sourced global market-size figure in dollars for refining and marketing.",
+    "Structural demand is flat to slowly declining in gasoline, with growth in diesel, jet and petrochemical feedstocks. EIA's forecast of a 2.3 million b/d fall in 2026 global liquid fuels demand followed by 1.9 million b/d growth in 2027 shows how elastic demand is to price and supply shocks [9]. In the US, closures have pulled capacity down faster than demand [10].",
+    "Export demand has become a key support: European buyers barred from Russian product relied on US exports in July 2026 [12]. Biofuel mandates add a policy-driven niche [14]."
+   ]
+  },
+  {
+   "id": "structure",
+   "paragraphs": [
+    "Rivalry is intense in a commodity market but disciplined by capacity limits. Marathon, Valero and ExxonMobil are the largest US refiners, with Chevron now fifth ahead of PBF Energy [10]. Marathon ran 3.2 million b/d of throughput in Q3 2026 [3]. We could not source market-share percentages.",
+    "Barriers to entry are very high because a new refinery needs billions of dollars and permits, and US capacity has shrunk as Houston, Los Angeles and Benicia closed [10]. The threat of new entrants is therefore low, but the threat of substitutes (electric vehicles, biofuels) is slow-moving. Buyer power is modest for distributors who can switch suppliers, but export buyers abroad paid up in 2026, with diesel cracks at a record $93.84 per barrel on 10 Aug [7]. Supplier power sits with crude producers and shipping. Moats come from scale, complexity, logistics and access to discounted crude; Phillips 66 reached a record 41% distillate yield [5]."
+   ]
+  },
+  {
+   "id": "environment",
+   "paragraphs": [
+    "Policy is a swing factor. EPA's final 2026-27 renewable fuel rule, announced 27 March 2026, raised total volumes to 26.81 billion RINs in 2026 and 27.02 billion in 2027 and reallocated 70% of small refinery exemptions granted for 2023-2025 [14]. Obligated refiners must buy credits or blend, so the rule raises costs for merchant refiners and supports renewable diesel and ethanol, in which Valero earned $353M of renewable diesel profit in Q3 [2].",
+    "Geopolitics matters more. Ukraine has carried out at least 100 strikes on Russian refineries since August 2025, and Russian crude runs reportedly fell below 3.8 million b/d, down about 1.6 million b/d from a year earlier [12]. Russia banned diesel exports through the end of 2026 and restricted gasoline and jet exports [13]. Environmental pressure shows in West Coast closures: Phillips 66's Los Angeles plant (138,700 b/cd) and Valero's Benicia (145,000 b/d) [10]. Technological disruption from electrification is a slow, long-term risk; we did not find a sourced estimate."
+   ]
+  },
+  {
+   "id": "economics",
+   "paragraphs": [
+    "Refining economics are dominated by operating leverage. Valero's refining margin rose to $39.24 a barrel from $13.14 and its refining operating income to $8.78B from $1.61B in Q3 2026 [2], while Marathon's refining operating cost was $5.60 per barrel [3]. Because crude is passed through, nearly all of the extra margin dropped to profit.",
+    "Phillips 66 realized $38.00 per barrel in refining (up from $24.08 in Q2) with 98% utilization [4], and HF Sinclair's adjusted refinery gross margin hit $54.22 [6]. Cash generation followed: operating cash flow was $6.93B at Valero [2] and $7.28B at Phillips 66 [4].",
+    "Capital intensity is high; Marathon guided 2026 spending of $1.5B, 35% of it sustaining [3]. We did not find a sourced industry-wide ROIC. Damodaran's closest category, Oil/Gas Distribution, shows an ROE of 18.03% and a net margin of 13.35% as of January 2026, before the shock, and likely reflects pipelines more than refiners [15][17]."
+   ]
+  },
+  {
+   "id": "earnings",
+   "paragraphs": [
+    "Consensus has moved sharply up. FactSet reports that, between 30 Sep and 4 Dec 2026, the Q4 EPS estimate for Valero rose to $19.14 from $13.37, Marathon to $21.10 from $15.76 and Phillips 66 to $10.75 from $8.16 [8]. It expects Refining & Marketing earnings up 352% in Q4 2026 on 39% revenue growth, within an Energy sector at 156.9% [8].",
+    "Management tone is cautiously optimistic. In Q2, Marathon said product margins had eased from the peak, and Valero expected jet margins to strengthen [7]. For Q4 Marathon guided to 2,830 thousand b/d of crude refined and $230M of turnaround costs [3]. Phillips 66 expects Coastal Bend to start in Q4 2026 and reach 350,000 b/d in early 2027 [4].",
+    "Our view differs from the street on duration, not direction. The 352% growth rate reflects a very low base and peak spreads, and EIA expects Brent to fall in 2027 [9]. We think estimates for 2027 are at risk if distillate stocks rebuild; the weekly data still show stocks 8% below the five-year average [11]. We did not find sourced sub-industry estimates for 2027."
+   ]
+  },
+  {
+   "id": "valuation",
+   "paragraphs": [
+    "Valuation looks low only because earnings are at a peak. FactSet puts the Energy sector at 12.0x forward earnings, the lowest of the eleven sectors, against 17.5x for the S&P 500 and a 10-year average of 19.1x [8]. That is a sector figure, not the refining sub-industry; we did not find a public forward P/E for refiners alone.",
+    "Damodaran's January 2026 data had Oil/Gas Distribution at a trailing P/E of 23.72 and a forward P/E of 42.52, and it has no refining category [16]. Those numbers predate the 2026 spike and describe a different mix of companies, so we do not read them across.",
+    "On cash returns, TD Cowen estimated that Marathon and Valero would repurchase about 20% of their market value between Q3 2026 and the end of 2027 [7], and Marathon added $5B to its authorization [3]. The point is that the market is paying for current cash flow, so the implied growth question is how long margins last; our read is that low multiples reflect investors discounting a margin fall, as EIA's lower 2027 Brent path suggests [9]. We did not find a free cash flow yield we could verify."
+   ]
+  },
+  {
+   "id": "positioning",
+   "paragraphs": [
+    "Momentum has been strong. As of Reuters' August 2026 report, Marathon shares were up about 110% year to date, Valero up more than 98% and Phillips 66 up about 75%, against 36% for the S&P 500 energy sector [7]. FactSet notes the Energy sector price rose 1.4% between 30 Sep and 4 Dec while its earnings estimates rose 24.2% [8], which suggests the market has not chased the upgrades.",
+    "Capital returns are a visible form of flow: Phillips 66 repurchased $2.27B of stock in Q3 [4], HF Sinclair $479M [6] and Marathon returned $3.3B [3]. Combined Q2 shareholder returns by Marathon, Phillips 66 and Valero were $6.3B, against $2.6B a year earlier [7].",
+    "We did not find sourced current data on ETF flows, short interest or breadth for refiners, so we do not describe them. Our read is that positioning is crowded into a small group of large names and that sentiment depends on diesel stock data, which are tight [11]."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "Valero kicks off refiner results with record quarterly profit on higher margins (Reuters)",
+   "publisher": "BOE Report",
+   "date": "2026-10-22",
+   "url": "https://boereport.com/2026/10/22/valero-kicks-off-refiner-results-with-record-quarterly-profit-on-higher-margins/amp/"
+  },
+  {
+   "n": 2,
+   "title": "Valero Q3 2026: Crack Spreads Triple, Beating Expectations",
+   "publisher": "247Wall.St",
+   "date": "2026-10-22",
+   "url": "https://247wallst.com/cards/valero-energy-q3-2026-earnings-vlo-01m5hs2e7dnht5h4w2ey4hf68p"
+  },
+  {
+   "n": 3,
+   "title": "Marathon Petroleum Corp. Reports Third-Quarter 2026 Results (Form 8-K)",
+   "publisher": "SEC / Marathon Petroleum",
+   "date": "2026-11-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001510295/000151029526000069/mpcq32026earningsrelease.htm"
+  },
+  {
+   "n": 4,
+   "title": "Phillips 66 Reports Third-Quarter Results, Delivers 98% Refining Utilization",
+   "publisher": "Phillips 66 via Investing News",
+   "date": "2026-10-28",
+   "url": "https://investingnews.com/phillips-66-reports-third-quarter-results-delivers-98-refining-utilization-and-strong-midstream-volumes/"
+  },
+  {
+   "n": 5,
+   "title": "Phillips 66 Posts Record $5.6 Billion Profit as Refining Margins Soar",
+   "publisher": "OilPrice.com",
+   "date": "2026-10-28",
+   "url": "https://oilprice.com/Company-News/Phillips-66-Posts-Record-56-Billion-Profit-as-Refining-Margins-Soar.html"
+  },
+  {
+   "n": 6,
+   "title": "HF Sinclair Reports 2026 Third Quarter Results",
+   "publisher": "HF Sinclair via Finviz",
+   "date": "2026-10-28",
+   "url": "https://finviz.com/news/409772/hf-sinclair-reports-2026-third-quarter-results-and-announces-regular-cash-dividend"
+  },
+  {
+   "n": 7,
+   "title": "Top US refiners see profits soar, step up investor rewards (Reuters)",
+   "publisher": "Zawya",
+   "date": "2026-08",
+   "url": "https://www.zawya.com/en/insights/corporate-earnings/top-us-refiners-see-profits-soar-step-up-investor-rewards-429803"
+  },
+  {
+   "n": 8,
+   "title": "Earnings Insight",
+   "publisher": "FactSet",
+   "date": "2026-12-04",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+  },
+  {
+   "n": 9,
+   "title": "Short-Term Energy Outlook, December 2026",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "2026-12-08",
+   "url": "https://www.eia.gov/outlooks/steo/"
+  },
+  {
+   "n": 10,
+   "title": "US refining capacity decreased during 2025",
+   "publisher": "U.S. Energy Information Administration, Today in Energy",
+   "date": "2026-06-29",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67807"
+  },
+  {
+   "n": 11,
+   "title": "U.S. Refineries Ran at 97.8% of Capacity in the Last Week of November",
+   "publisher": "Webull (EIA Weekly Petroleum Status Report, 2 Dec 2026)",
+   "date": "2026-12-02",
+   "url": "https://www.webull.com/news/16029775415043072"
+  },
+  {
+   "n": 12,
+   "title": "Falling Russian diesel exports tighten global distillate markets",
+   "publisher": "Oil & Gas Journal",
+   "date": "2026-07-17",
+   "url": "https://www.ogj.com/general-interest/economics-markets/news/55391756/falling-russian-diesel-exports-tighten-global-distillate-markets"
+  },
+  {
+   "n": 13,
+   "title": "The global diesel crunch: Russia's refinery crisis meets Middle East turmoil",
+   "publisher": "Hellenic Shipping News",
+   "date": "2026-08-19",
+   "url": "https://www.hellenicshippingnews.com/the-global-diesel-crunch-russias-refinery-crisis-meets-middle-east-turmoil/"
+  },
+  {
+   "n": 14,
+   "title": "Final Renewable Fuel Standards for 2026 and 2027",
+   "publisher": "U.S. Environmental Protection Agency",
+   "date": "2026-03-27",
+   "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027"
+  },
+  {
+   "n": 15,
+   "title": "Margins by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+  },
+  {
+   "n": 16,
+   "title": "PE Ratios by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+  },
+  {
+   "n": 17,
+   "title": "Return on Equity by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+  },
+  {
+   "n": 18,
+   "title": "Debt Fundamentals by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+  }
+ ]
+}

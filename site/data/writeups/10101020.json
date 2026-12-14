@@ -1,0 +1,414 @@
+{
+  "code": "10101020",
+  "added": "2026-12-14",
+  "asOf": "2026-12-08",
+  "summary": "Oilfield services is the one corner of Energy that has not shared in the oil-price windfall. FactSet expects the sub-industry to be the only one in the sector with falling Q4 2026 earnings, down 8% on revenue up 5% [5]. SLB earned a 16.7% segment margin on $9.4B of revenue [1], while Halliburton's North America sales fell 5% on weak US frac demand [2]. Growth is shifting to international and offshore work: Halliburton guides to mid-single-digit growth and a roughly 15% margin in 2027 [2]. The US rig count is 11% above a year ago at 607 [7], but producers' budgets are rising only modestly [9].",
+  "metrics": [
+    {
+      "label": "Q4 2026 earnings growth (sub-industry, S&P 500)",
+      "value": "-8%",
+      "context": "Only Energy sub-industry expected to decline; revenue +5%; FactSet, 4 Dec 2026",
+      "source": 5
+    },
+    {
+      "label": "SLB Q3 2026 revenue",
+      "value": "$9.45B",
+      "context": "+5% sequential, +6% year on year; pretax segment margin 16.7% vs 18.2% a year earlier; free cash flow $828M",
+      "source": 1
+    },
+    {
+      "label": "Baker Hughes OFSE EBITDA margin",
+      "value": "18.1%",
+      "context": "Q3 2026; oilfield services and equipment segment revenue $3.66B",
+      "source": 3
+    },
+    {
+      "label": "Halliburton 2027 guidance",
+      "value": "~15% margin",
+      "context": "Mid-single-digit revenue growth, assuming flat North America and no US frac recovery; issued 20 Oct 2026",
+      "source": 2
+    },
+    {
+      "label": "US rig count",
+      "value": "607",
+      "context": "Week to 4 Dec 2026; 58 rigs (11%) above a year earlier; oil 470, gas 127",
+      "source": 7
+    },
+    {
+      "label": "Energy sector forward P/E (S&P 500)",
+      "value": "12.0x",
+      "context": "Lowest of 11 sectors; S&P 500 at 17.5x vs 10-year average 19.1x; 4 Dec 2026; sector, not sub-industry",
+      "source": 5
+    },
+    {
+      "label": "Oilfield Svcs/Equip. EV/EBITDA (US)",
+      "value": "8.63x",
+      "context": "97 firms, January 2026; total US market 19.73x",
+      "source": 12
+    },
+    {
+      "label": "Oilfield Svcs/Equip. ROIC (US)",
+      "value": "12.26%",
+      "context": "97 firms, January 2026; after-tax operating margin 4.39%",
+      "source": 11
+    }
+  ],
+  "watch": [
+    "Halliburton's 2027 plan assumes no recovery in North American hydraulic fracturing, so any frac rebound would be upside to its guidance [2].",
+    "NOV expects Middle East activity to moderate in Q4 as some customers adjust drilling programs, and SLB's outlook assumes no escalation of the Iran conflict [4][15].",
+    "EIA expects global oil stocks to build by more than 1 million barrels a day in Q4 2026 and Brent to ease from $96 in 2026 to $85 in 2027, which could temper customer budgets [6].",
+    "The Dallas Fed's Q4 survey is due 16 December; the Q3 edition showed service firms reporting pricing pressure from operators and slowing price gains [8].",
+    "Baker Hughes has raised its full-year order guidance for industrial and energy technology to $50 billion plus, showing how much growth now sits outside classic oilfield work [3]."
+  ],
+  "bellwethers": [
+    "SLB",
+    "Baker Hughes",
+    "Halliburton",
+    "NOV",
+    "Weatherford",
+    "TechnipFMC"
+  ],
+  "basics": {
+    "intro": "These companies sell the equipment, labour and know-how that producers need to find, drill, complete and maintain oil and gas wells. Customers are national oil companies, the big integrated majors and independent producers, who rent crews and buy hardware rather than doing the work themselves. Revenue comes from day rates, per-job fees, equipment sales and long-term service contracts. GICS puts here the equipment makers and service providers; the rig owners who rent drilling rigs sit in Oil & Gas Drilling, and pipelines and tankers are in Storage & Transportation.",
+    "products": [
+      {
+        "name": "Well construction",
+        "what": "Drilling fluids, drill bits, directional drilling and casing services that create the hole safely and accurately.",
+        "examples": "SLB and Halliburton drilling services, Baker Hughes drill bits"
+      },
+      {
+        "name": "Completion and stimulation",
+        "what": "Work that turns a drilled hole into a producing well, including hydraulic fracturing (pumping fluid and sand at high pressure to crack shale rock) and installing production hardware.",
+        "examples": "Halliburton pressure pumping, ProFrac, Liberty Energy"
+      },
+      {
+        "name": "Reservoir and evaluation",
+        "what": "Measuring what the rock contains using wireline logging, seismic data and well testing, so producers can decide where and how to develop a field.",
+        "examples": "SLB reservoir performance, Halliburton evaluation services"
+      },
+      {
+        "name": "Subsea and production systems",
+        "what": "Wellheads, trees, manifolds and control systems that sit on the seabed or at the surface and bring oil and gas out of the ground.",
+        "examples": "SLB OneSubsea, TechnipFMC, Baker Hughes subsea"
+      },
+      {
+        "name": "Drilling and rig equipment",
+        "what": "Rigs, top drives, pumps and other capital equipment sold to drilling contractors and offshore developers.",
+        "examples": "NOV rig technologies and mooring systems"
+      },
+      {
+        "name": "Production chemicals and artificial lift",
+        "what": "Chemicals and pumps that keep mature wells flowing; steadier work because wells need it for years.",
+        "examples": "ChampionX, now part of SLB"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Rig count",
+        "meaning": "The number of drilling rigs actively working, published weekly by Baker Hughes. It is the market's quickest read on drilling demand."
+      },
+      {
+        "term": "Pressure pumping",
+        "meaning": "The fleets that perform hydraulic fracturing. It is the most commoditised and most volatile line, because fleets are interchangeable and can be idled."
+      },
+      {
+        "term": "Frac fleet",
+        "meaning": "A set of high-powered pumps, sand handling and control equipment that fractures a well. Oversupply of fleets pushes prices down."
+      },
+      {
+        "term": "Day rate",
+        "meaning": "The daily price for hiring a rig and crew. It rises quickly when rigs are scarce and falls quickly when they are not."
+      },
+      {
+        "term": "International vs North America",
+        "meaning": "North American work is short-cycle and follows oil prices within months; international and offshore contracts run for years, so earnings are steadier."
+      },
+      {
+        "term": "Backlog",
+        "meaning": "Signed but not yet delivered orders, mainly for equipment and subsea systems. It shows future revenue."
+      },
+      {
+        "term": "Book-to-bill",
+        "meaning": "New orders divided by revenue delivered. Above 100% means backlog is growing."
+      },
+      {
+        "term": "Short-cycle and long-cycle",
+        "meaning": "Short-cycle spending, such as shale wells, reacts to price within months. Long-cycle spending, such as deepwater projects, is decided over years."
+      },
+      {
+        "term": "Utilisation",
+        "meaning": "The share of equipment actually working. Margins rise sharply once utilisation passes the level where firms can raise prices."
+      },
+      {
+        "term": "Capital discipline",
+        "meaning": "Producers limiting spending and returning cash to shareholders instead of drilling more. It caps service demand even when oil prices are high."
+      },
+      {
+        "term": "Technology differentiation",
+        "meaning": "Services with proprietary tools, such as directional drilling or digital software, earn higher margins than commodity labour and equipment."
+      },
+      {
+        "term": "Integrated contract",
+        "meaning": "A single contract in which one provider supplies many services for a field, which can reduce a customer's costs and lock in the provider."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Customer capital spending",
+        "how": "Producer budgets are set against expected oil and gas prices. When budgets rise, rigs and crews are hired; when they fall, service revenue drops faster than oil prices."
+      },
+      {
+        "name": "Pricing and utilisation",
+        "how": "Tight capacity lets providers raise prices, which flows straight to margins. Surplus equipment, especially frac fleets, does the opposite."
+      },
+      {
+        "name": "Geographic mix",
+        "how": "International and offshore work tends to carry longer contracts and steadier margins than US land, so a shift toward it changes the quality of earnings."
+      },
+      {
+        "name": "Input costs",
+        "how": "Labour, steel, sand, diesel and equipment components set costs, and contracts often lag cost increases."
+      },
+      {
+        "name": "Technology and new markets",
+        "how": "Digital tools, chemicals and power equipment for data centres can add revenue that does not track drilling activity."
+      },
+      {
+        "name": "Geopolitics",
+        "how": "Conflict can lift prices but also interrupt work in the Middle East and other regions where contractors operate."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes from services priced per job or per day, and from equipment sales. SLB reported $35.7B of 2025 revenue across Digital, Reservoir Performance, Well Construction, Production Systems and other divisions [14]. Halliburton splits its work into Completion and Production ($3.1B in Q3 2026) and Drilling and Evaluation ($2.6B) [2]. NOV reports equipment and products-and-services lines [4].",
+      "Customers are national oil companies, large integrated oil companies and independent operators. SLB says no single customer exceeded 10% of its revenue in 2025, 2024 or 2023, which shows how spread out the buyer base is for the largest provider [14]. Smaller US pressure-pumping firms depend far more heavily on a few shale operators.",
+      "The main costs are labour, equipment maintenance and depreciation, and materials such as sand, chemicals and steel. The Dallas Fed's service firms cite diesel costs and difficulty finding dependable workers as pressures, and one said service rates must rise to justify equipment upgrades [8]. Research and development is also significant for the technology leaders.",
+      "Pricing power depends on differentiation and tight capacity. Surveyed service firms reported prices received at an index of 16.3 in Q3 2026, down from 24.5 in Q2, so prices are still rising but more slowly, while firms reported operator pressure on pricing [8]. Technology-rich services and subsea systems command more than commodity pumping.",
+      "Major assets are fleets, tools, manufacturing plants and, for the leaders, exploration data libraries; liabilities are mainly debt and trade payables. SLB's net debt was $9.2B at 30 Sep 2026, up from $7.4B at the end of 2025, which we read as reflecting buybacks and investment [1]. Damodaran's sector data shows market debt to capital of 26.5% [13].",
+      "It is mixed. SLB spent $1.69B on capital expenditure in 2025 [14] and guides to about $2.5B of total capital investment in 2026 [1], so the leaders are moderately capital intensive. Pressure pumping and drilling services are much more asset-heavy than software, chemicals or engineered products."
+    ],
+    "overview": [
+      "We could not find a single sourced estimate of global market size on the pages we opened, so we use company revenue instead. SLB alone generated $35.7B in 2025, down 2% year on year, as upstream spending fell [14]. Growth depends on customer budgets rather than population or income.",
+      "The main segments are well construction, completions and stimulation, reservoir evaluation, production systems and artificial lift, and drilling and offshore equipment. Halliburton, for example, reports Drilling and Evaluation at $2.6B and Completion and Production at $3.1B for Q3 2026 [2], while NOV's equipment arm had $1.22B of revenue in the same quarter [4].",
+      "The industry sits between producers (customers) and its own suppliers of steel, chemicals, sand, electronics and engineered parts. Producers decide where to spend; service companies turn that into wells, then equipment makers supply the hardware. In the value chain we place it downstream of exploration budgets and upstream of production volumes.",
+      "The business has moved from selling labour hours toward integrated technology. SLB acquired ChampionX in 2025, adding about $1.5B of revenue to its 2025 results [14], and its Data Center Solutions revenue grew 121% in 2025 [14]. Baker Hughes' growth is now led by industrial and energy technology orders rather than oilfield work [3].",
+      "Activity is global but heavily concentrated. In Q3 2026 SLB earned $6.99B internationally against $2.40B in North America [1]. For Halliburton, international was $3.5B against $2.2B in North America [2]. The US rig count was 607 in the week to 4 December [7]; the Middle East, Latin America and the North Sea anchor the international work [1]."
+    ],
+    "competition": [
+      "There are a few very large global players and many specialists. SLB, Halliburton and Baker Hughes are the three largest, with NOV, Weatherford, TechnipFMC and many regional providers behind them; Damodaran's US dataset counts 97 listed firms in oilfield services and equipment [10]. We could not open a source that gives market shares.",
+      "By revenue, SLB leads: $9.45B in Q3 2026 against about $5.7B for Halliburton [1][2] and $3.66B for Baker Hughes' oilfield services and equipment segment [3]. These are different scope, since Baker Hughes also sells large industrial equipment and its total revenue was $8.0B [3].",
+      "The industry is concentrated at the top in technology-intensive work (drilling tools, subsea, evaluation) and fragmented in commoditised work such as pressure pumping and land services. SLB's own filing says it has numerous competitors, both large and small [14].",
+      "Barriers to entry are mixed. Basic services need modest capital, but the leaders' advantages are technology portfolios, global logistics, customer relationships and the ability to execute large international projects. SLB says its intellectual property portfolio is material to its business [14].",
+      "Economies of scale matter in procurement, research, global supply chains and data. SLB's 2025 free cash flow of $4.1B [14] funds research and acquisitions that smaller firms cannot match. In local fleet-based work, scale matters less.",
+      "The industry is differentiated at the high end and commoditised at the low end. SLB says competition rests on technological innovation, quality of service and price [14]. Frac fleets are close to interchangeable, whereas digital, subsea and completion tools are proprietary.",
+      "Customers hold the bargaining power in weak markets. National oil companies and majors run tenders, and Dallas Fed respondents reported continued pricing pressure from operators [8]. Suppliers have power only for scarce skills, specialised tools or tight capacity; steel and component suppliers have less sway."
+    ],
+    "drivers": [
+      "Revenue growth follows producers' capital spending, which follows expected oil and gas prices and cash flow. The Dallas Fed found 22% of surveyed E&P firms plan to raise 2027 capex, 73% expect it level and 5% expect a cut [9]. Rig counts give a weekly read: 607 US rigs on 4 December, 11% above a year earlier [7].",
+      "Operating margins depend on pricing, utilisation and mix. SLB's segment margin was 16.7% in Q3 2026 and Baker Hughes' oilfield segment's EBITDA margin was 18.1% [1][3], while Halliburton guides to around 15% for 2027 [2]. Damodaran's broader sector shows a much lower 4.98% pre-tax operating margin in January 2026 [10].",
+      "Key cost variables are labour, equipment maintenance, fuel, sand, chemicals and steel. Dallas Fed service firms reported an input cost index of 60.4 in Q3 2026, easing from 64.4 in Q2, and cited diesel and labour shortages [8]. Tariffs matter too: NOV reported about $5M of tariff refunds in its Q3 adjusted EBITDA [4].",
+      "Interest-rate sensitivity is indirect. Rates affect customers' financing and the discount rate on long-cycle projects, and affect the service firms' own debt, which Damodaran puts at 2.75 times EBITDA with interest coverage of 4.09 for the sector [13]. We did not find a source quantifying a direct rate effect, so this is our judgment.",
+      "Oil price is the dominant macro variable, with GDP growth acting through oil demand. EIA forecasts Brent at $96 in 2026 and $85 in 2027 [6]. Yet the sub-industry is lagging: FactSet expects Q4 2026 earnings to fall 8% although the Energy sector overall is expected to grow 156.9% [5].",
+      "It is cyclical, with a lag. Service revenue and margins swing more than oil prices, and short-cycle US land work reacts first. Long-cycle international and offshore work, plus production services and technology, are steadier. SLB's 2025 revenue fell 2% while upstream spending fell [14], showing how closely it follows customer budgets."
+    ],
+    "financials": [
+      "Growth is uneven. SLB revenue rose 6% year on year in Q3 2026 including ChampionX, but fell 2% for full-year 2025 [1][14]. Halliburton's Q3 revenue was flat sequentially at $5.7B [2]. FactSet expects sub-industry Q4 2026 revenue up 5% and earnings down 8% [5].",
+      "Margins are modest versus the rest of Energy. Damodaran's January 2026 data for 97 US oilfield services and equipment firms gives a gross margin of 11.09%, a pre-tax operating margin of 4.98% and EBITDA margin of 7.76% [10]. The leaders do better: SLB's Q3 2026 adjusted EBITDA margin was 21.9% [1].",
+      "Damodaran puts the sector's ROIC at 12.26% with an after-tax operating margin of 4.39% [11]. SLB's pretax segment margin has slipped from 18.2% to 16.7% over the past year [1], so returns for the leaders are cooling even as the group recovers from the trough.",
+      "Leverage is moderate. Damodaran shows book debt to capital of 40.92%, market debt to capital of 26.53%, debt to EBITDA of 2.75 and interest coverage of 4.09 [13]. SLB's net debt rose to $9.25B at 30 September 2026 [1].",
+      "Free cash flow is solid for the leaders. SLB generated $4.1B of free cash flow in 2025 and returned $4.0B to shareholders [14]; in Q3 2026 it produced $828M of free cash flow and repurchased $656M of shares [1]. Baker Hughes had $769M of Q3 free cash flow [3].",
+      "Capital needs differ by business. SLB's capital expenditure was $1.69B in 2025 [14], and it expects about $2.5B of total capital investment in 2026 [1]. Pressure pumpers need continual fleet replacement; engineered-products and digital lines need less.",
+      "Valuation is low versus the market. Damodaran shows EV/EBITDA of 8.63 for positive-EBITDA oilfield services firms against 19.73 for the whole US market, and EV/EBIT of 14.90 [12]. The Energy sector as a whole traded at 12.0 times forward earnings on 4 December [5]."
+    ],
+    "risks": [
+      "Regulation and sanctions matter. SLB halted shipments into Russia in 2023 and still disclosed that Russia represented about 4% of 2025 revenue; it also lists tariff changes and sanctions among risks [14]. Environmental rules and climate policy can reduce customers' drilling plans over time.",
+      "Technology both helps and disrupts. Digital and AI tools raise efficiency, which can mean fewer rigs and crews per barrel, while data-centre demand opens a new market: SLB's Data Center Solutions revenue rose 23% sequentially in Q3 2026 [15] and 121% in 2025 [14]. We read efficiency gains as a headwind to hours worked.",
+      "Demographics matter little directly. Their effect comes through long-run energy demand and workforce supply; Dallas Fed respondents said it was hard to find dependable workers even at starting pay of around $80,000 [8].",
+      "Changing consumer behaviour affects the industry only through oil and gas demand and through producers' discipline. Customers are prioritising returns from existing fields, according to World Oil's account of SLB's Q3 call [15], rather than chasing volume.",
+      "New competitors include producers and service firms integrating vertically, regional providers with lower costs, and technology firms in digital. NOV and SLB both face pricing pressure from operators as tenders are run [4][8]. Consolidation, such as SLB's ChampionX deal, raises competition at the top [14].",
+      "Geopolitics is the sharpest risk right now. NOV expects Middle East activity to moderate in Q4 as certain customers adjust drilling programs [4], and SLB's Middle East revenue still grew 13% sequentially in Q3 despite late-quarter disruptions [15]. Dallas Fed respondents cited the Iran war as a source of uncertainty [9].",
+      "Substitutes are mainly lower demand for oil and gas from electrification and efficiency, and alternative uses of capital by producers. We found no source quantifying substitution within the next five years, so we view it as a slow-moving risk; the EIA still projects rising US gas output [7]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "International and offshore growth: Halliburton guides to mid-single-digit revenue growth in 2027 led by international work [2], and NOV expects stronger offshore equipment bookings [4].",
+        "Higher producer budgets: 22% of surveyed E&P firms plan to raise 2027 capex, up from 10% in June [9].",
+        "New markets such as data-centre power and cooling are growing quickly for SLB [15].",
+        "A US frac recovery would be pure upside to Halliburton's 2027 plan [2]."
+      ],
+      "threats": [
+        "An oil-price decline as EIA expects global inventories to rebuild and Brent to ease to $85 in 2027 [6].",
+        "Operator pricing pressure and cost inflation squeezing margins [8].",
+        "Middle East disruption interrupting tenders and activity [4][8].",
+        "Weak US land demand: Halliburton's North America revenue fell 5% in Q3 [2]."
+      ],
+      "assessment": "We think the next three to five years favour the diversified leaders over US land specialists. The setting is awkward: oil prices are high, yet the sub-industry is the only part of Energy with falling Q4 earnings [5] because producers are disciplined and US frac demand is soft [2][9]. Growth appears to be rotating toward international, offshore, production and technology work, where contracts are longer and margins steadier [2][4]. The risk is that EIA's expected inventory rebuild and lower Brent price cools budgets just as a recovery takes hold [6]. Our read is mid-cycle growth with improving mix, not a repeat of the last boom."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Oilfield services sits at an odd point in the cycle. Crude is strong, with FactSet putting Q4-to-date oil at $91.62 against $59.14 a year ago, and the Energy sector's Q4 earnings are expected to rise 156.9% [5]. Yet equipment and services is the only Energy sub-industry expected to see lower earnings, down 8% on 5% higher revenue [5]. The reason is that service demand follows customers' budgets, not the oil price, and budgets move with a lag.",
+        "EIA's December outlook has Brent at $96 in 2026 and $85 in 2027, with global stocks building by more than 1 million barrels a day in Q4 2026 as Middle East output recovers [6]. US crude output is forecast at 13.9 million barrels a day in 2026 and 14.3 million in 2027 [6]. Interest rates and currency are second-order; the main macro swing factor is the Iran conflict, which Dallas Fed respondents cited as a continuing source of uncertainty [9]. We did not find a source on the dollar's effect for this group."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Demand is derived from upstream spending. SLB's 2025 revenue fell 2% to $35.7B as upstream spending fell, and its North America revenue excluding ChampionX declined 2% despite a 5% drop in spending [14]. In 2026 activity has recovered unevenly: US rigs were at 607 in early December, 11% above a year earlier, after falls of 7% in 2025, 5% in 2024 and 20% in 2023 [7].",
+        "The 2027 picture is better abroad. Halliburton guides to mid-single-digit growth, assuming flat North America [2]; SLB's CEO described a very compelling outlook for 2027 with international strengthening [15]. Among US E&P firms the Dallas Fed found 22% intend to raise 2027 capex, but 73% plan to hold it level [9]. We could not find a sourced total market-size figure for the global industry, so we do not give one. Demographics matter little; the long-run question is oil and gas demand and field decline rates, which force continued drilling."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Rivalry is intense in commodity services and moderate in technology-led lines. SLB says competition rests on innovation, service quality and price, and that it has many large and small competitors [14]. Buyer power is high: producers and national oil companies run tenders, and Dallas Fed respondents report pricing pressure from operators [8]. Supplier power is limited, though steel, sand and fuel costs matter [8].",
+        "Barriers to entry are low in pumping, where equipment can be bought, and high in technology, subsea and large-project execution. Scale shows in the numbers: SLB's Q3 revenue of $9.45B compares with about $5.7B at Halliburton and $3.66B at Baker Hughes' oilfield services and equipment segment [1][2][3]. The threat of substitutes is indirect, through lower oil and gas demand. Moats rest on intellectual property, installed bases and long contracts; SLB calls its IP portfolio material [14]. We did not find sourced market shares."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Political and regulatory risk is mostly international. SLB lists sanctions, tariffs and other trade restrictions among its risks, and Russia was about 4% of 2025 revenue after it suspended new investment there [14]. NOV reported roughly $5M of tariff refunds in Q3 adjusted EBITDA, showing tariffs are a live cost [4].",
+        "Conflict is the clearest present danger: NOV expects Middle East moderation in Q4 [4], Dallas Fed respondents said Middle East conflict disrupted tender activity [8], and SLB's outlook assumes no escalation [15]. On technology, digital and AI tools reshape the work, and data-centre demand is a new market, with SLB's Data Center Solutions growing 23% sequentially in Q3 [15]. Environmental policy affects customers' long-term plans, but we did not open a source quantifying its effect."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Margins are thin in the broad group but healthy at the leaders. Damodaran's January 2026 data for 97 US firms shows a gross margin of 11.09%, an EBITDA margin of 7.76% and a pre-tax operating margin of 4.98% [10], with ROIC at 12.26% [11]. SLB's adjusted EBITDA margin was 21.9% in Q3 2026 and Baker Hughes' oilfield segment's EBITDA margin was 18.1% [1][3].",
+        "Operating leverage is high: when pricing and utilisation rise, margins expand quickly, and the reverse is also true. SLB's pretax segment margin fell from 18.2% to 16.7% over the year even as revenue rose 6% [1]. Cash generation is good: SLB made $4.1B of free cash flow in 2025 and $828M in Q3 2026, returning cash by buybacks and a $0.295 quarterly dividend [14][1]. Capital intensity is moderate, with SLB's 2026 capital investment guided to about $2.5B [1]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Consensus expects sub-industry earnings down 8% in Q4 2026 on 5% higher revenue, the only Energy sub-industry to decline [5]. At the sector level, Energy's Q4 estimates rose 24.1% between 30 September and 30 November, the largest revision of any sector [5], but the figure does not tell us how the services group was revised; we found no sub-industry revision data.",
+        "Management guidance is more upbeat for 2027. Halliburton expects mid-single-digit revenue growth and an operating margin near 15%, about 200 basis points higher, with no help from US frac [2]. NOV guides to roughly flat Q4 revenue with adjusted EBITDA of $260M to $300M [4]. Baker Hughes raised its industrial and energy technology order outlook to $50 billion plus [3]. Our view is that consensus is cautious on the near term and that the real debate is 2027: if international and offshore work arrives as guided, estimates look low; if Brent eases toward EIA's $85 [6], budgets could disappoint."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "We did not find a current forward multiple for the sub-industry itself. The Energy sector trades at 12.0 times forward earnings, the lowest of 11 sectors, against 17.5 for the S&P 500 and a 10-year average of 19.1 [5]. That is a sector number and mixes in producers whose earnings are surging.",
+        "Damodaran's January 2026 data for US oilfield services and equipment shows EV/EBITDA of 8.63 on positive-EBITDA firms and 9.56 on all firms, against 19.73 and 23.95 for the total US market; EV/EBIT is 14.90 versus 29.12 [12]. These predate the 2026 price moves, so they are a structural reference rather than a current quote. Against thin margins and falling Q4 earnings [5][10], we read the group as priced for modest growth rather than a boom. With ROIC around 12% [11], the multiple looks undemanding in absolute terms, though earnings near-term are the risk."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "We could not open current ETF flow, short-interest or relative-performance data for this sub-industry, so we avoid quoting them. What we can say is that the group is not being treated like the rest of Energy: earnings expectations for Q4 are negative [5] while the sector has the largest upward revisions of any [5].",
+        "Fundamental signals are mixed. The US rig count is 607, 11% above a year ago [7]; in the Dallas Fed survey, service-firm activity improved, with service-firm activity at 44.2 and utilisation at 41.9 in Q3 [8], and leaders are returning cash: SLB repurchased 12.9 million shares for $656M in Q3 and 34.0 million shares for $1.76B in nine months [1]. Offsetting that, price gains reported by service firms slowed to 16.3 from 24.5 [8]. The next checks are the Dallas Fed's Q4 survey on 16 December and 2027 budget announcements."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "SLB announces third-quarter 2026 results (Form 8-K, Exhibit 99)",
+      "publisher": "SLB / SEC EDGAR",
+      "date": "2026-10-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000087347/000119312526429435/d151271dex99.htm"
+    },
+    {
+      "n": 2,
+      "title": "Halliburton sees 2027 growth without U.S. frac rebound",
+      "publisher": "World Oil",
+      "date": "2026-10-20",
+      "url": "https://www.worldoil.com/news/2026/10/20/halliburton-sees-2027-growth-without-u-s-frac-rebound/"
+    },
+    {
+      "n": 3,
+      "title": "Baker Hughes announces third-quarter 2026 results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Baker Hughes / SEC EDGAR",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000170160526000033/earningsreleaseex991093020.htm"
+    },
+    {
+      "n": 4,
+      "title": "NOV reports third quarter 2026 earnings",
+      "publisher": "NOV via Finviz",
+      "date": "2026-10-27",
+      "url": "https://finviz.com/news/409486/nov-reports-third-quarter-2026-earnings"
+    },
+    {
+      "n": 5,
+      "title": "FactSet Earnings Insight, 4 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-04",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+    },
+    {
+      "n": 6,
+      "title": "Short-Term Energy Outlook, December 2026",
+      "publisher": "U.S. Energy Information Administration",
+      "date": "2026-12-08",
+      "url": "https://www.eia.gov/outlooks/steo/"
+    },
+    {
+      "n": 7,
+      "title": "US energy firms leave total rig count unchanged for second week, says Baker Hughes",
+      "publisher": "Reuters via BOE Report",
+      "date": "2026-12-04",
+      "url": "https://boereport.com/2026/12/04/us-energy-firms-leave-total-rig-count-unchanged-for-second-week-says-baker-hughes/"
+    },
+    {
+      "n": 8,
+      "title": "Dallas Fed Energy Survey, third quarter 2026",
+      "publisher": "Federal Reserve Bank of Dallas",
+      "date": "2026-09-30",
+      "url": "https://www.dallasfed.org/research/surveys/des/2026/2603"
+    },
+    {
+      "n": 9,
+      "title": "Dallas Fed survey: More than one in five firms plan to grow capex in 2027",
+      "publisher": "Oil & Gas Journal",
+      "date": "2026-09-30",
+      "url": "https://www.ogj.com/general-interest/companies/news/55408837/dallas-fed-survey-more-than-one-in-five-firms-plan-to-grow-capex-in-2027"
+    },
+    {
+      "n": 10,
+      "title": "Margins by Sector (US), Oilfield Svcs/Equip.",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 11,
+      "title": "Margin and ROIC by Sector (US), Oilfield Svcs/Equip.",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/mgnroc.html"
+    },
+    {
+      "n": 12,
+      "title": "EV/EBITDA Multiples by Sector (US), Oilfield Svcs/Equip.",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 13,
+      "title": "Debt Fundamentals by Sector (US), Oilfield Svcs/Equip.",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 14,
+      "title": "SLB Form 10-K for fiscal year 2025",
+      "publisher": "SLB / SEC",
+      "date": "2026-01-23",
+      "url": "https://investorcenter.slb.com/static-files/34b2820e-17f8-43f6-8df2-fcf8ab1cc7dc"
+    },
+    {
+      "n": 15,
+      "title": "SLB Q3 growth spans all regions as deepwater, Middle East rebound",
+      "publisher": "World Oil",
+      "date": "2026-10-23",
+      "url": "https://www.worldoil.com/news/2026/10/23/slb-q3-growth-spans-all-regions-as-deepwater-middle-east-rebound/"
+    }
+  ]
+}
