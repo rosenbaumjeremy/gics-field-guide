@@ -1,0 +1,458 @@
+{
+  "code": "55103010",
+  "added": "2026-12-18",
+  "asOf": "2026-12-17",
+  "summary": "Multi-utilities are regulated electric and gas networks whose earnings grow with the capital they invest, and 2026 has been a good year for that model. Q3 adjusted earnings rose about 26% at Sempra and 24% at Dominion [1][2], while Ameren raised 2026 guidance and WEC raised and narrowed it [5][7]. The strain is affordability: US utilities requested a record $9.2B of rate increases in Q2 [11], and the Fed raised rates to 4% to 4.25% on 9 Dec [12]. FactSet expects only 5.6% Q4 earnings growth for the whole Utilities sector, down from 17.7% in September [9].",
+  "metrics": [
+    {
+      "label": "Sempra 2026 adjusted EPS guidance",
+      "value": "$4.80-$5.30",
+      "context": "Guiding to the high end; 2027 range $5.10-$5.70; long-term EPS growth 7% to 9%; Q3 adjusted EPS $1.40 vs $1.11",
+      "source": 1
+    },
+    {
+      "label": "Sempra 2026-2030 capital plan",
+      "value": "$64.9B",
+      "context": "Texas utilities $38.2B, California $23.5B, Infrastructure $3.2B; Oncor's 2027-2031 base plan is about 20% larger than its 2026-2030 plan",
+      "source": 1
+    },
+    {
+      "label": "Ameren planned infrastructure investment",
+      "value": "$38.1B",
+      "context": "Rate base growth of about 13.3% a year, 2026 to 2031; 2026 EPS guidance raised to $5.35-$5.55",
+      "source": 7
+    },
+    {
+      "label": "Utilities sector Q4 2026 earnings growth (consensus)",
+      "value": "5.6%",
+      "context": "Was 17.7% on 30 Sep; estimated dollar earnings cut 10.3%, the largest cut of the eleven sectors; whole Utilities sector, not multi-utilities alone; FactSet, 11 Dec 2026",
+      "source": 9
+    },
+    {
+      "label": "US residential electricity price (EIA forecast)",
+      "value": "18 cents/kWh in 2026",
+      "context": "Up 5.3% on 2025; forecast 19 cents in 2027 (+2.8%), above inflation, on transmission and distribution costs; STEO December 2026",
+      "source": 10
+    },
+    {
+      "label": "Federal funds target range",
+      "value": "4% to 4-1/4%",
+      "context": "Raised 25 bp on 9 Dec 2026, vote 12-0; the Fed says inflation remains elevated",
+      "source": 12
+    },
+    {
+      "label": "Damodaran forward P/E, Utility (General)",
+      "value": "18.1x",
+      "context": "14 US firms, January 2026; Power 17.6x, Water 21.3x; S&P 500 forward P/E 16.6x per FactSet, 11 Dec 2026",
+      "source": 18
+    },
+    {
+      "label": "Utilities Select Sector SPDR (XLU) yield",
+      "value": "2.78%",
+      "context": "Net assets $23.27B, year-to-date return 0.34%, close $42.72 vs 52-week high $47.80; 17 Dec 2026; whole Utilities sector",
+      "source": 13
+    }
+  ],
+  "watch": [
+    "NextEra's all-stock acquisition of Dominion (0.8138 NextEra shares per Dominion share) needs FERC, NRC and Virginia, North Carolina and South Carolina approvals and is expected to close 12 to 18 months after the 18 May 2026 announcement [8].",
+    "Sempra expects to close the sale of a 45% stake in Sempra Infrastructure Partners to KKR within about two weeks of 5 Nov, and will finalize its 2027-2031 capital plan in February 2027 [1].",
+    "A California CPUC proposed decision of 29 Oct denied a fix to the 2027 capital attrition mechanism, which Sempra says could put 2027 California earnings at the low end of its range if not reversed [1].",
+    "Rate requests hit $18.6B in the first half of 2026, with a record $9.2B in Q2, and Fitch moved its North American utilities outlook to Deteriorating in June, so regulators' tolerance for bill increases is the key swing factor [11].",
+    "FactSet shows 23 of 30 Utilities-sector companies cut their Q4 EPS estimates since 30 Sep, so January guidance and Q4 results will test whether that is timing or a trend [9]."
+  ],
+  "bellwethers": [
+    "Sempra",
+    "Dominion Energy",
+    "Public Service Enterprise Group",
+    "Consolidated Edison",
+    "WEC Energy Group",
+    "DTE Energy",
+    "Ameren",
+    "CMS Energy"
+  ],
+  "basics": {
+    "intro": "These companies own regulated networks that deliver electricity and natural gas, and sometimes water or steam, to homes and businesses in set territories. Customers pay rates that a state regulator sets so the company can recover its costs and earn an approved return on the capital it has invested. Some also own power plants or other businesses. GICS puts a utility here when it has significant operations in more than one of electricity, gas and water. Single-fuel electric, gas and water utilities, and independent power producers, sit in neighbouring sub-industries.",
+    "products": [
+      {
+        "name": "Electric distribution and transmission",
+        "what": "Wires, poles, substations and meters that carry power from generators to customers. The company earns a regulated return on the assets and does not take commodity price risk on the power it delivers.",
+        "examples": "Oncor in Texas (owned by Sempra), Consolidated Edison's CECONY, Public Service Electric and Gas"
+      },
+      {
+        "name": "Regulated electricity generation",
+        "what": "Power plants owned by the utility, with costs and a return recovered through rates. They serve customers in vertically integrated territories.",
+        "examples": "Dominion Energy Virginia, WEC Wisconsin, DTE Electric, Ameren Missouri, Consumers Energy at CMS"
+      },
+      {
+        "name": "Gas distribution",
+        "what": "Pipes and meters that bring natural gas to homes and businesses for heating and cooking. Pipe replacement and safety programs drive investment.",
+        "examples": "SoCalGas and SDG&E at Sempra, Con Edison's gas business, Dominion Energy South Carolina"
+      },
+      {
+        "name": "Steam and water services",
+        "what": "Smaller regulated lines in some portfolios, such as district steam for buildings. They add little to earnings next to electricity and gas.",
+        "examples": "Con Edison's Manhattan steam system"
+      },
+      {
+        "name": "Nuclear and unregulated generation",
+        "what": "Some groups own plants that sell power at market prices instead of through regulated rates, which makes earnings more sensitive to power prices and plant output.",
+        "examples": "PSEG's nuclear fleet"
+      },
+      {
+        "name": "Energy infrastructure and other businesses",
+        "what": "Non-utility holdings such as LNG terminals, pipelines and clean energy projects, which are usually contracted and sit alongside the regulated core.",
+        "examples": "Sempra Infrastructure, CMS NorthStar Clean Energy, Dominion's contracted energy segment"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Rate base",
+        "meaning": "The value of the utility's approved net assets on which it may earn a return. Earnings grow roughly in line with rate base, so it is the main number analysts track."
+      },
+      {
+        "term": "Authorized ROE",
+        "meaning": "The return on equity a regulator allows the utility to earn on its rate base. Actual returns can come in above or below it."
+      },
+      {
+        "term": "Rate case",
+        "meaning": "A regulatory proceeding in which the utility asks to change customer rates to cover costs and investment. Outcomes set earnings for the next few years."
+      },
+      {
+        "term": "Regulatory lag",
+        "meaning": "The delay between spending money on assets and starting to earn a return on them. A longer lag cuts earnings in the meantime."
+      },
+      {
+        "term": "Capital plan",
+        "meaning": "The multi-year investment program a utility submits to regulators and investors. Rate base, and therefore EPS, growth is built on it."
+      },
+      {
+        "term": "Decoupling",
+        "meaning": "A mechanism that lets the utility recover its approved revenue even if customers use less energy, which cuts weather and volume risk."
+      },
+      {
+        "term": "Rider",
+        "meaning": "A charge added to bills outside a full rate case to recover specific costs, such as storm repair or pipe replacement, more quickly."
+      },
+      {
+        "term": "Vertically integrated",
+        "meaning": "A utility that owns generation, transmission and distribution in its territory, as opposed to a wires-only company."
+      },
+      {
+        "term": "Large load",
+        "meaning": "A very big customer such as a data center. Utilities sign long agreements with them to justify new plants and lines."
+      },
+      {
+        "term": "Holding company",
+        "meaning": "A parent that owns several regulated utilities and other businesses. Each utility is regulated on its own, which is why multi-utilities report segments."
+      },
+      {
+        "term": "Payout ratio",
+        "meaning": "The share of earnings paid as dividends. Utilities pay out a large share, so the dividend is a major part of total return."
+      },
+      {
+        "term": "Allowance for funds used during construction",
+        "meaning": "An accounting credit for the cost of funding a project before it enters rates. It lifts earnings but is not cash."
+      },
+      {
+        "term": "Normal weather",
+        "meaning": "The long-run average temperature used in guidance. Results above or below normal move quarterly earnings, especially in heating and cooling seasons."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Rate base growth",
+        "how": "More approved investment in grids, plants and pipes raises the base on which the utility earns, so earnings follow the capital plan if regulators approve it."
+      },
+      {
+        "name": "Regulatory outcomes",
+        "how": "Allowed ROE, the share of costs recovered and the speed of recovery set margins. A harsh ruling can cut earnings for years."
+      },
+      {
+        "name": "Interest rates and financing",
+        "how": "Utilities borrow heavily and issue equity. Higher rates raise interest cost between rate cases and compete with the dividend yield for investors."
+      },
+      {
+        "name": "Load growth",
+        "how": "Data centers, electrification and economic growth raise sales and justify new investment, while energy efficiency and rooftop solar reduce it."
+      },
+      {
+        "name": "Weather",
+        "how": "Hot summers and cold winters raise usage, so quarterly earnings move above or below plan, though decoupling dampens this in some states."
+      },
+      {
+        "name": "Affordability politics",
+        "how": "Rising bills create pressure on regulators and legislators to trim rate increases or returns, which caps how fast utilities can grow."
+      },
+      {
+        "name": "Storm, wildfire and safety costs",
+        "how": "Outages, fires and gas incidents bring repair costs and possible penalties, and regulators decide how much customers or shareholders bear."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Most revenue is regulated charges for delivering electricity and gas, set to recover costs plus an allowed return. Some groups add contracted infrastructure, such as Sempra Infrastructure's LNG and pipelines, or market-priced generation, such as PSEG's nuclear fleet [1][4]. Sempra earned $917M of Q3 2026 adjusted earnings and Dominion $1,139M of operating earnings [1][2].",
+      "Customers are households, businesses and increasingly very large loads such as data centers. Sempra reported a record Texas system peak of 33.3 GW in Q3, up 6%, and WEC cites Very Large Customers in Wisconsin as support for its investment plan [1][5]. Customers cannot choose another wires or pipe company in their territory.",
+      "The main costs are depreciation, interest, fuel and purchased power, labor and storm repair. Fuel is generally passed through to customers. Damodaran's January 2026 data for 14 US Utility (General) firms show an EBITDA margin of 34.9% and a 23.8% operating margin, so we think the heaviest costs are financing and depreciating the assets, more than day-to-day operations [14].",
+      "Pricing power sits with the regulator, not the company. Rates are set in rate cases, and the allowed return is the key output. Con Edison has a new steam investment plan awaiting approval, while a California proposed decision in October denied Sempra's request for a 2027 capital attrition fix [1][3].",
+      "The main assets are networks, plants, pipes and meters, funded with debt and equity. At 30 Sep 2026 Sempra carried $31.5B of long-term debt and finance leases plus $4.4B of short-term debt, and PSEG had $25.6B of total debt [1][4]. Damodaran shows book debt at 57.9% of capital for Utility (General) [15].",
+      "The industry is highly capital-intensive. Damodaran's January 2026 data show capex at 315% of depreciation and net capex at 33.6% of sales for Utility (General) [16]. Sempra deployed $9.6B of capital in nine months, and Ameren plans $38.1B of investment [1][7]."
+    ],
+    "overview": [
+      "A global market size was not available in the sources we opened. For scale, the US Utilities sector has 30 companies in the S&P 500 with Q4 2026 estimated earnings of $14.2B, and EIA forecasts US electricity sales of 4,177 billion kWh in 2026 and 4,230 billion kWh in 2027 [9][10].",
+      "The segments are electric distribution and transmission, regulated generation, gas distribution, and smaller steam and water lines, plus non-utility energy infrastructure. Dominion's Q3 operating earnings were $862M in Virginia, $230M in South Carolina and $134M in contracted energy, and Sempra splits into California, Texas and Infrastructure [1][2].",
+      "Multi-utilities are the final link in the value chain. Suppliers are fuel producers, equipment makers and independent generators, and customers are end users billed under tariffs. EIA expects natural gas to supply 40% of US generation in 2026 and 39% in 2027, with solar rising from 8% to 10% [10].",
+      "The industry has moved from slow-growth dividend stocks to heavy investors. Sempra's capital plan is $64.9B and Oncor's next base plan is about 20% larger, while NextEra agreed in May 2026 to acquire Dominion, creating a combined rate base of $138B [1][8]. EIA says US demand grew about 1.7% a year in 2020-2025 compared with 0.1% a year in 2005-2019 [19].",
+      "Activity is regional, because each utility serves a franchise territory: Texas, California, Virginia, the Midwest and the Northeast in this group. Texas is the fastest growing, and Sempra says it has about 24 GW of large load classified as base load at Oncor, with 10 GW already energized [1]."
+    ],
+    "competition": [
+      "Competition is limited inside a territory because each utility holds a franchise, so the count is about the investor universe. Damodaran counts 14 US Utility (General) firms and FactSet counts 30 companies in the S&P 500 Utilities sector, which includes electric-only names [9][14].",
+      "The main US multi-utilities are Sempra, Dominion, Consolidated Edison, PSEG, WEC, DTE, CMS and Ameren. By Q3 2026 adjusted earnings, Dominion reported $1,139M, Sempra $917M, Con Edison $766M, PSEG $574M and WEC $389M [1][2][3][4][5]. We did not find sourced market-share figures.",
+      "The industry is fragmented by territory but consolidating at the top. NextEra's deal for Dominion would create a rate base of $138B growing about 11% to 2032, and Sempra is selling a 45% stake in Sempra Infrastructure Partners to KKR [1][8].",
+      "Barriers to entry are very high. A new entrant would need a franchise, regulatory approval, rights of way and billions in capital. The proposed Dominion merger still requires FERC, NRC and three state approvals, which shows how heavy regulatory gatekeeping is even for incumbents [8].",
+      "Economies of scale exist in financing, procurement and operations, but regulators limit how much of the gain stays with shareholders. The deal would give Dominion customers $2.25B of bill credits over two years, which shows that scale benefits are shared [8].",
+      "The service is a commodity in the sense that electrons and molecules are identical, but each network is differentiated by location and regulation. A utility serving Northern Virginia data centers, for instance, faces different growth than one serving Manhattan [3][8].",
+      "Regulators hold the most bargaining power over rates, and customers have little choice of provider but a lot of political voice. Suppliers of turbines, transformers and fuel hold some power in tight markets. We did not find sourced supplier-concentration data."
+    ],
+    "drivers": [
+      "Revenue growth follows rate base growth and rate relief. Ameren projects rate base growth of about 13.3% a year to 2031 and EPS growth of 8% to 10% from 2027, while PSEG targets 6% to 8% operating earnings growth through 2030 and CMS 6% to 8% [4][6][7].",
+      "Operating margins depend on the allowed return, how fast spending reaches rates, and cost control. PSEG notes higher depreciation and interest on investments not yet in rates held its Q3 non-GAAP earnings up only about 2%, while Sempra's Q3 adjusted earnings rose 26% on Texas growth [1][4].",
+      "Key cost variables are interest, depreciation, storm and wildfire costs, fuel and purchased power, and labor. Fuel is passed through, but Sempra took a $149M after-tax regulatory disallowance charge for prior years in Q3 [1].",
+      "Interest-rate sensitivity is high. Damodaran shows debt at 6.8 times EBITDA and interest coverage of 2.6 times for Utility (General), and the Fed raised its target range to 4% to 4-1/4% on 9 Dec 2026 [12][15].",
+      "Utilities are less sensitive to GDP and unemployment than most sectors, but inflation matters through costs, allowed returns and bills. EIA forecasts US GDP growth of 2.4% in 2026 and 2.5% in 2027, and residential electricity prices rising above inflation [10]. Gas prices pass through, though EIA sees Henry Hub at $2.91 in 2027, down from $3.42 [10].",
+      "The group is defensive with a secular growth overlay. Earnings are regulated and weather-sensitive on the margin, but load growth from data centers and electrification is adding growth: Dominion cited about 51 GW of contracted data center capacity in its Q1 2026 report [8]."
+    ],
+    "financials": [
+      "Earnings growth has been strong in 2026 at several names. Nine-month adjusted EPS rose 18% at Sempra, 7% at PSEG and 5% at Con Edison, while Dominion's Q3 operating EPS rose 21% [1][2][3][4].",
+      "Damodaran's January 2026 data for 14 Utility (General) firms show a gross margin of 44.2%, an EBITDA margin of 34.9%, an operating margin of 23.8% and a net margin of 14.2% [14]. FactSet expects a Q4 2026 net margin of 11.6% for the Utilities sector against a 5-year average of 13.6% [9].",
+      "Damodaran shows ROE of 10.4% for Utility (General) and 12.4% for Power, but his page does not give ROIC for these industries [17]. Returns are anchored by authorized ROEs, which we did not find a current figure for in the sources we could open.",
+      "Leverage is high. Damodaran shows book debt at 57.9% of capital, debt at 6.8 times EBITDA and interest coverage of 2.6 times for Utility (General) [15]. Sempra's long-term debt rose to $31.5B from $29.0B between December 2025 and September 2026 [1].",
+      "Free cash flow is usually negative because spending outruns depreciation, so growth is funded with debt and new shares. We did not find an industry free cash flow figure, and WEC's nine-month net equity issuance was $382.5M in the filings we saw [5]. Ameren's payout ratio target is 45% to 55% of EPS [7].",
+      "Capex requirements are very large. Damodaran shows capex at 315% of depreciation and net capex of 33.6% of sales for Utility (General), against 260.5% and 24.4% for Power [16]. PSEG's five-year plan is $24B to $28B and Ameren's is $38.1B [4][7].",
+      "Damodaran's January 2026 forward P/E is 18.1 for Utility (General), 17.6 for Power and 21.3 for Water, and the S&P 500's FactSet forward P/E was 16.6 on 11 Dec 2026 [9][18]. The sector pays dividends, with XLU yielding 2.78% [13]."
+    ],
+    "risks": [
+      "Regulation is the main risk. Rate requests hit a record $9.2B in Q2 2026, Fitch moved its sector outlook to Deteriorating, and California's October proposed decision hurt Sempra's attrition request [1][11]. Merger approvals are a further risk for Dominion [8].",
+      "Technology and AI are a demand opportunity but also a forecasting risk. Sempra counts about 24 GW of large load as base load at Oncor, and EIA says data center electricity use is a main driver of faster growth [1][19].",
+      "Demographics matter little for the group. Population growth in Texas and Virginia helps volumes, but EIA expects residential sales to fall slightly in 2027 from 1,548 to 1,542 billion kWh while commercial sales grow 2.3% [10].",
+      "Customer behavior is shifting toward efficiency, rooftop solar and, increasingly, bill protests. EIA expects small-scale solar generation to rise and residential prices to reach 19 cents per kWh in 2027, which feeds affordability concerns [10][11].",
+      "New competitors include independent power producers, on-site generation for data centers and large customers building their own supply. We found no sourced share data, but the contested Dominion merger and the PJM questions raised in its coverage show the sector is changing [8].",
+      "Geopolitical and supply-chain risks show up in equipment lead times and fuel prices. EIA's gas price forecast of $3.42 in 2026 and $2.91 in 2027 eases fuel bills, while we did not find sourced transformer or turbine lead-time data [10].",
+      "Substitutes include rooftop solar with batteries and, over time, electrification that shifts gas demand to electricity. EIA expects solar to supply 10% of US generation in 2027, up from 7% in 2025, which could reduce gas distribution volumes [10]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Data center and large-load growth could lift rate base: Sempra's Oncor plan is about 20% larger and Ameren projects rate base growth of 13.3% a year [1][7].",
+        "Scale and portfolio moves, such as NextEra-Dominion and Sempra's infrastructure sale, can simplify structures and fund regulated growth [1][8].",
+        "Multi-year rate plans, such as the four-year plan Ameren elected for Illinois electric distribution, give earnings visibility behind growth targets of 6% to 10% a year [4][6][7]."
+      ],
+      "threats": [
+        "Affordability: record rate requests and EIA's forecast of rising residential prices could lead regulators to cut returns or slow approvals [10][11].",
+        "Higher rates raise financing costs for a sector with debt near 6.8 times EBITDA, and the Fed raised its target range again in December [12][15].",
+        "Execution and regulatory risk on very large spending plans, such as the California decision on Sempra's 2027 attrition [1]."
+      ],
+      "assessment": "Over the next three to five years we expect multi-utilities to keep growing earnings at a mid to high single-digit rate, because capital plans of $24B to $65B are well defined and load growth is real [1][4][7]. The constraint is not demand but the customer's wallet and the cost of capital. Our read is that companies in states with constructive regulators, such as those with multi-year plans, will meet their targets, while those facing political pushback will see slower recovery or lower allowed returns. Higher rates mean more earnings growth is needed just to hold valuations [11][12]. We think the sector stays defensive in earnings but is more sensitive to interest rates and politics than its reputation suggests."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The cycle has turned against bond-like assets. On 9 Dec 2026 the FOMC raised the federal funds target range by 25 basis points to 4% to 4-1/4% in a 12-0 vote, said economic activity is expanding at a strong pace and described inflation as elevated [12]. The direction of policy is up, not down.",
+        "That matters because multi-utilities are among the most indebted large companies. Damodaran's January 2026 data show debt at 6.8 times EBITDA and interest coverage of 2.6 times for Utility (General) [15], so higher short-term rates flow into interest cost until rate cases catch up. Sempra's short-term debt was $4.4B at 30 Sep and its long-term debt rose to $31.5B from $29.0B in nine months [1].",
+        "The growth backdrop is supportive. EIA forecasts US GDP growth of 2.4% in 2026 and 2.5% in 2027 and electricity sales of 4,177 billion kWh in 2026 (up 2.4%) and 4,230 billion kWh in 2027 (up 1.3%) [10]. Equity investors have still rewarded the group: FactSet says the Utilities sector price rose 8.1% from 30 Sep to 11 Dec, the second-largest gain of the eleven sectors, while the S&P 500 fell 7.9% [9]. We did not source a currency view, as the group is almost entirely domestic."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Structural demand is the strongest in two decades. EIA says US electricity demand grew about 1.7% a year from 2020 to 2025 compared with 0.1% a year from 2005 to 2019, and its February baseline had US load rising 1.9% in 2026 and 2.5% in 2027, with ERCOT averaging about 10% and PJM about 3% a year from 2025 to 2027 [19].",
+        "Company data point the same way. Sempra's Q3 Texas system peak was 33.3 GW, 6% above the prior record, and Oncor has about 24 GW of large load classified as base load, 10 GW of it energized [1]. Dominion's Q1 2026 report cited about 51 GW of contracted data center capacity, and Virginia electricity sales were up 4% in that quarter [8].",
+        "The December EIA outlook shows commercial sales rising 3.9% in 2026 to 1,562 billion kWh and 2.3% in 2027, while residential sales are flat at 1,548 and 1,542 billion kWh [10]. Gas demand is more mixed: EIA expects US gas consumption to rise almost 1% in 2026 and almost 3% in 2027, led by residential and commercial use in 2027 [10]. Demand for energy is inelastic in the short run, but political limits on bills are a real cap on growth."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces explain the profile. Rivalry is low because each utility holds a franchise territory, and the threat of new entrants is very low because of franchises, permits, rights of way and capital needs. Merging incumbents still face heavy scrutiny: NextEra and Dominion need FERC, NRC and three state approvals, with closing expected 12 to 18 months after 18 May 2026 [8].",
+        "Buyer power is low in economic terms, since customers cannot switch, but high in political terms through regulators. The Dominion deal includes $2.25B of bill credits to customers in Virginia, North Carolina and South Carolina, which shows how scale gains are shared [8]. Supplier power is moderate: turbines, transformers and fuel are bought in tight markets, but we did not find sourced lead-time or concentration data.",
+        "The threat of substitutes is gradual: solar, storage and on-site generation could replace some utility supply, and EIA expects solar to reach 10% of US generation in 2027 from 8% in 2026 [10]. Pricing power is limited by regulation, and the moat is the regulated rate base. The combined NextEra-Dominion company would have a rate base of $138B, which we count as the largest in the group [8]. We did not find sourced market shares for the other multi-utilities."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation is the dominant factor. Rate requests hit $18.6B in the first half of 2026, including a record $9.2B in Q2 that affected more than 56 million customer accounts, and Fitch moved its North American utilities outlook from Neutral to Deteriorating on 12 June 2026 [11]. EIA notes that nominal residential electricity prices have outpaced inflation in three of the last four years, driven by transmission and distribution costs [10].",
+        "Outcomes are mixed company by company. In California, Sempra booked a $149M after-tax charge for regulatory disallowances in Q3, and a 29 Oct CPUC proposed decision denied its request to correct the 2027 capital attrition mechanism [1]. In New York, Con Edison says it reached agreement with its regulator and stakeholders on a new steam investment plan that awaits approval [3].",
+        "Technology and politics both cut two ways. Data centers add load but also forecasting risk, since EIA's own high-demand scenario raises 2027 ERCOT wholesale prices about 79% above baseline [19]. Environmental policy matters through generation mix: CMS recorded impairments and restructuring at NorthStar Clean Energy that cut Q3 EPS by $1.08, and WEC's plan leans on very large customers [5][6]. Geopolitical effects arrive through fuel prices, which EIA sees easing, with Henry Hub at $2.91 in 2027 [10]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Utility economics are high margin but low return on a very large asset base. Damodaran's January 2026 data for Utility (General) show a 44.2% gross margin, 34.9% EBITDA margin, 23.8% operating margin and 14.2% net margin, with ROE of 10.4% [14][17]. The Power group has a lower operating margin of 21.9% but an ROE of 12.4%, and Water has a margin of 34.5% and an ROE of 10.3% [14][17].",
+        "Capital intensity explains the modest returns. Capex runs at 315% of depreciation and net capex at 33.6% of sales for Utility (General), against 353% and 43.7% for Water [16]. Operating leverage is limited because rates are set to cover costs, so earnings follow rate base. Con Edison's 9-month adjusted EPS rose 5% and PSEG's 7%, while Sempra's rose 18% on Texas growth [1][3][4].",
+        "Free cash flow is generally negative in a build cycle and is bridged with debt and equity, so we focus on payout and funding. Ameren targets a payout ratio of 45% to 55% [7], WEC raised its quarterly dividend to $0.9525 from $0.8925 [5], and FactSet's Utilities-sector Q4 net margin estimate is 11.6% against a 13.6% five-year average [9]. We did not find a sourced ROIC for the group, because Damodaran's page does not publish it."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Company guidance is healthy. Sempra is guiding to the high end of $4.80 to $5.30 for 2026, Dominion expects the top half of $3.45 to $3.69, Ameren raised 2026 to $5.35 to $5.55 from $5.25 to $5.45, WEC raised and narrowed to $5.60 to $5.64, and PSEG, CMS and Con Edison reaffirmed or narrowed to ranges of $4.28 to $4.40, $3.83 to $3.90 and $6.05 to $6.15 [1][2][3][4][5][6][7]. 2027 ranges: Sempra $5.10 to $5.70, CMS $4.08 to $4.17 and Ameren $5.70 to $5.90 [1][6][7].",
+        "Consensus looks less sure. FactSet's estimate of Q4 2026 earnings growth for the whole Utilities sector fell to 5.6% from 17.7% on 30 Sep, estimated dollar earnings were cut 10.3% to $14.2B, and 23 of 30 companies (77%) lowered estimates [9]. The largest cuts named were Evergy, NRG, Entergy, Southern and Alliant, not multi-utilities [9].",
+        "Our read is that the sector-level cut does not match what the multi-utilities themselves said in Q3, where several raised or held guidance, so we would not treat it as a signal about this group [1][5][7][9]. The risk is Q4 weather and one-offs: CMS reported GAAP EPS of only $0.39 against $1.44 adjusted because of NorthStar impairments [6]. We would watch January guidance and the finalized Sempra capital plan in February [1]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "We did not find a forward P/E for the S&P 500 Utilities sector or a multi-utility subset in the sources we opened. Damodaran's January 2026 dataset puts Utility (General) at a forward P/E of 18.1, Power at 17.6 and Water at 21.3, with a PEG ratio of 2.96 for Utility (General) [18]. XLU's trailing P/E was 17.8 on 17 Dec 2026 [13].",
+        "Against the market, FactSet's S&P 500 forward P/E was 16.6 on 11 Dec 2026, below its 5-year average of 19.7 and its 10-year average of 19.1 [9]. The datasets differ in date and method, so we treat the comparison as rough: our read is that utilities trade at a premium to the index despite lower growth, which is unusual and reflects defensive demand [9][18]. A PEG near 3 also says investors are paying up for each point of growth.",
+        "Yield is a large part of the return: XLU yields 2.78%, and Ameren targets a 45% to 55% payout [7][13]. We did not source a free cash flow yield, and with capex at 315% of depreciation it would be small or negative [16]. The price implies that regulators keep approving investment at about current returns, and the 6% to 10% EPS growth targets in the group are met [4][6][7]."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "The sector has been a relative winner in a falling market. FactSet says the Utilities sector price rose 8.1% between 30 Sep and 11 Dec, the second-best of eleven sectors, while the S&P 500 fell 7.9% [9]. For the year, momentum is flatter: XLU's year-to-date return was 0.34% at 17 Dec, with a close of $42.72, about 10.6% below its 52-week high of $47.80 and above the low of $39.03 [13].",
+        "XLU is the main ETF: net assets of $23.27B, a net expense ratio of 0.08% and a yield of 2.78% [13]. It holds the whole Utilities sector, including electric-only and independent power names, so it is a partial view of multi-utilities. We did not find sourced fund flow, short interest or institutional positioning data for the sub-industry.",
+        "Our read is that positioning is defensive and income-driven, helped by capital rotating out of the technology sector, which FactSet shows was down 20.8% since 30 Sep [9]. The risk is that higher policy rates and the cut to sector estimates meet political pushback on bills. Breadth within the group is mixed, with strong Q3 results at Sempra and Dominion and a weaker print at PSEG, where non-GAAP earnings rose only 2% [1][2][4]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Sempra reports third-quarter 2026 results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Sempra / SEC EDGAR",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001032208/000103220826000051/ex99_1x20260930xearningsta.htm"
+    },
+    {
+      "n": 2,
+      "title": "Dominion Energy announces third quarter 2026 results (Form 8-K, Exhibit 99)",
+      "publisher": "Dominion Energy / SEC EDGAR",
+      "date": "2026-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000715957/000119312526439883/d-ex99.htm"
+    },
+    {
+      "n": 3,
+      "title": "Con Edison reports 2026 third quarter earnings (Form 8-K, Exhibit 99.1)",
+      "publisher": "Consolidated Edison / SEC EDGAR",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001047862/000104786226000157/ed-20260930xexx991.htm"
+    },
+    {
+      "n": 4,
+      "title": "PSEG announces third quarter 2026 results (Form 8-K, Exhibit 99)",
+      "publisher": "Public Service Enterprise Group / SEC EDGAR",
+      "date": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000788784/000119312526442778/d175962dex99.htm"
+    },
+    {
+      "n": 5,
+      "title": "WEC Energy Group reports third quarter results",
+      "publisher": "WEC Energy Group / PR Newswire",
+      "date": "2026-10-29",
+      "url": "https://prnewswire.com/news-releases/wec-energy-group-reports-third-quarter-results-302922792.html"
+    },
+    {
+      "n": 6,
+      "title": "CMS Energy announces third quarter results (Form 8-K, Exhibit 99.1)",
+      "publisher": "CMS Energy / SEC EDGAR",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000811156/000110465926118972/tm2628313d1_ex99-1.htm"
+    },
+    {
+      "n": 7,
+      "title": "Ameren announces third quarter 2026 results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Ameren / SEC EDGAR",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001002910/000100291026000030/q32026ex991earningsrelease.htm"
+    },
+    {
+      "n": 8,
+      "title": "NextEra-Dominion merger would create world's largest regulated electric utility",
+      "publisher": "Utility Dive",
+      "date": "2026-05-18",
+      "url": "https://www.utilitydive.com/news/nextera-dominion-merger-would-create-worlds-largest-regulated-electric-ut/820457/"
+    },
+    {
+      "n": 9,
+      "title": "Earnings Insight, 11 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-11",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
+    },
+    {
+      "n": 10,
+      "title": "Short-Term Energy Outlook, December 2026",
+      "publisher": "US Energy Information Administration",
+      "date": "2026-12-08",
+      "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf"
+    },
+    {
+      "n": 11,
+      "title": "Utility investment is rising faster than cost recovery",
+      "publisher": "PowerLines / Environment+Energy Leader",
+      "date": "2026-07-29",
+      "url": "https://environmentenergyleader.com/stories/utility-investment-is-rising-faster-than-cost-recovery,135258"
+    },
+    {
+      "n": 12,
+      "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "date": "2026-12-09",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 13,
+      "title": "Utilities Select Sector SPDR Fund (XLU) quote and fund data",
+      "publisher": "Yahoo Finance",
+      "date": "2026-12-17",
+      "url": "https://finance.yahoo.com/quote/XLU"
+    },
+    {
+      "n": 14,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 15,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 16,
+      "title": "Capital expenditures by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html"
+    },
+    {
+      "n": 17,
+      "title": "Return on equity by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 18,
+      "title": "PE ratios by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 19,
+      "title": "Fossil generation could rise with faster-than-expected growth in data center power demand",
+      "publisher": "US Energy Information Administration, Today in Energy",
+      "date": "2026-03-12",
+      "url": "https://www.eia.gov/TODAYinENERGY/detail.php?id=67344"
+    }
+  ]
+}

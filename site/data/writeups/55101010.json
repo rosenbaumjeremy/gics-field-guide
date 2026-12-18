@@ -1,0 +1,446 @@
+{
+  "code": "55101010",
+  "added": "2026-12-18",
+  "asOf": "2026-12-16",
+  "summary": "Electric utilities are in a heavy build-out driven by large-load demand, mainly data centers. AEP lifted its five-year capital plan to $100B and counts 84 GW of incremental contracted load by 2031 [5]; Southern reports 21 GW contracted [4]; NextEra's renewables backlog is 36.7 GW [1]. PJM's July 2026 capacity auction cleared at its $325/MW-day cap and was 6,831 MW short of the reliability requirement [8]. The offset is affordability: EIA expects residential prices to rise 2.8% in 2027 after 5.3% in 2026 [9], and the Fed raised rates to 4% to 4.25% on 9 Dec [11]. FactSet sees only 5.6% Q4 earnings growth for the Utilities sector [10].",
+  "metrics": [
+    {
+      "label": "AEP five-year capital plan",
+      "value": "$100B (2027-2031)",
+      "context": "About $37B transmission, $36B generation, $22B distribution; rate base $162B by 2031 (13%+ CAGR); Q3 2026 release",
+      "source": 5
+    },
+    {
+      "label": "Southern Company contracted large-load pipeline",
+      "value": "21 GW",
+      "context": "Plus 7 GW in late-stage negotiation; $81B base capital plan; Q3 2026 earnings call summary",
+      "source": 4
+    },
+    {
+      "label": "PJM 2028/29 capacity auction price",
+      "value": "$325/MW-day",
+      "context": "At the FERC-approved cap; 6,831 MW short of the reliability requirement; $16.4B total; 14 Jul 2026",
+      "source": 8
+    },
+    {
+      "label": "Utilities sector Q4 2026 earnings growth (consensus)",
+      "value": "5.6%",
+      "context": "Down from 17.7% on 30 Sep; estimated earnings cut 10.3%; sector price +8.1% since 30 Sep; FactSet, 11 Dec 2026",
+      "source": 10
+    },
+    {
+      "label": "Residential electricity price (EIA)",
+      "value": "18 cents/kWh in 2026",
+      "context": "+5.3% in 2026, forecast +2.8% to 19 cents in 2027; both above consumer inflation; STEO Dec 2026",
+      "source": 9
+    },
+    {
+      "label": "Utilities Select Sector SPDR (XLU) forward P/E",
+      "value": "17.49x",
+      "context": "FY1 P/E; dividend yield 2.89%; net assets $22.3B; 30 holdings; 16 Dec 2026",
+      "source": 12
+    },
+    {
+      "label": "Damodaran Power operating margin",
+      "value": "21.5%",
+      "context": "46 US firms, January 2026; EBITDA/sales 35.3%; ROE 12.4%; debt/EBITDA 5.74",
+      "source": 13
+    },
+    {
+      "label": "Duke Energy 2026 adjusted EPS guide",
+      "value": "$6.70-$6.80",
+      "context": "Narrowed from $6.55-$6.80; long-term growth 5% to 7% through 2030 from a $6.30 base",
+      "source": 2
+    }
+  ],
+  "watch": [
+    "PJM plans a Reliability Backstop Procurement and connect-and-manage rules for large loads after two straight capacity auctions fell short of the reliability requirement [8].",
+    "Q4 earnings estimates for the Utilities sector were cut 10.3% since 30 September while the sector's share price rose 8.1%, so company guidance updates in early 2027 will test expectations [2][10].",
+    "The Fed raised rates 25 basis points on 9 December, and the sector is heavily indebted, so the rate path feeds directly into financing cost and allowed-return debates [11][16].",
+    "Rising bills (EIA sees residential prices at 19 cents/kWh in 2027) invite regulatory and political pushback, and Georgia Power faces a major rate case in 2028 [4][9].",
+    "NextEra's planned combination with Dominion still needs state approvals, with closing expected in the second half of 2027 [1]."
+  ],
+  "bellwethers": [
+    "NextEra Energy",
+    "Southern Company",
+    "Duke Energy",
+    "American Electric Power",
+    "Constellation Energy",
+    "Dominion Energy",
+    "Exelon",
+    "Xcel Energy"
+  ],
+  "basics": {
+    "intro": "These companies generate electricity, carry it over high-voltage lines and deliver it to homes and businesses. Most operate as regulated monopolies in a territory: a state commission lets them recover costs and earn an allowed return on the assets they invest, so profit grows as the asset base grows. Customers are households, shops and offices, factories and now data centers. GICS also places some merchant generators here; wires-only and gas distributors sit elsewhere (Gas Utilities, Multi-Utilities), and independent power producers and renewable developers have their own sub-industries.",
+    "products": [
+      {
+        "name": "Regulated generation",
+        "what": "Power plants (gas, nuclear, coal, hydro, solar, wind) owned by the utility and paid for through customer rates.",
+        "examples": "Southern's Georgia Power, Duke Energy Carolinas, NextEra's Florida Power & Light"
+      },
+      {
+        "name": "Transmission",
+        "what": "High-voltage lines that move bulk power between plants and local networks. Rates are set by the federal regulator and are often the fastest-growing part of the rate base.",
+        "examples": "AEP's transmission network, ITC-style projects, PJM and ERCOT backbone upgrades"
+      },
+      {
+        "name": "Distribution",
+        "what": "Local poles, wires and meters that deliver power to end customers. State commissions set the rates.",
+        "examples": "Duke's 8.7 million customer network, Exelon's urban utilities"
+      },
+      {
+        "name": "Competitive generation and retail",
+        "what": "Plants that sell power at market prices or under long-term contracts to large buyers such as data center operators, not through regulated rates.",
+        "examples": "Constellation's nuclear fleet, NextEra Energy Resources' contracted renewables"
+      },
+      {
+        "name": "Renewables and storage development",
+        "what": "Building wind, solar and batteries, either for the utility's own customers or for sale under power purchase agreements.",
+        "examples": "NextEra Energy Resources, Duke Energy Sustainable Solutions"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Rate base",
+        "meaning": "The value of assets a utility has invested in and may earn a return on. Earnings grow roughly in line with it, which is why capital plans matter so much."
+      },
+      {
+        "term": "Allowed ROE",
+        "meaning": "The return on equity a regulator permits in rates. The gap between allowed and earned ROE shows regulatory lag or cost overruns."
+      },
+      {
+        "term": "Rate case",
+        "meaning": "A formal proceeding in which a utility asks a commission to reset customer prices to cover costs and a return on investment."
+      },
+      {
+        "term": "Regulatory lag",
+        "meaning": "The delay between spending money and getting it into rates. Longer lag lowers earned returns."
+      },
+      {
+        "term": "Rider or tracker",
+        "meaning": "A rate mechanism that recovers specific costs such as fuel, storms or grid upgrades between rate cases, which lowers lag."
+      },
+      {
+        "term": "Large load",
+        "meaning": "A very big new customer, typically a data center, that needs hundreds of megawatts. Utilities sign long-term agreements with minimum charges to protect other customers."
+      },
+      {
+        "term": "Take-or-pay",
+        "meaning": "A contract term where the customer pays for reserved capacity whether or not it uses it, which reduces the risk of building for a single customer."
+      },
+      {
+        "term": "Capacity market",
+        "meaning": "An auction, such as PJM's, in which generators are paid to be available in a future year. It sets a price signal for new plants."
+      },
+      {
+        "term": "Vertically integrated",
+        "meaning": "A utility that owns generation, transmission and distribution in one territory, as opposed to a wires-only company."
+      },
+      {
+        "term": "Power purchase agreement (PPA)",
+        "meaning": "A long-term contract to sell electricity from a specific plant at a set price. It is how merchant and renewable generators lock in revenue."
+      },
+      {
+        "term": "Capex-to-depreciation",
+        "meaning": "Spending divided by depreciation. A ratio well above 1 means the asset base, and therefore the rate base, is growing quickly."
+      },
+      {
+        "term": "FFO-to-debt",
+        "meaning": "Funds from operations divided by debt, a credit measure that rating agencies watch. Utilities need it to stay above thresholds to keep cheap borrowing."
+      },
+      {
+        "term": "Decoupling",
+        "meaning": "A rate design that separates a utility's revenue from the volume it sells, so energy efficiency does not cut earnings."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Rate base growth",
+        "how": "More investment in grids, plants and storage lifts the base on which a return is earned, so earnings per share grows if regulators approve spending and the financing is affordable."
+      },
+      {
+        "name": "Regulatory outcomes",
+        "how": "Allowed ROE, the share of costs approved and the speed of recovery decide how much of the rate base turns into profit. A tough rate case cuts earnings immediately."
+      },
+      {
+        "name": "Load growth",
+        "how": "Data centers, factories and electrification raise kilowatt-hours sold and justify more investment. Slower growth means fewer projects and higher unit costs for existing customers."
+      },
+      {
+        "name": "Interest rates and funding cost",
+        "how": "Utilities borrow heavily and issue shares to pay for capex, so higher rates raise interest expense and make the dividend yield less attractive compared with bonds."
+      },
+      {
+        "name": "Weather and storms",
+        "how": "Hot summers raise sales, while hurricanes and wildfires raise repair costs and liability. Riders often recover storm costs but with a delay."
+      },
+      {
+        "name": "Affordability and politics",
+        "how": "Rising bills create pressure on commissioners and legislators, who can slow rate increases or demand freezes, which caps returns."
+      },
+      {
+        "name": "Fuel and power prices",
+        "how": "Fuel is usually passed through, so gas prices affect bills and political tolerance more than earnings, but merchant generators gain or lose directly."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes mainly from selling electricity at regulated rates. Duke says its services are priced by state commission-approved rates designed to cover costs and a reasonable return on invested capital [7]. Some firms also earn from contracted generation: Constellation signed 20-year agreements with Google and Amazon [6].",
+      "Customers are residential, commercial and industrial users, plus wholesale buyers. At Duke Energy Carolinas in 2025, residential was 33% of billed sales, commercial 33%, industrial 21% and wholesale 13% [7]. Data centers are now a distinct group, with Duke reporting about 4.5 GW secured under service agreements [7].",
+      "Principal costs are depreciation and interest on a large asset base, fuel and purchased power (usually passed through), operations and maintenance, and taxes. Damodaran's January 2026 data show EBITDA at 35.3% of sales for 46 US Power firms, against an operating margin of 21.5%, the gap being depreciation [13].",
+      "Pricing power is set by regulators, not the market. Commissions decide allowed returns and which costs enter rates. Southern has held base rates flat in Alabama and Georgia until at least 2029 and faces a major Georgia rate case in 2028 [4]. Contracted generators such as Constellation price through long-term PPAs [6].",
+      "Major assets are plants, transmission and distribution lines. Duke owns about 55,713 MW of capacity and 288,100 miles of distribution lines [7]. Liabilities are heavy: Damodaran shows book debt at 62.7% of capital and debt at 5.74 times EBITDA for Power [16], plus decommissioning and ash-pond obligations [7].",
+      "It is among the most capital-intensive industries. Damodaran shows capex at 260.5% of depreciation and net capex at 24.4% of sales for Power [17], and AEP plans $100B over five years [5]."
+    ],
+    "overview": [
+      "A precise global market size was not available from the sources we opened. For scale, US retail electricity sales were 4,080 billion kWh in 2025 and EIA forecasts 4,177 billion in 2026 and 4,230 billion in 2027 [9]. Consensus Q4 2026 earnings for the Utilities sector are about $14.2B across 30 S&P 500 companies [10].",
+      "The segments are vertically integrated regulated utilities, wires-focused transmission and distribution businesses, and competitive generation and renewable developers. AEP splits its plan into about $37B of transmission, $36B of generation and about $22B of distribution [5]; NextEra adds a contracted renewables business with a 36.7 GW backlog [1].",
+      "Utilities sit between fuel and equipment suppliers upstream and households, businesses and data centers downstream. EIA expects gas to supply about 40% of 2026 US generation, coal 16%, nuclear 18%, wind 11% and solar 8% [9].",
+      "The industry has shifted from flat demand and retiring plants to growth. Duke says weather-normal sales grew in 2025 on residential customer growth and data center usage while industrial sales were soft [7]. PJM says demand is growing faster than supply [8].",
+      "Activity is concentrated in the Southeast, the mid-Atlantic PJM region and Texas. Duke covers about 90,000 square miles and 27 million people [7], PJM serves more than 67 million people in 13 states and DC [8], and AEP counts 46 GW of contracted load in ERCOT [5]."
+    ],
+    "competition": [
+      "Competition is limited inside each territory because each regulated utility is a local monopoly, but there are dozens of listed utilities nationally. The XLU fund holds 30 stocks [12]. Competitive generation is more contested, as PJM's auction shows with 139,595 MW offered into the 2028/29 auction [8].",
+      "Leaders by index weight are NextEra at 12.78%, Southern at 7.99%, Duke at 7.39%, Constellation at 6.35% and AEP at 5.06% of XLU on 16 Dec 2026 [12]. We did not find sourced market-share figures for the industry.",
+      "The industry is fragmented by territory but consolidating at the top. Shareholders of NextEra and Dominion approved their combination on 3 Sep 2026, with closing expected in the second half of 2027 subject to state approvals [1]. Constellation completed its Calpine acquisition in January 2026 [6].",
+      "Barriers to entry are very high: exclusive franchises, regulatory approval, rights of way, nuclear licensing and billions of capital. PJM's report that only 525 MW of new generation and uprates cleared in its 2028/29 auction also shows how slow building new plants is [8].",
+      "Economies of scale matter in procurement, financing and storm response. Southern's $81B base plan and AEP's $100B plan show the scale of funding needs [4][5]. Larger balance sheets also help issue debt and equity cheaply.",
+      "Power is a commodity, but wires and regulated service are not substitutable by the customer. Differentiation comes from reliability, territory growth and cost to serve; Duke notes that large-load costs are not passed on to current customers [7].",
+      "Bargaining power sits with regulators and large customers. Hyperscalers such as Google and Amazon can negotiate 15-year to 20-year terms with Constellation [6], while suppliers of turbines, transformers and nuclear fuel are concentrated. For ordinary retail customers there is little alternative."
+    ],
+    "drivers": [
+      "Revenue growth comes from rate base growth through rate cases and riders, plus volume growth. Duke's rate case impacts added $0.40 to year-to-date 2026 EPS, and AEP guides to a 9% to 11% annual operating EPS growth rate for 2027 to 2031 [2][5].",
+      "Operating margins depend on allowed returns, cost recovery, and regulatory lag. Damodaran shows an operating margin of 21.5% for Power and 23.5% for Utility (General) [13]. Cost overruns and disallowances cut returns: AEP's 2026 items include a partial Pirkey plant disallowance [5].",
+      "Key cost variables are fuel and purchased power (mostly passed through), depreciation, interest, storm repair and labor. EIA forecasts Henry Hub at $3.42 in 2026 and $2.91 in 2027, and says residential bills are being pushed up by transmission and distribution costs [9].",
+      "Interest-rate sensitivity is high because of leverage and constant financing. The Fed raised its target range to 4% to 4.25% on 9 Dec 2026 [11], and Damodaran shows interest coverage of only 2.45 times for Power [16]. Higher rates also compete with dividend yield.",
+      "GDP and inflation matter through load and bills. EIA forecasts US GDP growth of 2.4% in 2026 and 2.5% in 2027, and residential prices rising faster than inflation [9]. Employment matters less. Gas prices affect bills and merchant margins.",
+      "Utilities are mostly defensive, because demand is non-discretionary and revenue is regulated. Today they also have a secular growth angle from load growth. Duke saw softer industrial sales while data center sales grew [7], and FactSet shows Utilities Q4 2026 net margin of 11.6% against a 13.6% five-year average [10]."
+    ],
+    "financials": [
+      "Growth is mid-to-high single digit and is now accelerating. Duke guides to 5% to 7% EPS growth through 2030, Southern's 2026 adjusted EPS is guided to about $4.70 against $3.76 for nine months a year earlier, and NextEra targets 8%+ through 2032 [1][2][3][4].",
+      "Damodaran's January 2026 data show gross margin of 43.6%, operating margin of 21.5% and net margin of 12.7% for 46 US Power firms, and 44.2%, 23.5% and 14.2% for 14 Utility (General) firms [13]. FactSet's Q4 2026 sector net margin estimate is 11.6% [10].",
+      "Returns are modest and set by regulators. Damodaran's ROE is 12.4% for Power and 10.4% for Utility (General) [14]. ROIC was not shown on the page we opened, so we do not quote it.",
+      "Leverage is high. Damodaran shows book debt at 62.7% of capital, debt at 5.74 times EBITDA and interest coverage of 2.45 for Power; the Utility (General) figures are 57.9%, 6.77 and 2.57 [16].",
+      "Free cash flow is usually negative or thin because spending exceeds depreciation, so firms fund growth with debt and equity. Duke's nine-month net cash used in investing was $10.8B [2]. Dividends are a key part of returns: XLU yields 2.89% [12].",
+      "Capex is very high. Damodaran shows capex at 260.5% of depreciation and net capex at 24.4% of sales for Power, and 315.0% and 33.6% for Utility (General) [17]; NextEra expects about $12B of 2026 capital investment [1].",
+      "Damodaran's January 2026 EV/EBITDA is 12.4 for Power (positive-EBITDA firms) and 13.7 for Utility (General), with forward P/Es of 17.6 and 18.1 [15][18]. XLU's FY1 P/E was 17.49 on 16 Dec 2026, against 16.6 for the S&P 500 [10][12]."
+    ],
+    "risks": [
+      "Regulatory risk is the main one: rate cases, allowed returns, disallowances and political pressure over bills. AEP's 2026 items include a West Virginia order and a partial disallowance, and Georgia faces a 2028 rate case with a changed commission [4][5]. Duke's filing says full cost recovery is not guaranteed [7].",
+      "Technology and AI are both a demand driver and a forecasting risk. Duke warns that data center usage may be less than projected and that early termination or stranded assets could result if investments are not recovered [2][7]. PJM is also moving to flexible connection rules for data centers [8].",
+      "Demographics help modestly: Duke cites residential customer growth in its territories and a 27 million population served [7]. Weather and migration matter more than aging.",
+      "Customer behavior is shifting toward more electrification and on-site generation and efficiency. Duke's filing names customer-owned generation, efficiency and technology advances as threats to demand, and notes federal residential solar credits expired after 2025 [7]. Affordability is a political issue as bills outpace inflation [9].",
+      "New competitors and business models include hyperscalers contracting directly with generators, such as Google and Amazon with Constellation, and PJM facilitating bilateral long-term deals between large loads and generators [6][8].",
+      "Geopolitical and supply-chain risks include gas prices, equipment lead times and tariffs. Duke's filing lists fuel procurement, transmission constraints and inflation as risks [7]. PJM cites supply responding slowly, with 525 MW of new generation cleared [8].",
+      "Substitutes include distributed solar, batteries and on-site generation for large users. EIA expects solar to rise from 8% to 10% of US generation in 2027, while coal falls from 16% to 15% [9]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Large-load growth is backed by contracts: Southern reports 21 GW contracted, AEP 84 GW of incremental contracted load by 2031 and Duke about 4.5 GW of data center load under agreements [4][5][7].",
+        "Grid and generation investment lifts rate base: AEP projects $162B by 2031, a 13%+ CAGR, and Duke plans a record build adding 16 GW by 2031 [2][5].",
+        "Long-term contracts with hyperscalers and nuclear uprates, such as Constellation's Google deal and DOE-backed loan, can lock in cash flows [6]."
+      ],
+      "threats": [
+        "Rising residential bills (18 cents/kWh in 2026, 19 in 2027) create political risk to allowed returns [9].",
+        "High leverage and heavy capex make the sector sensitive to rates after the Fed's December hike [11][16].",
+        "Large-load forecasts could prove too high, leaving stranded assets or slower sales growth [7]."
+      ],
+      "assessment": "Over the next three to five years we expect electric utilities to deliver the fastest rate base growth in a generation, supported by contracted data center demand and a capacity shortage in PJM [4][5][8]. The binding constraint is not demand but financing and affordability: Damodaran's data show debt near 5.7 times EBITDA and capex above 2.5 times depreciation, while bills are rising faster than inflation [9][16][17]. Our read is that earnings growth of 5% to 10% a year is achievable for the leaders if regulators keep allowing returns and large loads sign minimum-take contracts, with the largest risk being a political or rate-driven slowdown in approvals rather than a lack of demand."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Utilities enter 2027 with solid growth, a rising rate path and an inflation problem that shows up in bills. The Fed raised the federal funds target range by a quarter point to 4% to 4.25% on 9 December 2026 on a 12-0 vote, saying inflation remains elevated and activity is expanding at a strong pace [11]. Higher rates matter here because the group is heavily indebted: Damodaran's January 2026 data show debt at 5.74 times EBITDA and interest coverage of 2.45 times for Power [16].",
+        "EIA forecasts US GDP growth of 2.4% in 2026 and 2.5% in 2027, with electricity sales rising from 4,080 billion kWh in 2025 to 4,177 billion in 2026 and 4,230 billion in 2027 [9]. Cooling demand lifted gas burn for power by 5% in 2026 [9]. Residential prices average 18 cents per kWh in 2026, up 5.3%, and are forecast to rise 2.8% to 19 cents in 2027, faster than consumer inflation in both years, mainly because of transmission and distribution costs [9].",
+        "We did not source a current Treasury yield or currency data. Fuel costs are a tailwind for bills: Henry Hub is forecast at $2.91 in 2027 against $3.42 in 2026, and winter wholesale power should average $54/MWh, 6% lower, though PJM stays high at $93/MWh [9]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Structural demand has turned up after a long flat period. EIA expects US electricity sales to grow about 2.4% in 2026 and 1.3% in 2027, and the three biggest contracted pipelines are explicit: Southern reports 21 GW of signed large-load contracts and 7 GW in late-stage negotiation, AEP counts 84 GW of incremental contracted load through 2031, and Duke has about 4.5 GW of data center load under service agreements [4][5][7][9].",
+        "PJM, which serves more than 67 million people, says demand is growing faster than supply. Its forecast peak load for 2028/29 is about 2,000 MW higher than the forecast used in the prior auction, and the auction cleared 6,831 MW short of the reliability requirement [8]. Duke notes that weather-normal sales rose in 2025 on residential growth and data centers while industrial sales stayed soft [7].",
+        "Demand is not price-elastic in the short run, but it is weather-sensitive: a hot summer lifted 2026 gas burn for power by 5% [9]. Long-run prospects rest on whether announced data center loads materialize. Duke's own filing notes risk if data center usage is less than projected [2][7]. Demographics matter less than location and large-load siting."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces point to a protected industry. Rivalry between regulated utilities is low because each holds a franchise; it is higher among merchant generators competing in PJM, where 139,595 MW was offered into the 2028/29 auction [8]. The threat of new entrants is very low because of franchises, permits and capital, and only 525 MW of new generation and uprates cleared in that auction [8].",
+        "Buyer power is concentrated in two places: regulators, who set prices, and hyperscalers, who negotiate 15-year to 20-year terms, such as Constellation's agreements with Google and Amazon [6]. Supplier power is meaningful for turbines, transformers and nuclear fuel, though we did not find sourced lead-time data. The threat of substitutes is rising at the edges through solar, batteries and on-site generation, with EIA expecting solar to reach 10% of US generation in 2027 [9].",
+        "Concentration shows in index weights: NextEra is 12.78% of XLU, Southern 7.99%, Duke 7.39%, Constellation 6.35% and AEP 5.06% [12]. Moats are franchise territories and rate bases; Duke serves about 8.7 million customers across 90,000 square miles [7]. Consolidation continues: Shareholders of both NextEra and Dominion approved their combination on 3 September, with closing expected in the second half of 2027 [1]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation is the central factor. State commissions set allowed returns and which costs enter rates, and federal agencies including FERC and the NRC oversee transmission and nuclear plants [7]. Recent items show how outcomes can cut both ways: AEP's 2026 results include a West Virginia order and a partial disallowance, and Duke booked $248 million of pretax legal and regulatory settlements [2][5].",
+        "Politics is shifting toward affordability. EIA notes residential price increases have outpaced inflation in three of the last four years [9]. Southern has held base rates flat in Alabama and Georgia until at least 2029 and faces a 2028 Georgia rate case with a newly configured commission [4]. AEP estimates up to $21B of fixed-cost offsets for residential customers from large-load contracts [5].",
+        "Market design is changing: PJM's price collar, planned Reliability Backstop Procurement, connect-and-manage rules for data centers and facilitated bilateral contracts all aim to match supply with load [8]. Federal policy affects economics: Duke notes the long-term extension of certain residential solar credits was eliminated, so they expired after 2025 [7]. Constellation has a conditional DOE loan guarantee of up to $5.0B for nuclear uprates [6]. Technology risk is mostly about forecasting data center demand rather than disruption of the wires business [7]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Economics are those of a regulated asset base: steady margins, modest returns and constant capital needs. Damodaran's January 2026 data show 46 US Power firms with a 43.6% gross margin, 21.5% operating margin, 35.3% EBITDA/sales, 12.7% net margin and 12.4% ROE; for 14 Utility (General) firms the figures are 44.2%, 23.5%, 34.9%, 14.2% and 10.4% [13][14]. We could not source ROIC.",
+        "Capital intensity is extreme. Capex is 260.5% of depreciation and net capex is 24.4% of sales for Power, and 315.0% and 33.6% for Utility (General) [17]. AEP's $100B plan lifts rate base to a projected $162B by 2031, and NextEra expects about $12B of capital investment in 2026 [1][5].",
+        "Operating leverage comes from rate cases rather than volume. Duke's rate case impacts added $0.16 per share in Q3 and $0.40 year to date, and Southern's Georgia Power net income rose 22.0% to $1,523 million on 18.6% higher revenue [2][3]. Free cash flow is negative or thin by design, because spending exceeds depreciation, so firms rely on debt, equity and asset sales. Duke's net cash used in investing was $10.8B in the first nine months of 2026 [2]. Debt is 62.7% of capital at book for Power [16]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Company results are strong and guidance is rising, but sector consensus has been moving the other way. Q3 adjusted EPS was $1.24 at NextEra, $1.99 at Duke, $1.94 at Southern, $2.23 at AEP and $5.06 at Constellation, against $1.13 at NextEra, $1.81 at Duke, $1.60 at Southern and $3.04 at Constellation a year earlier [1][2][3][6]. Southern expects about $4.70 for 2026, $0.10 above the top of its original range, and AEP expects results at or above the high end of $6.25 to $6.55 [4][5].",
+        "Longer-term targets are ambitious: NextEra 8%+ through 2032 off $3.71, Duke 5% to 7% through 2030 with growth in the upper half from 2028, and AEP 9% to 11% from 2027 to 2031 with 2027 guidance of $6.75 to $7.05 [1][2][5].",
+        "FactSet's consensus for Q4 2026 Utilities sector earnings growth is 5.6%, down from 17.7% on 30 September, and estimated dollar earnings fell 10.3% to $14.2 billion, the largest cut of any sector, with 23 of 30 companies seeing lower estimates [10]. Our read is that much of this is Q4 timing and weather, because company-level guidance has been raised, but we did not find the cause stated in the source. Where our view differs: we think multi-year growth guidance is more likely to hold than shorter-term consensus."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "On forward earnings the sector is not cheap against the market. XLU's FY1 P/E was 17.49 on 16 December 2026 [12], against 16.6 for the S&P 500, which is below its 5-year average of 19.7 and 10-year average of 19.1 [10]. We did not find a sector-level 10-year average for the Utilities P/E.",
+        "Damodaran's January 2026 data give forward P/Es of 17.6 for Power and 18.1 for Utility (General), with EV/EBITDA of 12.4 for Power (positive-EBITDA firms) and 13.7 for Utility (General) [15][18]. The PEG ratios are 2.19 and 2.96, which suggests investors are paying more per unit of expected growth than the headline P/E implies [18].",
+        "Yield is part of the case: XLU's dividend yield is 2.89% [12]. Free cash flow yield is not meaningful for companies that spend more than they earn in cash, and we did not source one. The price implies that growth guidance of 5% to 10% a year will be delivered, such as Duke's 5% to 7% and AEP's 9% to 11% [2][5]. With the Fed raising rates to 4% to 4.25% [11], we think valuation depends more on the discount rate than on earnings."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Utilities have been a relative bright spot recently. FactSet reports the sector's price rose 8.1% since 30 September, the second-largest gain of the eleven sectors, while the S&P 500 fell 7.9% [10]. The Utilities Select Sector SPDR (XLU) returned 4.18% year to date and -1.14% over one year, both to 30 November 2026 [12].",
+        "XLU had net assets of $22.3 billion on 16 December 2026, an expense ratio of 0.08% and 30 holdings [12]. The top ten holdings total about 58% of the fund, led by NextEra at 12.78% and Southern at 7.99% [12]. The fund also holds Constellation, so it is a broader view than this sub-industry.",
+        "We did not find sourced short-interest, fund-flow or breadth data for the group. Our read is that the pattern of rising prices while estimates were cut means positioning has moved ahead of earnings, helped by the sector's defensive reputation while the broader market fell. A reversal in rates would be the main risk to that momentum [10][11]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "NextEra Energy third quarter 2026 financial results (Form 8-K, Exhibit 99)",
+      "publisher": "NextEra Energy / SEC EDGAR",
+      "date": "2026-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000753308/000075330826000077/neeq32026exhibit99.htm"
+    },
+    {
+      "n": 2,
+      "title": "Duke Energy reports third-quarter 2026 financial results (Form 8-K)",
+      "publisher": "Duke Energy / SEC EDGAR",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001326160/000132616026000048/er-20260930xearningsreleas.htm"
+    },
+    {
+      "n": 3,
+      "title": "Southern Company reports third quarter 2026 earnings (Form 8-K)",
+      "publisher": "Southern Company / SEC EDGAR",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000092122/000009212226000071/ex99-pressreleaseq32026.htm"
+    },
+    {
+      "n": 4,
+      "title": "Southern Co (SO) Q3 2026 earnings call highlights: soaring data center demand and raised guidance",
+      "publisher": "GuruFocus",
+      "date": "2026-11-05",
+      "url": "https://www.gurufocus.com/news/9177976"
+    },
+    {
+      "n": 5,
+      "title": "AEP reports third-quarter 2026 earnings, expands capital plan and increases growth outlook (Form 8-K)",
+      "publisher": "American Electric Power / SEC EDGAR",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000004904/000000490426000069/a3q20268kpressreleaseex991.htm"
+    },
+    {
+      "n": 6,
+      "title": "Constellation reports third quarter 2026 results (Form 8-K)",
+      "publisher": "Constellation Energy / SEC EDGAR",
+      "date": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm"
+    },
+    {
+      "n": 7,
+      "title": "Duke Energy 2025 Annual Report and Form 10-K",
+      "publisher": "Duke Energy",
+      "date": "2026-02",
+      "url": "https://s201.q4cdn.com/583395453/files/doc_downloads/2026/Duke-Energy-2025-Annual-Report-vFINAL.pdf"
+    },
+    {
+      "n": 8,
+      "title": "PJM capacity auction procures 138,318 MW of generation resources as work continues to address growing electricity demand",
+      "publisher": "PJM Interconnection",
+      "date": "2026-07-14",
+      "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260714-pjm-capacity-auction-procures-138318-mw-of-generation-resources.pdf"
+    },
+    {
+      "n": 9,
+      "title": "Short-Term Energy Outlook, December 2026",
+      "publisher": "US Energy Information Administration",
+      "date": "2026-12-08",
+      "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf"
+    },
+    {
+      "n": 10,
+      "title": "Earnings Insight, 11 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-11",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
+    },
+    {
+      "n": 11,
+      "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "date": "2026-12-09",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 12,
+      "title": "Utilities Select Sector SPDR Fund (XLU)",
+      "publisher": "State Street Investment Management (SSGA)",
+      "date": "2026-12-16",
+      "url": "https://www.ssga.com/us/en/individual/etfs/utilities-select-sector-spdr-fund-xlu"
+    },
+    {
+      "n": 13,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 14,
+      "title": "Return on equity by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 15,
+      "title": "EV/EBITDA multiples by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 16,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 17,
+      "title": "Capital expenditures by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html"
+    },
+    {
+      "n": 18,
+      "title": "PE ratios by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    }
+  ]
+}

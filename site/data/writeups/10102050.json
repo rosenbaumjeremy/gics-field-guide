@@ -1,0 +1,445 @@
+{
+  "code": "10102050",
+  "added": "2026-12-18",
+  "asOf": "2026-12-11",
+  "summary": "Coal & Consumable Fuels is two different businesses under one label. Thermal coal is a price-taking, shrinking-at-home business: Peabody lost $32.8M in Q3 2026 on $1.10B of revenue [1], while Alliance earned $233.9M of adjusted EBITDA on $603M [2]. EIA expects US coal use to fall 7% in 2026 and 4% in 2027 [3], yet the IEA sees record global demand of 8.94B tons [4]. Uranium is the growth leg: Cameco guides to 29.5M to 30.5M lb of 2026 deliveries [5] and Kazatomprom's nine-month realized price rose 17% to $73.51/lb [6]. FactSet shows no consensus line for the sub-industry [7].",
+  "metrics": [
+    {
+      "label": "Peabody Q3 2026 adjusted EBITDA",
+      "value": "$97.5M",
+      "context": "Revenue $1,096.3M, net loss to common $32.8M; seaborne thermal margin $21.05/t vs $0.77/t in the Powder River Basin; quarter to 30 Sep 2026",
+      "source": 1
+    },
+    {
+      "label": "Core Natural Resources Q3 2026 adjusted EBITDA",
+      "value": "$165.2M",
+      "context": "Free cash flow $80.3M; $84.7M of buybacks in the quarter; target of about 75% of free cash flow returned",
+      "source": 8
+    },
+    {
+      "label": "Alliance 2026 average coal price guide",
+      "value": "$54.25-$54.75/t",
+      "context": "Sales volume guide 34.5M-35.5M tons; Q3 distribution coverage 1.76x, distribution $0.60 per unit",
+      "source": 2
+    },
+    {
+      "label": "US coal consumption (EIA forecast)",
+      "value": "420 Mst in 2026",
+      "context": "Down 7% from 2025; 402 Mst in 2027; coal share of US generation 17% in 2025, 16% in 2026, 15% in 2027; STEO December 2026",
+      "source": 3
+    },
+    {
+      "label": "Global coal demand (IEA forecast)",
+      "value": "8.94B t in 2026",
+      "context": "Up 1.2%, a record; China about 5B t (+1%), India 1.353B t (+4.2%); IEA Coal Mid-Year Update, Sep 2026",
+      "source": 4
+    },
+    {
+      "label": "Cameco 2026 uranium deliveries guide",
+      "value": "29.5M-30.5M lb",
+      "context": "Production guide 19.5M-20.5M lb; contract book averages over 28M lb a year for five years; Q3 adjusted EBITDA C$267M",
+      "source": 11
+    },
+    {
+      "label": "Kazatomprom nine-month realized price",
+      "value": "$73.51/lb",
+      "context": "Up 17%; 9M production 20,508 tU on a 100% basis, up 10%; AISC guide $39.00-$40.50/lb; to 30 Sep 2026",
+      "source": 6
+    },
+    {
+      "label": "Damodaran Coal & Related Energy operating margin",
+      "value": "-4.0%",
+      "context": "Pre-tax unadjusted, 16 US firms, January 2026; net margin -2.1%, ROE -2.5%, EV/EBITDA 10.4x for positive-EBITDA firms",
+      "source": 14
+    }
+  ],
+  "watch": [
+    "Peabody's Centurion met mine is working through a faulted zone with October production of about 45,000 tons and Q4 sales guided to only 0.3M to 0.5M tons [1].",
+    "Core Natural Resources guides 2026 cash costs of $40 to $41 a ton for High CV Thermal and $13.75 to $14.00 for PRB coal, and its release lists combustion activity at its Leer South mine as a risk factor [8].",
+    "The proposed FY2027 DOE budget has no further funding for Centrus's HALEU cascade, which is about $0.8B of backlog, and the Piketon lease needs a long-term extension [9].",
+    "EIA forecasts Henry Hub at $2.91 in 2027 against $3.42 in 2026 and US coal consumption down another 4%, so coal's share of power keeps eroding unless gas stays dear [3].",
+    "Whether the Middle East gas shock that lifted coal burn in 2026 fades is central to the IEA's outlook for 2027 [4]."
+  ],
+  "bellwethers": [
+    "Peabody Energy",
+    "Core Natural Resources",
+    "Alliance Resource Partners",
+    "Cameco",
+    "Kazatomprom",
+    "Centrus Energy"
+  ],
+  "basics": {
+    "intro": "These companies dig up the fuel that power stations burn or split. Thermal coal producers sell tons of coal to electric utilities at home and to importers abroad, while uranium companies mine, convert and enrich the fuel for nuclear reactors and sell it mostly under multi-year contracts. Revenue is volume times price, and the price is set by the wider commodity market. GICS puts only thermal coal and uranium here: miners of metallurgical (coking) coal used in steelmaking sit in Steel, and reactor builders and utilities sit elsewhere.",
+    "products": [
+      {
+        "name": "Thermal coal",
+        "what": "Coal burned to raise steam for electricity. Higher-energy coal from Appalachia and the Illinois Basin sells for far more per ton than low-energy Powder River Basin coal.",
+        "examples": "Peabody Powder River Basin and Wilpinjong, Core Natural Resources High CV Thermal, Alliance Illinois Basin mines"
+      },
+      {
+        "name": "Export or seaborne thermal coal",
+        "what": "Coal shipped by sea to power buyers in Asia and elsewhere and priced against international benchmarks, with port and shipping costs on top.",
+        "examples": "Peabody seaborne thermal from Australiaand US export tons shipped through East and Gulf coast ports"
+      },
+      {
+        "name": "Uranium mining",
+        "what": "Mines produce uranium oxide (U3O8), the raw material for reactor fuel, either by digging ore or by dissolving it underground in place.",
+        "examples": "Cameco McArthur River and Cigar Lake, Kazatomprom in-situ recovery mines"
+      },
+      {
+        "name": "Conversion and enrichment",
+        "what": "Uranium oxide is converted to a gas and then enriched to raise the share of the fissile isotope, because most reactors cannot run on natural uranium.",
+        "examples": "Cameco Fuel Services, Centrus Energy low-enriched uranium"
+      },
+      {
+        "name": "Mineral and royalty income",
+        "what": "Some coal owners also collect royalties on oil and gas wells drilled on land they own, which diversifies earnings.",
+        "examples": "Alliance oil and gas royalties"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Thermal coal",
+        "meaning": "Coal used to make electricity, as opposed to metallurgical coal used to make steel."
+      },
+      {
+        "term": "High CV / low CV",
+        "meaning": "Calorific value, or the heat in a ton of coal. High-CV coal sells for more per ton, while low-CV Powder River Basin coal is cheap and mined in huge volumes."
+      },
+      {
+        "term": "Powder River Basin (PRB)",
+        "meaning": "A Wyoming and Montana basin with thick, shallow seams. It produces the largest US tonnage at the lowest price and margin per ton."
+      },
+      {
+        "term": "Seaborne vs domestic",
+        "meaning": "Seaborne coal is exported and follows global benchmark prices. Domestic coal usually sells to nearby utilities under contracts."
+      },
+      {
+        "term": "Cash cost per ton",
+        "meaning": "What it costs to mine and ship a ton, excluding depreciation. The gap between price and cash cost is the margin per ton."
+      },
+      {
+        "term": "Contracted position",
+        "meaning": "Tons already sold at a fixed price for a coming year. A high contracted share makes earnings more predictable."
+      },
+      {
+        "term": "Asset retirement obligation (ARO)",
+        "meaning": "The liability to reclaim land and close mines, which a coal company must fund in cash over many years."
+      },
+      {
+        "term": "U3O8",
+        "meaning": "Uranium oxide concentrate, or yellowcake, the product uranium miners sell. Prices are quoted per pound."
+      },
+      {
+        "term": "Spot vs long-term price",
+        "meaning": "Spot is the price for near-term delivery in a thin market. Long-term is the price in multi-year supply contracts, where most volume trades."
+      },
+      {
+        "term": "SWU",
+        "meaning": "Separative work unit, the measure of effort needed to enrich uranium. Enrichers charge per SWU."
+      },
+      {
+        "term": "HALEU",
+        "meaning": "High-assay low-enriched uranium, enriched to a higher level than normal reactor fuel and needed by many advanced reactor designs."
+      },
+      {
+        "term": "In-situ recovery",
+        "meaning": "Mining by pumping solution through the ore underground and bringing uranium to the surface, rather than digging a pit or shaft."
+      },
+      {
+        "term": "All-in sustaining cost (AISC)",
+        "meaning": "A broad per-pound cost that includes operating costs and the capital needed to sustain production."
+      },
+      {
+        "term": "Distribution coverage",
+        "meaning": "For partnerships such as Alliance, cash flow divided by the payout to unit holders. Above 1.0x means the payout is covered."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Power demand and weather",
+        "how": "Hot summers and cold winters raise electricity use and the amount of coal burned, which lifts tons shipped and the price utilities pay."
+      },
+      {
+        "name": "Natural gas prices",
+        "how": "When gas is cheap, utilities run gas plants ahead of coal plants and coal tons fall. Expensive gas does the reverse."
+      },
+      {
+        "name": "Export prices and freight",
+        "how": "Seaborne thermal tons earn far more than domestic tons, so benchmark price moves feed through quickly to export-heavy producers."
+      },
+      {
+        "name": "Mining costs and geology",
+        "how": "Diesel, labor and difficult mining conditions change the cost per ton. A bad longwall or a fault can turn a profitable mine into a loss-maker."
+      },
+      {
+        "name": "Utility contracting cycle",
+        "how": "Uranium prices move when utilities renew long-term supply. Under-contracted demand pushes long-term prices up."
+      },
+      {
+        "name": "Supply discipline",
+        "how": "A few large uranium producers decide how much to mine each year, so output guidance changes prices more than demand does."
+      },
+      {
+        "name": "Government policy",
+        "how": "Plant retirements, nuclear restarts, enrichment funding and sanctions on Russian fuel change who buys what and where."
+      },
+      {
+        "name": "Capital returns",
+        "how": "Coal producers with little growth spending return cash through buybacks and dividends, so free cash flow drives their share price."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue is tons or pounds sold times price. Peabody earned $77.63 a ton from seaborne thermal coal and $13.71 a ton from Powder River Basin coal in Q3 2026 [1]. Alliance also earns oil and gas royalties and spent about $223.5M on royalty acquisitions in Q3 [2]. Centrus sells enrichment and fuel, with SWU revenue of $14.1M [9].",
+      "Customers are mainly electric utilities, plus steelmakers for met coal at Peabody and Core and reactor owners for uranium. US reactor owners bought 46.9M lb of uranium in 2025 [10], and Cameco's contract book averages over 28M lb a year for the next five years [11].",
+      "Main coal costs are labor, diesel, explosives, rail and reclamation. Peabody's PRB cost was $12.94 a ton against $13.71 of revenue [1], and Core guides PRB cash cost of $13.75 to $14.00 [8]. EIA says higher diesel costs raised delivered coal prices in 2026 [3]. Kazatomprom guides all-in sustaining cost of $39.00 to $40.50/lb [6].",
+      "Pricing power is weak in coal and stronger in uranium. Most coal is sold at benchmark or contract prices, and Peabody's PRB margin was only $0.77 a ton [1]. In uranium, long-term contracts averaged $55.91/lb in 2025 against $76.01/lb for spot purchases [10], so supply scarcity raises prices.",
+      "Major assets are reserves, mines, plant and equipment, with mine-closure liabilities. Peabody had $434.3M of cash, $296.6M of debt and about $65M of cash reclamation spending guided for 2026 [1]. Cameco held C$860M of cash against C$1.0B of debt [11], and Centrus held $2,236.1M of cash against $1,178.8M of long-term debt [9].",
+      "It is capital-intensive. Damodaran's January 2026 data show net PP&E at 51.5% of assets for Coal & Related Energy against 14.4% for all US firms, though capex runs at only 82.7% of depreciation [12][13]. Peabody guides 2026 capex of $300M and Core $325M to $375M [1][8]."
+    ],
+    "overview": [
+      "We did not find a dollar estimate of the sub-industry's global market size. For scale, the IEA expects global coal demand of 8.94B tons in 2026 [4], US reactor owners bought 46.9M lb of uranium in 2025 at $58.46/lb on average [10], and Kazatomprom guides 2026 production of 27,500 to 29,000 tU on a 100% basis [6].",
+      "The segments are thermal coal (low-CV PRB, high-CV Appalachian and Illinois Basin, and seaborne), uranium mining, conversion and enrichment, and royalties. Core sold 13.5M tons of PRB coal, 8.2M tons of High CV Thermal and 2.5M tons of met coal in Q3 2026 [8]. Cameco expects 13M to 14M kgU from fuel services [11].",
+      "Coal sits upstream of utilities and steelmakers, with rail and ports between. Uranium runs from mining to conversion, enrichment, fuel fabrication and reactors. EIA expects coal to supply 16% of US electricity in 2026 and nuclear 18% [3], and Cameco also owns a stake in Westinghouse, the reactor designer [11].",
+      "US coal has been shrinking while global use plateaued and uranium recovered. EIA has US coal consumption falling from 450.8M short tons in 2025 to 402M in 2027 [3], while Cameco points to fleet life extensions, restarts and new-build commitments as the uranium demand case [11].",
+      "Production is concentrated in a few places. EIA's 2026 US coal production forecast is 270.3M short tons in the West, 161.5M in Appalachia and 86.4M in the Interior [3]. In 2025, US reactor owners' uranium purchases came 32% from Canada and 28% from Kazakhstan [10]. China is about 5B tons of global coal demand [4]."
+    ],
+    "competition": [
+      "There are few large listed names. In US coal, we opened Peabody, Core Natural Resources and Alliance, and in uranium Cameco, Kazatomprom and Centrus, all reporting 2026 results [1][8][2][5][6][9]. Damodaran counts only 16 US firms in Coal & Related Energy [14].",
+      "We did not find sourced market shares. By Q3 2026 revenue, Core reported $1.145B, Peabody $1,096.3M and Alliance $603.0M [1][8][2]. In uranium Kazatomprom's 100%-basis 9M output was 20,508 tU while Cameco guides 19.5M to 20.5M lb for 2026 [6][5], and the units differ.",
+      "US thermal coal looks consolidated among a handful of large producers and a tail of smaller ones, while uranium supply is concentrated in Kazakhstan and Canada, which supplied 60% of US reactor owners' 2025 purchases between them [10]. We did not find a sourced concentration ratio.",
+      "Barriers are high in uranium and moderate in coal. Mines need reserves, permits and years of capital, and Centrus must still obtain a long-term extension of its DOE Piketon lease to build its enrichment plant on schedule [9]. Peabody's Centurion problems show how hard it is to run a new mine [1].",
+      "Scale matters mostly in coal, where cost per ton falls with volume. Peabody's 19.6M PRB tons carried $12.94 a ton of cost [1], and Core guides 88.0M to 91.5M tons for 2026 [8]. In uranium, Kazatomprom guides attributable C1 cash cost of $25.50 to $27.00/lb [6].",
+      "Coal is largely a commodity but quality differentiates it: Core realized $56.58 a ton on High CV Thermal against $14.29 on PRB coal [8]. Uranium oxide is largely fungible.",
+      "Customers hold more power in coal, since utilities can switch to gas or other mines, while uranium suppliers hold more because only 13% of US 2025 deliveries were spot buys and production is scarce [10]. Suppliers of diesel, rail and equipment have some leverage, since EIA says higher diesel costs raised delivered coal prices in 2026 [3]."
+    ],
+    "drivers": [
+      "Revenue growth follows tons and price. Peabody's seaborne thermal export price of $100.37 a ton was almost three times its $36.15 domestic price [1], and Kazatomprom's realized price rose 17% in the first nine months of 2026 while consolidated sales rose 10% [6].",
+      "Operating margins are set by price less cost per ton and by mine geology. Peabody's seaborne thermal margin was $21.05 a ton, but Centurion's revenue of $164.83 a ton barely covered $162.45 of costs [1]. Cameco's Key Lake outage raised unit costs [11].",
+      "Key costs are labor, diesel, rail and mine-closure spending. Core guides 2026 cash cost of $13.75 to $14.00 a ton for PRB coal [8], and EIA says higher diesel costs raised delivered coal prices in 2026 [3]. Uranium miners also depend on reagents and processing inputs, which we did not source.",
+      "Interest rate sensitivity is low for most producers because debt is modest: Damodaran shows debt at 1.51 times EBITDA against 6.52 for all US firms [12]. We did not source a current rate path. Capital-hungry enrichers are more exposed, with Centrus carrying $1,178.8M of long-term debt [9].",
+      "Coal is sensitive to weather, gas prices and economic activity. EIA said hotter summer temperatures raised 2026 US coal use above its January forecast and forecasts Henry Hub at $2.91 in 2027 against $3.42 in 2026 [3], while the IEA ties higher 2026 demand to the Middle East and a strong El Niño [4].",
+      "Thermal coal is cyclical and, in the US, in structural decline, with coal's share of generation falling from 17% to 15% by 2027 [3]. Uranium looks more like secular growth with long-term contracts. Damodaran puts the group's share price volatility at 64.3% against 48.1% for the market [12]."
+    ],
+    "financials": [
+      "Growth is uneven. Peabody's Q3 revenue was $1,096.3M against $1,012.1M a year earlier but it still lost $32.8M [1]. Alliance revenue rose 5.5% and adjusted EBITDA 26.3% [2]. Cameco's revenue was flat at C$619M and adjusted EBITDA fell to C$267M from C$310M [5].",
+      "Margins are thin and varied. Damodaran's January 2026 data for 16 US Coal & Related Energy firms show a 14.9% gross margin, 13.0% EBITDA margin and a negative 4.0% operating margin, against 37.8%, 16.6% and 12.8% for all US firms [14]. By our arithmetic Peabody's Q3 adjusted EBITDA was about 9% of revenue and Core's about 14% [1][8].",
+      "Returns are poor in the Damodaran dataset: ROE was negative 2.5% for Coal & Related Energy against 17.2% for the whole market [15]. The page does not show ROIC. Sales to invested capital of 1.29 against 0.82 for the market shows the group turns capital faster but earns little on each sale [13].",
+      "Leverage is low. Damodaran shows book debt at 20.6% of capital and debt at 1.51 times EBITDA against 61.7% and 6.52 for the whole market [12]. Peabody held $434.3M of cash against about $296.6M of debt [1], and Cameco's C$1.0B revolver was undrawn [11].",
+      "Free cash flow is lumpy. Core generated $80.3M in Q3 and aims to return about 75% of it [8]. Peabody's operating cash flow was negative $1.4M in Q3 and $27.2M for nine months against $203.6M of capex [1]. Alliance covered its distribution 1.76 times [2].",
+      "Capex is mostly sustaining in coal. Damodaran shows capex at 82.7% of depreciation and net capex at negative 3.1% of sales for Coal & Related Energy [13]. Uranium and enrichment are different, with Centrus guiding $350M to $500M of capital deployment in 2026 [9].",
+      "Valuation is low on EBITDA. Damodaran's January 2026 EV/EBITDA is 10.4x for positive-EBITDA Coal & Related Energy firms and 19.5x for all of them, against 19.7x and 24.0x for the market [16]. FactSet puts the Energy sector at a 12.0 forward P/E against 16.6 for the S&P 500 [7]."
+    ],
+    "risks": [
+      "Regulation and policy matter a great deal. DOE has said it does not currently intend to exercise further options on Centrus's HALEU contract and the proposed FY2027 budget has no funding for it, about $0.8B of backlog [9]. EIA also notes that delayed plant retirements added to 2026 coal burn [3].",
+      "Technology and AI are indirect. We did not source figures on data-centre power demand for this group. Cameco's chief executive says the uranium case rests on the existing fleet, life extensions, restarts and new builds, not on one driver, and Westinghouse has Polish and Slovak AP1000 work under way [11].",
+      "Demographics matter little. Demand follows electricity and steel production, and weather moves it more than population does, as the IEA's reference to a strong El Niño and EIA's note on hot summer temperatures both show [4][3].",
+      "Changing behavior and fuel choice weigh on coal. EIA expects renewables and nuclear to rise and coal to fall about 4% in 2027, and solar to reach 10% of US generation [3]. We found no sourced data on financing limits or investor preferences for coal.",
+      "New supply could weigh on uranium. Kazatomprom's 9M output rose 10% to 20,508 tU [6], and Centrus has begun shipping centrifuges for new US enrichment capacity [9]. We did not find sourced data on new coal entrants.",
+      "Geopolitics cut both ways. The IEA attributes higher 2026 coal demand to the Middle East crisis and LNG disruption through the Strait of Hormuz [4], Centrus lists Russian fuel restrictions as a risk [9], and Kazakhstan supplied 28% of US reactor owners' 2025 uranium [10].",
+      "Substitutes are gas, renewables and, for uranium, other generation. EIA forecasts Henry Hub gas at $2.91 in 2027, down from $3.42 [3]. Cheaper gas pulls coal out of the power mix, while nuclear has few close substitutes for baseload carbon-free supply."
+    ],
+    "horizon": {
+      "opportunities": [
+        "The IEA expects record global coal demand of 8.94B tons in 2026, led by China and India, which supports export volumes while LNG supply is disrupted [4].",
+        "Cameco's contract book covers over 28M lb a year for five years and Westinghouse is lining up AP1000 projects in Poland and Slovakia, plus a non-binding US-South Korea framework [11].",
+        "Coal producers are returning cash, with Core buying back $84.7M of stock in Q3 and Peabody cutting 2026 capex by $40M [8][1]."
+      ],
+      "threats": [
+        "EIA expects US coal consumption to fall 7% in 2026 and 4% in 2027 and cheaper gas in 2027 [3].",
+        "Operating problems such as Centurion's fault zone and Core's Q3 net income of $9.0M on $1.145B of revenue show how quickly margins can vanish [1][8].",
+        "Government funding and Russian fuel rules can reshape enrichment demand, with no HALEU funding in the proposed FY2027 DOE budget [9]."
+      ],
+      "assessment": "Over the next three to five years we expect two diverging paths. US thermal coal looks like a managed decline: EIA has consumption falling to 402M short tons in 2027 and coal at 15% of generation [3], so profits depend on export prices and cost control, as Peabody's $21.05 a ton seaborne margin against a $0.77 PRB margin shows [1]. Global demand is more resilient, but the IEA frames the 2026 rise as tied to the Middle East and weather [4]. Uranium has the better structural story, with a five-year contract book and rising Kazatomprom prices [11][6], but it is exposed to policy and new supply. We would judge uranium and coal on different frameworks."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Macro conditions are mixed for the group. EIA's December 2026 outlook has US GDP growth of 2.4% in 2026 and 2.5% in 2027, Brent at $96 in 2026 and $85 in 2027, and Henry Hub gas at $3.42 and then $2.91 [3]. Gas matters most for coal, because cheaper gas pushes coal plants down the dispatch order, and EIA forecasts coal's share of US generation at 17% in 2025, 16% in 2026 and 15% in 2027 [3].",
+        "Weather and geopolitics have helped in 2026. EIA says hotter summer temperatures and delayed retirements left US coal consumption at 420M short tons, 10M above its January forecast [3]. The IEA raised its 2026 forecast for global coal demand 1.2% to a record 8.94B tons, citing the Middle East crisis and a strong El Niño, and says LNG shipments through the Strait of Hormuz slumped [4].",
+        "We did not source an interest-rate path, inflation forecast or currency view for this note. Rates matter little for most coal producers given low leverage, with Damodaran showing debt at 1.51 times EBITDA [12]. Currency matters for Kazatomprom, whose guidance is given in tenge and depends on the USD/KZT rate [6]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Structural demand diverges. For thermal coal, the IEA sees 2026 global demand at 8.94B tons, with China about 5B tons (+1%) and India 1.353B tons (+4.2%) [4]. At home, EIA has US coal consumption at 420M short tons in 2026 and 402M in 2027, with electric-power use falling from 415.4M in 2025 to 365.6M in 2027 [3].",
+        "For uranium, demand comes from the reactor fleet and its planned expansion. Cameco's contract book averages over 28M lb a year of deliveries for the next five years, and its chief executive points to life extensions, restarts, new builds and energy security [11]. Conditional purchase orders with four Polish suppliers support Westinghouse's first AP1000 unit in Poland, and a non-binding US-South Korea framework anticipates up to $120B of Korean investment for up to eight large US reactors [11].",
+        "Demand is price-inelastic in the short run for uranium, where reactors are already built and fuel is a small part of power cost, and cyclical for coal, where gas prices and weather decide dispatch [3]. We think uranium has the stronger long-term prospects, but we did not find a sourced market-size forecast for either fuel."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Rivalry among coal producers is intense because the product is largely a commodity and the three US names we reviewed sell into the same utility and export markets. Peabody's Powder River Basin margin was $0.77 a ton, which shows how little room there is [1]. Quality differentiates somewhat, as Core's High CV Thermal coal earned $56.58 a ton against $14.29 for PRB [8].",
+        "Buyer power is high in coal, since utilities can switch to gas, renewables or another mine, and EIA expects coal to lose share [3]. In uranium it is lower: only 13% of US 2025 uranium deliveries were bought on the spot market, and long-term contracts averaged $55.91/lb [10]. Supplier power is moderate: EIA says higher diesel costs raised delivered coal prices [3], and Kazakhstan and Canada supplied 60% of US 2025 purchases [10].",
+        "The threat of new entrants is low in uranium and enrichment because of capital, licensing and lead times, with Centrus still needing a long-term extension of its Piketon lease [9]. The threat of substitutes is high for coal, where gas and solar are taking share [3], and lower for uranium. Moats come from low-cost reserves, with Kazatomprom guiding AISC of $39.00 to $40.50/lb, and from contract books [6][11]. We found no sourced market shares."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Policy is the biggest swing factor. For coal, EIA says delayed retirements added to 2026 consumption, which shows that plant-closure decisions by utilities and regulators change tons burned [3]. We did not source US regulatory or emissions rules for this note, and we flag that as a gap.",
+        "For uranium and enrichment, government is a customer and a gatekeeper. DOE has said it does not currently intend to exercise further options on Centrus's HALEU contract, and the proposed FY2027 budget has no further funding, affecting about $0.8B of backlog [9]. Centrus also lists restrictions on Russian low-enriched uranium and Ukraine-related sanctions as risk factors [9]. In 2025, Russia supplied 26% of the enrichment US reactor owners bought abroad [10].",
+        "Technology and geopolitics are the other levers. The IEA ties 2026 coal demand to the Middle East crisis and disruption to LNG through the Strait of Hormuz [4]. On the technology side, Westinghouse's AP1000 projects in Poland and Slovakia and Centrus's new centrifuge build-out are the main nuclear developments we found [11][9]. Social and financing pressure on coal is a long-run risk that we did not source."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Economics are weak in thermal coal and strong at the best uranium miners. Damodaran's January 2026 data for 16 US Coal & Related Energy firms show a 14.9% gross margin, a negative 4.0% unadjusted pre-tax operating margin, a negative 2.1% net margin and ROE of negative 2.5%, against 17.2% for the whole market [14][15]. That group includes met coal producers and does not match the GICS line one for one, and the data are a US snapshot.",
+        "Operating leverage is high, because most costs are fixed once a mine is running. Peabody's Q3 adjusted EBITDA was $97.5M on revenue of $1,096.3M [1], while Core earned $165.2M on $1.145B [8]. Alliance's adjusted EBITDA rose 26.3% on 5.5% higher revenue [2]. Cameco's adjusted EBITDA fell to C$267M from C$310M on flat revenue after a Key Lake outage [5][11].",
+        "Capital intensity is high but spending is mostly sustaining. Net PP&E is 51.5% of assets and capex is 82.7% of depreciation [12][13]. Free cash flow was $80.3M at Core in Q3 [8] but negative once capex is counted at Peabody over nine months, with $27.2M of operating cash flow against $203.6M of capex [1]. We did not find sourced ROIC for the sub-industry."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "We could not source consensus earnings for the sub-industry. FactSet's December 2026 Earnings Insight lists the Energy sector's sub-industries and shows no line for Coal & Consumable Fuels, so group-level consensus and revisions were not available [7]. FactSet shows Energy sector earnings growth of 152.5% for Q4 2026 but that reflects oil and refining, not this group [7].",
+        "Company guidance is more informative. Peabody guides 2026 PRB volume of 76.5M to 78.5M tons and cut capex by $40M to $300M [1]. Core guides 88.0M to 91.5M tons and cash costs of $88 to $90 a ton for met coal [8]. Alliance narrowed volumes to 34.5M to 35.5M tons at $54.25 to $54.75 a ton and will guide 2027 with Q4 results [2].",
+        "In uranium, Cameco narrowed production to 19.5M to 20.5M lb and deliveries to 29.5M to 30.5M lb [5], Kazatomprom kept production guidance unchanged [6], and Centrus guides 2026 revenue of $450M to $500M [9]. Our read is that coal earnings depend on Core's cost control, with Q3 net income of only $9.0M, and on Centurion's recovery, so we would treat 2027 guidance as the real test [8][1]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "We could not source a forward P/E for the sub-industry. FactSet gives only sector figures: the Energy sector trades on a 12.0 forward P/E, the lowest of the eleven sectors, against 16.6 for the S&P 500 and a 10-year average of 19.1 [7]. These describe the sector, which is dominated by oil and gas.",
+        "Damodaran's January 2026 data are the best sub-industry reference. Coal & Related Energy trades at 10.4x EV/EBITDA for firms with positive EBITDA and 19.5x across all 16 firms, against 19.7x and 24.0x for the whole US market [16]. EBITDA is 3.2% of enterprise value against 4.6% for the market [12]. Earnings multiples are not meaningful, since EBIT is negative in the dataset [16].",
+        "Our read is that coal looks cheap on EBITDA because the market is pricing a declining US business with volatile margins, with Damodaran showing share price volatility of 64.3% [12]. Uranium equities are priced for growth and we did not find a sourced multiple for them. The January 2026 data are a snapshot and the group mixes met coal, so we treat the multiples as indicative."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "We did not source ETF flows, short interest or relative-performance data for the group. Our attempt to open the Global X Uranium ETF page failed, and a coal ETF page we found looked stale or inactive, so we do not quote either.",
+        "What we can show is capital return behavior. Core returned about $90M in Q3, including $84.7M of buybacks, has cut its share count to about 48.9M, around 10% below February 2025, and targets about 75% of free cash flow for owners [8]. Peabody bought back $38.9M face value of 2028 convertible notes and plans to redeem the remaining $39.9M [1]. Alliance pays $0.60 a unit with 1.76x coverage [2].",
+        "Price action showed uranium's sensitivity to news: RTTNews reported Cameco closed 0.53% lower on the day of its Q3 report, at C$116.63 [5]. Spot uranium was $86.36/lb at end-July 2026, little changed since February, compared with $75.80 at end-November 2025 [10][17]. The FactSet Energy sector is down 0.2% since 30 September while the S&P 500 is down 7.9% [7]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Peabody reports results for the quarter ended 30 September 2026",
+      "publisher": "Peabody Energy / PR Newswire (via Finviz)",
+      "date": "2026-11-04",
+      "url": "https://finviz.com/news/415315/peabody-reports-results-for-the-quarter-ended-september-30-2026"
+    },
+    {
+      "n": 2,
+      "title": "Alliance Resource Partners reports third quarter 2026 results and updates 2026 guidance",
+      "publisher": "Alliance Resource Partners (via Finviz)",
+      "date": "2026-10-27",
+      "url": "https://finviz.com/news/407826/alliance-resource-partners-reports-higher-q3-earnings-and-revenue-updates-2026-guidance"
+    },
+    {
+      "n": 3,
+      "title": "Short-Term Energy Outlook, December 2026",
+      "publisher": "US Energy Information Administration",
+      "date": "2026-12-08",
+      "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf"
+    },
+    {
+      "n": 4,
+      "title": "IEA: Global coal demand set to hit record high as Iran war chokes LNG supply (on the IEA Coal Mid-Year Update 2026)",
+      "publisher": "OilPrice.com",
+      "date": "2026-09-10",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Global-Coal-Demand-Set-to-Hit-Record-High-as-Iran-War-Chokes-LNG-Supply.amp.html"
+    },
+    {
+      "n": 5,
+      "title": "Cameco 9-month profit falls, narrows FY26 guidance",
+      "publisher": "RTTNews",
+      "date": "2026-10-30",
+      "url": "https://www.rttnews.com/3706590/cameco-9-month-profit-falls-narrows-fy26-guidance.aspx"
+    },
+    {
+      "n": 6,
+      "title": "Kazatomprom 3Q26 operations and trading update (summary)",
+      "publisher": "Quartr",
+      "date": "2026-11-03",
+      "url": "https://quartr.com/events/national-atomic-company-kazatomprom-jsc-kzap-q3-2026-tu_F3ACbZuh"
+    },
+    {
+      "n": 7,
+      "title": "Earnings Insight, 11 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-11",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
+    },
+    {
+      "n": 8,
+      "title": "Core Natural Resources reports third quarter 2026 results",
+      "publisher": "Core Natural Resources (via Finviz)",
+      "date": "2026-11-05",
+      "url": "https://finviz.com/news/416658/core-natural-resources-reports-third-quarter-2026-results"
+    },
+    {
+      "n": 9,
+      "title": "Centrus reports third quarter 2026 results (Form 8-K exhibit 99.1)",
+      "publisher": "Centrus Energy / SEC EDGAR",
+      "date": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001065059/000162828026070229/ex991-10q2026_11x04.htm"
+    },
+    {
+      "n": 10,
+      "title": "Uranium prices steady as EIA releases annual market report",
+      "publisher": "American Nuclear Society / Nuclear News",
+      "date": "2026-08-05",
+      "url": "https://www.ans.org/news/2026-08-05/article-8270/rosatom-plasma-separation/"
+    },
+    {
+      "n": 11,
+      "title": "Cameco Q3 financial results",
+      "publisher": "Energies Media",
+      "date": "2026-10-30",
+      "url": "https://energiesmedia.com/cameco-q3-financial-results-earnings/"
+    },
+    {
+      "n": 12,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 13,
+      "title": "Capital expenditures by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html"
+    },
+    {
+      "n": 14,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 15,
+      "title": "Return on equity by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 16,
+      "title": "EV/EBITDA multiples by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 17,
+      "title": "Uranium prices near lowest level in more than two months",
+      "publisher": "American Nuclear Society / Nuclear News",
+      "date": "2025-12-05",
+      "url": "https://www.ans.org/news/article-7597/uranium-prices-near-lowest-level-in-more-than-two-months/"
+    }
+  ]
+}
