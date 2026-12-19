@@ -1,0 +1,449 @@
+{
+  "code": "55102010",
+  "added": "2026-12-19",
+  "asOf": "2026-12-17",
+  "summary": "Gas utilities are in a long capital-spending cycle paid for through regulated rates. Atmos guides to about $4.5B of capex in fiscal 2027 and EPS of $9.05 to $9.25 [1]. NiSource plans $40.0B of capex for 2027 to 2033, including $8.0B tied to data centers [2], and Southwest Gas plans $6.3B for 2026 to 2030 [3]. Weather and gas prices swing the headline: EIA sees Henry Hub at $2.91 in 2027 after $3.42 in 2026 [4], and National Fuel guides FY27 EPS down to $6.00 to $6.40 on lower gas prices [5]. The Fed raised rates to 4% to 4.25% on 9 December [6], which matters for a debt-funded group.",
+  "metrics": [
+    {
+      "label": "Atmos Energy fiscal 2027 EPS guidance",
+      "value": "$9.05-$9.25",
+      "context": "Fiscal 2026 diluted EPS $8.49; fiscal 2027 capex about $4.5B; indicated dividend $4.36 (+9.0%); 4 Nov 2026 release",
+      "source": 1
+    },
+    {
+      "label": "NiSource capital plan 2027-2033",
+      "value": "$40.0B",
+      "context": "$32.0B base plan plus $8.0B data center investment; base plan EPS growth 6%-8%, rate base growth 8%-10%; Q3 2026 release",
+      "source": 2
+    },
+    {
+      "label": "Southwest Gas 2026-2030 capex and rate base growth",
+      "value": "$6.3B; 9.5%-11.5% rate base CAGR",
+      "context": "Off a 2025 rate base of $6.7B; 2026 adjusted EPS guide $4.17-$4.32; Q3 2026 release",
+      "source": 3
+    },
+    {
+      "label": "National Fuel Gas fiscal 2027 adjusted EPS guidance",
+      "value": "$6.00-$6.40",
+      "context": "Down from $7.55 in fiscal 2026; assumes $2.85/MMBtu NYMEX; Ohio utility (about 335,000 customers) closed 1 Oct 2026",
+      "source": 5
+    },
+    {
+      "label": "EIA Henry Hub spot price forecast",
+      "value": "$3.42 (2026), $2.91 (2027)",
+      "context": "Dollars per MMBtu; residential gas winter price $14.06/Mcf, down 4%; STEO December 2026",
+      "source": 4
+    },
+    {
+      "label": "US residential natural gas customers",
+      "value": "73.7 million households",
+      "context": "2024 EIA data; 586,796 net additions in 2024; roughly 0.9% CAGR 2014-2024; AGA, 30 Apr 2026",
+      "source": 7
+    },
+    {
+      "label": "Damodaran Utility (General) operating margin",
+      "value": "23.84%",
+      "context": "14 US firms, January 2026; EBITDA/sales 34.92%; net margin 14.18%; debt/EBITDA 6.77",
+      "source": 8
+    },
+    {
+      "label": "Utilities Select Sector SPDR (XLU) forward P/E",
+      "value": "17.80x",
+      "context": "FY1 P/E, 17 Dec 2026; distribution yield 2.84%; gas utilities are 2.08% of the fund",
+      "source": 9
+    }
+  ],
+  "watch": [
+    "Arizona's Southwest Gas rate case hearing is set for December, with Staff recommending $58M of added revenue and a 9.75% ROE and new rates expected April 2027 [3].",
+    "ONE Gas flagged that its Oklahoma performance-based rate change order has been appealed to the Oklahoma Supreme Court, and it has given no 2027 outlook yet [10].",
+    "National Fuel plans to separate Seneca Resources in the second half of calendar 2027, leaving a fully rate-regulated company with about $5B of rate base [5].",
+    "Winter weather and gas prices drive bills and volumes: EIA assumes 8% fewer heating degree days in 2026 and expects LNG exports of 19.2 Bcf/d in 2027 [4].",
+    "Rising rates raise financing costs for a debt-heavy group: the Fed hiked to 4% to 4.25% and Damodaran shows debt at 6.77 times EBITDA for Utility (General) [6][11]."
+  ],
+  "bellwethers": [
+    "Atmos Energy",
+    "NiSource",
+    "ONE Gas",
+    "Southwest Gas Holdings",
+    "UGI",
+    "National Fuel Gas"
+  ],
+  "basics": {
+    "intro": "Gas utilities buy natural gas from producers, move it through local pipes and deliver it to homes, shops and factories. Most are regulated monopolies in their territory: a state commission lets them recover the cost of gas (passed through at cost) and earn an allowed return on the pipes they invest in, so profit grows as the asset base grows. GICS also puts propane and mixed groups such as UGI here. Electricity-and-gas combinations sit in Multi-Utilities, pipeline owners and pure gas producers are in Energy, though National Fuel's mix of utility, pipeline and production sits here, and electric-only companies are in Electric Utilities.",
+    "products": [
+      {
+        "name": "Regulated distribution",
+        "what": "Local mains and service lines that deliver gas to homes, businesses and industry. Rates are set by state commissions to cover costs and a return on investment.",
+        "examples": "Atmos Energy (eight states), ONE Gas (Kansas, Oklahoma, Texas), Columbia Gas at NiSource"
+      },
+      {
+        "name": "Intrastate and transmission pipelines",
+        "what": "Higher-pressure pipelines and storage that move gas to distribution systems, industrial users and power plants. Some earn regulated or contracted rates.",
+        "examples": "Atmos Pipeline-Texas, Southwest Gas's Great Basin pipeline, National Fuel's Pipeline and Storage segment"
+      },
+      {
+        "name": "Infrastructure replacement programs",
+        "what": "Multi-year programs that replace old pipe and recover the cost through annual rate adjustments rather than waiting for a full rate case.",
+        "examples": "Atmos's main and service line replacement, Texas GRIP, Kansas GSRS"
+      },
+      {
+        "name": "Propane and LPG distribution",
+        "what": "Delivery of liquefied propane in cylinders and tanks to customers not on a gas grid. It is unregulated and more weather and commodity sensitive.",
+        "examples": "UGI's AmeriGas Propane and UGI International"
+      },
+      {
+        "name": "Gas production and gathering",
+        "what": "A few companies also drill for gas and gather it, which adds earnings that move with commodity prices.",
+        "examples": "National Fuel Gas's Seneca Resources and gathering business"
+      },
+      {
+        "name": "Large-load generation and gas supply",
+        "what": "New services for data centers and power plants, either gas supply or dedicated generation built for a customer under long contracts.",
+        "examples": "NiSource's GenCo data center agreements"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Rate base",
+        "meaning": "The value of assets a utility has invested in and may earn a return on. Earnings grow roughly in line with it, so capital plans are the main driver of growth."
+      },
+      {
+        "term": "Allowed ROE",
+        "meaning": "The return on equity a commission permits in rates. The gap between allowed and earned ROE shows regulatory lag or cost problems."
+      },
+      {
+        "term": "Rate case",
+        "meaning": "A formal proceeding in which a utility asks its regulator to reset customer prices for costs and a return on investment."
+      },
+      {
+        "term": "Regulatory lag",
+        "meaning": "The delay between spending money and earning a return on it. Mechanisms that shorten it raise earned returns."
+      },
+      {
+        "term": "Weather normalization adjustment (WNA)",
+        "meaning": "A rate mechanism that adjusts bills so revenue does not swing with how cold the winter is. It reduces weather risk for earnings but not for customer bills."
+      },
+      {
+        "term": "Purchased gas adjustment (PGA)",
+        "meaning": "A pass-through that lets the utility recover the actual cost of the gas it buys, without markup. Gas prices change customer bills far more than they change profit."
+      },
+      {
+        "term": "Infrastructure tracker (GRIP, GSRS, DSIC)",
+        "meaning": "Annual rate adjustments for qualifying pipe replacement, which let utilities recover capex within months instead of waiting for a full rate case."
+      },
+      {
+        "term": "Decoupling",
+        "meaning": "A rate design that separates revenue from the volume sold, so conservation or warm weather does not cut earnings."
+      },
+      {
+        "term": "Heating degree days (HDD)",
+        "meaning": "A measure of how cold it is, used to compare weather with normal. Fewer HDDs mean lower gas use."
+      },
+      {
+        "term": "Equity ratio",
+        "meaning": "The share of the regulated capital structure funded by equity. Commissions set it, and it determines how much of the rate base earns the allowed ROE."
+      },
+      {
+        "term": "Bcf/d",
+        "meaning": "Billion cubic feet per day, the standard unit for gas flows and demand."
+      },
+      {
+        "term": "Stay-out provision",
+        "meaning": "A commitment not to file a new base rate case for a set period, trading rate certainty for lower regulatory lag."
+      },
+      {
+        "term": "Mcf",
+        "meaning": "One thousand cubic feet of gas, the unit in which residential gas prices are usually quoted."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Rate base growth",
+        "how": "Spending on pipe replacement, system growth and new projects raises the base on which a return is earned. EPS grows if regulators approve the spending and it can be financed affordably."
+      },
+      {
+        "name": "Regulatory outcomes",
+        "how": "Allowed ROE, equity ratio and speed of recovery decide how much rate base converts into profit. A weak order shows up at once in earned ROE."
+      },
+      {
+        "name": "Weather",
+        "how": "Colder winters raise volumes and bills. Normalization mechanisms cover most residential revenue at some utilities, but not unregulated businesses like propane or upstream gas."
+      },
+      {
+        "name": "Gas prices",
+        "how": "Gas cost is usually passed through, so prices move bills and political tolerance more than earnings. Companies that produce gas, such as National Fuel, gain or lose directly."
+      },
+      {
+        "name": "Interest rates and funding cost",
+        "how": "Utilities borrow and issue shares to fund capex, so higher rates raise interest expense, and the dividend yield competes with bonds."
+      },
+      {
+        "name": "Customer growth and fuel choice",
+        "how": "New homes and businesses add customers, and state fuel-choice laws affect whether new construction can connect. Electrification policies push the other way."
+      },
+      {
+        "name": "Affordability and politics",
+        "how": "Rising bills create pressure on commissioners, who can slow rate increases, cap returns or demand stay-outs."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Most revenue comes from regulated distribution rates plus pass-through of gas cost. Atmos delivers gas to about 3.4 million customers in over 1,400 communities across eight states [1], and also owns the Atmos Pipeline-Texas intrastate system [12]. UGI adds propane, international LPG and midstream segments, with FY26 revenues of $2,010M in Utilities and $2,074M in AmeriGas Propane [13].",
+      "Customers are households, businesses and industry. NiSource serves about 3.3 million gas and 500,000 electric customers in six states [2], ONE Gas more than 2.3 million in Kansas, Oklahoma and Texas [10], and Southwest Gas over 2 million in Arizona, Nevada and California [3]. Data centers are a new class at NiSource [2].",
+      "The main costs are gas purchased (passed through), depreciation, interest, pipe maintenance and labor. We did not find a sourced cost breakdown for the group. Damodaran shows gross margin of 44.18% and EBITDA/sales of 34.92% for Utility (General), with the gap to operating margin mostly depreciation [8].",
+      "Pricing power sits with regulators, not the market. Southwest Gas won nearly $48M of added revenue at a 9.5% ROE in Nevada and $32.6M at 10% in California [3]. Atmos says formula rates in four states and infrastructure programs in all states let it begin recovering about 95% of capex within six months [12].",
+      "Major assets are mains, service lines, storage and compression. Atmos's rate base was $21B at the end of fiscal 2025 [12], and ONE Gas had net property, plant and equipment of $7.47B at 30 Sep 2026 [10]. Liabilities are heavy: Damodaran shows book debt at 57.87% of capital for Utility (General) [11].",
+      "It is capital-intensive. Damodaran puts capex at 315.04% of depreciation and net capex at 33.58% of sales for Utility (General) [14]. Atmos spent $4.2B in fiscal 2026 and guides about $4.5B for fiscal 2027 [1]."
+    ],
+    "overview": [
+      "We did not find a sourced dollar market size for US gas distribution. For scale, more than 73.7 million US households received residential gas service in 2024, up 586,796 in a year and from 67.2 million in 2014, a roughly 0.9% CAGR [7]. Utilities also deliver to commercial and industrial users.",
+      "Segments are regulated distribution, pipelines and storage, and unregulated propane or production. National Fuel reports Utility, Pipeline and Storage and upstream segments, with fiscal 2026 adjusted EPS of $0.99, $1.29 and $5.52 respectively [5]. UGI adds international LPG and midstream [13].",
+      "Gas utilities sit between producers and pipelines upstream and households, businesses and power plants downstream. Atmos buys gas from suppliers and moves it on 33 pipeline transporters [12]. EIA says the electric power sector is the largest US gas consumer and accounts for most growth to 2027 [4].",
+      "The industry has moved from slow volume growth to a replacement and expansion cycle. Atmos replaced nearly 900 miles of mains and 54,000 service lines in fiscal 2025 [12], and some firms are adding new services such as NiSource's $8.0B data center plan [2].",
+      "Customers are concentrated in the South, West and Midwest. California (11.4 million), Texas (5.3 million) and New York (4.6 million) are the largest residential gas markets, and Texas added the most households from 2014 to 2024 (839,423) [7]."
+    ],
+    "competition": [
+      "There are dozens of listed US gas utilities, but inside a territory there is usually one. Atmos says its regulated distribution operations are not in significant direct competition with another gas distributor, with electricity as the main rival fuel for heating and cooking [12].",
+      "Leaders by size in our source set are Atmos (about 3.4 million customers), NiSource (3.3 million gas), ONE Gas (2.3 million) and Southwest Gas (over 2 million) [1][2][10][3]. We did not find sourced market-share percentages for the industry. Gas utilities total only 2.08% of the XLU fund [9].",
+      "The group is fragmented by territory and slowly consolidating through asset sales and combinations. National Fuel closed an Ohio utility acquisition on 1 Oct 2026 that adds about 335,000 customers and doubles its utility rate base [5], while UGI has a pending $470M sale of its PA electric utility [13].",
+      "Barriers to entry are very high: exclusive or regulated territories, rights of way, permits and billions in capital. Atmos's six distribution divisions each have commission-set rates [12].",
+      "Scale helps with financing, procurement and storm response. Atmos's $4.5B annual capex and NiSource's $40.0B seven-year plan show the funding needed [1][2].",
+      "Natural gas is a commodity but delivery service is not substitutable inside a territory, so differentiation is in reliability, cost to serve and regulatory relationships. Competition is with other fuels: Atmos names electricity and propane [12].",
+      "Bargaining power sits with regulators for retail customers and with large customers for new load. NiSource's GenCo agreements with data center customers (including Microsoft) are structured to deliver about $1.75B of savings to existing customers [2]. Gas suppliers are many and competitively bid, as Atmos selects suppliers by bidding [12]."
+    ],
+    "drivers": [
+      "Revenue growth comes from rate base growth, rate cases and customer additions. Atmos implemented $395.4M of annualized regulatory outcomes in fiscal 2026 and added about 57,000 residential and commercial customers in fiscal 2025 [1][12]. Pass-through gas costs inflate or deflate reported revenue without much effect on profit.",
+      "Operating margins depend on allowed returns, cost recovery and regulatory lag. Damodaran shows an operating margin of 23.84% for Utility (General) [8]. Southwest Gas earned an 8.0% utility ROE over the 12 months to 30 Sep 2026 against 9.81% weighted authorized [3], showing how lag cuts earnings.",
+      "Key costs are purchased gas (passed through), depreciation, interest and operating labor. EIA forecasts Henry Hub at $3.42 per MMBtu in 2026 and $2.91 in 2027 and notes residential prices fall less than wholesale because delivery charges and gradual cost recovery are involved [4].",
+      "Interest-rate sensitivity is high because of leverage and constant funding. The Fed raised its range to 4% to 4.25% on 9 Dec 2026 [6], and Damodaran shows interest coverage of 2.57 for Utility (General) [11]. ONE Gas issued $375M of 5.45% 10-year notes in August [10].",
+      "GDP and unemployment matter little to residential demand. EIA forecasts GDP growth of 2.4% in 2026 and 2.5% in 2027, but residential gas use mainly follows weather, falling 0.9 Bcf/d in 2026 on 8% fewer heating degree days [4]. The Fed says inflation remains elevated [6].",
+      "The business is defensive and slow-growth, with a secular growth angle from replacement spending. Weather swings volumes, but ONE Gas said nine-month weather was 23% warmer than normal and the effect was mitigated by weather normalization mechanisms [10]."
+    ],
+    "financials": [
+      "Earnings growth guidance is mid-to-high single digit, with exceptions. Atmos targets 6% to 8% EPS growth and fiscal 2027 guidance implies about 7.8% at the midpoint over $8.49 (our calculation) [12][1]. NiSource's base plan targets 6% to 8% [2], while National Fuel guides FY27 down to $6.00 to $6.40 from $7.55 [5].",
+      "Damodaran's January 2026 data for 14 US Utility (General) firms show gross margin of 44.18%, operating margin of 23.84%, EBITDA/sales of 34.92% and net margin of 14.18% [8]. Gas-only margins were not separately available.",
+      "Returns are modest and set by regulators. Damodaran shows ROE of 10.42% for Utility (General); ROIC was not shown on the page we opened [15]. Authorized ROEs in the filings we opened were 9.5% in Nevada, 10% in California and a 9.81% weighted average at Southwest Gas [3].",
+      "Leverage is high: book debt is 57.87% of capital, debt is 6.77 times EBITDA and interest coverage is 2.57 for Utility (General) [11]. Atmos reports a 60% equity capitalization and UGI a corporate leverage ratio of 3.8x [1][13].",
+      "Free cash flow is thin or negative because spending exceeds depreciation; firms fund growth with debt and equity. National Fuel, with its upstream business, reported FY26 operating cash flow of $1,272M and free cash flow of $199M [5]. Dividends are large: ONE Gas pays $2.72 annualized on 2026 guidance of $4.95 to $5.01, about 55% (our calculation) [10].",
+      "Capex is very high at 315.04% of depreciation and 33.58% of sales (net) for Utility (General) [14]. Southwest Gas plans about $1.25B in 2026, ONE Gas about $800M and National Fuel $1,090M to $1,220M in FY27 [3][10][5].",
+      "Damodaran's January 2026 forward P/E is 18.13 and EV/EBITDA 13.73 for Utility (General), with a PEG of 2.96 [16][17]. XLU's FY1 P/E was 17.80 on 17 Dec 2026 [9]. We did not find gas-only multiples."
+    ],
+    "risks": [
+      "Regulation is the main risk: allowed returns, rate case outcomes and appeals. ONE Gas's Oklahoma order is under appeal [10], Southwest Gas's Arizona case is pending with Staff recommending 9.75% [3], and Atmos's filing says recovery depends on commission approval of rate requests [12].",
+      "Technology and AI matter mostly as demand and as a risk to the case for gas. NiSource's $8.0B data center investment depends on load ramps and approvals [2], and Southwest Gas's Great Basin expansion has 1 Bcf/d of binding contracts but needs FERC approval [3].",
+      "Demographics help: US residential gas customers grew from 67.2 million to 73.7 million between 2014 and 2024, with Texas, California and North Carolina adding the most [7]. Migration to the South and West is a tailwind for utilities in Texas and Arizona.",
+      "Consumer behavior is shifting toward electrification and efficiency. Atmos names electricity as the main competitor for heating and cooking [12]. Fuel-choice laws protect gas connections in 27 states [7]. Affordability pressure grows as bills rise; ONE Gas said average 2026 bills would be flat [10].",
+      "New competitors and business models are limited in regulated territories. Large customers contracting directly or through special tariffs matter more, as with NiSource's GenCo structure [2]. Pipeline competition affects Atmos Pipeline-Texas [12].",
+      "Geopolitical and supply-chain risks include gas price swings, LNG export demand and equipment costs. EIA forecasts LNG exports of 19.2 Bcf/d in 2027, up 27% from 2025, with three new Gulf Coast terminals [4]. Upstream exposure is direct at National Fuel [5].",
+      "Substitutes are electric heat pumps, electric appliances and propane. EIA notes residential consumption in 2027 stays 1% below 2025 despite a rebound [4]. Atmos lists electricity and propane as competing fuels [12]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Replacement and growth spending lifts rate base: Atmos projects rate base growing from $21B to about $42B by fiscal 2030 and Southwest Gas 9.5% to 11.5% a year to 2030 [12][3].",
+        "Data center and power-sector gas demand supports new projects, such as NiSource's $8.0B plan and Southwest Gas's $2.3B Great Basin expansion [2][3].",
+        "Portfolio simplification, such as National Fuel's planned Seneca separation, would leave a more regulated profile [5]."
+      ],
+      "threats": [
+        "Affordability and regulatory pushback could cap allowed returns, as seen in appeals and lagging ROEs [10][3].",
+        "High leverage and heavy capex make the group sensitive to the Fed's higher rate path [6][11].",
+        "Electrification and efficiency could erode residential volumes over time, and residential use is still 1% below 2025 even in EIA's 2027 forecast [4]."
+      ],
+      "assessment": "Over the next three to five years we expect gas utilities to keep growing rate base at high single digits, with leaders guiding to 6% to 8% EPS growth and some, like Southwest Gas and NiSource, targeting more [12][2][3]. The limiting factors are financing and affordability, not demand: debt is 6.77 times EBITDA and capex runs above three times depreciation [11][14]. Our read is that outcomes will vary by state: formula-rate jurisdictions should convert capital into earnings faster, while contested cases in Oklahoma or Arizona will test returns. Companies with commodity or LPG exposure, such as National Fuel and UGI, will keep showing more earnings volatility [5][13]."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Gas utilities face a rising-rate, still-inflationary backdrop. The Fed raised the federal funds target range by a quarter point to 4% to 4.25% on 9 December 2026 on a 12-0 vote, saying inflation remains elevated and activity is expanding at a strong pace [6]. That matters for a group that funds heavy capex with debt: Damodaran's January 2026 data show debt at 6.77 times EBITDA and interest coverage of 2.57 for Utility (General) [11]. We did not find a sourced current Treasury yield.",
+        "EIA forecasts US GDP growth of 2.4% in 2026 and 2.5% in 2027 [4], but gas utility volumes follow weather more than the cycle. EIA's December outlook assumes total heating degree days fell 8% in 2026, so residential gas use fell by 0.9 Bcf/d, before a 0.8 Bcf/d rebound to 13.0 Bcf/d in 2027 [4]. Wholesale gas is cheaper: Henry Hub is forecast at $3.42 per MMBtu in 2026 and $2.91 in 2027, and the average winter residential price is expected at $14.06 per Mcf, down 4% from last winter [4].",
+        "Fiscal policy and currency are minor for this domestic group. ONE Gas shows the funding reality: it issued $375M of 5.45% 10-year notes in August and called its 2026 financing plan complete [10]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Structural demand is steady rather than fast. More than 73.7 million US households received residential gas service in 2024, up 586,796 in a year and from 67.2 million in 2014, a roughly 0.9% CAGR, with Texas adding 839,423 households over the decade [7]. Atmos added about 57,000 new residential and commercial customers in fiscal 2025 [12].",
+        "Volumes are weather-sensitive but not price-elastic in the short run. EIA expects total US gas consumption to rise almost 3% in 2027, driven mostly by the electric power sector at 37.5 Bcf/d, while residential use stays 1% below 2025 and commercial use is 9.9 Bcf/d [4]. LNG exports are forecast at 19.2 Bcf/d in 2027, up 27% from 2025 [4].",
+        "New demand pockets include data centers and large industrial load. NiSource added $8.0B of data center investment to its 2027 to 2033 plan [2], and Southwest Gas has 1 Bcf/d of binding 20-year contracts for its Great Basin expansion, with more interest for 2029 to 2035 [3]. The long-run risk is electrification of heating; 27 states have adopted fuel-choice laws that protect gas connections in new construction [7]."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces point to a protected but regulated industry. Rivalry is low because each utility holds a territory; Atmos says its distribution operations face no significant direct competition from another gas distributor [12]. Barriers to new entrants are very high given franchises, permits and capital needs. Supplier power is limited because Atmos buys gas competitively and uses 33 pipeline transporters [12].",
+        "Buyer power sits with regulators and large customers. Commissions set rates, as Nevada's 9.5% ROE and California's 10% ROE show for Southwest Gas [3]. NiSource's data center agreements are structured to deliver about $1.75B of savings to existing customers [2]. The threat of substitutes comes from electricity and propane for heating and cooking [12].",
+        "Concentration is by territory, not nationally. Atmos (about 3.4 million customers), NiSource (3.3 million gas), ONE Gas (more than 2.3 million) and Southwest Gas (over 2 million) lead our source set [1][2][10][3]. We did not find sourced market shares. Moats are franchise areas and rate bases; National Fuel's Ohio utility acquisition (about 335,000 customers) doubled its utility rate base on 1 Oct 2026 [5]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation is the central factor. State commissions set allowed returns and which costs enter rates; Atmos operates under formula rates in four states, infrastructure programs in all states and weather normalization in seven states covering about 97% of residential and commercial revenue [12]. Recent outcomes vary: Southwest Gas's Arizona Staff recommended $58M of added revenue at a 9.75% ROE, and ONE Gas's Oklahoma order was approved but appealed [3][10].",
+        "Politics is shifting toward affordability and fuel choice. AGA notes 27 states have adopted fuel-choice protections, but fast-growing states such as California, North Carolina, Michigan and Colorado have not [7]. ONE Gas told investors it expects flat average customer bills in 2026 [10].",
+        "Technological and economic factors cut both ways: new demand from data centers and LNG exports supports volume, while electrification reduces long-run heating load [2][4]. Pipeline safety is a legal and social factor; over 85% of Atmos's fiscal 2026 capex of $4.2B went to safety and reliability [1]. Emerging risks include federal approval for new pipelines, as Southwest Gas's Great Basin expansion needs a FERC certificate [3]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Economics are those of a regulated asset base: steady margins, modest returns and constant capital needs. Damodaran's January 2026 data for 14 US Utility (General) firms show a gross margin of 44.18%, operating margin of 23.84%, EBITDA/sales of 34.92%, net margin of 14.18% and ROE of 10.42% [8][15]. We could not source ROIC, and gas-only figures were not separately available.",
+        "Capital intensity is extreme: capex is 315.04% of depreciation and net capex is 33.58% of sales for Utility (General) [14]. Atmos guides about $4.5B of capex in fiscal 2027 after $4.2B in fiscal 2026 [1], and its rate base is projected to grow from $21B to about $42B by fiscal 2030 [12].",
+        "Operating leverage comes from rate mechanisms rather than volume. Atmos begins recovering about 95% of capex within six months [12], while Southwest Gas's 8.0% earned utility ROE against 9.81% weighted authorized shows what lag costs [3]. Free cash flow is thin by design, and financing leans on debt: book debt is 57.87% of capital for Utility (General) [11]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Company results are solid and guidance generally rises, with one clear exception. Atmos earned $8.49 in fiscal 2026 and guides $9.05 to $9.25 for fiscal 2027 [1]. NiSource guides 2027 adjusted EPS of $2.22 to $2.30 and ONE Gas raised 2026 guidance to $4.95 to $5.01 [2][10]. Southwest Gas reaffirmed $4.17 to $4.32 for 2026 [3].",
+        "National Fuel's fiscal 2027 guide of $6.00 to $6.40 compares with $7.55 in fiscal 2026 because of lower gas price assumptions ($2.85 per MMBtu NYMEX) and deal dilution; UGI guides $2.90 to $3.20 against $3.00 [5][13]. Longer-term targets: Atmos 6% to 8% EPS growth, NiSource 10% to 11% consolidated through 2033 and Southwest Gas 12% to 14% for 2026 to 2030 [12][2][3].",
+        "For the wider Utilities sector (all sub-industries), FactSet's consensus for Q4 2026 earnings growth is 5.6%, down from 17.7% on 30 September, with estimated dollar earnings down 10.3% [18]. We did not find gas-only consensus data. Our read is that gas utilities' guided growth rests more on rate base than on consensus revisions, so the main risk is regulatory outcomes, which can push earned returns below plan."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "We did not find gas-only forward multiples, so the evidence is sector-level. Damodaran's January 2026 data for Utility (General) show a forward P/E of 18.13, current P/E of 21.03, EV/EBITDA of 13.73 and a PEG of 2.96 [16][17]. Damodaran's Power group has a forward P/E of 17.59 [16].",
+        "The XLU fund, which holds the broader Utilities sector, had an FY1 P/E of 17.80 on 17 Dec 2026 and a distribution yield of 2.84% [9], against a forward P/E of 16.6 for the S&P 500, which is below its 10-year average of 19.1 [18]. On that comparison, utilities are priced above the market on forward earnings while the market is below its history.",
+        "What the price implies: guided growth of 6% to 8% at Atmos and NiSource's base plan, and a PEG near 3 for Utility (General), suggest investors pay a premium for visibility and dividends [12][2][16]. Free cash flow yield is not meaningful when capex exceeds depreciation by this much [14]. With the Fed at 4% to 4.25%, we think valuation depends more on the discount rate than on near-term earnings [6]."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Gas utilities are a small slice of the Utilities index. The Utilities Select Sector SPDR (XLU) had net assets of $22.63B on 17 Dec 2026, 30 holdings and a 0.08% expense ratio, with gas utilities making up 2.08% of the fund; Atmos, NiSource and ONE Gas are not in its top ten [9]. The fund returned 4.18% year to date and -1.14% over one year to 30 November 2026 [9].",
+        "At the sector level, FactSet says the Utilities sector's price rose 8.1% from 30 September to 11 December, the second-largest gain of the eleven sectors, even as dollar earnings estimates fell 10.3% [18]. That describes all utilities, not gas alone.",
+        "We did not find sourced short-interest, fund-flow, relative-strength or breadth data for gas utilities specifically. Our read is that positioning in the group is driven by its defensive and dividend profile, and a move higher in rates would be the main threat to that momentum [18][6]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Atmos Energy reports earnings for fiscal 2026, initiates fiscal 2027 guidance (Form 8-K)",
+      "publisher": "Atmos Energy / SEC EDGAR",
+      "date": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000731802/000073180226000129/ato20261104exhibit991.htm"
+    },
+    {
+      "n": 2,
+      "title": "NiSource announces third quarter 2026 results (Form 8-K)",
+      "publisher": "NiSource / SEC EDGAR",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001111711/000111171126000099/ni-ex991_20260930.htm"
+    },
+    {
+      "n": 3,
+      "title": "Southwest Gas Holdings reports third quarter 2026 financial results, reaffirms full-year 2026 guidance",
+      "publisher": "Southwest Gas Holdings (via Finviz)",
+      "date": "2026-11-04",
+      "url": "https://finviz.com/news/415318/southwest-gas-holdings-inc-reports-third-quarter-2026-financial-results-reaffirms-full-year-2026-guidance"
+    },
+    {
+      "n": 4,
+      "title": "Short-Term Energy Outlook, December 2026",
+      "publisher": "US Energy Information Administration",
+      "date": "2026-12-08",
+      "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf"
+    },
+    {
+      "n": 5,
+      "title": "National Fuel reports fourth quarter and full year fiscal 2026 earnings (Form 8-K)",
+      "publisher": "National Fuel Gas / SEC EDGAR",
+      "date": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000070145/000007014526000037/nfg-9302026xexhibit99x8k.htm"
+    },
+    {
+      "n": 6,
+      "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "date": "2026-12-09",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 7,
+      "title": "Natural Gas Utilities Continue to Grow, 2026 update",
+      "publisher": "American Gas Association",
+      "date": "2026-04-30",
+      "url": "https://www.aga.org/wp-content/uploads/2026/05/Natural-Gas-Utilities-Continue-to-Grow-2026-Update.pdf"
+    },
+    {
+      "n": 8,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 9,
+      "title": "Utilities Select Sector SPDR Fund (XLU)",
+      "publisher": "State Street Investment Management (SSGA)",
+      "date": "2026-12-17",
+      "url": "https://www.ssga.com/us/en/individual/etfs/utilities-select-sector-spdr-fund-xlu"
+    },
+    {
+      "n": 10,
+      "title": "ONE Gas announces third quarter 2026 financial results (Form 8-K)",
+      "publisher": "ONE Gas / SEC EDGAR",
+      "date": "2026-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001587732/000158773226000050/ogskmmddyyyearningsrelease.htm"
+    },
+    {
+      "n": 11,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 12,
+      "title": "Atmos Energy 2025 Annual Report and Form 10-K",
+      "publisher": "Atmos Energy",
+      "date": "2025-11",
+      "url": "https://s201.q4cdn.com/158157484/files/doc_financials/2025/ar/2025-Annual-Report.pdf"
+    },
+    {
+      "n": 13,
+      "title": "UGI reports fiscal 2026 results; issues fiscal 2027 guidance (Form 8-K)",
+      "publisher": "UGI Corporation / SEC EDGAR",
+      "date": "2026-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000884614/000088461426000064/ugisept2026ex991.htm"
+    },
+    {
+      "n": 14,
+      "title": "Capital expenditures by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html"
+    },
+    {
+      "n": 15,
+      "title": "Return on equity by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"
+    },
+    {
+      "n": 16,
+      "title": "PE ratios by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 17,
+      "title": "EV/EBITDA multiples by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 18,
+      "title": "Earnings Insight, 11 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-11",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
+    }
+  ]
+}
