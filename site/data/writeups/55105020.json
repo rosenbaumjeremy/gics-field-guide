@@ -1,0 +1,446 @@
+{
+  "code": "55105020",
+  "added": "2026-12-20",
+  "asOf": "2026-12-18",
+  "summary": "Renewable generators are growing capacity and cash flow, but the group is capital-hungry and exposed to policy and rates. Brookfield Renewable's Q3 FFO rose to $346M ($0.51 per unit) and it targets about 10,000 MW of new projects a year by 2027 [1]. Clearway guided 2027 CAFD to $520M to $590M [2], and Ormat raised its 2026 guidance on energy storage [3]. Against that, XPLR guided 2027 cash flow lower [4], AES agreed a $15 per share take-private [5], US wind and solar projects not started by 5 July 2026 must be in service by end-2027 to keep credits [6], and the Fed raised rates to 4% to 4.25% [7].",
+  "metrics": [
+    {
+      "label": "Brookfield Renewable Q3 2026 FFO",
+      "value": "$346M ($0.51 per unit)",
+      "context": "Q3 2025: $302M ($0.46); trailing-12-month FFO $1,488M ($2.18 per unit); reported 4 Nov 2026",
+      "source": 1
+    },
+    {
+      "label": "Clearway Energy CAFD guidance, 2027",
+      "value": "$520M to $590M",
+      "context": "2026 guidance $430M to $470M reiterated; Q3 2026 CAFD $173M; 9 Nov 2026",
+      "source": 2
+    },
+    {
+      "label": "Ormat Adjusted EBITDA guidance, 2026",
+      "value": "$640M to $650M",
+      "context": "Revenue guidance $1,170M to $1,200M; Q3 Energy Storage revenue +145.2% to $49.9M; 4 Nov 2026",
+      "source": 3
+    },
+    {
+      "label": "XPLR Infrastructure Adjusted EBITDA guidance, 2027",
+      "value": "$1.56B to $1.70B",
+      "context": "2026 now in lower half of $1.75B to $1.95B; 2027 free cash flow before growth $525M to $600M; 3 Nov 2026",
+      "source": 4
+    },
+    {
+      "label": "Debt / EBITDA, US Green & Renewable Energy (Damodaran)",
+      "value": "7.28x",
+      "context": "Interest coverage 0.53x; US Power group 5.74x and 2.45x; 15 firms; January 2026 dataset",
+      "source": 8
+    },
+    {
+      "label": "After-tax ROIC, US Green & Renewable Energy (Damodaran)",
+      "value": "4.02%",
+      "context": "US Power group 7.05%; January 2026 dataset (the page footer also says January 2025)",
+      "source": 9
+    },
+    {
+      "label": "Forward P/E, US Green & Renewable Energy (Damodaran)",
+      "value": "42.71x",
+      "context": "US Power group 17.59x; S&P 500 forward P/E 16.6x on 11 Dec 2026 (5-year average 19.7x)",
+      "source": 10
+    },
+    {
+      "label": "iShares Global Clean Energy ETF, YTD NAV total return",
+      "value": "-8.45%",
+      "context": "As of 17 Dec 2026; net assets $1,758M on 18 Dec 2026; Renewable Electricity 29.96% of holdings",
+      "source": 11
+    }
+  ],
+  "watch": [
+    "US wind and solar projects that did not begin physical construction before 5 July 2026 must be placed in service by 31 December 2027 to keep federal credits, so 2027 commissioning schedules matter [6].",
+    "Section 232 minimum import prices on solar polysilicon products took effect on 4 December 2026, with a $0.38/W floor for modules; Anza saw imported TOPCon module prices rise 35.7% from July to October [12].",
+    "The Fed raised the target range to 4% to 4.25% on 9 December 2026 and called inflation elevated, which matters for a group carrying 7.28x debt to EBITDA in Damodaran's US data [7][8].",
+    "The $15 per share take-private of AES by a GIP and EQT consortium is expected to close in late 2026 or early 2027, subject to remaining approvals [5].",
+    "Ormat expects to start drilling its two enhanced geothermal pilots in late 2026 or early 2027 and is negotiating PPAs for Dixie Valley [3]."
+  ],
+  "bellwethers": [
+    "Brookfield Renewable",
+    "Clearway Energy",
+    "Ormat Technologies",
+    "XPLR Infrastructure",
+    "AES"
+  ],
+  "basics": {
+    "intro": "These companies own and run power plants that burn no fuel: wind farms, solar parks, hydro dams, geothermal plants and, increasingly, batteries. They sell the electricity, usually to utilities or large corporate buyers, under multi-year contracts called power purchase agreements, so cash flow is steadier than for merchant generators. Costs are mostly upfront construction, debt interest and depreciation. GICS puts nuclear, gas and coal-heavy producers and energy traders (Vistra, Constellation, NRG) in the neighbouring Independent Power Producers and Energy Traders sub-industry; regulated utilities sit in Electric Utilities; equipment makers sit in Electrical Components. Ormat also sells geothermal equipment [3], and AES also owns regulated utilities.",
+    "products": [
+      {
+        "name": "Contracted wind and solar",
+        "what": "Plants that sell output under long PPAs, often 10 to 25 years, to utilities or corporations. Revenue is volume times a fixed or escalating price.",
+        "examples": "Clearway wind and solar; Brookfield Renewable utility-scale solar and wind"
+      },
+      {
+        "name": "Hydroelectric",
+        "what": "Dams and run-of-river plants that offer long-lived, firm, low-cost power and can be re-contracted for decades. Output depends on rainfall.",
+        "examples": "Brookfield Renewable's North American and Colombian hydro"
+      },
+      {
+        "name": "Geothermal",
+        "what": "Plants that use underground heat for round-the-clock power. A few companies also build and sell the power-generation equipment.",
+        "examples": "Ormat geothermal plants and its Product segment"
+      },
+      {
+        "name": "Energy storage",
+        "what": "Batteries that charge when power is cheap and sell when it is scarce, earning capacity payments, tolling fees or merchant spreads.",
+        "examples": "Ormat storage in PJM; Brookfield's Aypa platform; Clearway storage"
+      },
+      {
+        "name": "Yieldco-style ownership",
+        "what": "Listed vehicles that own operating contracted assets and pay out most free cash, buying projects from a sponsor or from third parties.",
+        "examples": "XPLR Infrastructure; Clearway Energy"
+      },
+      {
+        "name": "Distributed and corporate supply",
+        "what": "Smaller on-site solar and storage, and bundled supply deals for large corporate buyers such as technology companies.",
+        "examples": "Brookfield distributed energy; AES corporate PPAs"
+      }
+    ],
+    "terms": [
+      {
+        "term": "PPA (power purchase agreement)",
+        "meaning": "A long-term contract to sell a plant's output at an agreed price. It fixes revenue and lets the owner borrow against it."
+      },
+      {
+        "term": "Merchant exposure",
+        "meaning": "Output sold at spot or short-term market prices instead of a contract. It adds upside and volatility."
+      },
+      {
+        "term": "FFO (funds from operations)",
+        "meaning": "Brookfield Renewable's headline cash earnings measure: operating cash earnings before depreciation and some non-cash items. Not a GAAP number."
+      },
+      {
+        "term": "CAFD (cash available for distribution)",
+        "meaning": "Clearway's measure of cash left after operating costs, debt service and maintenance spending that can be paid out or reinvested."
+      },
+      {
+        "term": "Tax equity",
+        "meaning": "Outside investors who fund a US project in return for its tax credits and depreciation, a major part of how US renewables are financed."
+      },
+      {
+        "term": "PTC and ITC",
+        "meaning": "US production and investment tax credits that cut the cost of wind, solar and storage projects. Their phase-out is a central policy risk."
+      },
+      {
+        "term": "Capacity factor",
+        "meaning": "The share of a plant's maximum possible output it actually produces. Wind and solar are far below 100%; geothermal and hydro are higher."
+      },
+      {
+        "term": "Curtailment and negative prices",
+        "meaning": "Times when the grid has too much supply and plants are told to cut output or sell at zero or below, which hurts merchant solar and wind."
+      },
+      {
+        "term": "Repowering",
+        "meaning": "Replacing old turbines or panels with newer equipment at an existing site, extending its life and output without a new interconnection."
+      },
+      {
+        "term": "Capital recycling",
+        "meaning": "Selling mature assets and reinvesting the proceeds in new projects, a core tactic for Brookfield Renewable."
+      },
+      {
+        "term": "Non-recourse debt",
+        "meaning": "Project-level debt repaid only from that project's cash flow, so lenders cannot claim the parent's other assets."
+      },
+      {
+        "term": "Enhanced geothermal (EGS)",
+        "meaning": "Techniques that create or improve underground heat reservoirs so geothermal power can be built in places without natural hot-water systems."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Contract prices and renewals",
+        "how": "New PPA prices set returns on new builds, and renewals of old contracts reset revenue on existing plants. Inflation-linked contracts pass cost changes through."
+      },
+      {
+        "name": "Resource and weather",
+        "how": "Wind, sun and rainfall change output year to year. A dry year in a hydro portfolio or a plant outage shows up directly in generation and cash flow."
+      },
+      {
+        "name": "Cost of capital",
+        "how": "Plants are mostly financed with debt. Higher interest rates raise financing cost on new projects and refinancing, which squeezes spread between project returns and funding cost."
+      },
+      {
+        "name": "Policy and tax credits",
+        "how": "Credit rules decide which projects are economic and when they must be finished, so rule changes move pipelines and valuations quickly."
+      },
+      {
+        "name": "Equipment costs and tariffs",
+        "how": "Module, turbine and battery prices are a large share of build cost. Tariffs or minimum import prices change project budgets before power prices change."
+      },
+      {
+        "name": "Power demand growth",
+        "how": "Data centers, electrification and industrial load lift demand for new supply, supporting contract prices and the pace of new PPAs."
+      },
+      {
+        "name": "Capital markets access",
+        "how": "Growth depends on cheap equity and debt. When a listed vehicle's cost of equity rises, it can stop buying projects and distributions or growth targets get reset."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes mainly from selling electricity under long PPAs, plus capacity, storage tolling and merchant sales. Clearway's portfolio is primarily contracted, with 20-year Heartland PPAs with investment-grade utilities and 8-to-10-year capacity contracts for new flexible generation [2]. Ormat has three lines: Electricity ($163.7M in Q3 2026), Product ($61.5M) and Energy Storage ($49.9M) [3]. Brookfield signed two new 10-year US hydro PPAs at about $95/MWh [1].",
+      "Customers are utilities, load-serving entities and large corporate buyers. Brookfield signed a framework with Google for up to 3,000 MW of hydro [13]. AES reports a 10.9 GW PPA backlog, with 1.1 GW of new long-term PPAs signed or awarded in the first nine months of 2026 [5]. Ormat's Denali storage project has a 20-year tolling agreement with Clean Power Alliance [3].",
+      "With free fuel, the main costs are depreciation, interest, operations and maintenance, land and interconnection. Damodaran's US Green & Renewable Energy group shows the effect: a 55.24% gross margin but a -10.83% net margin in the January 2026 dataset, so costs below the gross-profit line absorb the surplus [14]. That is our reading of the gap, not a Damodaran statement.",
+      "Pricing is mostly set when a contract is signed, not afterwards. Scarce or firm supply earns more: Brookfield's new US hydro PPAs are at about $95/MWh [1]. Merchant exposure shifts that: Ormat credited strong merchant pricing in PJM for the jump in storage revenue [3]. Equipment inflation is a separate squeeze on new-build economics [12].",
+      "Assets are operating plants and construction in progress; liabilities are mostly project and corporate debt. Clearway reports about 13.9 GW of gross capacity and $9,436M of total debt at 30 September 2026 [2]. Ormat has a 1,853 MW portfolio, $1,093.2M of construction in process and about $3,086M of debt including convertible notes [3]. XPLR had about $6.1B of debt [4].",
+      "The business is highly capital-intensive. AES spent $4.916B on capital expenditure in the first nine months of 2026 against $3.447B of operating cash flow [5]. Some groups lighten the load by recycling capital: Brookfield signed or closed about $2.8B of asset sales since the end of Q2 while investing about $3B in the quarter [1]."
+    ],
+    "overview": [
+      "The IEA expects about 4.6 TW of renewable capacity to be added worldwide between 2025 and 2030, roughly 5% less than it forecast a year earlier, and expected 750 GW of additions in 2025 in its main case [15]. We did not find a sourced revenue total for the listed sub-industry itself, so we do not give one.",
+      "Solar is the largest segment of growth: about 3,546 GW, or 77% of expected 2025-2030 additions, per the IEA [15]. Within Brookfield's Q3 2026 FFO, hydro was $214M, utility-scale solar $187M, wind $56M, distributed energy and storage $31M and sustainable solutions $23M [1].",
+      "Suppliers are makers of modules, turbines and batteries; customers are utilities and corporations. The IEA says over 90% of solar manufacturing capacity will remain in China by 2030 [15]. US imported TOPCon module prices rose from $0.28/W in July to $0.38/W in October 2026 [12].",
+      "The model has moved from subsidy-led yieldcos toward scaled platforms serving power-hungry customers. In 2026 Brookfield closed Boralex (about $1.9B) and Aypa (about $3B) [1], AES agreed a $15 per share take-private [5], and XPLR guided 2027 cash flow below 2026 [4]. Our read is that consolidation and private capital are the trend.",
+      "Production is global, with Chinese build-out dominant: the IEA cut its China forecast by about 129 GW and its US renewables forecast by almost 50% [15]. In the US, EIA expects ERCOT solar generation of 78 TWh in 2026, passing coal for the first time [16]. Clearway's assets span 27 states [2]; Brookfield holds Isagen in Colombia and Neoen in France, Australia and the Nordics [13]."
+    ],
+    "competition": [
+      "Damodaran's January 2026 US dataset counts 15 firms in Green & Renewable Energy and 46 in Power [14]. That excludes private developers, utility unregulated arms and non-US groups, and we found no sourced count of significant competitors for the full market.",
+      "We found no sourced market-share data. By size, Brookfield reports about 8,000 MW of new capacity delivered in 2025 and about 84,000 MW of advanced-stage projects [13]; Clearway has about 13.9 GW gross [2]; Ormat has 1,853 MW [3].",
+      "The market is fragmented overall but consolidating at the top. Brookfield bought Boralex and Aypa in 2026 [1], and AES is being taken private by a consortium led by Global Infrastructure Partners and EQT at $15 per share [5].",
+      "Barriers include access to capital, interconnection, permits and tax-credit timing. Only projects that began physical construction before 5 July 2026 avoid the end-2027 in-service deadline [6]. Ormat's land position of about 170,000 acres is a barrier in enhanced geothermal [3].",
+      "Scale lowers financing and procurement costs. Brookfield completed about $10B of financings in Q3 [1]; Clearway cites a sponsor-developed pipeline of about 16 GW [2]. AES says supply for its 2026-27 solar, storage and wind backlog is largely contracted [5]. Scale helps smaller players less.",
+      "Plain solar and wind energy is close to a commodity; differentiation comes from firmness and location. Brookfield's hydro PPAs at about $95/MWh and Google framework for up to 3,000 MW of hydro show buyers paying for firm output [1][13]. Ormat's geothermal and Clearway's 2.8 GW of dispatchable generation are similar [3][2].",
+      "Large customers hold leverage at signing, since they can choose among many developers. Suppliers gained pricing power in late 2026 as module prices rose and Section 232 floors took effect on 4 December [12]. Firm or storage-backed supply is where sellers have more leverage, in our view."
+    ],
+    "drivers": [
+      "Growth comes from capacity added, contract repricing and demand. Brookfield targets about 10,000 MW of new projects in 2027 and about 11,000 MW by 2028 [1]. EIA expects commercial electricity sales to grow 3.3% in 2026, led by data centers [16]. Clearway's 2027 CAFD guidance midpoint ($555M) is about 23% above its 2026 midpoint ($450M), our arithmetic [2].",
+      "Margins depend on resource and uptime. Brookfield's Isagen was hurt by dry El Niño conditions [1], and Ormat's electricity revenue fell 2.1% in Q3 after a hurricane-related outage at Puna [3]. Ormat's storage gross margin was 62.1% in Q3 [3]. Fixed-price contracts mean margins swing with volume, not price.",
+      "Key costs are depreciation, interest and equipment. Imported TOPCon module prices rose from $0.28/W in July to $0.38/W in October 2026, and Section 232 floors began 4 December [12]. Federal credits also cut effective build cost for qualifying projects, with a hard end-2027 in-service date for those not started by 5 July 2026 [6].",
+      "Sensitivity to rates is high. Damodaran's US Green & Renewable Energy group has 7.28x debt to EBITDA and 0.53x interest coverage [8]. The Fed raised its range to 4% to 4.25% on 9 December 2026 [7]. Brookfield says substantially all of its proportionate debt is fixed-rate [1]; Ormat has about $1.17B of convertible notes [3].",
+      "Contracts can be inflation-linked: Brookfield expects 20-year inflation-linked PPAs on 800 MW of Ontario hydro [1]. The Fed describes inflation as elevated and activity as expanding at a strong pace [7]. Merchant volumes link to power prices: Ormat credited strong merchant pricing in PJM for its storage growth [3].",
+      "It is a mix: contracted cash flows are defensive, while the growth is secular but financing-sensitive. FactSet's December survey shows Utilities, as a whole, with Q4 2026 earnings estimates cut 10.3% since the start of the quarter [17]. That is sector data; for the industry that contains this sub-industry, FactSet's October view had Q3 growth at 14% [18]."
+    ],
+    "financials": [
+      "Growth is uneven. Ormat's nine-month 2026 revenue rose 31.4% and Q3 Adjusted EBITDA 11.1% [3]. Brookfield's trailing-12-month FFO was $1,488M versus $1,292M a year earlier [1]. XPLR's Q3 free cash flow before growth fell to $164M from $179M [4]. FactSet's October industry view (Independent Power and Renewable Electricity Producers, which includes the neighbouring sub-industry) expected 14% Q3 growth [18].",
+      "Damodaran's January 2026 US data show the group with a 55.24% gross margin, 19.87% pre-tax operating margin and -10.83% net margin; the Power group shows 43.57%, 21.47% and 12.73% [14]. Ormat's Energy Storage gross margin was 62.1% in Q3 2026 [3].",
+      "Returns are modest. Damodaran's unadjusted after-tax ROIC is 4.02% for Green & Renewable Energy and 7.05% for Power [9]. That page's footer says it was last updated January 2025 although its data note says January 2026. We found no sourced ROE for the group.",
+      "Leverage is heavy. Damodaran shows 7.28x debt to EBITDA, 0.53x interest coverage and 58.95% book debt to capital for Green & Renewable Energy, against 5.74x, 2.45x and 62.71% for Power [8]. Clearway's $9,436M of debt is about 6.7x its 2026 Adjusted EBITDA guidance midpoint, and Ormat's about $3,086M is about 4.8x; both are our arithmetic [2][3].",
+      "Free cash flow is thin for growth builders. AES's first nine months of 2026 operating cash flow was $3.447B against $4.916B of capex, a gap of about $1.5B (our arithmetic) [5]. Yieldco-style names pay out more: Clearway's nine-month CAFD was $410M [2]; XPLR paid $85M of distributions in the same period and warns it may not make them in future [4].",
+      "Capex needs are continuous. Clearway committed about $230M of cash to the 650 MW Swan Solar project and about $119M to the 210 MW Honeycomb storage project [2]. Brookfield invested or committed about $3B in Q3 (about $700M net) [1]. Ormat's construction in process stood at $1,093.2M [3].",
+      "Damodaran's January 2026 data put US Green & Renewable Energy at a 42.71x forward P/E, 32.25x trailing and a 3.34 PEG ratio, against 17.59x forward for Power [10]. Low earnings inflate those ratios. We found no sourced EV/EBITDA or FCF yield for the group. The S&P 500 forward P/E was 16.6x on 11 December 2026 [17]."
+    ],
+    "risks": [
+      "Policy is the largest risk. Wind and solar projects not begun by 5 July 2026 lose credits unless in service by 31 December 2027 [6]. The IEA cut its US renewables forecast by almost 50% and cites credit phase-outs and foreign-entity-of-concern limits [15]. AES's take-private still needs remaining regulatory approvals [5].",
+      "AI is mainly a demand tailwind: EIA ties load growth to data centers [16]. Technology risk is more about competing firm supply: Brookfield has an interest in Westinghouse, and a US-Korea framework provides $120B of funding for eight reactors [1]. Ormat's enhanced geothermal pilots, with up to $35M of DOE funding, are unproven at scale [3].",
+      "Demographics barely matter here; electrification and data centers matter more. EIA expects US electricity sales to grow nearly 2% in 2026 and 2% in 2027, with commercial customers contributing over half of growth [16]. Population change is a slow background factor, not a driver we can size.",
+      "Buyer behavior is shifting toward firm, large-scale supply. Google's framework for up to 3,000 MW of hydro shows hyperscalers paying for baseload [13]. The IEA expects distributed projects to be 42% of solar additions through 2030, which competes with utility-scale builds [15].",
+      "New competitors include infrastructure funds and sponsors. GIP and EQT are buying AES [5], and XPLR sold about 400 MW of interconnection assets and rights to NextEra Energy Resources [4]. Brookfield describes Aypa as the largest standalone battery platform in North America [1].",
+      "Supply-chain risk is concentrated: the IEA says over 90% of solar manufacturing capacity will stay in China by 2030 [15]. Section 232 minimum import prices began 4 December 2026, and imported TOPCon module prices rose 35.7% from July to October [12]. AES says its 2026-27 supply is largely contracted [5].",
+      "Gas and nuclear compete for the same load growth. AES completed 0.5 GW of natural gas in the first nine months of 2026 against 2.1 GW of renewables [5], and Clearway has over 2.8 GW of dispatchable generation [2]. Storage is both a substitute for peaking plants and a new revenue line for these companies [3]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Load growth from data centers and manufacturing: EIA expects US generation to rise 2.2% in 2026 and 1.7% in 2027 [16].",
+        "Large contracted pipelines: AES has a 10.9 GW PPA backlog [5], Brookfield targets about 10,000 MW a year by 2027 [1], and Clearway cites a sponsor pipeline of about 16 GW [2].",
+        "Firm and flexible supply: Ormat's storage revenue rose 145.2% in Q3 [3], and Clearway awarded 774 MW of flexible-generation contracts [2].",
+        "Enhanced geothermal: Ormat sees land that could support 5 to 6 GW of future development [3]."
+      ],
+      "threats": [
+        "Loss of US tax credits for projects not under construction before 5 July 2026 [6], behind a nearly 50% cut in the IEA's US forecast [15].",
+        "Higher equipment costs from Section 232 minimum import prices [12].",
+        "Higher funding costs for a leveraged group: the Fed raised rates on 9 December [7], and Damodaran shows 7.28x debt to EBITDA [8].",
+        "Cash-flow resets at listed vehicles, as XPLR guided 2027 EBITDA below 2026 [4]."
+      ],
+      "assessment": "Demand for new power is strong and large buyers will pay for firm, clean supply, so contracted backlogs at Brookfield, AES and Clearway look set to keep converting into earnings through 2029 or so. The harder question is returns: Damodaran shows ROIC of 4.02% and interest cover of 0.53x for the US group [9][8], so higher rates and costlier modules [7][12] bite quickly. Our read is that the winners will be platforms with cheap capital, firm assets and projects already safe-harbored [6], and that listed yieldco structures remain fragile, as XPLR's guidance reset shows [4]. Take-privates like AES may become more common [5]."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The macro backdrop is firm growth with sticky inflation. On 9 December 2026 the Fed raised its target range by a quarter point to 4% to 4.25% on a 12-0 vote, describing activity as expanding at a strong pace and inflation as elevated [7]. For a group that finances plants with debt, rates are a central variable: Damodaran's January 2026 US data show 7.28x debt to EBITDA and 0.53x interest coverage for Green & Renewable Energy [8].",
+        "Companies have so far leaned on fixed-rate funding. Brookfield says substantially all of its proportionate debt is fixed-rate, completed about $10B of financings in Q3, and priced a C$400M 10-year green note at 4.95% [1]. Clearway issued $600M of senior notes due 2034 [2]. We did not find a sourced figure on currency effects, though Brookfield's Colombian hydro and global assets mean they exist.",
+        "Fiscal policy matters as much as monetary policy. Federal wind and solar credits end for projects not in service by 31 December 2027 unless physical construction began before 5 July 2026 [6]. Equities are mixed: the S&P 500 forward P/E was 16.6x on 11 December, down from 19.0x at 30 September, with the index price down 7.9% over that span [17]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Global demand for renewable capacity is large but being revised. The IEA expects about 4.6 TW of additions between 2025 and 2030, about 5% below last year's forecast, with solar about 77% of the total (3,546 GW) and the world still short of the COP28 tripling goal [15]. Its US renewables forecast fell almost 50% on credit phase-outs and supply-chain limits [15].",
+        "In the US, load growth is the new support. EIA's September 2026 outlook has generation at a record 4,368 TWh in 2026 (+2.2%) and +1.7% in 2027, with solar generation up 21% and 18%, and commercial sales (including data centers) up 3.3% in 2026 [16]. ERCOT solar is forecast at 78 TWh in 2026, passing coal for the first time [16].",
+        "Demand is mostly contract-backed rather than price-elastic, so cyclicality shows up in new-build volumes and weather, not in booked revenue. Backlogs are deep: AES has a 10.9 GW PPA backlog [5] and Brookfield ended 2025 with about 84,000 MW of advanced-stage projects [13]. Demographics barely matter; electrification and data centers do."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces point to a capital-driven, moderately competitive market. Rivalry is intense for contracts but the field is wide; Damodaran counts only 15 US listed firms in Green & Renewable Energy and 46 in Power [14], and we found no sourced market-share figures. Threat of new entrants is moderated by capital, interconnection and the 5 July 2026 construction deadline [6].",
+        "Buyer power is high at signing, since utilities and hyperscalers choose among suppliers, yet firm hydro earns a premium: Brookfield's new 10-year US hydro PPAs are at about $95/MWh and Google has a framework for up to 3,000 MW [1][13]. Supplier power rose in late 2026: Section 232 minimum import prices began on 4 December and TOPCon module prices rose from $0.28/W to $0.38/W between July and October [12].",
+        "Substitutes include gas and nuclear: AES added 0.5 GW of gas in nine months [5], and Brookfield has an interest in Westinghouse [1]. Moats come from scale, low-cost capital and scarce assets. Brookfield's about $10B of Q3 financings and Ormat's roughly 170,000-acre enhanced geothermal land position are examples [1][3]. Consolidation continues, with AES being taken private [5]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Political and regulatory factors dominate. IRS Notice 2025-42 requires actual physical work on wind and solar facilities before 5 July 2026 to avoid the 31 December 2027 in-service backstop, eliminates the 5% safe harbor for projects beginning on or after 2 September 2025, and keeps a four-year continuity rule [6]. The IEA attributes much of its US forecast cut to credit phase-outs, foreign-entity-of-concern limits and federal-land restrictions [15].",
+        "Trade is the next lever: Section 232 minimum import prices, including $0.38/W for modules, took effect on 4 December 2026 and Commerce can adjust them [12]. Economic factors include rates [7] and equipment costs; social factors include community acceptance, which the IEA lists as a reason solar leads [15].",
+        "Technology is advancing in storage and geothermal. Ormat's DOE selection for up to $35M and two enhanced geothermal pilots with SLB and Sage, with drilling expected late 2026 or early 2027, are early steps [3]. Environmental risk is physical: dry conditions hurt Brookfield's Isagen and a hurricane forced an outage at Ormat's Puna plant [1][3]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Economics are high gross margin, heavy capital cost. Damodaran's January 2026 US data show a 55.24% gross margin and 19.87% pre-tax operating margin for Green & Renewable Energy but a -10.83% net margin; the Power group shows 43.57%, 21.47% and 12.73% [14]. Unadjusted after-tax ROIC is 4.02% against 7.05% for Power, though the page's footer date conflicts with its data note [9].",
+        "Operating leverage is high once plants are built, because output is fixed by resource and the contract. Ormat's storage gross margin was 62.1% in Q3 [3]. Leverage is the offset: 7.28x debt to EBITDA and 0.53x interest coverage in the US group [8]. Clearway's total debt of $9,436M is about 6.7x its 2026 EBITDA guidance midpoint, our arithmetic [2].",
+        "Free cash flow depends on growth spending. AES's nine-month operating cash flow of $3.447B was below capex of $4.916B [5]. Yieldco models return cash instead: Clearway's nine-month CAFD was $410M [2], while XPLR paid $85M of distributions and warned it may not make them in future [4]. We found no sourced ROE for the group."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Company outlooks are mostly higher, with XPLR the exception. Clearway guides 2027 CAFD to $520M to $590M from $430M to $470M in 2026 and set a $3.20 to $3.40 per share target for 2031 [2]. Ormat raised the midpoints of its 2026 guidance to $640M to $650M Adjusted EBITDA [3]. Brookfield targets about 10,000 MW a year of new projects by 2027 [1]. XPLR sees 2027 Adjusted EBITDA of $1.56B to $1.70B, below its 2026 range [4].",
+        "Consensus for the wider sector has weakened. FactSet's 11 December report shows Utilities with the largest cut of any sector: Q4 2026 earnings estimates down 10.3% since 30 September, pulling expected growth to 5.6% from 17.7% [17]. In October, the Independent Power and Renewable Electricity Producers industry was expected to grow Q3 earnings 14% [18]. Both are broader than this sub-industry, and we found no consensus series for it alone.",
+        "Our read is that guidance is more reliable than consensus here, as most revenue is contracted, and that the real earnings risk is timing: projects that miss the 31 December 2027 credit backstop, higher module costs [6][12], and weather and outage swings like those at Isagen and Puna [1][3]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "A clean valuation for this sub-industry is hard to source. Damodaran's January 2026 US data put Green & Renewable Energy at a 42.71x forward P/E, 32.25x trailing and a 3.34 PEG ratio, against 17.59x forward for Power [10]. With a -10.83% net margin in the same group [14], earnings are depressed by depreciation and interest, so we think P/E overstates how expensive the group is.",
+        "Cash-flow measures suit this group better, but we did not find sourced EV/EBITDA or FCF yield series for it. FactSet puts the S&P 500 forward P/E at 16.6x versus a 10-year average of 19.1x, and gave no sector forward P/E for Utilities in the report text we read [17]. Brookfield's trailing FFO per unit was $2.18 [1], but we did not pair it with a price.",
+        "Implied growth is driven by pipeline conversion and capital cost. The $15 per share all-cash take-private of AES shows private buyers will pay for scale [5]. Returns of 4.02% ROIC [9] against rising rates [7] leave little room for error."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Sentiment looks cautious toward pure renewables and constructive toward broader power. The iShares Global Clean Energy ETF had a -8.45% YTD NAV total return to 17 December 2026 and net assets of $1,758M on 18 December, with 100 holdings and 29.96% in renewable electricity [11].",
+        "Utilities as a whole held up better: FactSet says the sector's price rose 8.1% from 30 September to 11 December, the second-best of 11 sectors, while the S&P 500 fell 7.9% [17]. That was despite the largest estimate cut of any sector at -10.3% [17]. It is sector data, not a renewables-only reading.",
+        "We did not find sourced short-interest, institutional-flow or breadth data for this sub-industry, so we do not describe them. The corporate-activity signal is clear, though: AES holders approved a take-private at $15 per share [5], and Brookfield is simplifying its structure with the BEPC and BEP votes [1]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Brookfield Renewable Reports Strong Third Quarter Results",
+      "publisher": "Brookfield Renewable (via GlobeNewswire/FinancialContent)",
+      "date": "2026-11-04",
+      "url": "https://www.financialcontent.com/article/gnwcq-2026-11-4-brookfield-renewable-reports-strong-third-quarter-results"
+    },
+    {
+      "n": 2,
+      "title": "Clearway Energy, Inc. Reports Third Quarter 2026 Financial Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Clearway Energy, Inc. / SEC",
+      "date": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001567683/000162828026072177/exhibit991-clearwayenergyi.htm"
+    },
+    {
+      "n": 3,
+      "title": "Ormat Technologies Reports Third Quarter 2026 Financial Results",
+      "publisher": "Ormat Technologies (via GlobeNewswire/FinancialContent)",
+      "date": "2026-11-04",
+      "url": "https://www.financialcontent.com/article/gnwcq-2026-11-4-ormat-technologies-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "n": 4,
+      "title": "XPLR Infrastructure, LP Third Quarter 2026 Financial Results (Form 8-K, Exhibit 99)",
+      "publisher": "XPLR Infrastructure, LP / SEC",
+      "date": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001603145/000160314526000037/xplrq32026exhibit99.htm"
+    },
+    {
+      "n": 5,
+      "title": "The AES Corporation (AES) Q3 2026 earnings summary",
+      "publisher": "Quartr (AI-generated summary of AES Q3 2026 results)",
+      "date": "2026-11",
+      "url": "https://quartr.com/events/the-aes-corporation-aes-q3-2026_3YZG4qN2"
+    },
+    {
+      "n": 6,
+      "title": "IRS and Treasury Issue Beginning of Construction Guidance Related to Termination of Tax Credits for Wind and Solar Facilities",
+      "publisher": "Gibson Dunn",
+      "date": "2025-08",
+      "url": "https://www.gibsondunn.com/irs-and-treasury-issue-beginning-of-construction-guidance-related-to-termination-of-tax-credits-for-wind-and-solar-facilities/"
+    },
+    {
+      "n": 7,
+      "title": "Federal Reserve Press Release, 9 December 2026 (FOMC statement)",
+      "publisher": "Federal Reserve Board",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 8,
+      "title": "Debt Fundamentals by Sector (US), January 2026 dataset",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 9,
+      "title": "Return on Capital by Sector (US), dataset",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+    },
+    {
+      "n": 10,
+      "title": "PE Ratios by Sector (US), January 2026 dataset",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 11,
+      "title": "iShares Global Clean Energy ETF (ICLN) product page",
+      "publisher": "BlackRock iShares",
+      "date": "2026-12-18",
+      "url": "https://www.ishares.com/us/products/239738/ishares-global-clean-energy-etf"
+    },
+    {
+      "n": 12,
+      "title": "US imported PV module prices spiked before tariff deadline",
+      "publisher": "pv magazine (reporting Anza Q4 2026 report)",
+      "date": "2026-12-01",
+      "url": "https://www.pv-magazine.com/2026/12/01/us-imported-pv-module-prices-spiked-before-tariff-deadline/"
+    },
+    {
+      "n": 13,
+      "title": "Brookfield Renewable Reports Strong 2025 Results and Announces 5% Distribution Increase",
+      "publisher": "Brookfield Renewable",
+      "date": "2026-01-30",
+      "url": "https://bep.brookfield.com/sites/brookfield-bep-v2/files/Brookfield-BEP-IR-V2/q4-2025-press-release-vf-1.pdf"
+    },
+    {
+      "n": 14,
+      "title": "Margins by Sector (US), January 2026 dataset",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 15,
+      "title": "Solar PV to drive 80% of global renewables growth by 2030, IEA says",
+      "publisher": "PV Tech (reporting IEA Renewables 2025)",
+      "date": "2025-10",
+      "url": "https://www.pv-tech.org/solar-pv-to-drive-80-of-global-renewables-growth-by-2030-iea-says/"
+    },
+    {
+      "n": 16,
+      "title": "Solar growth accelerates in ERCOT and MISO as data centers drive demand",
+      "publisher": "pv magazine USA (reporting EIA September 2026 STEO)",
+      "date": "2026-09-22",
+      "url": "https://pv-magazine-usa.com/2026/09/22/solar-growth-accelerates-in-ercot-and-miso-as-data-centers-drive-demand/"
+    },
+    {
+      "n": 17,
+      "title": "FactSet Earnings Insight, 11 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-11",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
+    },
+    {
+      "n": 18,
+      "title": "S&P 500 Utilities Sector Earnings Preview: Q3 2026",
+      "publisher": "FactSet Insight",
+      "date": "2026-10-13",
+      "url": "https://insight.factset.com/sp-500-utilities-sector-earnings-preview-q3-2026"
+    }
+  ]
+}

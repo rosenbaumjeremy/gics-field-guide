@@ -1,0 +1,338 @@
+{
+  "code": "60102510",
+  "added": "2026-12-20",
+  "asOf": "2026-12-09",
+  "summary": "Industrial REITs are reporting strong operations while the shares lag the wider REIT group. Prologis lifted 2026 Core FFO guidance to $6.25 to $6.29 and posted a 23.4% cash rent change on Q3 leases [1]. US vacancy was 6.4% in CBRE's data, with Q3 net absorption of 104.6M sq ft, the highest since Q4 2022 [2]. Rexford, the weak spot, saw a 3.0% cash rent decline on Q3 leases [3], while EastGroup guided to 7.2% to 7.8% cash same-property NOI growth [4]. Yet the Nareit industrial index had returned only 3.53% year to date at 30 November [5], and the Fed raised rates to 4% to 4.25% on 9 December [6]. Prologis's agreed SEGRO deal adds Europe scale [7].",
+  "metrics": [
+    {
+      "label": "US industrial vacancy rate (CBRE)",
+      "value": "6.4%",
+      "context": "Down 20 bps year on year; Q3 2026 net absorption 104.6M sq ft; asking rent $11.16/sq ft, up 3.6%; published 23 Oct 2026",
+      "source": 2
+    },
+    {
+      "label": "Prologis 2026 Core FFO guidance, per share",
+      "value": "$6.25 to $6.29",
+      "context": "Previously $6.22 to $6.30; Q3 Core FFO $1.60 vs $1.49; 15 Oct 2026",
+      "source": 1
+    },
+    {
+      "label": "Prologis Q3 rent change on new and renewal leases",
+      "value": "23.4% cash; 38.0% net effective",
+      "context": "Prologis share; Q3 cash same-store NOI growth 5.9%; period-end occupancy 95.6% (owned and managed)",
+      "source": 1
+    },
+    {
+      "label": "EastGroup 2026 same-property NOI growth guidance (cash)",
+      "value": "7.2% to 7.8%",
+      "context": "Raised from 6.3% to 7.3%; 2026 FFO guidance $9.62 to $9.68; Q3 rent change +36.3% straight-line; 21 Oct 2026",
+      "source": 4
+    },
+    {
+      "label": "Rexford Q3 rent change on comparable leases",
+      "value": "+7.1% net effective; -3.0% cash",
+      "context": "New leases -7.0% cash; Q3 Core FFO $0.60, flat; 2026 guidance $2.41 to $2.44; 22 Oct 2026",
+      "source": 3
+    },
+    {
+      "label": "First Industrial Q3 cash rent change",
+      "value": "+52%",
+      "context": "In-service occupancy 94.1% at 30 Sep, down from 94.9% at 30 Jun; 2026 FFO guidance $3.11 to $3.15; 21 Oct 2026",
+      "source": 8
+    },
+    {
+      "label": "Terreno Q3 cash rent change on new and renewed leases",
+      "value": "+27.7%",
+      "context": "Operating portfolio 97.8% occupied at 30 Sep; same-store 97.9%; 6 Oct 2026",
+      "source": 9
+    },
+    {
+      "label": "FTSE Nareit Industrial index total return, 2026 year to date",
+      "value": "3.53%",
+      "context": "To 30 Nov 2026; November -0.87%; 2025 full year 17.05%; 11 constituent REITs",
+      "source": 5
+    }
+  ],
+  "watch": [
+    "Prologis expects the SEGRO deal to close in the first half of 2027 and to be broadly neutral to slightly dilutive to Core FFO per share in year one [7].",
+    "Rexford's cash rents on new leases fell 7.0% in Q3 and it booked $703.4M of impairments year to date, so Southern California rent resets and further sales are the test for its recovery [3].",
+    "CBRE counts 278M sq ft under construction, up 9.3% year on year, and calls the pipeline a test of whether demand can absorb the next wave of deliveries [2].",
+    "The Fed raised rates to 4% to 4.25% on 9 December, and the 10-year Treasury yield was 4.93% at 30 November, which weighs on REIT valuations and development returns [6].",
+    "Rexford says formal 2027 guidance will come with fourth-quarter results; no 2027 guidance from the large names was found in the sources opened [3]."
+  ],
+  "bellwethers": [
+    "Prologis",
+    "Rexford Industrial",
+    "EastGroup Properties",
+    "First Industrial Realty",
+    "Terreno Realty"
+  ],
+  "basics": {
+    "intro": "These companies own warehouses, distribution centers and light industrial buildings and rent them to businesses under multi-year leases. Customers are logistics providers, retailers, e-commerce firms, manufacturers and distributors. Income is mostly rent, with some from development gains and fees for managing other investors' money. They are REITs, so most taxable income is paid out as dividends. GICS puts data center REITs and cold storage in Specialized REITs or neighbouring groups rather than here, and companies that own land to develop and sell sit in Real Estate Management and Development.",
+    "products": [
+      {
+        "name": "Bulk and regional distribution warehouses",
+        "what": "Large buildings near ports, rail hubs and highways where goods are stored and sorted before going to stores or other warehouses. Leases are long, and tenants are big logistics and retail firms.",
+        "examples": "Prologis, First Industrial"
+      },
+      {
+        "name": "Infill and last-mile logistics",
+        "what": "Smaller buildings inside or next to big cities, used for fast delivery to consumers and businesses. Land is scarce, so rents are high and new supply is limited.",
+        "examples": "Prologis infill, Rexford in Southern California, Terreno in coastal markets"
+      },
+      {
+        "name": "Multi-tenant light industrial",
+        "what": "Smaller units, often 20,000 to 100,000 sq ft, leased to many local businesses such as contractors and distributors. Many tenants mean more turnover but also less dependence on any one customer.",
+        "examples": "EastGroup in Sun Belt markets"
+      },
+      {
+        "name": "Development and redevelopment",
+        "what": "Building new warehouses, or repositioning older ones, to earn higher returns than buying finished buildings. It adds growth but brings construction and leasing risk.",
+        "examples": "EastGroup and Prologis development starts, Rexford repositioning"
+      },
+      {
+        "name": "Strategic capital and fund management",
+        "what": "Managing co-investment ventures funded by pension funds and other institutions, for fees and sometimes performance payments, which lets a REIT grow without issuing as much stock.",
+        "examples": "Prologis co-investment ventures"
+      }
+    ],
+    "terms": [
+      {
+        "term": "FFO and Core FFO",
+        "meaning": "Funds from operations adds depreciation back to net income, because real estate rarely loses value the way depreciation implies. Core FFO also strips out one-off items. It is the standard earnings measure for REITs."
+      },
+      {
+        "term": "AFFO",
+        "meaning": "Adjusted FFO subtracts recurring building upkeep and leasing costs, so it is closer to cash available for dividends."
+      },
+      {
+        "term": "NOI",
+        "meaning": "Net operating income: rent minus the costs of running the properties, before interest and corporate overhead. It is the basic measure of property-level profit."
+      },
+      {
+        "term": "Same-store (same-property) NOI",
+        "meaning": "NOI growth for buildings owned in both periods, which strips out the effect of buying, selling and building. It shows how existing assets are performing."
+      },
+      {
+        "term": "Occupancy and leased percentage",
+        "meaning": "Occupancy is the share of space with tenants in it. Leased percentage also counts space with signed leases not yet started. Companies report them differently, so compare with care."
+      },
+      {
+        "term": "Cash and net effective rent change",
+        "meaning": "The change in rent on new and renewed leases against the prior lease. Cash rent compares the first payment; net effective and straight-line measures average rent over the lease, including free rent and fixed bumps."
+      },
+      {
+        "term": "Mark-to-market",
+        "meaning": "The gap between rent in existing leases and today's market rent. A large positive gap means rents rise as leases roll, even if market rents are flat."
+      },
+      {
+        "term": "Net absorption",
+        "meaning": "Change in occupied space across a market over a period: space taken up minus space given back. Positive absorption above new deliveries tightens the market."
+      },
+      {
+        "term": "Cap rate",
+        "meaning": "First-year NOI divided by a property's price. A lower cap rate means a higher price. Implied cap rates are the ones suggested by a REIT's share price."
+      },
+      {
+        "term": "Net asset value (NAV)",
+        "meaning": "Estimated market value of the properties minus debt. Shares can trade at a premium or discount to NAV."
+      },
+      {
+        "term": "Infill",
+        "meaning": "Locations inside or next to dense cities where land is scarce. Demand is high and new supply is hard to build."
+      },
+      {
+        "term": "Net debt to EBITDAre",
+        "meaning": "Debt after cash divided by real estate earnings before interest, tax and depreciation. The main leverage ratio for REITs."
+      },
+      {
+        "term": "Build-to-suit",
+        "meaning": "A building built to a named tenant's specification under a signed lease, which lowers leasing risk for the developer."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Market rent growth and lease roll",
+        "how": "When leases expire, rents reset to market. Where in-place rents are well below market, same-store NOI grows quickly; where market rents have fallen, resets are flat or negative."
+      },
+      {
+        "name": "Supply and demand balance",
+        "how": "New warehouse deliveries against tenant demand set vacancy. Tight markets let landlords raise rents and cut incentives; oversupplied markets do the reverse."
+      },
+      {
+        "name": "Interest rates and cap rates",
+        "how": "Higher rates raise borrowing costs and tend to push up cap rates, lowering property values and the share price. They also reduce the profit on new development."
+      },
+      {
+        "name": "Trade, consumer and e-commerce volumes",
+        "how": "Imports, retail sales and online shopping fill warehouses. Tariffs and trade shifts can change where goods are stored and how much space tenants need."
+      },
+      {
+        "name": "Location",
+        "how": "Infill and port-adjacent buildings keep rents up because land is scarce. Interior or oversupplied markets see more competition and slower rent growth."
+      },
+      {
+        "name": "Capital allocation",
+        "how": "Buying, selling, building and buying back stock move earnings and net asset value. Selling assets and buying stock when shares trade below NAV can add value; poorly timed purchases can destroy it."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Rent is the main revenue stream. Prologis says rental operations contribute 90% to 95% of its consolidated revenue, earnings and FFO, with the rest from development gains and fees from co-investment ventures [10]. Other industrial REITs, such as EastGroup, Rexford and Terreno, report mostly rent from their owned buildings [4][3][9].",
+      "Customers are logistics and supply-chain users. Prologis had more than 4,000 customers on 649M sq ft in its consolidated portfolio (6,500 customers on 1.3 billion sq ft on an owned-and-managed basis), and its top customers include Amazon, Home Depot, FedEx, UPS and Walmart [10]. Terreno had 687 customers in 317 buildings at 30 September 2026 [9].",
+      "The main costs are interest, depreciation, property operating costs and taxes, and G&A. Leases generally pass most property operating costs to tenants; Prologis says its leases include reimbursement for the majority of property operating costs [10]. Rexford guides to about $105M of interest expense and about $57M of G&A for 2026 [3]. A full cost breakdown across the group was not in the sources opened.",
+      "Pricing power rests on location and tightness. Infill and coastal markets are scarce, so Terreno's cash rents on new and renewed leases rose 27.7% in Q3 2026 [9], while Rexford's new-lease cash rents fell 7.0% as Southern California rents reset lower [3]. Prologis said its in-place leases sat 18% below market at year-end 2025 on a net effective, Prologis-share basis [10].",
+      "Major assets are the buildings, land and development pipeline. Liabilities are mainly long-dated fixed-rate debt: Prologis had a 3.3% weighted average rate and 7.6-year average term at 30 September 2026 [1], Rexford had $2.8B of debt at 3.70% with no floating-rate exposure [3], and EastGroup had about $1.81B of debt [4].",
+      "Capital-intensive. Buildings must be bought or built, and the model relies on debt and new equity. Prologis started $964M of development in Q3 and guides to $5.0B to $5.75B for 2026, while EastGroup raised its 2026 development starts guidance to $390M [1][4]. Dividends take most taxable income, so growth is funded from outside capital and asset sales."
+    ],
+    "overview": [
+      "No single sourced figure for the global size of the listed industrial REIT group was found. Nareit counts 11 REITs in its industrial index [5]. For the wider US market, CBRE tracked 842.3M sq ft of leasing year to date in Q3 2026 and forecasts $130.7B of industrial investment volume for 2026 [2].",
+      "Segments are distinguished by building type and location: big-box distribution, infill and last-mile, multi-tenant light industrial and development. Prologis operates globally, EastGroup has about 68.3M sq ft in Sun Belt markets [4], Terreno about 20.5M sq ft in six coastal markets [9], and First Industrial about 72.9M sq ft across 15 target markets [8].",
+      "Industrial REITs sit between developers and builders upstream and logistics, retail, e-commerce and manufacturing tenants downstream. Prologis's tenant list includes Amazon, Home Depot, FedEx, UPS and Walmart [10], so demand follows shipping, retail and trade volumes.",
+      "The industry was reshaped by e-commerce growth and a 2020 to 2022 rent surge, then a supply wave. CBRE says Q3 2026 net absorption of 104.6M sq ft was the highest since Q4 2022 [2], and Nareit's CoStar data showed performance occupancy of 92.7% in Q3 2026 [5]. Rexford's earlier-cycle Southern California strength has turned into rent resets and asset sales [3].",
+      "Activity is concentrated in logistics hubs. CBRE's largest construction pipelines are in Dallas-Fort Worth (34.4M sq ft), Phoenix (20.5M) and Houston (18.4M), and Dallas-Fort Worth leads year-to-date absorption with 23.6M sq ft [2]. Prologis's 10-K says substantially all of its consolidated rental revenue is from the US, although the group also operates in many countries [10]."
+    ],
+    "competition": [
+      "Many. Prologis's 10-K says real estate ownership is highly fragmented and it faces competition from many owners and operators [10]. Five bellwethers listed here are the largest public names we track, alongside private owners, other REITs and institutional funds. No exact count of competitors was found.",
+      "Prologis is the largest by a wide margin: 1.3 billion sq ft owned and managed on 6,500 customers [10], against 72.9M sq ft for First Industrial [8], about 68.3M for EastGroup [4], and 20.5M for Terreno [9]. Rexford's same-property portfolio is 36.8M sq ft [3]. No sourced market-share figures were found.",
+      "Fragmented overall, with Prologis dominant among the listed names. The agreed acquisition of SEGRO plc, valued at about $18.8B, would expand Prologis's European footprint by 47% [7]. Private owners and funds remain a large part of the market, so consolidation among REITs is limited.",
+      "Barriers are moderate in general but high in infill markets, where land is scarce and entitlements are slow. Prologis lists locations, access to power, procurement and customer relationships as advantages [10]. Elsewhere, anyone with capital can build a warehouse, which is why CBRE's 278M sq ft pipeline matters [2].",
+      "Scale helps with borrowing and development. Prologis has $8.8B of liquidity and a 3.3% average debt rate [1], and it can hold land and secure power for data centers [10]. Smaller REITs rely on market focus instead: Terreno stays in six coastal markets [9] and EastGroup in Sun Belt markets [4].",
+      "Largely commoditized at the building level, differentiated by location, size and quality. Tenants choose on location and price, and Prologis says competitively priced space could limit the rents it can charge [10]. Infill sites are the exception, which supports stronger rent growth there.",
+      "Tenants have moderate bargaining power when supply is ample and little when it is tight. Avison Young says landlords are regaining leverage in a growing number of markets [12], though Rexford's negative cash rents on new leases show that is not uniform [3]. Suppliers of land, labor and materials matter: Avison Young reports record construction material costs [12]."
+    ],
+    "drivers": [
+      "Revenue growth comes from rent increases when leases roll, occupancy, development deliveries and acquisitions. Prologis says its primary growth driver is rolling leases to current market rents [10]. In Q3 2026, cash same-store NOI grew 5.9% at Prologis and 5.6% at First Industrial [1][8].",
+      "Operating margins depend on rent, occupancy and the share of costs tenants pay. Damodaran's REIT group (190 firms, January 2026) shows a 26.37% operating margin and 13.23% net margin, but it includes all property types, not only industrial [14]. Rexford's Q3 same-property NOI fell 2.6% on lower average occupancy [3], showing how occupancy swings margins.",
+      "Key cost variables are interest, property taxes, insurance, labor and construction materials. Avison Young says construction material costs are at a record high [12]. Prologis says leases pass through most property operating costs [10]. Interest is the largest swing factor when debt refinances.",
+      "Highly sensitive. The Fed raised its target range to 4% to 4.25% on 9 December 2026 [6], the 10-year Treasury yield was 4.93% at end-November [13], and Avison Young notes rising borrowing costs [12]. Higher rates raise financing costs and cap rates. Long-dated fixed debt, such as Prologis's 7.6-year average term [1], softens the earnings hit.",
+      "Sensitive to GDP, trade and consumer spending, through demand for space. The Fed says inflation remains elevated [6]. Prologis said 2025 leasing stayed resilient despite April tariff announcements, and Avison Young says port volumes were flat despite tariffs [10][12]. Commodity prices matter mainly through construction costs.",
+      "Cyclical with defensive features. Leases of several years give earnings stability, but rents and valuations track the cycle. Rexford's rent resets and impairments show the downside [3], while Prologis's cash rent change of 23.4% shows the upside from below-market leases [1]. Over time, logistics demand has a secular tailwind from e-commerce, which is our judgment rather than a sourced figure."
+    ],
+    "financials": [
+      "Growth varies by company. Q3 2026 FFO per share rose to $1.60 from $1.49 at Prologis [1], to $2.45 from $2.27 at EastGroup [4] and to $0.81 from $0.76 at First Industrial [8], while Rexford's was flat at $0.60 [3]. These are single-quarter, year-on-year company figures, not a sector aggregate.",
+      "Damodaran's January 2026 data for 190 REITs (all property types) shows a gross margin of 58.08%, operating margin of 26.37% and net margin of 13.23% [14]. Industrial-only margins were not found. Depreciation and gains on sales distort net income, which is why REITs use FFO.",
+      "Returns on equity are low in the broad REIT group: Damodaran puts the 190-REIT ROE at 5.04% in January 2026 [16]. A matching ROIC figure was not on that page. Industrial REITs can earn higher returns on new development; Prologis's Q3 starts carried an estimated yield of 6.6% [1], but the sector-wide ROIC was not found.",
+      "Debt is moderate for the industrial leaders. Net debt to Adjusted EBITDAre was 3.8x at Rexford and 3.2x at EastGroup [3][4]; Prologis reported debt to Adjusted EBITDA of 4.5x and debt of 23.9% of market capitalization [1]. Damodaran's broad REIT group has market debt to capital of 46.28% and interest coverage of 2.12 [15].",
+      "Free cash flow is limited by the payout rule. Specific free cash flow figures for the group were not found. Dividends are a large call on cash: EastGroup raised its quarterly dividend 12.9% to $1.75 per share [4], and Rexford declared $0.435 per share for Q4 [3]. Growth capital comes mainly from debt, equity and asset sales.",
+      "Capex is large and mostly discretionary, because it is development and acquisition spending. Prologis guides to $5.0B to $5.75B of development starts and $2.1B to $2.3B of acquisitions in 2026 [1]; EastGroup guides to $390M of development starts [4]; Rexford cut its development starts to 0.8M sq ft [3].",
+      "Valuation uses P/FFO, dividend yield, NAV and implied cap rate. Damodaran shows a forward P/E of 45.11 for the broad REIT group (January 2026), but that uses accounting earnings and is not comparable with FFO multiples [17]. We did not find sourced industrial P/FFO figures, so the sections below stay with price performance."
+    ],
+    "risks": [
+      "Regulation touches taxes, zoning, environmental rules, and the REIT payout requirement. Prologis lists zoning, tax, tariff and environmental law as risks [10]. The UK scheme and regulatory clearances, including competition approvals, are conditions of the SEGRO deal [7].",
+      "Technology cuts both ways. Prologis is developing data centers where it can secure power, with a power pipeline of 5.7 GW as of Q4 2025 [10][11]. Automation could change how much space tenants need per unit of goods, but no sourced estimate was found. We read AI as more an opportunity than a threat for industrial landlords.",
+      "Demographics matter little directly. They work through the consumer: population growth in Sun Belt markets supports EastGroup's demand, but no demographic figures were found in the sources opened. Labor availability also affects tenants' warehouse operations.",
+      "Consumer behavior drives shipping and storage needs. Prologis's top customers include Amazon, Walmart and Home Depot [10], so online retail growth, inventory strategy and shopping patterns feed into space demand. Weak consumer spending would hit leasing.",
+      "New competitors are developers and funds with cheap capital. CBRE's construction pipeline of 278M sq ft, up 9.3% year on year, is the clearest sign of new supply [2]; Avison Young says big-box starts are up 48% from lows [12]. Over-building is the usual cause of rent declines in this industry.",
+      "Trade policy and geopolitics affect import volumes and tenant decisions. Prologis noted tariff proposals in April 2025 disrupted the economy before leasing recovered [10], and Avison Young says port volumes are flat despite tariffs and the Iran conflict [12]. Supply-chain shifts could move demand between ports and inland markets.",
+      "Substitutes are limited, but on-site automation, higher-density storage and shared-fulfillment models can reduce space needs per tenant. Another substitute for investors is private property funds. No sourced evidence of a large-scale substitution was found."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Lease mark-to-market and low vacancy let landlords raise rents on rollover; Prologis reported 23.4% cash rent change in Q3 and EastGroup 36.3% straight-line [1][4].",
+        "Data center and power development give Prologis a new growth line, with 5.7 GW of power secured or in advanced procurement at end-2025 [11].",
+        "Rising absorption can tighten markets: CBRE's Q3 absorption of 104.6M sq ft was the highest since Q4 2022 [2].",
+        "The SEGRO deal would expand Prologis's European footprint by 47% and was expected to be broadly neutral to slightly dilutive in year one [7]."
+      ],
+      "threats": [
+        "A large construction pipeline of 278M sq ft could cap rent growth if demand slows [2].",
+        "Higher rates, with the Fed at 4% to 4.25% and the 10-year at 4.93% in November, raise financing costs and cap rates [6][13].",
+        "Rent resets in Southern California, and softer occupancy at First Industrial, show that rent growth is uneven [3][8].",
+        "Tariffs and weaker trade volumes could reduce demand for space [10][12]."
+      ],
+      "assessment": "Our read is that the industry is moving from a post-boom reset to a second growth phase, helped by high absorption, low vacancy, and large gaps between in-place and market rents at several companies. The risks are rates, which are rising, and new supply, which is climbing from a low base. The 3.53% year-to-date return of the Nareit industrial index against 14.4% for all equity REITs suggests investors are already cautious about both [5][13]. Over three to five years we expect results to split by location and balance sheet: infill-focused names and those with embedded rent growth look better placed than those exposed to rent resets. Data center development and the SEGRO deal make Prologis less comparable with smaller peers."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The cycle has turned toward tighter money. On 9 December 2026 the Fed raised its target range by a quarter point to 4% to 4.25% in a 12-0 vote, saying inflation remains elevated and hiring has kept up with workforce growth [6]. The 10-year Treasury yield was 4.93% at 30 November, up from 4.91% at end-October [13].",
+        "For industrial REITs, higher yields matter in two ways: they raise the cost of refinancing and new development, and they pull property cap rates and REIT valuations. Avison Young notes that borrowing costs are rising and construction material costs are at a record high [12]. Long-dated fixed debt cushions earnings: Prologis's weighted average term is 7.6 years at a 3.3% rate [1], and Rexford has no floating-rate exposure [3].",
+        "On the demand side, the economy is still producing leasing. CBRE reports Q3 leasing of 276.8M sq ft, up 27.1% year on year [2]. Currency matters mainly for Prologis, which is buying UK-listed SEGRO largely with its own shares, with a cash pool of about £3.5 billion [7]. Our read: rates are the main macro risk, and demand is the main support."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Structural demand comes from e-commerce, retailers holding more inventory close to customers, manufacturing investment and third-party logistics. We did not find a sourced global addressable market figure. For the US, CBRE reports year-to-date net absorption of 237.8M sq ft, against 97.7M a year earlier, and year-to-date leasing of 842.3M sq ft, up 17.9% [2].",
+        "Avison Young adds that over $1.2 trillion of announced US manufacturing investment has moved toward construction or broken ground, which should lift supplier and logistics demand near those sites [12]. Prologis signed a record 228M sq ft of leases in 2025 on an owned-and-managed basis [11].",
+        "Demand is cyclical: tenants cut space in downturns and absorb it in recoveries. Prologis's customers are spread over many industries, with a concentration among large retailers and logistics firms [10]. Demographic effects work through population growth in the Sun Belt and consumer spending, and we did not find sourced figures for them. Longer term, our view is that demand looks supportive, with supply the main variable."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Using Porter's five forces: rivalry is high because ownership is highly fragmented, as Prologis's 10-K says [10]. The threat of new entrants is moderate; the capital needed is large and infill land is scarce, but CBRE shows a 278M sq ft pipeline [2]. Buyer power is moderate: tenants can shop around when supply is ample, though Avison Young says landlords are regaining leverage in more markets [12].",
+        "Supplier power matters through land, power, labor and materials, with Avison Young reporting record construction material costs [12]. The threat of substitutes is low in practice. Tenants need physical space near customers, and the sourced evidence points to automation and density as ways to use less of it, not to eliminate the need.",
+        "Concentration is low overall but high at the top of the listed group. Prologis manages 1.3 billion sq ft for about 6,500 customers [10], against 72.9M sq ft at First Industrial [8], about 68.3M sq ft at EastGroup [4], about 36.8M sq ft in Rexford's same-property portfolio [3], and 20.5M sq ft at Terreno [9]. No sourced market-share data was found.",
+        "Moats come from location, scale and balance sheet: Prologis cites strategic locations, power access and strong credit ratings [10], and Terreno's 97.8% occupancy in six coastal markets shows the value of infill land [9]. Pricing power depends on each market, as Rexford's negative cash rents on new leases show [3]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Political factors include trade policy and geopolitics. Prologis said that 2025 leasing remained resilient despite economic disruption from tariff proposals announced in April [10], and Avison Young reports that port volumes are essentially flat despite tariffs and the Iran conflict [12]. The effect on industrial demand is hard to judge from these sources alone.",
+        "Economic and legal factors include the REIT payout rule, zoning and permitting, environmental regulation and local tax law. Prologis names zoning, tax, tariffs and environmental law among its risks [10]. The SEGRO deal needs UK court approval and regulatory clearances before completion, which the companies expect in the first half of 2027 [7].",
+        "Technology is both an opportunity and a risk. Prologis is expanding into data center development in markets where it can secure power, and said it had 5.7 GW of power secured or in advanced stages of procurement at the end of 2025 [10][11]. It also exceeded its 1 GW target for installed solar and battery storage [11]. Automation and tenant technology could change the space tenants need per unit of goods, but we did not find sourced estimates.",
+        "Social and environmental factors include energy use, power availability, and labor. Power access has become a competitive asset, since it decides where data centers and energy-heavy tenants can locate [10]. Climate-related insurance and local rules are further cost pressures, though no figures were found."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Revenue is mostly contractual rent with fixed or inflation-linked escalators; Prologis says rental operations are 90% to 95% of its revenue, earnings and FFO and the weighted average term of leases commenced in 2025 was 70 months [10]. That gives earnings visibility, and growth depends on rolling rents to market. Prologis put its mark-to-market at 18% at the end of 2025 [10].",
+        "Margins: Damodaran's January 2026 REIT group has a 26.37% operating margin and 13.23% net margin, covering all property types [14]. Operating leverage is real: a few points of occupancy move NOI, as Rexford's average same-property occupancy of 95.6% (down 40 bps) went with a 2.6% fall in Q3 same-property NOI [3].",
+        "Capital intensity is high. Prologis plans $5.0B to $5.75B of development starts and $2.1B to $2.3B of acquisitions in 2026, with Q3 development starts at an estimated 6.6% yield [1]. Returns on equity in the broad REIT group are low, with Damodaran showing 5.04% [16]. We did not find ROIC for industrial REITs.",
+        "Free cash flow figures were not available in the sources opened. Leverage is moderate: net debt to EBITDAre was 3.8x at Rexford and 3.2x at EastGroup, and Prologis's debt to Adjusted EBITDA was 4.5x [1][3][4]. Rexford also used cash for $708.7M of share repurchases year to date at an average $36.90 per share [3]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Guidance moved up at four of the five bellwethers in October. Prologis's 2026 Core FFO range rose to $6.25 to $6.29 [1]; EastGroup's to $9.62 to $9.68 [4]; First Industrial's to $3.11 to $3.15 [8]; and Rexford's to $2.41 to $2.44 [3]. We did not find Terreno's 2026 FFO guidance in the sources opened.",
+        "Cash same-store NOI growth guidance is strong at 7.00% to 7.50% for Prologis [1], 7.2% to 7.8% at EastGroup [4], and 6.25% to 6.75% at First Industrial [8], but only 0.25% to 0.75% at Rexford [3]. The gap between the Sun Belt and Southern California is the main earnings story.",
+        "Implied fourth-quarter Core FFO at Rexford is below the third quarter: nine-month Core FFO was $1.85, so the guidance range implies about $0.56 to $0.59 against $0.60 in Q3, which is our arithmetic from [3]. EastGroup guided to Q4 FFO of $2.47 to $2.53 [4]. Rexford says it will give formal 2027 guidance next quarter [3].",
+        "We did not find consensus estimates or revision data for the group. FactSet's Earnings Insight of 11 December did not yield sector figures in the form we could read, so we make no claim on consensus. Our read: guidance is rising, but in-place rent growth is concentrated in a few names, and 2027 depends on supply and rates."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "We did not find sourced forward P/FFO multiples, FFO yields or NAV discounts for industrial REITs as of December 2026, so we cannot say whether the group looks cheap or dear against its own history. Damodaran's broad REIT forward P/E of 45.11 (January 2026) is based on accounting earnings, not FFO, and we do not use it as a valuation guide [17].",
+        "What the price data does show is a weak 2026 for industrial REITs against other property types: the FTSE Nareit Industrial index returned 3.53% year to date to 30 November, while the All Equity REITs index returned 14.4% and lodging and resorts, specialty and self-storage returned over 30% [5][13]. Industrial returned 17.05% in 2025 [5].",
+        "Company actions give a hint on how management teams see their own prices. Rexford repurchased $708.7M of stock year to date at an average $36.90 per share and sold $1.5B of properties [3], which suggests it saw its shares as cheaper than its private-market asset values, though that is our reading, not a stated company view.",
+        "Higher yields are a headwind: the 10-year Treasury was 4.93% at end-November [13]. Dividend yields were not clearly sourced for the industrial group. Against that, EastGroup raised its dividend 12.9% [4] and Rexford declared $0.435 per share [3]. A fuller valuation view would need P/FFO and NAV data we could not access."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Industrial REITs have lagged. The FTSE Nareit Industrial index's year-to-date return was 3.53% at 30 November, with a -0.87% return in November, against 14.4% for All Equity REITs and a 1.2% gain for that index in November [5][13]. Industrial was a leader in 2025 at 17.05% [5], so 2026 marks a reversal.",
+        "Breadth within the group is mixed: operating news was strong at Prologis, EastGroup and Terreno [1][4][9] and weak at Rexford, which also took $703.4M of year-to-date impairments [3]. Prologis's agreed SEGRO acquisition, valued at about $18.8B on an equity basis, adds a large pending deal that could affect index weight and sentiment [7].",
+        "We did not find ETF flow, short interest or institutional positioning data for the group in the sources opened, so we make no claim on them. Insider and company buying is visible only through Rexford's repurchases of $708.7M year to date [3].",
+        "Our read is that positioning looks cautious rather than crowded, given the weak price performance, but this rests on returns only and not on flow data. The December Fed hike and the 10-year yield near 5% are the main reasons the group may stay out of favor until rates settle [6][13]."
+      ]
+    }
+  ],
+  "sources": [
+    {"n": 1, "title": "Prologis Reports Third Quarter 2026 Results", "publisher": "Prologis (via Finviz)", "date": "2026-10-15", "url": "https://finviz.com/news/402919/prologis-reports-third-quarter-2026-results"},
+    {"n": 2, "title": "Q3 2026 US Industrial & Logistics Market Report", "publisher": "CBRE", "date": "2026-10-23", "url": "https://www.cbre.com/insights/figures/q3-2026-us-industrial-and-logistics-market-report"},
+    {"n": 3, "title": "Rexford Industrial Announces Third Quarter 2026 Financial Results (Form 8-K)", "publisher": "Rexford Industrial Realty / SEC", "date": "2026-10-22", "url": "https://www.sec.gov/Archives/edgar/data/0001571283/000157128326000058/rexrex991q3-2026.htm"},
+    {"n": 4, "title": "EastGroup Properties Announces Third Quarter 2026 Results", "publisher": "EastGroup Properties (via Finviz)", "date": "2026-10-21", "url": "https://finviz.com/news/405803/eastgroup-properties-announces-third-quarter-2026-results"},
+    {"n": 5, "title": "Industrial REITs", "publisher": "Nareit", "date": "2026-11-30", "url": "https://www.reit.com/about-reits/reit-sectors/industrial-reits"},
+    {"n": 6, "title": "Federal Reserve press release, December 9, 2026", "publisher": "Board of Governors of the Federal Reserve System", "date": "2026-12-09", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"},
+    {"n": 7, "title": "Prologis Announces Recommended Acquisition of SEGRO plc", "publisher": "Prologis", "date": "2026-08-04", "url": "https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc"},
+    {"n": 8, "title": "First Industrial Realty Trust Reports Third Quarter 2026 Results (Form 8-K)", "publisher": "First Industrial Realty Trust / SEC", "date": "2026-10-21", "url": "https://www.sec.gov/Archives/edgar/data/0000921825/000092182526000073/fr-2026930xex991.htm"},
+    {"n": 9, "title": "Terreno Realty Corporation Announces Quarterly Operating, Investment and Capital Markets Activity", "publisher": "Terreno Realty (via Finviz)", "date": "2026-10-06", "url": "https://finviz.com/news/399531/terreno-realty-corporation-announces-quarterly-operating-investment-and-capital-markets-activity"},
+    {"n": 10, "title": "Prologis, Inc. Form 10-K for fiscal year 2025", "publisher": "Prologis / SEC", "date": "2026-02-13", "url": "https://ir.prologis.com/financials/annual-reports/content/0001193125-26-051453/0001193125-26-051453.pdf"},
+    {"n": 11, "title": "Prologis Reports Fourth Quarter and Full Year 2025 Results", "publisher": "Prologis", "date": "2026-01-21", "url": "https://ir.prologis.com/press-releases/detail/1029/prologis-reports-fourth-quarter-and-full-year-2025-results"},
+    {"n": 12, "title": "Q3 2026 U.S. Industrial Market Overview", "publisher": "Avison Young", "date": "2026-10", "url": "https://www.avisonyoung.us/us-industrial-market-overview"},
+    {"n": 13, "title": "REITs Extended Lead Over Broader Markets in November", "publisher": "Nareit", "date": "2026-12-08", "url": "https://www.reit.com/news/blog/market-commentary/reits-extended-lead-over-broader-markets-november"},
+    {"n": 14, "title": "Margins by Sector (US)", "publisher": "Aswath Damodaran, NYU Stern", "date": "2026-01-01", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"},
+    {"n": 15, "title": "Debt Fundamentals by Sector (US)", "publisher": "Aswath Damodaran, NYU Stern", "date": "2026-01-01", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"},
+    {"n": 16, "title": "Return on Equity by Sector (US)", "publisher": "Aswath Damodaran, NYU Stern", "date": "2026-01-01", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html"},
+    {"n": 17, "title": "PE Ratios by Sector (US)", "publisher": "Aswath Damodaran, NYU Stern", "date": "2026-01-01", "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"}
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "code": "60108030",
+  "added": "2026-12-20",
+  "asOf": "2026-12-18",
+  "summary": "The three US tower REITs are growing cash flow slowly while carriers' own network spending is steady and DISH/EchoStar leases unwind. American Tower raised 2026 AFFO per share guidance to $11.04 to $11.16, on Q3 organic tenant billings growth of 1.1% [1]. Crown Castle guides $4.54 to $4.66 after selling its fiber business, and SBA guides $12.15 to $12.37 [2][3]. Against that, the Fed raised rates to 4% to 4.25% on 9 December [7], leverage runs from 4.9x to 6.4x EBITDA at AMT and SBA [1][3], and DISH claims are still being settled [13].",
+  "metrics": [
+    {
+      "label": "American Tower 2026 AFFO per share guidance",
+      "value": "$11.04 to $11.16",
+      "context": "Midpoint raised $0.02, about 3.2% growth at the midpoint; Q3 AFFO per share $2.87, up 3.2%; release of 27 Oct 2026",
+      "source": 1
+    },
+    {
+      "label": "Crown Castle 2026 AFFO per share guidance",
+      "value": "$4.54 to $4.66",
+      "context": "Midpoint $4.60, up $0.01; Q3 AFFO per share $1.24 vs $1.12; release of 21 Oct 2026",
+      "source": 2
+    },
+    {
+      "label": "SBA Communications 2026 AFFO per share guidance",
+      "value": "$12.15 to $12.37",
+      "context": "Midpoint up $0.08; Q3 AFFO per share $3.19 vs $3.30 a year earlier; 2 Nov 2026",
+      "source": 3
+    },
+    {
+      "label": "American Tower Q3 2026 organic tenant billings growth",
+      "value": "1.1%",
+      "context": "Total tenant billings growth 1.7%; Adjusted EBITDA margin 65.8%; 27 Oct 2026",
+      "source": 1
+    },
+    {
+      "label": "Crown Castle Q3 2026 organic growth",
+      "value": "3.5%",
+      "context": "3.8% excluding DISH from prior-year billings; DISH terminations cut Q3 by $61M",
+      "source": 2
+    },
+    {
+      "label": "SBA net leverage (net debt to annualized Adjusted EBITDA)",
+      "value": "6.4x",
+      "context": "American Tower reports net leverage of 4.9x [1]; Q3 2026 releases",
+      "source": 3
+    },
+    {
+      "label": "Top three US carriers share of American Tower US & Canada property revenue, 2025",
+      "value": "85%",
+      "context": "AT&T, T-Mobile and Verizon; Crown Castle says the same three were about 90% of its 2025 site rental revenues [5]",
+      "source": 4
+    },
+    {
+      "label": "XLRE forward (FY1) P/E",
+      "value": "33.88",
+      "context": "Real estate sector fund, not tower-only; American Tower weight 5.99%; 17 Dec 2026",
+      "source": 12
+    }
+  ],
+  "watch": [
+    "American Tower's $525M DISH settlement needs the FCC to amend the EchoStar trust so payment can arrive by the end of 2026, and Crown Castle, which is pursuing $3.5B, has not settled [13].",
+    "SBA guides EchoStar churn of $56M and Sprint consolidation churn of $55M to $56M for 2026, so U.S. growth stays muted until those roll off [3].",
+    "SBA's domestic site leasing revenue fell 3.4% in Q3 and Crown Castle expects core leasing toward the bottom of its $60M to $70M range, so a pickup in carrier orders is the key signal [2][3].",
+    "The Fed raised the target range to 4% to 4.25% on 9 December, and tower REITs carry the heaviest debt loads in real estate, so financing costs matter for AFFO [7][3][8].",
+    "SBA's Peru tower sale awaits regulatory approval and American Tower's sale of its Canadian subsidiaries (about C$288M) is expected to close in Q4, which will change reported portfolios and guidance [3][1]."
+  ],
+  "bellwethers": [
+    "American Tower",
+    "Crown Castle",
+    "SBA Communications"
+  ],
+  "basics": {
+    "intro": "These companies own cell towers and rent space on them to wireless carriers, which attach antennas and radios. A tower usually hosts several carriers, so each extra tenant adds revenue at very little extra cost. Customers are mainly the large mobile operators, on long contracts with built-in annual rent increases. GICS also includes related wireless real estate such as rooftop and small-cell sites and, at American Tower, data centers. Carriers themselves sit in Wireless Telecommunication Services, and general data-center REITs sit in Data Center REITs.",
+    "products": [
+      {
+        "name": "Macro tower leasing",
+        "what": "Renting space and ground area on towers to carriers for antennas and equipment. It is the core business and yields long-lived, recurring rent.",
+        "examples": "American Tower, Crown Castle and SBA towers"
+      },
+      {
+        "name": "Colocation and amendments",
+        "what": "Adding a new tenant to an existing tower, or an existing tenant upgrading equipment and paying more rent. These are high-margin because the tower already exists.",
+        "examples": "5G equipment upgrades by AT&T, T-Mobile and Verizon"
+      },
+      {
+        "name": "Small cells and distributed antenna systems",
+        "what": "Smaller antenna nodes on poles and buildings that add capacity in dense areas, plus indoor networks for stadiums and buildings.",
+        "examples": "Crown Castle's former small cell business; American Tower's DAS and urban sites"
+      },
+      {
+        "name": "Site development services",
+        "what": "Helping carriers find sites, obtain permits and install equipment. It earns fees and has lower margins and lumpier revenue than leasing.",
+        "examples": "SBA's site development segment"
+      },
+      {
+        "name": "Data centers",
+        "what": "Leasing space, power and network connections in buildings that house servers. Some tower owners have added this as a second infrastructure line.",
+        "examples": "American Tower's CoreSite"
+      },
+      {
+        "name": "International tower portfolios",
+        "what": "Owning towers outside the United States, often bought from carriers, with rent frequently tied to local inflation.",
+        "examples": "American Tower in India and Africa; SBA in Brazil and Central America"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Tenancy ratio",
+        "meaning": "The average number of carriers on each tower. Higher tenancy means more rent per tower for the same land and structure cost, so it is a key measure of operating leverage."
+      },
+      {
+        "term": "Colocation",
+        "meaning": "A second or third carrier adding antennas to a tower that is already built. It drops most of the added rent into profit."
+      },
+      {
+        "term": "Amendment",
+        "meaning": "A change to an existing lease, usually when a carrier adds or swaps equipment, which raises rent on that tower."
+      },
+      {
+        "term": "Escalator",
+        "meaning": "The contractual annual rent increase in a tower lease, either a fixed percentage or tied to inflation. It gives built-in growth before any new leasing."
+      },
+      {
+        "term": "Churn",
+        "meaning": "Revenue lost when a carrier removes equipment or does not renew. Tower REITs usually have low churn, but carrier mergers and failures can cause spikes."
+      },
+      {
+        "term": "Organic tenant billings growth",
+        "meaning": "Growth in rent billed from existing sites, excluding acquisitions and currency. It strips out deals and shows underlying demand."
+      },
+      {
+        "term": "AFFO",
+        "meaning": "Adjusted funds from operations: a REIT's cash earnings after adding back depreciation and adjusting for items such as straight-line rent. It is the headline profit measure for tower REITs, and definitions differ by company."
+      },
+      {
+        "term": "Net leverage",
+        "meaning": "Net debt divided by annualized Adjusted EBITDA. Tower REITs run it high because rent is predictable, so rates and credit markets matter."
+      },
+      {
+        "term": "Ground lease",
+        "meaning": "A lease of the land under a tower. It is the largest site cost, and owning the land instead lowers costs."
+      },
+      {
+        "term": "Master lease agreement (MLA)",
+        "meaning": "A framework contract with a carrier covering many sites, with agreed terms and rates, so each new tenant on a site needs little negotiation."
+      },
+      {
+        "term": "RAN sharing",
+        "meaning": "Carriers sharing network equipment rather than each installing their own. It can slow new leasing or remove equipment on overlapping sites."
+      },
+      {
+        "term": "Spectrum",
+        "meaning": "The radio frequencies carriers use. New spectrum bands usually mean new antennas and so new tower leasing."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Carrier network spending",
+        "how": "New spectrum, 5G upgrades and coverage builds lead carriers to add or change equipment, which shows up as new leases and amendments. Slowdowns show up as lower leasing revenue within a few quarters."
+      },
+      {
+        "name": "Mobile data growth",
+        "how": "More traffic forces carriers to add capacity at existing sites. This supports steady demand for tower space even when carriers cut spending."
+      },
+      {
+        "name": "Escalators and churn",
+        "how": "Contractual rent increases raise revenue each year, while churn takes revenue away. The net of the two sets baseline growth."
+      },
+      {
+        "name": "Carrier consolidation and failure",
+        "how": "When two carriers merge, duplicate equipment is removed and rent falls. A carrier that stops paying leaves a hole in revenue and may lead to legal claims."
+      },
+      {
+        "name": "Interest rates and refinancing",
+        "how": "Heavy debt means higher rates raise interest expense and lower AFFO, and also lower the value investors place on stable cash flows."
+      },
+      {
+        "name": "Currency and inflation abroad",
+        "how": "International rent is earned in local currency, often with inflation-linked escalators. A weaker local currency cuts reported dollar revenue."
+      },
+      {
+        "name": "Capital allocation",
+        "how": "Buybacks, acquisitions, tower builds and land purchases change per-share AFFO. Selling assets to cut debt or fund buybacks shifts growth and leverage."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue is mostly rent for space on towers, with long contracts and annual escalators. American Tower says roughly 82% of its 2025 property revenue came from communications sites, with the remainder from data centers, DAS and fiber [4]. Crown Castle's site rental revenues were 95% of its 2025 net revenues [5]. SBA also reports site development services, which fell 36.0% to $48.5M in Q3 [3].",
+      "Customers are wireless carriers, and they are concentrated. AT&T, T-Mobile and Verizon were 85% of American Tower's US & Canada property revenue in 2025 [4] and about 90% of Crown Castle's site rental revenues [5]. Outside the US, American Tower's top tenants include Telefonica, Airtel, MTN and America Movil [4].",
+      "The main cost is land. Crown Castle says about 75% of site rental costs of operations is ground lease expense [5], and American Tower says about 80% of its 148,824 towers sit on leased land, with ground rent mostly fixed under long-term leases with annual escalations [4]. Power and fuel are also costs, and some are passed through to tenants [4].",
+      "Pricing power comes from the shortage of alternative sites and long contracts. American Tower's initial lease terms are five to ten years with escalators averaging about 3% in the US [4]; Crown Castle's are generally five to 15 years and retention is 98% to 99% a year [5]. Rent per tenant depends on equipment type, position and tower capacity [4].",
+      "Assets are towers, land and some data centers; liabilities are mostly debt. American Tower had total debt of $37,579M and cash of $1,872M at 30 September 2026 [1]. Crown Castle had net debt of $17,599M and says 97% is fixed rate [2]. SBA had total debt of $13.0B and net debt of $12.5B [3].",
+      "Capital-intensive to build, but light to run once built. American Tower plans $1,765M to $1,875M of 2026 capital spending, of which about $1,035M to $1,065M is discretionary [1]. Adding a tenant to an existing tower needs little new capital, which is why margins are high: Adjusted EBITDA margin was 65.8% at American Tower and 68.8% at SBA in Q3 [1][3]."
+    ],
+    "overview": [
+      "We did not find a sourced global market size for tower leasing. The scale of the listed owners is clear: American Tower had 149,686 communications sites at the end of 2025 [4], SBA had 45,252 at 30 September 2026 [3] and Crown Castle owns or operates more than 40,000 US towers [5]. American Tower's 2025 revenue was $10,644.6M, up 5% [4].",
+      "Segments are US macro towers, international towers, small cells and fiber, and data centers. American Tower's 2026 outlook shows property revenue by region: US & Canada $5,085M to $5,095M, Latin America $1,813M to $1,833M, Africa & APAC $1,644M to $1,664M, Europe $1,025M to $1,045M and Data Centers $1,218M to $1,228M [1].",
+      "Tower owners sit between carriers and the land, equipment and construction firms that supply them. Upstream are landowners, tower builders and equipment vendors; downstream are carriers that rent space and then serve consumers. Data traffic is the underlying demand: Americans used 159.3 trillion MB of wireless data in 2025, 20% more than the year before [15].",
+      "The industry grew from carriers selling or leasing back their own towers to specialist owners. Recent changes are portfolio reshaping: Crown Castle completed the $8.5B sale of its fiber and small cell businesses on 1 May 2026 to become a US tower pure play [2], American Tower added data centers [1] and SBA is selling towers in Chile, Ecuador and Peru [3].",
+      "Concentration follows carrier networks. American Tower's US & Canada segment is the largest, at about $5.1B of 2026 property revenue [1], while Crown Castle's towers are all in the US [2]. SBA had 17,340 domestic sites and 27,912 international sites [3]. Latin America, Africa & APAC and Europe each contribute a smaller but faster-growing share for American Tower [1]."
+    ],
+    "competition": [
+      "Three large US owners dominate: American Tower, Crown Castle and SBA, which Crown Castle itself names as its competitors [5]. American Tower also lists Vertical Bridge, Telesites, Cellnex, carrier tower consortia and private firms [4]. We did not find a count of all US tower owners.",
+      "By portfolio, American Tower is the largest at over 147,000 sites worldwide [1], then SBA at 45,252 [3] and Crown Castle at more than 40,000 US towers [5]. These are not like-for-like, since American Tower's count is global. We did not find sourced market-share percentages for the US.",
+      "Concentrated at the top in the US, with a competitive fringe of private owners and carrier-linked firms [4]. Portfolios are being reshaped through sales rather than a wave of mergers: Crown Castle sold its fiber business [2], SBA sold Chile and Ecuador [3] and American Tower is selling its Canadian subsidiaries for about C$288M [1].",
+      "Barriers are high. Building a tower needs land rights and permits, and zoning rules can slow construction; American Tower says federal rules limit local restrictions on placement [4]. Existing towers also have spare capacity for new tenants [4]. Because a new competing tower splits a limited pool of tenants, we think overbuilding is rare near existing sites.",
+      "Scale helps with financing, land purchases and master lease agreements with the big carriers. American Tower's non-cancellable tenant lease revenue of over $54B shows the backlog scale [4]. We think scale mainly lowers borrowing costs; it does not stop carriers from negotiating rates.",
+      "Tower space is close to a commodity at a given location, but location and capacity differ. American Tower says location, capacity, network density and price are the main competitive factors [4]. Data centers are more differentiated, where interconnection density matters [4].",
+      "Customers hold the stronger hand. With the three carriers making up 85% to 90% of revenue [4][5], they can seek lower rents and shift equipment. Suppliers such as landowners have less power, though American Tower notes landowners may sell to ground lease aggregators [4]. DISH shows the customer risk: it stopped paying and tower owners are pursuing claims [13]."
+    ],
+    "drivers": [
+      "Growth comes from new leasing, escalators, acquisitions and, abroad, currency. American Tower's contracts escalate about 3% a year in the US [4], while its Q3 organic tenant billings grew 1.1% [1]. Crown Castle's Q3 organic growth was 3.5% [2]. US demand rests on carriers' spending and mobile data growth, which rose 20% in 2025 [15].",
+      "Margins depend on tenancy and the ground rent bill, since most costs are fixed. Q3 Adjusted EBITDA margin was 65.8% at American Tower and 68.8% at SBA [1][3]. Damodaran's January 2026 data for 190 US REITs show a 26.37% operating margin and 43.79% EBITDA to sales, for REITs in general [9].",
+      "The key costs are ground rent, interest, power and maintenance, and land purchases. Crown Castle says about 75% of site rental costs of operations is ground lease expense [5]. Interest is the largest cost below the operating line, which is why financing costs move AFFO: Crown Castle's AFFO per share rose 11% in Q3 partly on lower interest expense [2].",
+      "High sensitivity. Debt is large and much of it must be refinanced: American Tower repaid $600M of 1.450% notes and $1.0B of 3.375% notes in Q3 and issued $1.6B of new senior notes [1]. The Fed raised its target range to 4% to 4.25% on 9 December [7]. Valuation also moves with rates, because tower cash flows are bond-like.",
+      "Inflation helps through escalators: fixed in the US at about 3% and inflation-linked in most international markets [4]. GDP and unemployment matter little directly. Commodities matter through power and fuel costs, which are partly passed through to tenants [4]. Currency matters for international revenue, such as SBA's international growth of 13.3% reported versus 9.8% excluding FX [3].",
+      "Mostly defensive with a secular growth tilt. Long contracts, low churn of 98% to 99% retention at Crown Castle [5] and rising data use support stable revenue. The cycle shows up in carrier spending and consolidation, as in Crown Castle's lost Sprint and DISH revenue [2]. Organic growth of 1% to 4% in Q3 is steady, not fast [1][2]."
+    ],
+    "financials": [
+      "Growth is low single digits at the revenue line with steady AFFO per share. American Tower's Q3 property revenue rose 4.5% and AFFO per share 3.2% [1]. Crown Castle's AFFO per share rose 11% on lower interest and buybacks while site rental revenue fell about 5% after DISH and Sprint effects [2]. SBA's AFFO per share fell 3.3% [3].",
+      "Margins are high. American Tower's Adjusted EBITDA margin was 65.8% and SBA's 68.8% in Q3 [1][3]. Damodaran's January 2026 figures for 190 US REITs show a 58.08% gross margin, 26.37% operating margin and 13.23% net margin [9]. These are the whole REIT group; tower-specific gross margins were not in our sources.",
+      "Returns on capital are modest. Damodaran shows pre-tax ROIC of 3.74% and after-tax ROIC of 3.68% for US REITs, though the page carries conflicting dates and no ROE [11]. We did not find ROE or ROIC for the tower companies, and a heavy asset base with depreciation tends to keep these ratios low.",
+      "Leverage is high. American Tower's net leverage was 4.9x and SBA's 6.4x [1][3]. Crown Castle had net debt of $17,599M and did not state a ratio in its release [2]. Damodaran shows US REIT debt at 11.35 times EBITDA with interest cover of 2.12 [8], though the group includes many more levered real estate firms.",
+      "Free cash flow is solid. American Tower's Q3 free cash flow was $986M, up 0.2%, and cash from operations was $1,393M, down 4.6% [1]. It paid $831.0M in distributions, so free cash flow covered the payout by our arithmetic [1]. Crown Castle paid about $452M and SBA $131.3M in Q3 dividends [2][3].",
+      "Capex splits into discretionary builds and maintenance. American Tower's 2026 outlook is $1,765M to $1,875M, including $695M of data center development and $190M to $210M of ground lease purchases [1]. Crown Castle's discretionary capex outlook is $190M to $290M, up $40M on ground lease buyouts [2].",
+      "Payout and buybacks are large. Dividends per share were $1.79 at American Tower, $1.0625 at Crown Castle and $1.25 at SBA in the latest quarter [1][2][3]. American Tower bought back about $315M in Q3 and approved a new $2.0B authorization; SBA bought $300.0M and has $0.8B left [1][3]. Crown Castle spent $1,043M on buybacks in nine months [2]."
+    ],
+    "risks": [
+      "The main policy risk is the DISH/EchoStar dispute, which came from spectrum sales the FCC encouraged. DISH argues the sales excuse its lease obligations and tower owners dispute that [13]. A study for the WIA estimated that DISH's exit could mean a 5% to 7% hit to annual tower rental revenues [14]. Zoning and federal siting rules also shape building [4].",
+      "Technology risk comes from network sharing and new equipment. American Tower's risk factors say RAN sharing and 5G technology may slow new leasing or lead to decommissioning of equipment [4]. We did not find sourced evidence of satellite-to-phone services affecting tower demand, so we treat that as unquantified.",
+      "Demographics matter little. Towers follow where mobile users and data traffic are, and wireless data use rose 20% in 2025 to 159.3 trillion MB [15]. The CTIA says demand should grow 4x by 2032 [15]. Population change adds little to this.",
+      "Consumer behavior shows up through data use and AI traffic, which grows about three times faster than traditional wireless traffic and is expected to make up nearly a third of broadband traffic by 2034 [15]. That supports network upgrades. Consumer price pressure on carriers could in turn limit their spending, but we found no sourced figure for it.",
+      "Business-model change comes from new owners and new assets. American Tower competes with carrier consortia and private tower companies, and has diversified into data centers [4]. Crown Castle exited fiber and small cells to focus on towers [2]. New entrants can buy carrier portfolios, which we think keeps pricing competitive at the margin.",
+      "Supply and input risks are modest. Power and fuel are partly passed through to tenants, and construction depends on permits and contractors [4]. Land is a bigger exposure: landowners may sell to ground lease aggregators, which can raise rents [4]. Crown Castle has about 35 years of average remaining land contract life [5].",
+      "Substitutes are limited today. Alternatives to tower leasing include carriers building their own sites, shared infrastructure and non-tower structures such as rooftops and utility poles [4]. Customer concentration is the larger exposure: three carriers made up 85% of American Tower's US & Canada revenue [4] and about 90% of Crown Castle's [5]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "New spectrum, including upper C-band auctions, and 6G could lead carriers to add equipment on towers, which SBA's management expects [3].",
+        "Mobile data use is growing fast, up 20% in 2025 and expected to grow 4x by 2032, which supports new leasing and amendments [15].",
+        "Contractual escalators of about 3% and over $54B of non-cancellable lease revenue at American Tower give visible growth [4].",
+        "Lower interest costs and buybacks can lift AFFO per share even when revenue is flat, as at Crown Castle [2]."
+      ],
+      "threats": [
+        "DISH/EchoStar leases and Sprint consolidation churn continue to weigh on 2026 revenue, and some claims are unresolved [3][13].",
+        "Higher rates raise refinancing costs for borrowers with net leverage of 4.9x to 6.4x [7][1][3].",
+        "Carrier concentration and RAN sharing could weigh on leasing if big carriers cut spending or share equipment [4][5].",
+        "Currency and country risk affect international revenue, and asset sales change the portfolio [3][1]."
+      ],
+      "assessment": "Over the next three to five years we expect tower REITs to keep growing cash flow in the low to mid single digits, helped by escalators, steady data growth and buybacks, while the DISH and Sprint effects fade [1][2][3]. US leasing is the swing factor: SBA's domestic revenue fell in Q3 and Crown Castle expects weak core leasing [2][3]. New spectrum could help, but timing is uncertain. Leverage and rates matter most for returns because the debt is large [7][1][3]. The range of outcomes is narrower than for most industries but not zero."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Tower REITs are bond-like assets, so rates matter more than the economy. The Federal Reserve raised its target range by a quarter point to 4% to 4.25% on 9 December 2026 on a 12-0 vote, describing growth as strong and inflation as elevated [7]. Damodaran's January 2026 data show US REITs with debt at 11.35 times EBITDA and interest cover of 2.12, so higher rates feed straight into earnings for the group [8].",
+        "Tower owners have shown they can still borrow: American Tower repaid $600M of 1.450% notes and $1.0B of 3.375% notes and issued $1.6B of new senior notes due 2031, 2033 and 2036 [1]. Crown Castle says 97% of its debt is fixed rate with a weighted average maturity of about seven years [2]. We did not source Treasury yields for December.",
+        "GDP and employment matter little for demand, since carrier spending and data traffic drive leasing. Inflation helps through escalators, fixed at about 3% in the US and inflation-linked in most international markets [4]. Currency is a real factor abroad: SBA's international site leasing revenue grew 13.3% reported but 9.8% excluding FX [3]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Demand comes from mobile data growth and the carriers' response. Americans used 159.3 trillion MB of wireless data in 2025, up 20% on the year, and CTIA expects demand to grow 4x by 2032 [15]. AI traffic is growing about three times faster than traditional wireless traffic and could reach nearly a third of broadband traffic by 2034 [15].",
+        "That demand does not yet translate into faster US leasing. American Tower's Q3 organic tenant billings grew 1.1% [1], Crown Castle's organic growth was 3.5% [2], and SBA's domestic site leasing revenue fell 3.4% [3]. Crown Castle expects core leasing toward the bottom of its $60M to $70M range for 2026 [2].",
+        "SBA's management says demand for tower assets remains strong and expects upper C-band auctions, new spectrum and 6G to drive new deployments [3]. We did not find a sourced forecast of carrier capital spending, so the timing of a pickup is unconfirmed. Demographics matter little here because towers follow usage and coverage, not population."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "The US market is an oligopoly of three listed owners, plus smaller private ones. American Tower had 149,686 communications sites worldwide at the end of 2025 [4], SBA 45,252 [3] and Crown Castle more than 40,000 US towers [5]. We did not find sourced shares for the whole US market.",
+        "Porter's forces point to a profitable industry with strong customers. Entry is hard because of land, permits and spare capacity on existing towers [4]. Rivalry is moderate because pricing is set by long leases rather than frequent bidding. Buyer power is high: three carriers account for 85% of American Tower's US & Canada revenue and about 90% of Crown Castle's [4][5].",
+        "Suppliers have limited power; the main one is the landowner, since about 80% of American Tower's towers sit on leased land [4]. Substitutes include carrier-owned towers, shared infrastructure and rooftops [4]. We think the moat is tenant stickiness: Crown Castle reports 98% to 99% retention [5] and about 2.4 tenants per tower, where additional tenants add rent at low cost [5]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "The regulatory story of 2026 is DISH. After EchoStar sold spectrum, DISH stopped paying many tower leases and argues the FCC forced the sales; the tower owners disagree [13]. Crown Castle delivered a default and termination notice on 12 January 2026 claiming more than $3.5B [5]. American Tower agreed a $525M settlement against the more than $2B it sought, payable from a $2.4B trust the FCC must amend so payment arrives by year end [13].",
+        "The trust leaves about $1.5B for Crown Castle and any other unsettled claimants [13]. SBA's 2026 outlook includes EchoStar churn of $56M [3]. We did not confirm whether SBA settled. A study for the WIA put DISH's potential effect at 5% to 7% of annual tower rental revenues [14]. Siting rules also matter: American Tower says federal law limits local restrictions on towers [4].",
+        "Technology change is mostly additive for towers but carries one risk: RAN sharing and new network technology could slow new leasing or remove equipment [4]. Crown Castle completed the sale of its fiber and small cell businesses on 1 May 2026 for $8.4B net cash [2]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "The economics are high fixed-cost real estate with predictable rent. Crown Castle says ground leases are about 75% of site rental cost, which does not rise with extra tenants [5]. Adjusted EBITDA margins were 65.8% at American Tower and 68.8% at SBA in Q3 [1][3]. Damodaran's 190 US REITs show 43.79% EBITDA to sales and a 13.23% net margin [9].",
+        "Returns on capital look low because the asset base is large: Damodaran's REIT data show after-tax ROIC of 3.68%, though the page's dates conflict [11]. We did not find ROIC for the tower companies. Leverage amplifies results: net leverage is 4.9x at American Tower and 6.4x at SBA [1][3].",
+        "Cash flow is predictable. American Tower's non-cancellable lease revenue of over $54B and Crown Castle's $23.7B of expected cash inflows (excluding DISH) over a six-year weighted average life show the visibility [4][5]. American Tower's Q3 free cash flow was $986M [1]. The swing items are interest, buybacks and churn."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Q3 results were mixed but guidance edged up. American Tower's AFFO per share was $2.87, up 3.2%, and its 2026 range of $11.04 to $11.16 is a midpoint raise of $0.02 with Adjusted EBITDA guidance unchanged [1]. Crown Castle's was $1.24 versus $1.12, with the full-year midpoint at $4.60, up $0.01 [2]. SBA's was $3.19 versus $3.30 with a range of $12.15 to $12.37 [3].",
+        "Underlying drivers differ. American Tower's net income fell 14.4% on unrealized equity investment losses of about $71.5M, while its data center property revenue rose 17.4% to $313M [1]. Crown Castle's AFFO gain came with lower interest and share count, as site rental revenue fell to $966M from $1,012M [2]. SBA cited lower interest, lower capex and a lower share count for the guidance increase [3].",
+        "FactSet's 18 December Earnings Insight expects S&P 500 Q4 2026 earnings growth of 29.1% and shows Real Estate net profit margins of 32.9% against a five-year average of 35.2% [6]. We did not find tower-specific consensus figures in our sources, so we cannot say whether results beat expectations."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Tower-specific valuation data were limited. The Real Estate Select Sector SPDR (XLRE) had a forward (FY1) P/E of 33.88 on 17 December 2026, and trailing 31.73 for its index [12]. Damodaran's January 2026 data for 190 US REITs show a forward P/E of 45.11 and trailing 36.95 [10]. P/E is a poor yardstick for REITs because depreciation depresses earnings.",
+        "The S&P 500's forward P/E was 16.9 against a 10-year average of 19.1 [6], so the real estate fund trades at roughly twice the market multiple on this crude measure [12][6]. We did not find a 10-year average for real estate or any tower AFFO multiple, because we did not source share prices, so we cannot say how the group compares with its own history.",
+        "Yield is another anchor: XLRE's distribution yield was 3.26% on 17 December [12]. American Tower paid $1.79 per share in Q3, Crown Castle $1.0625 and SBA $1.25 [1][2][3]. Our read is that a stable-cash-flow group valued as bond-like assets is sensitive to the 4% to 4.25% policy rate [7]."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Real estate has been a modest performer. XLRE returned 10.90% year to date and 8.60% over one year to 30 November 2026 on a NAV basis [12]. It had net assets of $8,407M on 17 December, an expense ratio of 0.08% and 30 holdings [12]. The fund is broader than towers, so it is only a partial guide.",
+        "American Tower was 5.99% of XLRE, the fourth-largest holding behind Welltower, Prologis and Equinix; Crown Castle and SBA were not in the top ten shown, so their weights are unavailable [12]. We did not find short interest, fund-flow or breadth data for the three tower REITs.",
+        "Buybacks are a visible technical support: American Tower repurchased about $315M in Q3 and approved a new $2.0B authorization, SBA bought $300.0M and Crown Castle spent $1,043M in nine months [1][3][2]. Our read is that positioning looks neutral, with legal outcomes on DISH and the rate path as the main swing factors [13][7]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "American Tower Corporation Reports Third Quarter 2026 Financial Results",
+      "publisher": "American Tower, via Seeking Alpha press release",
+      "date": "2026-10-27",
+      "url": "https://seekingalpha.com/pr/20700812"
+    },
+    {
+      "n": 2,
+      "title": "Crown Castle Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Crown Castle, via SEC",
+      "date": "2026-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001051470/000105147026000085/q32026earningsrelease.htm"
+    },
+    {
+      "n": 3,
+      "title": "SBA Communications Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "SBA Communications, via SEC",
+      "date": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001034054/000119312526443666/d185668dex991.htm"
+    },
+    {
+      "n": 4,
+      "title": "American Tower Corporation 2025 Annual Report (Form 10-K)",
+      "publisher": "American Tower",
+      "date": "2026-02",
+      "url": "https://www.lobbyregister.bundestag.de/media/be/10/772672/American-Tower-Corporation-2025-AnnualReport.pdf"
+    },
+    {
+      "n": 5,
+      "title": "Crown Castle Form 10-K for fiscal year 2025",
+      "publisher": "Crown Castle, via SEC",
+      "date": "2026-02-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1051470/000105147026000016/cci-20251231.htm"
+    },
+    {
+      "n": 6,
+      "title": "Earnings Insight, 18 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-18",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf"
+    },
+    {
+      "n": 7,
+      "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+      "publisher": "Federal Reserve Board",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 8,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 9,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 10,
+      "title": "PE ratios by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 11,
+      "title": "Return on capital by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+    },
+    {
+      "n": 12,
+      "title": "Real Estate Select Sector SPDR Fund (XLRE)",
+      "publisher": "State Street Investment Management",
+      "date": "2026-12-17",
+      "url": "https://www.ssga.com/us/en/individual/etfs/real-estate-select-sector-spdr-fund-xlre"
+    },
+    {
+      "n": 13,
+      "title": "Dish to settle with American Tower for $525 million",
+      "publisher": "Broadband Breakfast",
+      "date": "2026-11-18",
+      "url": "https://broadbandbreakfast.com/dish-to-settle-with-american-tower-for-525-million/"
+    },
+    {
+      "n": 14,
+      "title": "WIA report: Dish accounted for 5-7 percent of all tower rental revenue",
+      "publisher": "Broadband Breakfast",
+      "date": "2026-03-11",
+      "url": "https://broadbandbreakfast.com/wia-report-dish-accounted-for-5-7-percent-of-all-tower-rental-revenue/"
+    },
+    {
+      "n": 15,
+      "title": "CTIA 2026 Annual Survey Highlights",
+      "publisher": "Benton Institute for Broadband & Society",
+      "date": "2026-09-10",
+      "url": "https://www.benton.org/headlines/ctia-2026-annual-survey-highlights"
+    }
+  ]
+}
