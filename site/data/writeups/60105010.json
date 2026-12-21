@@ -1,0 +1,446 @@
+{
+  "code": "60105010",
+  "added": "2026-12-21",
+  "asOf": "2026-12-18",
+  "summary": "Health Care REITs have become mostly a senior-housing operating story. Welltower raised 2026 normalized FFO guidance to $6.47 to $6.53 per share on 15.8% total same-store NOI growth [1], and Ventas to $3.87 to $3.90 on SHOP same-store NOI growth of 16% [2]. Healthpeak (lab and medical office) guides only $1.76 to $1.78 [3], and Medical Properties Trust's quarterly NFFO fell to $0.11 from $0.13 [6]. Occupancy of 90.4% and near-record-low supply support the strength [7], but the Fed's 9 December rate rise to 4% to 4.25% and Medicaid cuts from 2028 are the pressure points [8][9].",
+  "metrics": [
+    {
+      "label": "Welltower 2026 normalized FFO per share guidance",
+      "value": "$6.47 to $6.53",
+      "context": "Raised from $6.36 to $6.44; Q3 normalized FFO $1.67 vs $1.34 a year earlier; release of 26 Oct 2026",
+      "source": 1
+    },
+    {
+      "label": "Welltower Q3 2026 same-store NOI growth, Seniors Housing Operating",
+      "value": "21.0%",
+      "context": "Total portfolio 15.8%; Outpatient Medical 2.4%; Skilled Nursing 2.8%; same-store SHO occupancy 90.2%",
+      "source": 1
+    },
+    {
+      "label": "Ventas Q3 2026 SHOP same-store cash NOI growth",
+      "value": "16%",
+      "context": "Same-store RevPOR up 5%, average occupancy up 290 basis points; 2026 normalized FFO guidance $3.87 to $3.90; 27 Oct 2026",
+      "source": 2
+    },
+    {
+      "label": "Healthpeak 2026 FFO as Adjusted per share guidance",
+      "value": "$1.76 to $1.78",
+      "context": "Up from $1.73 to $1.77; Q3 FFO as Adjusted $0.44 vs $0.46 a year earlier; lab same-store NOI down 0.7%; 2 Nov 2026",
+      "source": 3
+    },
+    {
+      "label": "US senior housing occupancy, NIC MAP primary markets, Q3 2026",
+      "value": "90.4%",
+      "context": "Up 60 basis points from 89.8% in Q2; inventory growth 0.4% year over year; 31 markets",
+      "source": 7
+    },
+    {
+      "label": "Net debt to Adjusted EBITDA: Welltower, Ventas, Healthpeak, Sabra",
+      "value": "3.02x, 4.4x, 4.7x, 4.54x",
+      "context": "Latest quarter-end ratios as each company defines them; Welltower figure from its Q3 2026 release",
+      "source": 1
+    },
+    {
+      "label": "Medical Properties Trust Q3 2026 NFFO per share",
+      "value": "$0.11",
+      "context": "$64M vs $0.13 and $77M a year earlier; HSA missed September rent, costing about two cents; 29 Oct 2026",
+      "source": 6
+    },
+    {
+      "label": "XLRE forward (FY1) P/E",
+      "value": "33.88",
+      "context": "Real estate sector fund, not health care only; Welltower weight 12.02%, Ventas 4.42%; 17 Dec 2026",
+      "source": 12
+    }
+  ],
+  "watch": [
+    "The Fed raised the target range to 4% to 4.25% on 9 December, and these REITs borrow heavily and are valued for stable cash flow, so higher rates hit both interest cost and valuation [8][16].",
+    "Senior housing occupancy of 90.4% with inventory growth of only 0.4% supports pricing, but NIC data show assisted living and memory care rent increases slowing and memory care discounts rising [7][11].",
+    "The 2025 budget law (OBBBA) requires state Medicaid rate reductions to start in 2028, which Welltower flags as a risk to operators and tenants [9], while the FY2027 Medicare skilled nursing update was a 2.4% increase [10].",
+    "Medical Properties Trust still faces tenant problems: HSA did not pay September rent, and the Prospect case outcome is uncertain, so collections drive its 2027 target of cash rents above $1.0B [6].",
+    "Healthpeak's lab segment is still shrinking (same-store NOI down 0.7%) while its senior housing arm Janus Living grows, so the mix shift is the key to its guidance [3]."
+  ],
+  "bellwethers": [
+    "Welltower",
+    "Ventas",
+    "Healthpeak Properties",
+    "Omega Healthcare Investors",
+    "Sabra Health Care REIT",
+    "Medical Properties Trust"
+  ],
+  "basics": {
+    "intro": "These companies own the buildings where health care and senior care are delivered: senior housing communities, skilled nursing facilities, medical office buildings, life science labs and hospitals. They earn rent from operators and health systems on long leases, or run senior housing through managers and keep the operating profit. GICS groups them by what they own, not who occupies them. Hospital owners such as Medical Properties Trust sit here, while the operators and health systems that rent the buildings sit in Health Care Facilities and other health care groups.",
+    "products": [
+      {
+        "name": "Senior housing operating portfolios (SHOP)",
+        "what": "Independent living, assisted living and memory care communities that the REIT owns and a manager runs for a fee. The REIT receives the community's full income and bears its costs.",
+        "examples": "Welltower, Ventas and Sabra SHOP; Healthpeak's Janus Living"
+      },
+      {
+        "name": "Skilled nursing and post-acute properties",
+        "what": "Nursing homes and rehabilitation facilities, usually leased to an operator under long triple-net leases. Operators depend on Medicare and Medicaid payments.",
+        "examples": "Omega Healthcare, Sabra, parts of Welltower and Ventas"
+      },
+      {
+        "name": "Medical office and outpatient buildings",
+        "what": "Clinics and physician offices, often on or next to hospital campuses, leased to health systems and doctor groups under multi-year leases.",
+        "examples": "Healthpeak outpatient medical, Ventas outpatient medical and research, Welltower outpatient medical"
+      },
+      {
+        "name": "Life science labs",
+        "what": "Lab and office space leased to biotechnology and pharmaceutical firms. Demand follows research funding and company hiring rather than patient numbers.",
+        "examples": "Healthpeak lab portfolio, Ventas research centers"
+      },
+      {
+        "name": "Hospital real estate",
+        "what": "General acute, behavioral and rehabilitation hospitals owned by the REIT and leased to hospital operators, sometimes combined with loans to the operator.",
+        "examples": "Medical Properties Trust"
+      },
+      {
+        "name": "International senior care",
+        "what": "Care homes and senior housing in the UK and Canada, leased or operated under the same models as in the US.",
+        "examples": "Welltower UK and Canada; Omega UK care homes"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Triple-net lease",
+        "meaning": "The tenant pays rent plus property taxes, insurance and maintenance. The landlord gets steady rent and low costs, but depends on the tenant's ability to pay."
+      },
+      {
+        "term": "SHOP / RIDEA",
+        "meaning": "Senior Housing Operating Portfolio. A structure (RIDEA in the US) where the REIT keeps the property's operating income and pays a manager a fee. It brings more upside from occupancy and rate gains, and more cost risk."
+      },
+      {
+        "term": "Same-store NOI",
+        "meaning": "Net operating income (revenue less property costs) for properties owned in both periods. It strips out the effect of acquisitions and sales and shows underlying growth."
+      },
+      {
+        "term": "FFO / Normalized FFO",
+        "meaning": "Funds from operations: net income with real estate depreciation and property gains removed. Normalized FFO also excludes one-off items. It is the standard REIT earnings measure."
+      },
+      {
+        "term": "AFFO / FAD",
+        "meaning": "Adjusted funds from operations or funds available for distribution. A cash-style measure that adjusts FFO for items like straight-line rent and recurring capital spending. Definitions differ between companies."
+      },
+      {
+        "term": "Occupancy",
+        "meaning": "The share of units or beds that are occupied. In senior housing, a few points of occupancy changes NOI sharply because most costs are fixed."
+      },
+      {
+        "term": "RevPOR",
+        "meaning": "Revenue per occupied room. It shows how much operators raise rates, and with occupancy it explains revenue growth in senior housing."
+      },
+      {
+        "term": "EBITDARM coverage",
+        "meaning": "An operator's earnings before rent and management fees divided by the rent it owes. Higher coverage means a safer lease. Operators report it, so it is not independently audited."
+      },
+      {
+        "term": "Medicare and Medicaid",
+        "meaning": "Government health programs that pay for much of skilled nursing and hospital care. Their payment rates and rules decide whether tenants can afford their rent."
+      },
+      {
+        "term": "Net debt to Adjusted EBITDA",
+        "meaning": "Debt minus cash divided by annualized earnings. It measures leverage. REITs report it with company-specific adjustments, so ratios are not directly comparable."
+      },
+      {
+        "term": "Cap rate / investment yield",
+        "meaning": "The first-year income from a property divided by its price. REITs compare it with their cost of capital to judge whether an acquisition adds value."
+      },
+      {
+        "term": "Master lease",
+        "meaning": "One lease covering many properties for a single tenant. The tenant cannot keep the good buildings and drop the bad ones, which protects the landlord but concentrates risk."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Senior housing occupancy and rate growth",
+        "how": "Because costs are largely fixed, higher occupancy and rates lift NOI faster than revenue. This drives most growth for owners with big SHOP portfolios."
+      },
+      {
+        "name": "New supply of senior housing",
+        "how": "Few new communities means existing ones fill and raise rents. A building boom would reverse this, so construction starts are a leading indicator."
+      },
+      {
+        "name": "Operator health and government reimbursement",
+        "how": "Triple-net rent is safe only if tenants earn enough. Medicare and Medicaid rates, staffing costs and occupancy set coverage, and failures lead to rent cuts or lease changes."
+      },
+      {
+        "name": "Interest rates and cost of capital",
+        "how": "REITs borrow and issue shares to buy properties. Higher rates raise interest costs and lower the price investors pay, which narrows the spread on acquisitions."
+      },
+      {
+        "name": "Acquisitions and capital recycling",
+        "how": "Growth comes from buying properties at yields above funding cost and selling weaker assets. Big deal volumes change per-share results and the mix of the portfolio."
+      },
+      {
+        "name": "Lab and office demand",
+        "how": "Lab rents follow biotech funding and hiring; medical office follows health system growth. Weak lab demand lowers occupancy and rents."
+      },
+      {
+        "name": "Aging population",
+        "how": "More people reaching their 80s raises demand for senior housing, care and outpatient visits over many years, supporting steady occupancy."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue is now mostly senior housing operations rather than rent. Welltower's Seniors Housing Operating segment was 78% of its 2025 total revenues, Triple-net 11% and Outpatient Medical 7% [9]. Healthpeak earns from outpatient medical, lab and senior housing [3]. Omega and Medical Properties Trust are largely landlords, earning rent and interest from operators [5][6].",
+      "Customers are senior living managers, nursing home operators, health systems, hospital companies and biotech tenants. Welltower had 62 partners managing its operating properties, and Care UK, Cogir and Sunrise were 14%, 12% and 10% of segment revenue in 2025 [9]. About 91% of its outpatient medical portfolio is affiliated with health systems [9].",
+      "In senior housing operations the main costs are labor, supplies, food, utilities, taxes and insurance, which Welltower says drive operators' expenses [9]. For landlords, the big costs are interest and depreciation; operators under triple-net leases carry property costs. Because the REIT's costs are largely fixed, rent and occupancy changes move profit sharply.",
+      "Pricing power comes from occupancy and supply. Occupancy of 90.4% and inventory growth of 0.4% give operators room to raise rates [7], but NIC data show assisted living in-place rates up 6.1% and initial increases slowing to 3.4% in September [11]. In leased assets, power depends on operator coverage: Omega's operators reported EBITDARM coverage of 2.03x [5].",
+      "Assets are real estate and loans; liabilities are mostly debt. Welltower had total debt of about $19.67B and a $169B market capitalization at 30 September 2026 [1]. Medical Properties Trust had net debt of $9.26B against about $14.4B of assets [6]. Omega had $4.1B of debt at a 4.2% average rate [5].",
+      "Capital-intensive: growth requires buying or building properties, funded by debt, equity and sales. Welltower completed $13.3B of acquisitions and loan funding in nine months [1], Ventas closed $5.2B of senior housing investments [2] and Healthpeak's Janus Living bought $1.75B in Q3 alone [3]. Once owned, upkeep is much lower for triple-net leased assets."
+    ],
+    "overview": [
+      "We did not find one sourced estimate of the total value of US health care real estate. The listed scale is visible: Welltower owns 3,002 properties [1], Ventas about 1,500 in North America and the UK [2] and Medical Properties Trust 365 properties with about 37,000 licensed beds [6]. Welltower's market cap was $169B at 30 September 2026 [1].",
+      "Main segments are senior housing (operating and leased), skilled nursing, outpatient medical, life science labs and hospitals. Ventas's Q3 segment NOI was about 59% SHOP, 21% outpatient medical and research and 17% triple-net by our arithmetic from its reported totals [2]. Healthpeak's same-store pool is 54.4% outpatient medical, 35.6% lab and 10.0% senior housing [3].",
+      "REITs sit between operators and capital markets. Upstream are developers, lenders and investors; downstream are operators, health systems and ultimately residents and patients, who pay privately or through Medicare and Medicaid. Government payment rules matter: CMS set a 2.4% FY2027 Medicare skilled nursing payment update [10].",
+      "The industry has shifted from leasing to operators toward owning operating businesses. Welltower's SHO share of revenue rose from 72% in 2023 to 78% in 2025 [9], Sabra expects SHOP to be about 40% of its portfolio by end-2026 and 50% by end-2027 [4], and Healthpeak has built Janus Living, in which it owns 69% [3]. Hospital owner Medical Properties Trust has been selling assets to cut debt [6].",
+      "Mainly the United States, with the UK and Canada. Welltower's in-place NOI was 67.1% US, 24.0% UK and 8.9% Canada [1]. Omega has also invested in UK care homes, including an $845.7M mortgage loan in November 2026 [5]. Medical Properties Trust operates across nine countries [6]."
+    ],
+    "competition": [
+      "Several large listed REITs plus many private owners. This sub-industry includes Welltower, Ventas, Healthpeak, Omega, Sabra and Medical Properties Trust, which each reported Q3 2026 results [1][2][3][4][5][6]. We did not find a sourced count of all US owners including private equity funds.",
+      "By scale, Welltower leads: $169B market cap at 30 September [1] and a 12.02% weight in the Real Estate Select Sector fund against 4.42% for Ventas [12]. We did not find sourced market shares of the total property pool.",
+      "Fragmented overall, concentrated at the top for listed senior housing. Welltower, Ventas and Healthpeak's Janus Living are all buying large senior housing portfolios, with $13.3B, $5.2B and $1.75B of recent acquisitions respectively [1][2][3]. Our read is that private buyers also compete, because we did not see sourced figures for them.",
+      "Barriers are moderate to high. A buyer needs capital, operating partners and licenses; Welltower relies on 62 operating partners and notes that changes of ownership trigger Medicare and Medicaid and licensing rules [9]. New construction is the supply barrier: NIC expects development of about 10,445 units a year against a need above 100,000 [7].",
+      "Scale helps with cost of debt and deal sourcing. Welltower's net debt to Adjusted EBITDA is 3.02x against 4.4x at Ventas and 4.7x at Healthpeak [1][2][3], which lets it fund acquisitions more cheaply, in our view.",
+      "Differentiated by asset type and operator quality, not a commodity. Senior housing performance varies by market, from Boston at 94% occupancy to Miami at 86.5% [7]. Lab space is differentiated by location and tenant mix, and hospital leases depend on the specific operator [3][6].",
+      "Operators and health systems hold real bargaining power with REITs when they are large or the REIT is concentrated. Welltower's three largest managers are 36% of its segment revenue [9], and Medical Properties Trust's rent from HSA stopped for September [6]. Sellers of properties also have power, since competition for good assets is intense."
+    ],
+    "drivers": [
+      "Revenue growth comes from occupancy, rate increases, acquisitions and development. Welltower's SHO same-store NOI rose 21.0% in Q3 with 90.2% occupancy [1], and Ventas's SHOP RevPOR rose 5% with occupancy up 290 basis points [2]. Its total revenue also rose from $2,685.7M to $3,715.8M, helped by acquisitions [1].",
+      "Margins depend on occupancy and labor cost control. Ventas's SHOP same-store cash NOI margin rose 190 basis points in Q3 [2], and Healthpeak's Janus Living margin rose 360 basis points [3]. For triple-net leases, margin is set by lease terms and operator health, such as Omega's 2.03x EBITDARM coverage [5].",
+      "Key costs are interest, depreciation, and for operating portfolios labor and supplies [9]. Omega's debt costs 4.2% on average [5]. Healthpeak lowered its EPS guidance because of depreciation from acquisitions, a non-cash item that FFO excludes [3].",
+      "Highly sensitive to rates: they fund acquisitions, refinance debt and set the yield investors require. Ventas cited higher rates as a $0.01 drag on its guidance midpoint [2], and the Fed raised the range to 4% to 4.25% on 9 December [8]. Fixed-rate debt and long maturities limit the near-term hit.",
+      "Inflation can raise operator costs but also allows rate increases; senior housing rents are up 4% to 6% [11]. Unemployment and GDP matter less than home prices and household wealth, since residents pay privately; we did not find sourced data on that link. Medicare and Medicaid rate decisions are the main policy variable [9][10].",
+      "Mostly defensive with secular growth. Demand follows an ageing population: the US 65+ share was 18.9% in 2025 and is projected at 23.4% in 2060 [18]. Cycles appear through supply (inventory growth is only 0.4%) and operator failures, and lab and hospital segments are more cyclical [7][3][6]."
+    ],
+    "financials": [
+      "Growth is currently strong at the senior housing owners. Welltower's normalized FFO per share rose 24.6% in Q3 [1], Ventas's 10% [2] and Omega's AFFO per share from $0.79 to $0.82 [5]. Healthpeak's FFO as Adjusted fell from $0.46 to $0.44, and Medical Properties Trust's NFFO from $0.13 to $0.11 [3][6].",
+      "Damodaran's January 2026 data for 190 US REITs show a 58.08% gross margin, 26.37% operating margin, 43.79% EBITDA to sales and 13.23% net margin [14]. That is the whole REIT group, not health care alone. Omega's Q3 NOI was $331.7M against $310.3M a year earlier [5].",
+      "Returns on capital are low in Damodaran's REIT data: after-tax ROIC of 3.68% and pre-tax 3.74%, with no ROE column; the page's header and footer give different dates [17]. We did not find ROE or ROIC for the individual companies, and depreciation and a large property base keep these figures low for the group.",
+      "Leverage varies. Welltower's net debt to Adjusted EBITDA is 3.02x, Ventas's 4.4x, Healthpeak's 4.7x and Sabra's 4.54x [1][2][3][4]. Damodaran shows 11.35x debt to EBITDA and 2.12 interest cover for all US REITs [16]. Medical Properties Trust reported net debt of $9.26B but no ratio [6].",
+      "Cash generation is the dividend base. Welltower declared $0.85 a quarter [1], Omega $0.68 [5], Sabra $0.30 [4] and Healthpeak a $0.10167 monthly dividend, $1.22 annualized [3]. Omega's $0.78 FAD per share covered its $0.68 dividend by our arithmetic [5]. We did not find company free cash flow figures defined consistently across the group.",
+      "Capital spending is mostly acquisitions and development. Welltower had $4.1B of gross investment in Q3 and $4.1B of dispositions and loan repayments year to date [1]. Ventas guides about $700M of disposition proceeds at around a 7% yield [2], and Sabra's Q3 deals yielded an estimated 7.7% [4]. Recycling funds growth.",
+      "On valuation, Damodaran's January 2026 forward P/E for REITs was 45.11 against 27.66 for the total market [15], and the real estate fund XLRE's forward P/E was 33.88 on 17 December [12]. P/E is a weak measure for REITs because depreciation depresses earnings, and we did not source FFO multiples for the group."
+    ],
+    "risks": [
+      "Reimbursement and regulation. Welltower says the 2025 budget law requires state Medicaid rates to fall by 10 percentage points a year from 2028 until they reach 100% or 110% of Medicare, which could hurt operators [9]. The FY2027 Medicare skilled nursing update was 2.4% [10]. Senior housing also faces licensing rules.",
+      "Technology and AI matter little for the real estate, since care is delivered in person, but they can change operator costs and staffing. We did not find sourced evidence of AI disrupting these assets. Lab demand depends on biotech research activity, and Healthpeak's lab same-store NOI fell 0.7% in Q3 [3].",
+      "Demographics are a tailwind. The US 65+ share is projected to rise from 18.9% in 2025 to 23.4% in 2060 [18], and NIC estimates a need for more than 100,000 new units a year through the 2030s [7]. The risk is timing, since the supply response could come if returns stay high.",
+      "Consumer behavior: residents mostly pay privately, so affordability and the willingness to move matter. NIC data show independent living asking rates growing slower and memory care discounts rising to 11.4%, the largest quarterly increase for the segment since Q2 2020 [11].",
+      "New competitors and models. Healthpeak created Janus Living to hold senior housing [3], Sabra is converting toward SHOP [4], and Omega shifted 30 UK care homes from triple-net leases to RIDEA [5]. Large buyers of senior housing portfolios can push up prices and lower yields, which we think is the main competitive risk.",
+      "Geopolitical and supply risks are modest, but currency, tariffs and construction costs affect UK, Canada and development plans. Welltower lists geopolitical conflicts, inflation, tariffs and currency among risks to operators [9]; UK and Canada made up 32.9% of its in-place NOI [1].",
+      "Substitutes include home care, family care and outpatient settings that shift care away from facilities. We did not find a sourced measure of the shift. The sharper risk is tenant failure, as with the Genesis bankruptcy sale at Omega [5] and Medical Properties Trust's HSA and Prospect issues [6]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "A long-term ageing trend and near-record-low supply (inventory growth 0.4%, development about 10,445 units a year against a need above 100,000) support occupancy and rates [7][18].",
+        "Operating-model shift and acquisitions can keep lifting per-share cash flow, as Welltower's $21.0B of year-to-date closed or contracted investments show [1].",
+        "Lab leasing is recovering from a low point, with 480,000 sq ft signed at Healthpeak in Q3 and 643,000 sq ft since [3]."
+      ],
+      "threats": [
+        "Medicaid rate cuts from 2028 could weaken skilled nursing and some senior housing operators [9].",
+        "Higher interest rates after the Fed's 9 December increase raise financing costs and lower valuations [8][16].",
+        "Rate growth is slowing in assisted living and memory care and discounts are rising, which could cap SHOP growth as supply returns [11][7].",
+        "Tenant failures remain a risk for hospital and skilled nursing landlords [5][6]."
+      ],
+      "assessment": "Over the next three to five years we expect the senior housing owners to keep growing cash flow faster than the sector as a whole, with occupancy gains slowing as it passes 90% and growth shifting to rate increases and acquisitions [1][2][7]. Demographics are a strong backdrop and supply is thin [7][18], but valuation and financing depend on rates [8], and 2028 Medicaid cuts are a real test for skilled nursing [9]. We think hospital and lab landlords have a harder path than senior housing, given recent results at Medical Properties Trust and Healthpeak [3][6]."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Rates matter more than the economy for this group. The Federal Reserve raised its target range by a quarter point to 4% to 4.25% on 9 December 2026 on a 12-0 vote, describing activity as expanding at a strong pace and inflation as elevated [8]. Health Care REITs borrow to buy properties and are valued for stable cash flow, so higher rates raise costs and lower what investors pay.",
+        "Damodaran's January 2026 data show US REITs overall carrying 11.35 times debt to EBITDA with interest cover of 2.12 [16]. The health care names look better financed: Welltower's net debt to Adjusted EBITDA is 3.02x, Ventas's 4.4x and Sabra's 4.54x [1][2][4]. Omega's $4.1B of debt costs 4.2% on average [5], and Medical Properties Trust issued about $2.4B of secured notes to repay 2026 and part of 2027 maturities [6]. Ventas said higher rates reduced its guidance midpoint by $0.01 [2].",
+        "Resident demand is driven more by age and household finances than by GDP. A strong growth backdrop supports private-pay senior housing, and inflation lets operators raise rents: NIC data show assisted living in-place rates up 6.1% year over year [11]. We did not find sourced data linking home prices or equity markets to move-ins."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Demand is anchored in ageing. The US 65+ share was 18.9% in 2025 and is projected to reach 23.4% in 2060 [18]. We did not find a sourced projection for the 80+ group, which is the core senior housing user, so we rely on occupancy as the demand signal.",
+        "That demand is showing up now. NIC MAP's Q3 2026 national occupancy was 90.4%, up 60 basis points in a quarter, with 16 of 31 primary markets at 90% or higher [7]. REIT data agree: Welltower's same-store SHO occupancy was 90.2% [1] and Ventas's U.S. SHOP occupancy exceeded 90% [2].",
+        "Supply is thin. Inventory grew 0.4% year over year, units in development were 16,159 and NIC projects about 10,445 units a year against a need above 100,000 a year through the 2030s [7]. Demand is not uniform across segments: Healthpeak's lab same-store NOI fell 0.7% while outpatient medical rose 3.1% [3], and skilled nursing same-store NOI at Welltower grew 2.8% [1]."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces point to an attractive but not risk-free industry. Entry is hard because buyers need capital, operator relationships and licenses, and because ownership changes trigger Medicare, Medicaid and licensing rules [9]. Rivalry is rising as senior housing becomes the favored asset: Welltower closed $13.3B of acquisitions and loans in nine months, Ventas $5.2B and Janus Living $1.75B in Q3 [1][2][3].",
+        "Buyer power sits with operators and health systems, and supplier power with lenders and sellers of properties. Welltower's three largest managers made up 36% of its operating segment revenue in 2025 [9], and Omega's operators had EBITDARM coverage of 2.03x [5]. Substitutes include home care and other settings, though we did not find sourced figures.",
+        "Scale and capital cost are the moat. Welltower had a $169B market cap and 3.02x leverage, the lowest of the group [1], and a 12.02% weight in XLRE [12]. Smaller names are narrowing focus: Sabra expects SHOP to reach about 50% of its portfolio by end-2027 [4]. Weakest positioning is in hospital real estate, where Medical Properties Trust has sold assets and is dealing with tenant issues [6]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Policy is the main outside variable. Welltower's 10-K says the 2025 budget law (OBBBA) requires state Medicaid programs to cut reimbursement by 10 percentage points a year from 2028 until rates reach 100% or 110% of Medicare, and that Medicaid eligibility changes may shrink the covered population [9]. Skilled nursing owners such as Omega and Sabra are most exposed to Medicaid, and Welltower's seniors housing is mostly private pay [9][4][5].",
+        "Medicare is more benign for now: CMS finalized a 2.4% FY2027 payment update for skilled nursing, built from a 3.3% market basket and a 0.9% productivity cut, worth about $882.74M in aggregate [10]. Regulators also track REIT ownership of nursing homes [9]. Rule changes in the UK and Canada also matter, since they were 32.9% of Welltower's in-place NOI [1].",
+        "Technology is mostly an operator topic (staffing, billing, resident care) rather than a threat to the buildings. We did not find sourced evidence of AI changing demand. The sharper disruption is financial: operators with weak revenue cycles, such as HSA at Medical Properties Trust, can stop paying rent [6]. Medical Properties Trust also says the outcome of Prospect Medical's legal claims is uncertain [6]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Operating leverage is the key economic feature. In senior housing, most costs are fixed, so occupancy and rate gains drop through to NOI: Ventas's SHOP same-store NOI rose 16% on 5% higher RevPOR and 290 basis points more occupancy, with margin up 190 basis points [2]. Welltower's SHO same-store NOI grew 21.0% [1].",
+        "Damodaran's January 2026 data for 190 US REITs show a 26.37% operating margin, 43.79% EBITDA to sales and 13.23% net margin [14], and after-tax ROIC of 3.68% [17]. These describe all REITs, not health care only, and the ROIC page has conflicting dates. They show how large asset bases dilute returns even when property-level margins are high.",
+        "Cash flow supports distributions. Omega's AFFO was $262.1M ($0.82 per share) and FAD $249.7M against a $0.68 quarterly dividend [5]. Capital intensity comes from acquisitions: Welltower's $13.3B of year-to-date investment compares with $4.1B of dispositions and loan repayments [1]. Ventas guides about $700M of proceeds at a ~7% yield, and Sabra's Q3 deals yielded about 7.7% [2][4]. We did not find consistent free cash flow figures."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Q3 2026 results were strong at senior housing owners and weak at hospital and lab exposure. Welltower raised its normalized FFO guidance midpoint by $0.10 to $6.50 [1]. Ventas raised its midpoint by $0.01 to $3.89 [2], Omega raised AFFO guidance to $3.28 to $3.30 [5] and Sabra's Normalized AFFO guidance is $1.600 to $1.610 [4]. Healthpeak raised to $1.76 to $1.78 [3].",
+        "Healthpeak's raise came with Q3 FFO as Adjusted of $0.44 against $0.46, and it cut EPS guidance to $0.39 to $0.41 on acquisition depreciation [3]. Medical Properties Trust's NFFO fell to $0.11 on higher interest cost and the missed HSA rent, though it expects 2027 cash rents above $1.0B [6]. Omega's Genesis lease was assigned to a buyer after the bankruptcy sale [5].",
+        "FactSet's 18 December Earnings Insight shows Real Estate net profit margins of 32.9% expected for Q4 2026 against a five-year average of 35.2% [13]. We did not find consensus estimates for these companies in our sources, so we cannot say whether results beat. Our read is that guidance revisions are positive for the senior housing names, and the risk is that Q4 and 2027 guidance assume occupancy gains keep coming as comparisons get harder."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Company-level valuation data were limited because we did not source share prices or FFO multiples. The Real Estate Select Sector SPDR (XLRE), where Welltower is 12.02% and Ventas 4.42%, had a forward (FY1) P/E of 33.88 on 17 December 2026 [12]. Damodaran's January 2026 data for 190 US REITs show a forward P/E of 45.11 against 27.66 for the whole US market [15].",
+        "The S&P 500's forward P/E was 16.9 on 18 December, below its 10-year average of 19.1 [13], so the real estate fund trades at roughly twice the market multiple on this crude measure [12][13]. P/E is a poor yardstick for REITs because depreciation depresses earnings, and we did not find a 10-year average for real estate.",
+        "Yield is another anchor: XLRE's distribution yield was 3.26% [12]. Our read is that the senior housing names are priced for continued double-digit NOI growth, and that at a 4% to 4.25% policy rate [8] the group is sensitive to any slowing."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Health care REITs are now among the largest holdings in real estate funds. In XLRE, Welltower was the top holding at 12.02% on 17 December and Ventas was 4.42% [12]. The fund had net assets of $8,407M, a 0.08% expense ratio and returned 10.90% year to date and 8.60% over one year to 30 November on a NAV basis [12].",
+        "That makes sector funds a partial gauge: they show strength in Welltower but hide the weaker hospital and lab names. We did not find short interest, fund flow or breadth data for the individual companies, so we cannot comment on crowding.",
+        "Capital actions are visible in the filings. Welltower had about $9.5B of liquidity and $21.0B of investments closed or under contract [1], Ventas $4.5B of liquidity [2] and Omega $2.0B of undrawn revolver capacity [5]. Our read is that positioning is favorable for the senior housing leaders, with momentum tied to continued same-store gains, while the December rate rise [8] and NIC signs of slower rate growth and larger discounts [11] are the points to watch."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Welltower Reports Third Quarter 2026 Results (Form 8-K)",
+      "publisher": "Welltower, via SEC",
+      "date": "2026-10-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000766704/000076670426000043/a3q26combinedearningsrel.htm"
+    },
+    {
+      "n": 2,
+      "title": "Ventas Reports 2026 Third Quarter Results (Form 8-K)",
+      "publisher": "Ventas, via SEC",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000740260/000074026026000026/q32026earningsrelease.htm"
+    },
+    {
+      "n": 3,
+      "title": "Healthpeak Properties Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Healthpeak Properties, via SEC",
+      "date": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000765880/000162828026068878/ex99109302026.htm"
+    },
+    {
+      "n": 4,
+      "title": "Sabra Reports Third Quarter 2026 Results; Updates 2026 Guidance (Form 8-K, Exhibit 99.1)",
+      "publisher": "Sabra Health Care REIT, via SEC",
+      "date": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001492298/000149229826000032/sbraex9912026q3.htm"
+    },
+    {
+      "n": 5,
+      "title": "Omega Reports Third Quarter 2026 Results and Recent Developments",
+      "publisher": "Omega Healthcare Investors, via Business Wire",
+      "date": "2026-11-03",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-11-3-omega-reports-third-quarter-2026-results-and-recent-developments"
+    },
+    {
+      "n": 6,
+      "title": "MPT Reports Third Quarter Results",
+      "publisher": "Medical Properties Trust, via StockAnalysis",
+      "date": "2026-10-29",
+      "url": "https://stockanalysis.com/news/pr/290818-mpt-reports-third-quarter-results/"
+    },
+    {
+      "n": 7,
+      "title": "More Than Half of Primary Markets Have 90% Average Senior Living Occupancy Or Higher",
+      "publisher": "Senior Housing News",
+      "date": "2026-10-01",
+      "url": "https://seniorhousingnews.com/2026/10/01/more-than-half-of-primary-markets-have-90-average-senior-living-occupancy-or-higher/"
+    },
+    {
+      "n": 8,
+      "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+      "publisher": "Federal Reserve Board",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 9,
+      "title": "Welltower 2025 Annual Report (Form 10-K)",
+      "publisher": "Welltower",
+      "date": "2026-02",
+      "url": "https://welltower.com/wp-content/uploads/2026/02/2025-10-K-FINAL.pdf"
+    },
+    {
+      "n": 10,
+      "title": "Fiscal Year 2027 Skilled Nursing Facility PPS Final Rule (CMS-1843-F) fact sheet",
+      "publisher": "Centers for Medicare & Medicaid Services",
+      "date": "2026-07-29",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2027-skilled-nursing-facility-prospective-payment-system-final-rule-cms-1843-f"
+    },
+    {
+      "n": 11,
+      "title": "Assisted Living, Memory Care Operators Raising Rates at Slower Pace in 3Q",
+      "publisher": "Senior Housing News",
+      "date": "2026-12-15",
+      "url": "https://seniorhousingnews.com/2026/12/15/assisted-living-memory-care-operators-raising-rates-at-slower-pace-in-3q/"
+    },
+    {
+      "n": 12,
+      "title": "Real Estate Select Sector SPDR Fund (XLRE)",
+      "publisher": "State Street Investment Management",
+      "date": "2026-12-17",
+      "url": "https://www.ssga.com/us/en/individual/etfs/real-estate-select-sector-spdr-fund-xlre"
+    },
+    {
+      "n": 13,
+      "title": "Earnings Insight, 18 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-18",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf"
+    },
+    {
+      "n": 14,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 15,
+      "title": "PE ratios by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 16,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 17,
+      "title": "Return on capital by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+    },
+    {
+      "n": 18,
+      "title": "An Aging World: 2025 (press release CB26-TPS.49)",
+      "publisher": "U.S. Census Bureau",
+      "date": "2026-08-31",
+      "url": "https://www.census.gov/newsroom/press-releases/2026/older-adult-population-projections.html"
+    }
+  ]
+}

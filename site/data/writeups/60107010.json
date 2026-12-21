@@ -1,0 +1,439 @@
+{
+  "code": "60107010",
+  "added": "2026-12-21",
+  "asOf": "2026-12-18",
+  "summary": "US retail REITs are ending 2026 with record or near-record occupancy and rising rents, and most raised guidance in Q3. Simon lifted 2026 Real Estate FFO to $13.30 to $13.40 [1], Realty Income AFFO to $4.45 to $4.46 [2], Kimco FFO to $1.84 to $1.86 [3] and Brixmor same-property NOI growth to 5.50% to 5.75% [6]. Net lease owners are the exception: NNN held its range and flagged a slower acquisition pace [7]. The risks are leverage, with Damodaran's REIT group at 11.35x debt to EBITDA [17], and the Fed's December hike to 4% to 4.25% [13].",
+  "metrics": [
+    {
+      "label": "Simon Property 2026 Real Estate FFO guidance (per share)",
+      "value": "$13.30 to $13.40",
+      "context": "Raised $0.10; Q3 Real Estate FFO $3.37, up 4.7%; domestic property NOI up 6.6%; release of 5 Nov 2026",
+      "source": 1
+    },
+    {
+      "label": "Realty Income 2026 AFFO per share guidance",
+      "value": "$4.45 to $4.46",
+      "context": "Raised from $4.44 to $4.45; Q3 AFFO $1.12, up 3.7%; occupancy 98.8%; 2 Nov 2026",
+      "source": 2
+    },
+    {
+      "label": "Kimco Q3 2026 same-property NOI growth",
+      "value": "4.9%",
+      "context": "Record 96.6% leased occupancy; blended cash leasing spread 12%; FFO guidance $1.84 to $1.86",
+      "source": 3
+    },
+    {
+      "label": "Brixmor Q3 2026 same-property NOI growth",
+      "value": "6.6%",
+      "context": "Blended spreads 25.3% on comparable space; leased occupancy a record 95.6%; net debt to EBITDA 5.2x; 26 Oct 2026",
+      "source": 6
+    },
+    {
+      "label": "US shopping center vacancy, Q3 2026",
+      "value": "5.9%",
+      "context": "Cushman & Wakefield; historical average 7.4%; asking rent $25.80 per sq ft, up 2.2% year on year",
+      "source": 11
+    },
+    {
+      "label": "E-commerce share of US retail sales, Q3 2026",
+      "value": "17.9%",
+      "context": "Seasonally adjusted; e-commerce grew 10.4% year on year against 5.6% for total retail; Census release of 19 Nov 2026",
+      "source": 12
+    },
+    {
+      "label": "US REIT debt to EBITDA (Damodaran, 190 firms)",
+      "value": "11.35x",
+      "context": "Interest coverage 2.12; whole REIT group, not retail only; January 2026 data",
+      "source": 17
+    },
+    {
+      "label": "XLRE forward (FY1) P/E",
+      "value": "33.88",
+      "context": "All real estate, not retail only; distribution yield 3.26%; 17 Dec 2026",
+      "source": 15
+    }
+  ],
+  "watch": [
+    "Simon's 2026 guide rose to $13.30 to $13.40 and Regency's release carries no 2027 outlook, so the first read on how refinancing affects 2027 is still ahead [1][4].",
+    "The Fed raised the target range to 4% to 4.25% on 9 December 2026 and called inflation elevated, which raises refinancing costs for a group that Damodaran shows carrying 11.35x debt to EBITDA [13][17].",
+    "Brixmor's roughly $2.34B Slate Grocery REIT transaction is expected to close in the first quarter of 2027 and needs Slate unitholder approval [6].",
+    "NNN held its Core FFO range of $3.50 to $3.54 with $700M to $800M of acquisitions planned, so its Q4 deal pace is a test of how cost of capital affects net lease growth [7].",
+    "JLL says asking rents rose 1.8% against 3.7% consumer price growth, and a prolonged rise in gas prices could delay the rent recovery it expects in 2027 [10]."
+  ],
+  "bellwethers": [
+    "Simon Property Group",
+    "Realty Income",
+    "Kimco Realty",
+    "Regency Centers",
+    "Federal Realty",
+    "NNN REIT",
+    "Brixmor Property Group"
+  ],
+  "basics": {
+    "intro": "Retail REITs own the buildings where shops operate and collect rent from the retailers. They are structured as real estate investment trusts, which means they pay most taxable income out as dividends. The group covers enclosed malls and outlets, open-air grocery-anchored shopping centers, and single-tenant freestanding stores leased on a net basis. GICS also places net lease owners such as Realty Income here even though they hold some industrial property. Office, industrial and residential owners sit in other sub-industries.",
+    "products": [
+      {
+        "name": "Regional malls and premium outlets",
+        "what": "Large centers drawing shoppers from a wide area, with department stores, specialty chains, dining and entertainment. Rent is a base amount plus some sales-linked rent.",
+        "examples": "Simon Property Group malls, Premium Outlets and The Mills"
+      },
+      {
+        "name": "Grocery-anchored shopping centers",
+        "what": "Open-air centers built around a supermarket that brings steady daily visits, with small shops, pharmacies and services alongside. Demand is tied to neighborhood spending.",
+        "examples": "Kimco, Regency Centers and Brixmor"
+      },
+      {
+        "name": "Urban and mixed-use retail",
+        "what": "High-income, dense-area retail, often combined with offices or apartments, where owners can charge higher rents and re-develop land.",
+        "examples": "Federal Realty's Santana Row and Pike & Rose"
+      },
+      {
+        "name": "Net lease freestanding stores",
+        "what": "Single stores such as convenience stores and restaurants leased for many years, with the tenant paying taxes, insurance and maintenance. Income is steady and growth comes from acquisitions and small rent increases.",
+        "examples": "Realty Income and NNN REIT"
+      },
+      {
+        "name": "Redevelopment and outparcels",
+        "what": "Re-using land or anchor space in an existing center, or building pad sites for restaurants, banks and fuel stations. Owners aim for a higher return than on buying a center.",
+        "examples": "Brixmor's redevelopment pipeline; Regency's development starts"
+      }
+    ],
+    "terms": [
+      {
+        "term": "FFO",
+        "meaning": "Funds from operations: net income with real estate depreciation and property sale gains added back. It is the standard REIT earnings measure because buildings do not lose value the way depreciation implies."
+      },
+      {
+        "term": "AFFO",
+        "meaning": "Adjusted FFO, which also strips out non-cash items such as straight-line rent and adds recurring capital spending. Net lease REITs use it as the headline measure and definitions vary by company."
+      },
+      {
+        "term": "Same-property NOI",
+        "meaning": "Net operating income (rent less property costs) from properties owned in both periods. It shows organic growth without the effect of buying or selling."
+      },
+      {
+        "term": "Leasing spread",
+        "meaning": "The change in rent when a space is re-leased, compared with the previous rent on that space. Positive spreads mean old leases were below market."
+      },
+      {
+        "term": "Occupancy and leased rate",
+        "meaning": "Occupancy is space with tenants paying rent. Leased rate also counts signed leases not yet started, so a gap between them is revenue still to come."
+      },
+      {
+        "term": "Anchor",
+        "meaning": "A large tenant such as a supermarket or department store that draws traffic for smaller shops. Losing an anchor can lower rents for the whole center."
+      },
+      {
+        "term": "Net lease",
+        "meaning": "A lease where the tenant pays property costs, so the landlord's rent is close to net income. It lowers cost risk but ties income to the tenant's credit."
+      },
+      {
+        "term": "Overage rent",
+        "meaning": "Extra rent paid when a tenant's sales pass a set level. It is more common in malls and links landlord income to retail sales."
+      },
+      {
+        "term": "Cap rate",
+        "meaning": "Annual net rent divided by the purchase price. A lower cap rate means a higher price, and cap rates generally move with interest rates."
+      },
+      {
+        "term": "Net debt to EBITDA",
+        "meaning": "Debt less cash divided by annual earnings before interest, taxes and depreciation. It is the main leverage gauge for REITs."
+      },
+      {
+        "term": "Retail sales per square foot",
+        "meaning": "Tenant sales divided by leased space. High sales help tenants afford higher rent, so it is a health check for malls."
+      },
+      {
+        "term": "Signed-not-open pipeline",
+        "meaning": "Leases signed but not yet paying rent. It indicates near-term rent growth that occupancy has not yet shown."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Consumer spending and tenant sales",
+        "how": "Retailers pay more rent when shoppers spend. Strong sales raise renewal rents and sales-linked rent, while weak sales raise store closures and vacancy."
+      },
+      {
+        "name": "Supply of retail space",
+        "how": "Little new retail building means tenants compete for existing space. This lifts occupancy and leasing spreads and gives owners pricing power."
+      },
+      {
+        "name": "Interest rates and cap rates",
+        "how": "Higher rates raise the cost of refinancing debt and can lower property values and share prices, since REITs are valued against bonds."
+      },
+      {
+        "name": "Tenant credit and bankruptcies",
+        "how": "A retailer bankruptcy leaves empty space and lost rent. Owners then re-let, often at higher rents, but the gap hits cash flow in the meantime."
+      },
+      {
+        "name": "Redevelopment and acquisitions",
+        "how": "Spending on new space or purchases adds to income. Returns above the cost of capital lift FFO per share, while a high cost of capital slows deals."
+      },
+      {
+        "name": "E-commerce and store formats",
+        "how": "Online shopping shifts sales away from some stores, but grocery, services and dining need a physical place. The effect is uneven by property type."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue is mainly rent: a base amount per square foot, tenant reimbursements for taxes, insurance and maintenance, and in malls an overage element tied to sales. Simon says some lease income depends on tenants' reported sales above a base level [8]. Net lease owners such as Realty Income and NNN collect rent under long-term leases where the tenant pays most property costs [9][7].",
+      "Customers are retailers and service businesses. Realty Income's portfolio of 15,536 properties was leased to 1,842 clients in 96 industries at 30 September 2026 [2], and its top 20 clients were 35.8% of annualized base rent at end-2025 [9]. NNN's largest tenant, 7-Eleven, was 4.1% of annualized base rent [7].",
+      "Principal costs are property operating costs, real estate taxes, interest and depreciation. Net lease structures shift property costs to tenants. For all, interest is large: Damodaran's January 2026 REIT sample shows interest coverage of 2.12 [17]. Simon had $28.4B of mortgages and unsecured debt at 30 September 2026 [1].",
+      "Pricing power comes from location and scarce space. Simon reported new leases at an average initial base rent of $76.03 per sq ft against $65.09 for the leases they replaced [1], Kimco's new-lease spread was 31.5% [3] and Brixmor's 42.6% [6]. Retail demand is solid and building is low, which supports this [10][11].",
+      "The main assets are property and land, with liabilities mostly mortgages and unsecured bonds. Simon held about $9.0B of liquidity and a 20.7% stake in Klépierre at 30 September 2026 [1]. Kimco reported over $2.5B of liquidity [3]. Simon's debt covenants cap operating partnership debt at 65% of total assets [8].",
+      "Capital-intensive. Owners buy, build or redevelop property and fund it with debt and equity. Regency had $682M of development in process at an estimated 9% yield [4], and Brixmor had 46 projects costing $331.8M at about a 10% yield [6]. REITs must distribute at least 90% of taxable income, which leaves less retained cash for growth [8]."
+    ],
+    "overview": [
+      "We did not find a sourced dollar figure for total US retail real estate revenue. The physical base is large: JLL puts US retail stock at 11.7B sq ft with 60.6M sq ft under construction [10]. Realty Income's 15,536 properties and NNN's 3,817 properties show the scale of the listed owners [2][7].",
+      "Segments are malls and outlets, grocery-anchored and neighborhood centers, power centers, urban and mixed-use retail, and net lease freestanding stores. Simon owned 108 malls, 70 Premium Outlets and 16 Mills in the US at end-2025 [8]. JLL notes growth in rents of 2.6% for power centers, 2.5% for neighborhood centers and 1.2% for freestanding retail [10].",
+      "Owners sit between retailers and capital markets, and rely on developers and contractors upstream. Tenants rely on shoppers, so spending matters: Census shows total US retail sales up 5.6% in Q3 2026 from a year earlier, with e-commerce up 10.4% at 17.9% of the total [12].",
+      "The group moved from mall-led to a mix. The 2024 to 2025 retail bankruptcy wave has been backfilled, and JLL says Burlington, Ollie's, Nordstrom Rack, Crunch Fitness and Barnes & Noble lead the absorption [10]. Open-air centers have been consolidating: Brixmor agreed a roughly $2.34B Slate Grocery REIT transaction [6] and Federal Realty bought The Summit for $508.0M [5].",
+      "Geographically it is mostly US, with Sun Belt and high-income metro strength. JLL names Dallas/Fort Worth, Phoenix and Detroit among the leading absorption markets over 12 months [10]. Simon owned 42 international properties and a stake in Klépierre [8], and Realty Income's UK and European assets were about 19% of annualized base rent at end-2025 [9]."
+    ],
+    "competition": [
+      "There are dozens of listed owners and many private ones, and no single sourced count. The seven largest we cover are Simon, Realty Income, Kimco, Regency, Federal Realty, NNN and Brixmor. Realty Income says it competes with other REITs and many entities that own similar property in the same areas [9].",
+      "We did not find sourced market shares. By property count among the names we cover, Realty Income owns 15,536 [2] and NNN 3,817 [7]. Simon is the largest mall owner with 254 properties across 206 million sq ft [1]. The shopping center groups are Kimco, Regency, Federal Realty and Brixmor.",
+      "Fragmented overall, with concentration inside segments such as malls and net lease. Consolidation is ongoing: Simon bought the rest of Taubman Realty Group on 31 October 2025 [8], and Brixmor agreed to buy 23 grocery-anchored properties for about $636M while taking a stake in a joint venture [6].",
+      "Barriers are moderate. Prime locations, zoning and capital are hard to replicate, and JLL says net additions were only 0.25% of stock in the last 12 months [10]. Cushman puts the pipeline at 0.4% of inventory [11]. We think low supply is the strongest moat, but capital for acquisitions is available to many buyers.",
+      "Scale helps with borrowing and leasing national chains. Simon had about $9.0B of liquidity and Realty Income reported net debt to EBITDA of 5.4x [1][2]. We think smaller owners pay more for capital, though we found no sourced comparison; NNN held its acquisition guidance at $700M to $800M [7].",
+      "Space is differentiated by location and tenant mix, but net lease space is nearer a commodity. Simon's retailer sales of $852 per sq ft show the premium for top malls [1]. Grocery anchors and strong locations produce high occupancy, such as Regency's 97.0% leased rate [4], while weaker small-shop space leases at lower rates: Kimco's small shops were 92.9% occupied [3].",
+      "Tenants hold power on specific deals, particularly large chains, but low vacancy has shifted power to landlords. Cushman puts national shopping center vacancy at 5.9% against a 7.4% average [11]. Suppliers such as contractors have less influence, though construction and tariff costs can limit new building."
+    ],
+    "drivers": [
+      "Revenue growth comes from re-leasing at higher rents, contractual escalators, occupancy gains, redevelopment and acquisitions. Brixmor's same-property NOI rose 6.6% in Q3, with 480 bps from base rent [6]. Regency's rose 5.1% [4]. Kimco's rose 4.9% [3]. Realty Income's same-store rent growth was 1.1% [2].",
+      "Operating margins depend on occupancy, rent per square foot and cost control. Damodaran's January 2026 REIT sample shows a 26.37% operating margin and 43.79% EBITDA to sales [16]. Net lease REITs have steadier margins since tenants pay costs, while malls and shopping centers carry more operating cost.",
+      "Key cost variables are interest expense, property taxes, insurance, labor and capital spending for tenant improvements. Simon's average tenant allowance was $54.12 per sq ft against $60.13 for the replaced leases [1]. Interest is the largest swing item as old low-rate debt matures.",
+      "Rate sensitivity is high. The Fed raised its target range to 4% to 4.25% on 9 December 2026 [13]. Simon had $311.0M of variable-rate consolidated debt at end-2025 [8]. Higher rates also raise cap rates, which pressure values.",
+      "Inflation helps through rent escalators and re-leasing, but JLL notes asking rents rose 1.8% against 3.7% consumer price growth [10]. Employment and GDP drive consumer spending and so tenant sales. Commodity costs matter through construction and, per JLL, a prolonged gas price spike could delay the rent recovery [10].",
+      "Mostly defensive with a cyclical edge. Grocery, service and convenience tenants hold up in downturns, while malls and discretionary retail are more cyclical. Realty Income says about 91% of its retail rent at end-2025 came from tenants with service, non-discretionary or low price point components [9]."
+    ],
+    "financials": [
+      "Growth is in the mid single digits per share. Q3 per share growth was 4.7% at Simon, 3.7% at Realty Income, 6.8% at Kimco, 5.6% at Federal Realty, 5.9% at NNN and $1.23 against $1.15 at Regency [1][2][3][5][7][4]. Brixmor's FFO was $0.60 against $0.56 [6]. These are single quarters, not trends.",
+      "Margins are high because of the property model. Damodaran's January 2026 data for 190 US REITs show a 58.08% gross margin, 26.37% operating margin, 43.79% EBITDA to sales and 13.23% net margin [16]. This is the whole REIT group, not retail only, and depreciation and impairments make net income noisy, as at Regency [4].",
+      "We did not find a sourced return on equity or return on invested capital for retail REITs. The Damodaran return page we opened carried conflicting dates, so we do not quote it. Realty Income's cost of capital is cited by the company as an advantage [9], and GAAP returns understate cash returns because of depreciation.",
+      "Leverage is moderate for the larger names and high for the group; Kimco's ratio was not in the release we opened. Net debt to EBITDA was 4.9x at Regency including preferred [4], 5.2x at Brixmor [6], 5.4x at Realty Income [2] and 5.6x at NNN [7]. Damodaran's REIT group shows 11.35x debt to EBITDA and 46.28% market debt to capital [17].",
+      "Free cash flow is largely distributed. Realty Income's Q3 dividends were 72.6% of AFFO per share [2], and NNN's payout was 68% [7]. REITs must distribute at least 90% of taxable income [8], so growth capital comes from debt, asset sales and equity. Several firms also buy back shares: Simon repurchased $236.5M and Kimco $150M [1][3].",
+      "Capex covers tenant improvements, maintenance and development. Regency had $682M of in-process development [4] and Brixmor $331.8M of redevelopment [6], while Federal Realty reported $382.2M of construction in progress [5]. Net lease owners instead spend on acquisitions: Realty Income invested $7.9B in nine months [2] and NNN acquired $221.7M in Q3 [7].",
+      "Multiples are higher than the market on P/E but P/E is a poor measure. Damodaran's REIT sample shows a trailing P/E of 36.95 and forward 45.11 [18]. XLRE's forward P/E was 33.88 against 16.9 for the S&P 500 [15][14]. Dividend yields are the more usual anchor: XLRE yielded 3.26% [15] and NNN's annualized dividend is $2.48 [7]."
+    ],
+    "risks": [
+      "Regulatory exposure is mostly tax and zoning. REIT status requires distributing 90% of taxable income, and a loss of status would be costly [8]. Local zoning controls redevelopment, and we did not find a specific 2026 retail REIT regulation to cite. We think tariffs and trade policy reach landlords mainly through tenants.",
+      "E-commerce is the main structural risk. Simon says its business relies on consumer demand for shopping at physical stores and that online shopping may lead retailers to close stores [8]. Online sales were 17.9% of retail in Q3 2026 and grew 10.4% against 5.6% for total retail [12]. Realty Income prioritizes tenants that show e-commerce resilience [9].",
+      "Demographics matter at the local level. Growth in Sun Belt markets supports demand, and JLL lists Dallas/Fort Worth and Phoenix among the strongest absorption markets [10]. We did not find a sourced national demographic effect, and ageing and migration shift traffic more than they change total demand.",
+      "Consumer behavior is shifting toward value, services and experience. Cushman says fitness, wellness and value retailers led shopping center leasing [11], and JLL cites Burlington, Ollie's and Crunch Fitness among backfills [10]. We think weaker discretionary retail remains exposed, but we found no sourced closure data by category.",
+      "New competitors are other capital sources and retail formats. Private buyers compete for centers and net lease assets, and online brands are opening stores. JLL counted more than 5,800 openings against about 4,000 closures so far in 2026 [10]. We think this reduces vacancy risk but raises competition for deals.",
+      "Supply chain and geopolitical effects reach landlords through tenants and costs. JLL warns that a prolonged gas price rise could delay its 2027 rent recovery [10], and the Fed cites geopolitical uncertainty as a source of risk [13]. Natural disasters and climate change are listed in Simon's 10-K risk factors [8].",
+      "Substitutes include online shopping, delivery and, for the offices and industrial space that net lease REITs also buy, other property types. Realty Income's Q3 purchases were 57.3% industrial, 31.0% retail and 11.7% data center by cash income [2], so even a retail REIT may shift away from retail if returns are better elsewhere."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Low new supply, with net additions of only 0.25% of stock, supports occupancy and rent growth [10].",
+        "Old leases coming up for renewal could lift rents: JLL expects rent growth to pick up in 2027 [10], and leasing spreads were 11.9% to 25.3% across the Q3 reports [4][6].",
+        "Redevelopment and densification offer high-yield uses of owned land, with in-process projects at about 9% to 10% yields at Regency and Brixmor [4][6].",
+        "Consolidation and acquisitions can add scale, as with Brixmor's Slate transaction and Federal Realty's $508.0M Summit purchase [6][5]."
+      ],
+      "threats": [
+        "Refinancing at higher rates, with the Fed at 4% to 4.25% and group leverage high [13][17].",
+        "E-commerce growth of 10.4% against 5.6% for total retail keeps pressure on weaker tenants and formats [12].",
+        "A consumer or tenant credit shock could raise bankruptcies and vacancy after a period of record occupancy [3][6].",
+        "A high cost of capital could slow net lease acquisitions, as NNN's unchanged guidance suggests [7]."
+      ],
+      "assessment": "Over the next three to five years we expect retail REITs to keep growing cash flow in the low to mid single digits per share, with open-air centers ahead of net lease owners if supply stays tight. Leased or occupied rates of 95.6% to 99.2% [2][3][6][7] and positive spreads give visibility, while a 4% to 4.25% policy rate [13] means refinancing cheaper debt will take a bite out of growth, which we expect to slow growth in 2027 [13]. E-commerce and tenant failures are the main downside, and we think malls with high sales per square foot are better placed than weaker centers [1]. The balance favors steady, not rapid, growth."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Retail REITs are tied to both consumer spending and interest rates. The Federal Reserve raised its target range by a quarter point to 4% to 4.25% on 9 December 2026 on a 12-0 vote, saying activity is expanding at a strong pace, inflation remains elevated and geopolitical uncertainty is high [13]. A hike is a headwind for owners who borrow and for share prices valued against bonds.",
+        "Consumers are still spending. The Census Bureau estimated total US retail sales up 5.6% in Q3 2026 from a year earlier, with e-commerce up 10.4% at 17.9% of the total [12]. That is nominal growth, and we did not source real spending or wage data.",
+        "Rents are not keeping up with inflation across the market: JLL says asking rents rose 1.8% to $26.24 per sq ft against 3.7% consumer price growth, and a prolonged gas price spike could delay the 2027 rebound it expects [10]. Refinancing is the clearest channel for rates: Simon had $28.6B of consolidated debt with $311.0M variable at end-2025 [8]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Demand for retail space is solid. JLL reports Q3 net absorption of 8.3M sq ft, 24.4M sq ft over 12 months against a 7.0M sq ft loss a year earlier, and vacancy of 4.3% [10]. Cushman, which measures shopping centers only, reports 5.9% vacancy against a 7.4% historical average and 3.5M sq ft of Q3 absorption [11].",
+        "Tenants are opening more than they close: more than 5,800 openings against about 4,000 closures in 2026, much of it backfill of the 2024 to 2025 bankruptcy wave [10]. Fitness, wellness and value retailers led shopping center leasing [11]. Grocery anchors give neighborhood centers a steady base, and Kimco's anchor occupancy was 98.2% [3].",
+        "Supply is the long-term support. Developers delivered 47.3M sq ft in 12 months, but demolitions cut net additions to 29.1M sq ft, 0.25% of stock [10]. Against that, e-commerce is growing faster than stores, at 10.4% against 5.6% for total retail sales [12]. Our read is that physical retail is shrinking in some formats and growing in others rather than falling overall."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "The industry is fragmented, with a few large listed owners by segment. Simon owned 254 properties across 206 million sq ft [1], Realty Income 15,536 properties [2] and NNN 3,817 [7]. We did not find sourced market shares across the whole retail property market.",
+        "Using Porter's five forces: threat of new entrants is low for prime sites because of land, zoning and capital, and net additions were 0.25% of stock [10]. Supplier power is limited. Buyer power sits with large tenants, though Cushman's 5.9% vacancy favors landlords [11]. Substitutes include e-commerce, at 17.9% of retail sales [12]. Rivalry is for tenants and for acquisitions, where capital is plentiful.",
+        "Moats come from location and tenant mix. Simon reported tenant sales of $852 per sq ft and The Mills at 98.9% occupancy [1], while Brixmor's small-shop occupancy reached a record 92.8% [6]. Pricing power shows in spreads: 31.5% on Kimco's new leases and 42.6% on Brixmor's [3][6]. Net lease owners rely on tenant credit: Realty Income's top 20 clients are 35.8% of rent [9]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Political and regulatory factors are modest compared with other sectors. REIT status requires distributing at least 90% of taxable income and meeting asset tests, and covenants cap Simon's operating partnership debt at 65% of total assets [8]. Local zoning and entitlement decide redevelopment. We did not source a 2026 retail-specific law or tariff measure.",
+        "Economic and geopolitical factors come through tenants. The Fed cites geopolitical uncertainty [13], and JLL flags gas prices as a risk to the rent outlook [10]. Social change shows in what tenants lease: fitness, wellness and value retailers led shopping center demand in Q3 [11].",
+        "Technology is the main disruptor. Simon states its business relies on consumer demand for shopping at physical stores and that online shopping can lead retailers to close underperforming stores [8]. Online sales were $347.3B, or 17.9% of the total, in Q3 2026 [12]. Realty Income chooses retail tenants for e-commerce resilience [9]. Environmental risk is listed in Simon's 10-K as natural disasters and climate change [8]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "The economics are a high-margin property model funded with debt. Damodaran's January 2026 sample of 190 US REITs shows a 58.08% gross margin, 26.37% operating margin, 43.79% EBITDA to sales and 13.23% net margin, for REITs in general [16]. Operating leverage is strong: with costs mostly fixed, higher occupancy and rent flow through, as in Brixmor's 6.6% same-property NOI growth [6].",
+        "Capital intensity is high. Regency has $682M of development and redevelopment in process at about a 9% yield [4], Brixmor has $331.8M at about 10% [6], and Realty Income invested $7.9B in the first nine months at a 6.8% yield in Q3 [2]. Spending on tenant improvements is also needed: Simon's average tenant allowance was $54.12 per sq ft [1].",
+        "Cash generation is distributed. Realty Income's dividends were 72.6% of AFFO per share and NNN's 68% [2][7]. We did not find sourced ROE or ROIC for retail REITs. Leverage is the swing factor: net debt to EBITDA was 4.9x to 5.6x at the four companies whose releases we opened with it, while Damodaran's broader REIT sample shows 11.35x with interest cover of 2.12 [4][6][2][7][17]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Q3 results were broadly better than expected, and most raised guidance. Simon's Real Estate FFO rose 4.7% to $3.37 per share and 2026 guidance rose $0.10 to $13.30 to $13.40 [1]. Kimco guided $1.84 to $1.86 [3], Regency $4.86 to $4.88 [4], Federal Realty $7.54 to $7.58 [5], Brixmor $2.36 to $2.38 [6] and Realty Income $4.45 to $4.46 [2]. NNN held $3.50 to $3.54 [7].",
+        "Operating drivers are the same across shopping centers: same-property NOI rose 6.6% at Brixmor, 5.1% at Regency and 4.9% at Kimco, while Federal Realty's comparable property POI rose 2.5% [6][4][3][5]. Regency's GAAP net income included impairments of $0.35 per share, so FFO is the cleaner guide [4].",
+        "FactSet's 18 December Earnings Insight expects S&P 500 Q4 2026 earnings growth of 29.1% and Real Estate net profit margins of 32.9% against a five-year average of 35.2% [14]. We did not find consensus estimates for the retail REIT group in our sources. Our read is that raised guidance rests on same-property NOI growth, and that the 2027 refinancing drag is not yet in the numbers: Regency's release has no 2027 outlook [4]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "P/E and forward multiples are a poor yardstick because depreciation depresses REIT earnings, so we show them with that caveat. The Real Estate Select Sector SPDR (XLRE) had a forward (FY1) P/E of 33.88 on 17 December 2026 [15], and Damodaran's January 2026 REIT sample shows a trailing P/E of 36.95 and forward 45.11 [18]. The S&P 500's forward P/E was 16.9 against a 10-year average of 19.1 [14].",
+        "We did not find a price to AFFO or FFO multiple for the group, a 10-year average for real estate, or implied cap rates, because we did not source current share prices for the companies. Two data points: XLRE's distribution yield was 3.26% [15], and NNN's annualized dividend of $2.48 was described as a 6.0% yield in its release [7].",
+        "Brixmor's dividend was an implied yield of about 4.7% as of 23 October 2026 [6]. Our read is that retail REITs are priced as income vehicles, so a hold in rates at 4% to 4.25% [13] matters more than a quarterly FFO beat, and that the 2027 refinancing headwind is the item that expectations may not fully cover."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Real estate has been a modest performer. XLRE returned 10.90% year to date and 8.60% over one year to 30 November 2026 on a NAV basis, with net assets of $8,407M, a 0.08% expense ratio and 30 holdings on 17 December [15]. The fund covers all real estate, so it is only a partial guide to retail.",
+        "Simon was 4.79% and Realty Income 4.30% of XLRE; Kimco and Regency were not among the top-ten weights shown, so their weights are unavailable [15]. We did not find short interest, fund-flow or breadth data for the retail REIT group.",
+        "Buybacks give a visible technical support. Simon repurchased 1,137,182 shares for $236.5M at an average $207.98 [1], and Kimco bought 6.3 million common shares for $150M at about $23.81 [3]. Net lease owners are net buyers of property instead: Realty Income reaffirmed a $10.0B investment target [2]. Our read is that positioning is neutral, with the rate path and refinancing the main swing factors [13]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Simon Property Group Q3 2026 results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Simon Property Group, via SEC",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001063761/000110465926123325/tm2627777d2_ex99-1.htm"
+    },
+    {
+      "n": 2,
+      "title": "Realty Income operating results for the three and nine months ended 30 September 2026 (Form 8-K, Exhibit 99.1)",
+      "publisher": "Realty Income, via SEC",
+      "date": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000726728/000072672826000056/o-991q32026.htm"
+    },
+    {
+      "n": 3,
+      "title": "Kimco Realty Announces Third Quarter 2026 Results",
+      "publisher": "Kimco Realty, via Finviz",
+      "date": "2026-10-30",
+      "url": "https://finviz.com/news/411209/kimco-realty-announces-third-quarter-2026-results"
+    },
+    {
+      "n": 4,
+      "title": "Regency Centers Q3 2026 results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Regency Centers, via SEC",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000910606/000119312526450159/reg-ex99_1.htm"
+    },
+    {
+      "n": 5,
+      "title": "Federal Realty Investment Trust Reports Strong Third Quarter 2026 Results and Guidance Raise",
+      "publisher": "Federal Realty, via Finviz",
+      "date": "2026-10-30",
+      "url": "https://finviz.com/news/412483/federal-realty-investment-trust-reports-strong-third-quarter-2026-results-and-guidance-raise"
+    },
+    {
+      "n": 6,
+      "title": "Brixmor Property Group Q3 2026 results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Brixmor Property Group, via SEC",
+      "date": "2026-10-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001581068/000158106826000032/brx-20261026ex991.htm"
+    },
+    {
+      "n": 7,
+      "title": "NNN REIT, Inc. Announces Third Quarter 2026 Results",
+      "publisher": "NNN REIT, via Finviz",
+      "date": "2026-11-04",
+      "url": "https://finviz.com/news/415390/nnn-reit-inc-announces-third-quarter-2026-results"
+    },
+    {
+      "n": 8,
+      "title": "Simon Property Group Form 10-K for fiscal year 2025",
+      "publisher": "Simon Property Group, via StockTitan",
+      "date": "2026-02-25",
+      "url": "https://www.stocktitan.net/sec-filings/SPG/10-k-simon-property-group-inc-files-annual-report-8397bbaacf24.html"
+    },
+    {
+      "n": 9,
+      "title": "Realty Income Form 10-K for fiscal year 2025",
+      "publisher": "Realty Income, via SEC",
+      "date": "2026-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000011/o-20251231.htm"
+    },
+    {
+      "n": 10,
+      "title": "JLL: Retail Vacancy Dips to 4.3% as Openings Beat Closures",
+      "publisher": "CRE Daily",
+      "date": "2026-10",
+      "url": "https://www.credaily.com/?p=225355"
+    },
+    {
+      "n": 11,
+      "title": "US retail demand remains solid (Q3 2026 MarketBeat)",
+      "publisher": "Cushman & Wakefield",
+      "date": "2026-10",
+      "url": "https://www.cushmanwakefield.com/en/united-states/news/2026/10/us-retail-demand-remains-solid"
+    },
+    {
+      "n": 12,
+      "title": "Quarterly Retail E-Commerce Sales, Q3 2026",
+      "publisher": "US Census Bureau",
+      "date": "2026-11-19",
+      "url": "https://www.census.gov/retail/ecommerce.html"
+    },
+    {
+      "n": 13,
+      "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+      "publisher": "Federal Reserve Board",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 14,
+      "title": "Earnings Insight, 18 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-18",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf"
+    },
+    {
+      "n": 15,
+      "title": "Real Estate Select Sector SPDR Fund (XLRE)",
+      "publisher": "State Street Investment Management",
+      "date": "2026-12-17",
+      "url": "https://www.ssga.com/us/en/individual/etfs/real-estate-select-sector-spdr-fund-xlre"
+    },
+    {
+      "n": 16,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 17,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 18,
+      "title": "PE ratios by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    }
+  ]
+}
