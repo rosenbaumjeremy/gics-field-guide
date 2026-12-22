@@ -1,0 +1,444 @@
+{
+  "code": "60108040",
+  "added": "2026-12-22",
+  "asOf": "2026-12-18",
+  "summary": "Timber REITs are now a two-company US industry: Weyerhaeuser and Rayonier, which completed its merger with PotlatchDeltic in January [1]. Demand is weak. Single-family housing starts fell to 786,000 in November, the lowest since May 2020, with mortgage rates above 7% [2]. Weyerhaeuser's Q3 adjusted EBITDA was $248M, down from $310M in Q2 [3]. The land is the support: both companies are selling acreage, and Rayonier has a new $300M buyback [4]. The group lost 10.5% in 2026 to 30 October [5], then gained 3.9% in November [6]. We think the shares price in a long housing slump but not a deeper one.",
+  "metrics": [
+    {
+      "label": "Weyerhaeuser adjusted EBITDA, Q3 2026",
+      "value": "$248M",
+      "context": "Q2 2026 $310M; Q3 2025 $217M; 29 Oct 2026",
+      "source": 3
+    },
+    {
+      "label": "Rayonier adjusted EBITDA, Q3 2026",
+      "value": "$144.6M",
+      "context": "$114.3M a year earlier, before the PotlatchDeltic merger; 3 Nov 2026",
+      "source": 4
+    },
+    {
+      "label": "US single-family housing starts, November 2026",
+      "value": "786,000",
+      "context": "Annual rate; down 15.4% from November 2025, lowest since May 2020",
+      "source": 2
+    },
+    {
+      "label": "Framing lumber composite price",
+      "value": "$456.45 per thousand board feet",
+      "context": "Up 5.3% year over year; 11 Dec 2026",
+      "source": 7
+    },
+    {
+      "label": "Total return 2026 to 30 October, Nareit timberland REITs",
+      "value": "-10.51%",
+      "context": "All equity REITs +13.02%; timberland also lost 10.24% in 2025",
+      "source": 5
+    },
+    {
+      "label": "Price to 2027 estimated FFO",
+      "value": "16.8x and 11.5x",
+      "context": "Weyerhaeuser and Rayonier; 30 Oct 2026",
+      "source": 5
+    },
+    {
+      "label": "Dividend yield, Nareit timberland REITs",
+      "value": "4.48%",
+      "context": "All equity REITs 3.77%; 30 Oct 2026",
+      "source": 5
+    },
+    {
+      "label": "US duties on most Canadian softwood lumber",
+      "value": "34.75%",
+      "context": "24.75% antidumping and countervailing plus 10% Section 232; from 19 Oct 2026",
+      "source": 8
+    }
+  ],
+  "watch": [
+    "Single-family permits, down 18.2% from a year earlier in November, lead lumber and sawlog demand, and NAHB expects single-family starts to fall again in 2027 [2].",
+    "Weyerhaeuser's $146M Arkansas sale is due to close by year-end, and its price per acre is a fresh test of land values [3].",
+    "Rayonier's integration has passed a $20M synergy run rate on the way to $40M, while debt is nearing its 3x target [9].",
+    "China's 10% tariff on US logs may be removed, which Weyerhaeuser expects would add margin; three vessels are planned for Q4 against one in Q3 [10].",
+    "Any change to Canadian lumber duties, which dropped to 24.75% for most exporters in October before a separate 10% tariff, would move US lumber prices [8]."
+  ],
+  "bellwethers": [
+    "Weyerhaeuser",
+    "Rayonier",
+    "PotlatchDeltic (merged into Rayonier)"
+  ],
+  "basics": {
+    "intro": "Timber REITs own forests. They grow trees, sell the right to cut them or deliver the logs to mills, then replant. Customers are sawmills, plywood and pulp mills, and exporters. They also sell or lease land for homes, recreation, solar farms and carbon storage, and some run their own sawmills. GICS puts companies here when they own timberland and are taxed as REITs. Paper and packaging makers, and sawmill companies that own little land, sit in the Materials sector instead.",
+    "products": [
+      {
+        "name": "Sawtimber",
+        "what": "Large, straight logs cut into lumber or peeled for plywood. It is the most valuable product, and its demand follows home building.",
+        "examples": "Southern yellow pine and Douglas-fir sawlogs"
+      },
+      {
+        "name": "Pulpwood",
+        "what": "Smaller trees and tops used for paper, packaging, wood panels and pellets. It sells for much less per ton and often comes from thinning young stands.",
+        "examples": "Southern pine pulpwood sold to pulp and panel mills"
+      },
+      {
+        "name": "Lumber and wood products",
+        "what": "Boards, engineered beams and oriented strand board made in the company's own mills. It adds scale but is far more volatile than growing trees.",
+        "examples": "Weyerhaeuser's mills; Rayonier's sawmills inherited from PotlatchDeltic"
+      },
+      {
+        "name": "Rural and development land sales",
+        "what": "Selling parcels worth more as home sites, farms or hunting land than as forest. Sales are lumpy and carry high margins.",
+        "examples": "Rayonier and Weyerhaeuser land sales in the US South"
+      },
+      {
+        "name": "Land-based energy and carbon",
+        "what": "Leasing land for solar, wind or underground carbon storage, and selling credits for carbon held in trees.",
+        "examples": "Weyerhaeuser solar sites and forest-carbon credits"
+      },
+      {
+        "name": "Leases and royalties",
+        "what": "Fees from hunting clubs, minerals, gravel and pipelines crossing the land. Small but steady, with almost no cost.",
+        "examples": "Recreation leases on Southern timberland"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Stumpage",
+        "meaning": "The price paid for standing trees before cutting and hauling. It is the landowner's true net price and moves more than delivered prices."
+      },
+      {
+        "term": "Delivered price",
+        "meaning": "The price of logs at the mill gate, including cutting and transport. Higher fuel or labor costs can raise it without helping the landowner."
+      },
+      {
+        "term": "Fee timberland",
+        "meaning": "Land the company owns outright, as opposed to land it leases or has cutting contracts on."
+      },
+      {
+        "term": "Sustainable yield",
+        "meaning": "The harvest a forest can support indefinitely without shrinking its stock of wood. Cutting above it lifts cash now and lowers it later."
+      },
+      {
+        "term": "MBF",
+        "meaning": "Thousand board feet, the standard unit for lumber and western logs. Southern timber is usually sold by the ton."
+      },
+      {
+        "term": "OSB",
+        "meaning": "Oriented strand board: panels pressed from wood strands, used for walls, floors and roofs. Its price swings sharply with home building."
+      },
+      {
+        "term": "HBU",
+        "meaning": "Higher and better use: land worth more for homes, commerce or conservation than for trees. Finding it is a separate skill from forestry."
+      },
+      {
+        "term": "CAD or FAD",
+        "meaning": "Cash or funds available for distribution: operating cash flow after necessary capital spending. Timber REITs use it to judge dividend cover."
+      },
+      {
+        "term": "TIMO",
+        "meaning": "Timber investment management organization: a firm that buys and manages forests for pension funds and other institutions. TIMOs are the REITs' main rivals for land."
+      },
+      {
+        "term": "Taxable REIT subsidiary",
+        "meaning": "A taxed company owned by a REIT that can run businesses the REIT rules restrict, such as sawmills."
+      },
+      {
+        "term": "Softwood lumber duties",
+        "meaning": "US charges on Canadian lumber found to be subsidized or sold too cheaply. They raise the cost of imports and support US mills."
+      },
+      {
+        "term": "EBITDDA",
+        "meaning": "Cash earnings before interest, tax, depreciation, depletion and amortization. Depletion is the accounting cost of trees cut. It is timberland's version of a rent yield."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Housing starts and repairs",
+        "how": "Homes use most framing lumber. Fewer starts cut mill output, then log demand and prices, usually with a delay of a few months."
+      },
+      {
+        "name": "Local log supply",
+        "how": "Logs are too heavy to haul far, so prices are set within a short distance of each mill. A closure can strand supply; a new mill lifts prices nearby."
+      },
+      {
+        "name": "Harvest deferral",
+        "how": "Trees keep growing if they are not cut. Owners can wait for better prices, which cushions value but reduces cash today."
+      },
+      {
+        "name": "Lumber and panel prices",
+        "how": "For companies with mills, a change in lumber price drops almost straight to profit because log and labor costs move slowly."
+      },
+      {
+        "name": "Land values and sales",
+        "how": "Selling small parcels above timber value adds earnings and sets a visible mark for the rest of the estate."
+      },
+      {
+        "name": "Trade rules",
+        "how": "Duties on Canadian lumber and tariffs on exported logs shift demand between domestic mills, importers and ports."
+      },
+      {
+        "name": "Interest rates",
+        "how": "Higher rates hit twice: through mortgage costs and home building, and through the discount rate on forests that pay out over decades."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Logs, land and, increasingly, lumber. Weyerhaeuser's Q3 sales were $531M in Timberlands, $99M in Strategic Land Solutions and $1,385M in Wood Products, before sales between segments [3]. Rayonier reported $565.6M, including a $145M large land sale [4]. The profit mix differs from the sales mix: Timberlands earned $133M of adjusted EBITDA against $91M in Wood Products [3].",
+      "Mostly mills: sawmills, pulp and paper mills, panel makers and biomass plants [1]. Weyerhaeuser's own mills buy a good part of its logs; $1,494M of $2,086M in 2025 Timberlands sales went to outside customers [11]. Japan is its largest export market for western logs [11]. Land buyers range from homebuilders to conservation groups, one of which was 11% of Rayonier's 2025 sales [1].",
+      "Cutting and hauling logs is the main timberland cost, followed by replanting, roads, taxes and staff. For mills it is logs, labor, energy and resin. Weyerhaeuser employs 9,517 people, 2,322 of them in unions, largely because of its 33 mills [11]. Rayonier had only 285 employees before its merger brought in sawmills [1].",
+      "Very little. Rayonier says timber markets are fragmented and price is the main basis of competition [1]. Prices depend on the balance between trees and mills within trucking distance. The real option is timing: owners can leave trees standing. Rayonier's Southern stumpage averaged $15.33 a ton in Q3 against $20.20 a year earlier, a sign of how weak that position can be [4].",
+      "The asset is land and growing trees, carried at old cost: 10.4 million US acres at Weyerhaeuser [11] and more than 4 million at Rayonier [4]. Weyerhaeuser also has 33 mills [11]. Liabilities are mainly bonds and loans, about $5.4B at Weyerhaeuser [10] and $1.86B at Rayonier, which held $361.4M of cash [4].",
+      "The forest is asset-heavy but needs little upkeep, since trees grow with modest spending on planting and roads. Mills are a normal capital-intensive business. Weyerhaeuser spent $388M in the first nine months of 2026, including mills and new projects, against $644M of operating cash flow [3]."
+    ],
+    "overview": [
+      "Listed timber REITs were worth about $20.5B at 30 October [5]. Growth is slow: Weyerhaeuser's 2025 sales fell 3% to $6.9B [11]. In the private market, 940,000 US acres changed hands in 2025 in 46 deals, against a longer-term average of 2.8 million acres a year since 2015 [12]. We did not find a sourced dollar value for all US timberland.",
+      "By region: the US South, the largest and pine-based; the Pacific Northwest, with higher-value Douglas-fir and exports; and the North, with hardwoods. By product: sawtimber, pulpwood, and land or energy uses. Prices show the gap. Rayonier's delivered sawtimber fetched $129.12 a ton in the Northwest and $45.31 in the South, where pulpwood brought $31.14 [4].",
+      "They sit at the very start of the wood chain. Suppliers are logging contractors, truckers, nurseries and landowners. Next come sawmills, panel plants and pulp mills, then distributors, homebuilders and packaging makers. Weyerhaeuser spans several steps, with 33 plants and its own distribution [11]. Rayonier moved the same way when it took on PotlatchDeltic's mills [4].",
+      "By consolidation. Weyerhaeuser's 6.3-million-acre merger with Plum Creek came in 2016 [12], and Rayonier and PotlatchDeltic combined on 30 January 2026 [1]. Rayonier also left New Zealand in 2025, selling its 77% joint-venture stake [1]. The index now has two members [5]. Solar, carbon and conservation sales have been added on top of timber.",
+      "The listed companies are almost wholly American. Weyerhaeuser has 6.7 million acres in the South, 2.5 million in Oregon and Washington and 1.2 million in the North, plus licenses on more than 14 million acres in Canada [11]. Rayonier is in the South and Northwest [4]. Logs are exported to Japan, China and Korea [11]."
+    ],
+    "competition": [
+      "Two listed REITs, plus a long list of private owners. Rayonier names Weyerhaeuser, Manulife and Westervelt as competitors in the South, and Weyerhaeuser, Green Diamond and Sierra Pacific in the Northwest [1]. Families, institutions and governments also own forest, so in any local market there may be many sellers of logs.",
+      "Weyerhaeuser leads with a $14.7B market value, 71% of the listed group, and Rayonier has $5.9B, or 29% [5]. In land, it is about 10.4 million acres [11] against just over 4 million [4]. We did not find sourced shares of all US timberland, and stock-market shares overstate their weight in log markets.",
+      "Consolidated on the stock market, fragmented on the ground. Rayonier describes its timber markets as fragmented [1]. Even after two big mergers, neither company sets prices beyond individual mill areas. Consolidation has been about overhead, access to capital and larger land-sale programs rather than control over supply.",
+      "High for scale, low for a single tract. Forests take decades to grow and large blocks rarely come up for sale, with only 940,000 acres traded in 2025 [12]. Yet anyone with cash can buy a tract, and institutions do. Mills need permits, log supply and heavy investment, so new capacity appears slowly.",
+      "Moderate. Bigger owners spread overhead, plan harvests across regions and offer mills reliable volume. Rayonier's merger is past a $20M synergy run rate, heading for $40M [9], which is useful beside quarterly EBITDA of $144.6M [4] but not transforming. In mills, scale matters more, because cost per board foot decides who survives a downturn.",
+      "Commodity. A pine sawlog of a given size is the same whoever grew it, and Weyerhaeuser says it competes mainly on product quality, service and price [11]. Location, species and certification add small premiums. Land is different: each parcel is unique, which is why real estate can earn far more per acre than trees.",
+      "Mills usually have the edge. Where one mill dominates an area, landowners take its price, and pulp-mill closures weaken them further. Rayonier's Southern pulpwood price fell to $31.14 from $36.47 a ton in a year [4]. Landowners can wait to harvest, which limits the damage. Logging contractors have some power when labor is short."
+    ],
+    "drivers": [
+      "Volume, price and land sales. Rayonier's Southern harvest rose 56% to 3.02M tons in Q3, but because of the merger, while the price of its delivered sawtimber fell to $45.31 from $47.45 [4]. Organic growth is slow because biology limits the cut. Weyerhaeuser's land segment is guided to about $450M of adjusted EBITDA this year [3].",
+      "For timberland, the gap between delivered price and the cost of cutting and hauling. For mills, the spread between lumber and log prices. The difference in quality is plain: Weyerhaeuser's Q3 adjusted EBITDA was about 25% of sales in Timberlands, 87% in land and 7% in Wood Products, by our arithmetic [3].",
+      "Log and haul costs, fuel, labor, taxes and, for mills, energy and resin. Weyerhaeuser expects slightly higher Southern log and haul costs in Q4 [3]. Rayonier flags inflation, labor and energy costs as risks [1]. Interest is a smaller item than for other REITs, since debt is a modest share of value.",
+      "High, mostly through housing. Weyerhaeuser blames mortgage rates above 7%, weak confidence and affordability for soft demand [10]. Rates also set the yardstick for land that earns a low cash yield: private timberland mostly made 1% to 3% a year from operations by 2025 [13], against a 10-year Treasury at 4.93% [6].",
+      "Lumber and log prices are the main sensitivity, and they follow housing and GDP. Unemployment matters through home buying. Inflation is a partial friend: land has tended to hold value over long periods, with private timberland appreciating 3.4% a year over 30 years [13], but fuel and labor costs rise as well.",
+      "Cyclical earnings on a defensive asset. EBITDA swings with housing and lumber, yet trees keep growing and land rarely loses much value. There is no strong secular growth in wood use. Carbon, solar and conservation demand is a slow addition rather than a new growth engine so far."
+    ],
+    "financials": [
+      "Flat over a cycle and volatile year to year. Weyerhaeuser's 2025 sales fell 3% to $6,905M and net earnings fell to $324M from $396M, partly because of a $145M pension settlement charge [11]. Rayonier's nine-month sales reached $1,238.8M, lifted by the merger and a large disposal [4], so its growth rate says little about the underlying trend.",
+      "Weyerhaeuser's 2025 operating income was $731M on $6,905M of sales, about 10.6%; Timberlands earned $586M on $2,086M, about 28%, and Wood Products $55M on $4,957M, about 1% [11]. The percentages are our arithmetic. For context, Damodaran shows 24.6% for all US REITs and 6.3% for paper and forest products [14].",
+      "Low on paper. Damodaran's January 2026 data show after-tax ROIC of 3.68% for US REITs and 10.36% for paper and forest products [15]; timber REITs mix the two. We did not find a sourced ROE or ROIC for either company. The private-market equivalent is telling: a 3.4% annual cash return plus 3.4% appreciation over 30 years [13].",
+      "Modest against land value, higher against depressed earnings. Nareit shows debt at 28.1% of value at Weyerhaeuser and 25.3% at Rayonier, but 8.4 and 4.7 times EBITDA [5]. Weyerhaeuser has about $5.4B of debt with nothing due until late 2027 [10]. Rayonier's net debt rose to 22% of enterprise value from 18% [9].",
+      "Positive through the cycle, but thin now. Weyerhaeuser's adjusted funds available for distribution were $110M in Q3 and $375M in nine months [3], while its quarterly dividend costs $151M [10]. Rayonier's cash available for distribution was $287.4M in nine months, up $133.9M with the merger [4]. Land sales fill the gap when mills earn little.",
+      "Light for forests, heavier for mills. Weyerhaeuser spent $137M in Q3 and $388M in nine months [3], and is building a biocarbon plant in Mississippi [10]. Buying land is the other call on cash, though both companies are recycling: Rayonier sold about 36,000 acres for $145M and bought about 57,000 for $146M [4].",
+      "On Nareit's 30 October figures, Weyerhaeuser traded at 18.8 times estimated 2026 FFO and 16.8 times 2027, and Rayonier at 13.2 and 11.5 times; yields were 4.1% and 5.4% [5]. Earnings multiples mislead when mills are near break-even, so value per acre is the more useful cross-check."
+    ],
+    "risks": [
+      "Rules on endangered species, streams and harvesting restrict what can be cut, especially in the Northwest, and Rayonier flags them along with slow approval of land development [1]. REIT tax rules became looser: from 2026, taxable subsidiaries can be up to 25% of assets, up from 20% [11], which gives more room to own mills.",
+      "Low for the forest itself. Drones, satellite mapping and better seedlings raise yields slowly. The larger effect is on uses for land: Weyerhaeuser has five solar sites in its portfolio [3] and has sold about 340,000 carbon credits this year [10]. We see AI as a modest efficiency tool here, not a threat.",
+      "They set the long-run level of home building. Household formation supports demand for new homes, and Southern migration helps owners with land near growing towns. An aging population slows it over time. For now affordability outweighs demographics: single-family starts are at their lowest since May 2020 [2].",
+      "Smaller homes and more apartments use less lumber per household. Single-family starts are down 5.6% this year while multifamily starts in November were up 3.8% from a year earlier [2]. Less printing paper has already hurt pulpwood demand; packaging offsets part of it. Interest in conservation and recreation supports land sales.",
+      "Institutional forest funds compete for land, and conservation and carbon buyers increasingly do too. Rayonier's largest 2025 customer was a conservation-minded land buyer paying $53.5M [1]. Expanded federal timber sales in Idaho would add log supply next to land Rayonier gained in the merger [1]. New sawmills in the South help landowners but add lumber supply.",
+      "Trade cuts both ways. Most Canadian exporters pay 34.75% in combined US duties and tariffs, down from about 45% before October by our arithmetic [8]. China's 10% tariff on logs limits exports [10]. Storms, fire and insects are physical risks spread over a wide area [11].",
+      "In building, steel, concrete and composites compete with wood, and Weyerhaeuser warns that rules could favor other products [11]. Imported lumber from Canada and Europe is the closest substitute for US lumber. For land investors the substitutes are farmland, infrastructure and bonds, which currently pay more cash income."
+    ],
+    "horizon": {
+      "opportunities": [
+        "A recovery in single-family building from the lowest level since 2020 would lift lumber first and Southern sawlogs later [2].",
+        "Land sales above the value implied by the share price can fund buybacks, as Rayonier plans over the next 12 to 18 months [9].",
+        "Solar, carbon storage, carbon credits and biocarbon can earn more per acre than trees on a small part of the estate [10].",
+        "Merger savings at Rayonier should reach $40M a year [9]."
+      ],
+      "threats": [
+        "NAHB forecasts a third straight annual drop in single-family starts in 2027, which would hold down mills and logs [2].",
+        "Southern timber stays oversupplied, with Rayonier's stumpage price down 24% in a year by our arithmetic [4].",
+        "High long-term yields make a 1% to 3% operating return on forests hard to justify and could pull land values down [13][6].",
+        "Selling land to support dividends and buybacks shrinks the asset base if it continues for years."
+      ],
+      "assessment": "We expect the next three to five years to be decided by housing. Earnings are close to a cyclical low in mills and could recover sharply if mortgage rates ease, but the forecasters we read do not see that in 2027 [2]. Meanwhile the land does the work: it holds value, can be sold in pieces and carries modest debt [5]. Per-acre land values have risen 6.8% a year since 2021 [12], though that pace looks hard to sustain with Treasury yields near 5% [6]. The most likely path is low growth, steady dividends and shrinking share counts, with a cyclical upswing as an option. Rayonier has more to gain from integration; Weyerhaeuser has more to gain from lumber."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Housing is the cycle that matters, and it is in recession. Total US housing starts fell 7.1% to a 1.19 million annual rate in November and single-family starts fell 6.5% to 786,000, the lowest since May 2020 [2]. Permits point lower still, with single-family permits down 18.2% from a year earlier [2]. The South, where most listed timberland lies, is down 2.1% in the year to date [2].",
+        "Rates are the cause. Mortgage rates are above 7% [2], and the Federal Reserve raised its target range on 9 December, to 4% to 4.25%, because inflation remains elevated [16]. The 10-year Treasury yield peaked at 5.31% in early October and ended November at 4.93% [17]. The rest of the economy is growing strongly by the Fed's account [16], so this is a sector downturn rather than a general one.",
+        "That combination is unhelpful for timber. A strong economy keeps rates high without producing more houses. Trade policy offers a partial offset, because duties on Canadian lumber support US mill prices [8], and a possible end to China's log tariff would help Northwest exports [10]. A weaker dollar would help too, but we did not source a currency view."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Wood demand grows slowly over time and moves with homes in the short run. NAHB expects single-family starts to fall in both 2026 and 2027 [2]. Weyerhaeuser's management expects activity to stay subdued through year-end [10]. Repair and remodeling is the second leg of demand, though we did not find a sourced figure for it.",
+        "Prices have held up better than volumes suggest. The framing lumber composite was $456.45 per thousand board feet on 11 December, up 5.3% over a year [7]. We think duties and mill closures explain much of that. Rayonier's Q3 lumber price of $528 was the highest since 2022, although prices so far in Q4 were about 6% lower [9]. Little of this reached Southern landowners, whose log prices fell [4].",
+        "The structural case rests on underbuilding of homes and new uses for land. Both are plausible and slow. Weyerhaeuser has raised its estimate for land earnings by $25M to about $450M this year [3], helped by solar and natural-resource income alongside parcel sales. Export demand is stable in Japan and small in China, with one ship in Q3 and three planned for Q4 [10]. We see no strong secular growth in timber volume, since the sustainable cut sets the ceiling."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Using Porter's five forces, rivalry is local and price-based. Logs travel short distances, so each mill area is its own market, and Rayonier says price is the main basis of competition [1]. Buyer power is the strongest force: where few mills operate, they set terms. Supplier power is limited to loggers and truckers.",
+        "The threat of entry is low for large estates, because land rarely trades. Only 940,000 acres sold in 2025, about a third of the ten-year average, though big mergers inflate that average [12]. Substitutes such as steel, concrete and imported lumber cap prices over time. Canadian supply is the most important, and it now faces 34.75% in combined charges for most exporters [8]. Weyerhaeuser is on both sides, since its own Canadian mills pay the non-selected exporter rate [8].",
+        "Listed ownership is as concentrated as it can be, with Weyerhaeuser at 71% and Rayonier at 29% of market value [5]. That gives neither pricing power in logs. The moat is the land itself: it cannot be reproduced, it keeps growing inventory when prices are poor, and part of it has a better use. We rate the moat as strong for value and weak for earnings."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Trade is the biggest policy lever. From 19 October most Canadian exporters pay 24.75% in antidumping and countervailing duties, down from 35.16%, plus a 10% Section 232 tariff that has applied since October 2025 [8]. Total protection of 34.75% is still high, but it is falling at a moment when demand is weak. A negotiated settlement would lower it further; Weyerhaeuser's annual report does not predict one [11].",
+        "Federal land policy matters in the West. Rayonier lists expanded federal timber sales in Idaho as a risk, because more public logs would compete with its own [1]. Environmental rules pull the other way by limiting harvests. The tax rules have eased, with the limit on taxable subsidiaries raised to 25% of assets from January 2026 [11].",
+        "Technology and climate are creating new income from old land. Weyerhaeuser has five solar sites in its portfolio, two of them being built, and a geothermal exploration agreement covering about 145,000 acres in Oregon and Washington [3]. Its first biocarbon plant has broken ground in Mississippi [10]. Climate is also the main physical risk: fire, flood and windstorm are listed in its annual report [11]. Carbon markets depend on voluntary buyers and shifting rules, so we would not capitalize that income at a high multiple."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Three businesses with very different economics share one balance sheet. In 2025 Weyerhaeuser's Timberlands made $586M of operating income on $2,086M of sales, its land and resources segment $315M on $454M, and Wood Products just $55M on $4,957M [11]. In other words, 72% of outside sales produced about 6% of segment operating income, by our arithmetic. Mills are an option on lumber prices.",
+        "The pattern continued in Q3 2026, when Wood Products adjusted EBITDA fell to $91M from $129M in Q2 while Timberlands rose to $133M from $123M [3]. Rayonier now has the same exposure, with $27.0M of its $144.6M from wood products [4]. Its Northwest unit rose to $32.3M from $6.4M, helped by the merger and higher prices [4].",
+        "Returns on forest land are low and stable. Private timberland earned 3.4% a year in cash and 3.4% in appreciation over 30 years, but cash returns have trended down to between 1% and 3% [13]. Listed companies add land sales and debt to that. Weyerhaeuser's nine-month operating cash flow of $644M covered capital spending of $388M [3], but not its dividends of roughly $450M as well, on our reading of a $151M quarterly payout [10]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Near-term guidance is soft. Weyerhaeuser expects Q4 adjusted EBITDA about level with Q3 overall, with its land segment down about $45M and Wood Products moderately lower before price changes [3]. Rayonier guides to 3.0M to 3.2M tons of Southern harvest and $60M to $70M of real estate EBITDA in Q4 [4], leaving full-year real estate toward the upper end of $180M to $200M [9].",
+        "Recent results were better than feared. Rayonier's pro forma earnings of $0.13 a share beat a $0.10 consensus [9]. Weyerhaeuser's net earnings before special items were $61M, up from $40M a year earlier but down from $91M in Q2 [3]. Both companies leaned on land sales, which are more controllable than log prices.",
+        "Consensus assumes recovery. Nareit's table shows FFO per share rising 12.0% at Weyerhaeuser, to $1.21, and 14.3% at Rayonier, to $1.68, in 2027 [5]. We think that is demanding for Weyerhaeuser with single-family starts forecast to fall again [2], unless lumber stays near current prices because of mill closures and duties. Rayonier's figure looks easier to reach, since merger savings and a lower share count supply part of it [9]. We did not find estimate-revision data for either company."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "On earnings the shares look full; on land they look cheap. Weyerhaeuser traded at 16.8 times 2027 FFO and Rayonier at 11.5 times at 30 October [5], against 16.9 times forward earnings for the S&P 500 in December [18]. The measures differ, and timber earnings are depressed, so that comparison favors neither side.",
+        "Per acre is more useful. Adding net debt of roughly $5.05B [10] to a $14.7B market value [5] and dividing by 10.4 million acres [11] gives about $1,900 an acre for Weyerhaeuser, with its mills thrown in. The same sum for Rayonier gives about $1,840 on 4 million acres [5][4]. These are our own calculations and ignore differences in land quality and leased acres.",
+        "Recent deals bracket that. Weyerhaeuser is selling non-core Arkansas land for about $1,800 an acre [3], while Rayonier paid about $2,560 in Texas and Alabama and received about $4,030 in Washington [4], again by our arithmetic. So the market seems to value whole estates near the price of the weaker tracts. The catch is income: yields of 4.1% and 5.4% [5] sit close to a 4.93% Treasury [6], so buyers are paid for land value only if it is realized. We did not find a sourced ten-year multiple history."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Timber has been one of the weakest parts of the REIT market for two years. The group lost 10.2% in 2025 and another 10.5% in 2026 to 30 October, while all equity REITs returned 13.0% this year [5]. It then rebounded, gaining 6.5% in October [5] and 3.9% in November [6], which left it down 7.0% for the year at the end of November [17].",
+        "The longer record is poor too: over five years to October, Weyerhaeuser returned -7.0% a year and Rayonier -6.5% [5]. Weyerhaeuser closed October at $20.35, against a 52-week range of $18.47 to $27.10 [5]. With only two stocks, breadth means little, and the group is about 1.3% of the listed REIT market [5].",
+        "Companies themselves are the clearest buyers. Rayonier has repurchased $163M of stock this year and added a $300M authorization [4]. Weyerhaeuser bought only about $10M in Q3 but says it sees a gap between its share price and asset value and expects to buy more in Q4 [10]. November's bounce came as Treasury yields settled below their October peak [17]. We did not find short-interest or fund-flow data specific to timber REITs, so we cannot say how crowded the negative view is."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Rayonier Form 10-K for the year ended 31 December 2025",
+      "publisher": "Rayonier / Boardroom Alpha",
+      "date": "2026-02-23",
+      "url": "https://www.boardroomalpha.com/sec/ryn-10-k-2026-02-23-0000052827-26-000036"
+    },
+    {
+      "n": 2,
+      "title": "Single-Family Starts Fall to Six-Year Low as Affordability Challenges Persist",
+      "publisher": "National Association of Home Builders",
+      "date": "2026-12-17",
+      "url": "https://www.nahb.org/news-and-economics/press-releases/2026/12/single-family-starts-fall-to-six-year-low-as-affordability-challenges-persist"
+    },
+    {
+      "n": 3,
+      "title": "Weyerhaeuser Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Weyerhaeuser / SEC",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000106535/000119312526437799/wy-ex99_1.htm"
+    },
+    {
+      "n": 4,
+      "title": "Rayonier Reports Third Quarter 2026 Results",
+      "publisher": "Rayonier / Finviz",
+      "date": "2026-11-03",
+      "url": "https://finviz.com/news/415999/rayonier-reports-third-quarter-2026-results"
+    },
+    {
+      "n": 5,
+      "title": "REITWatch, November 2026 (data as of 30 October 2026)",
+      "publisher": "Nareit",
+      "date": "2026-11",
+      "url": "https://www.reit.com/sites/default/files/reitwatch/RW2611.pdf"
+    },
+    {
+      "n": 6,
+      "title": "REITs Extended Lead Over Broader Markets in November",
+      "publisher": "Nareit",
+      "date": "2026-12-08",
+      "url": "https://www.reit.com/news/blog/market-commentary/reits-extended-lead-over-broader-markets-november"
+    },
+    {
+      "n": 7,
+      "title": "Framing Lumber Prices (week of 11 December 2026)",
+      "publisher": "National Association of Home Builders",
+      "date": "2026-12-11",
+      "url": "https://www.nahb.org/news-and-economics/housing-economics/national-statistics/framing-lumber-prices"
+    },
+    {
+      "n": 8,
+      "title": "Lumber Tariffs 2026: Canada AD/CVD Rates",
+      "publisher": "The Trade Lab",
+      "date": "2026-10-23",
+      "url": "https://thetradelab.ai/news/lumber-tariffs-canada-softwood"
+    },
+    {
+      "n": 9,
+      "title": "Rayonier beats as merger scale lifts EBITDA, but fading lumber prices and rising leverage test a disposition-funded buyback pivot",
+      "publisher": "Earnings Whispers / Finviz",
+      "date": "2026-11",
+      "url": "https://finviz.com/news/417409/rayonier-beats-as-merger-scale-lifts-ebitda-but-fading-lumber-prices-and-rising-leverage-test-a-disposition-funded-buyback-pivot"
+    },
+    {
+      "n": 10,
+      "title": "Weyerhaeuser Q3 2026 earnings call highlights",
+      "publisher": "MarketBeat",
+      "date": "2026-10-31",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-weyerhaeuser-q3-earnings-call-highlights-2026-10-31/"
+    },
+    {
+      "n": 11,
+      "title": "Weyerhaeuser Form 10-K for the year ended 31 December 2025",
+      "publisher": "Weyerhaeuser / StockTitan",
+      "date": "2026",
+      "url": "https://www.stocktitan.net/sec-filings/WY/10-k-weyerhaeuser-co-files-annual-report-e9572456caad.html"
+    },
+    {
+      "n": 12,
+      "title": "2025 Timberland Transactions Review",
+      "publisher": "Forisk Consulting",
+      "date": "2026",
+      "url": "https://forisk.com/2025-timberland-transactions-review/"
+    },
+    {
+      "n": 13,
+      "title": "Timberland Returns: Comparing the Drivers of Performance, 1995-2025",
+      "publisher": "Forisk Consulting",
+      "date": "2026",
+      "url": "https://forisk.com/timberland-returns-comparing-the-drivers-of-performance-1995-2025/"
+    },
+    {
+      "n": 14,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 15,
+      "title": "Return on capital by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+    },
+    {
+      "n": 16,
+      "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+      "publisher": "Federal Reserve",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 17,
+      "title": "Global Real Estate Outperformed Broader Markets in November, Led by North America",
+      "publisher": "Nareit",
+      "date": "2026-12-08",
+      "url": "https://www.reit.com/news/blog/market-commentary/global-real-estate-outperformed-broader-markets-november-led-north"
+    },
+    {
+      "n": 18,
+      "title": "FactSet Earnings Insight, 18 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-18",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf"
+    }
+  ]
+}

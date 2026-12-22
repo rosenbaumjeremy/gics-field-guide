@@ -1,0 +1,453 @@
+{
+  "code": "60201010",
+  "added": "2026-12-22",
+  "asOf": "2026-12-18",
+  "summary": "This group is mainly Japanese and Hong Kong property conglomerates, and Tokyo sets the tone. Central Tokyo office vacancy was 1.85% in September and asking rents in the second half were up 19.8% on the year [1]. Mitsubishi Estate and Sumitomo Realty both raised full-year profit guidance in November [2][3], while Mitsui Fudosan kept its forecast after a 19.5% fall in first-half operating income [4]. The Bank of Japan's rise to 1.5% on 18 December is the main counterweight [5]. Hong Kong is recovering unevenly [6]. We think rents can outrun interest costs for now, but profits lean heavily on selling property.",
+  "metrics": [
+    {
+      "label": "Share of global ex-US listed real estate",
+      "value": "18.5%",
+      "context": "Diversified Real Estate Activities weight in Vanguard's VNQI fund, second-largest sub-industry; 30 Sep 2026",
+      "source": 7
+    },
+    {
+      "label": "Mitsubishi Estate operating profit guidance, year to March 2027",
+      "value": "¥380 billion",
+      "context": "Raised in November; first-half operating profit up 73.9% on property sales",
+      "source": 2
+    },
+    {
+      "label": "Mitsui Fudosan operating income guidance, year to March 2027",
+      "value": "¥410 billion",
+      "context": "Up 3.1%, unchanged; first half down 19.5% to ¥176.1 billion",
+      "source": 4
+    },
+    {
+      "label": "Central Tokyo office vacancy",
+      "value": "1.85%",
+      "context": "Five central wards, September 2026; about 5% is seen as balanced",
+      "source": 1
+    },
+    {
+      "label": "Bank of Japan policy rate",
+      "value": "1.5%",
+      "context": "Raised from 1.25% on 18 Dec 2026 by 7 votes to 2",
+      "source": 5
+    },
+    {
+      "label": "Price to book, Japanese real estate sector",
+      "value": "1.40x",
+      "context": "P/E 14.06x, dividend yield 2.33%, ROE 9.96%; whole TOPIX sector, 30 Oct 2026",
+      "source": 8
+    },
+    {
+      "label": "Sun Hung Kai Properties underlying profit, year to June 2026",
+      "value": "HK$22.9 billion",
+      "context": "Up 4.6%; gearing 10.7%",
+      "source": 9
+    },
+    {
+      "label": "Mitsui Fudosan debt to EBITDA",
+      "value": "9.9x",
+      "context": "Interest coverage 4.5x; 6 Nov 2026",
+      "source": 10
+    }
+  ],
+  "watch": [
+    "The Bank of Japan decides again on 22 January 2027 and says it will keep raising rates, which would lift funding costs and property yields together [5].",
+    "Mitsui Fudosan needs a stronger second half to reach ¥410 billion of operating income after earning ¥176.1 billion in the first [4].",
+    "Tokyo office rent growth of 19.8% is the fastest in 35 years, so any rise from 1.85% vacancy would matter for sentiment before it matters for earnings [1].",
+    "Hong Kong home prices slipped 0.59% in October after two monthly gains [6]; a longer fall would test Sun Hung Kai's next sales, beyond the HK$22.8B already signed and not yet booked [9].",
+    "St. Joe had 1,048 homesites under contract outside two large projects, down from 1,345 a year earlier, a guide to future US homesite sales [11]."
+  ],
+  "bellwethers": [
+    "Mitsui Fudosan",
+    "Mitsubishi Estate",
+    "Sumitomo Realty & Development",
+    "Sun Hung Kai Properties",
+    "Daiwa House Industry",
+    "City Developments",
+    "Lendlease",
+    "The St. Joe Company"
+  ],
+  "basics": {
+    "intro": "These companies do several property jobs at once. They own offices and malls for rent, build homes to sell, run hotels and manage buildings for others. Most are large groups in Japan, Hong Kong and Singapore that rebuild whole city districts. Unlike REITs, they pay normal corporate tax and can keep their profits. GICS uses this group when no single activity dominates. Landlords without much development sit in Real Estate Operating Companies, builders of property for sale in Real Estate Development, and brokers in Real Estate Services.",
+    "products": [
+      {
+        "name": "Office and retail leasing",
+        "what": "Renting space in offices, shopping malls and logistics buildings the group owns. It is the stable core that supports borrowing for everything else.",
+        "examples": "Mitsubishi Estate in Marunouchi; Mitsui Fudosan's LaLaport malls"
+      },
+      {
+        "name": "Homes for sale",
+        "what": "Building apartments and houses and selling them, usually before completion. Profit arrives when units are handed over, so it is uneven.",
+        "examples": "Sun Hung Kai's Hong Kong estates; Sumitomo Realty condominiums"
+      },
+      {
+        "name": "Property sales to investors",
+        "what": "Developing or improving a building, filling it with tenants and selling it to a REIT or fund. It turns hidden gains into reported profit.",
+        "examples": "Mitsui Fudosan's sales to investors; Mitsubishi Estate's overseas disposals"
+      },
+      {
+        "name": "Management and brokerage",
+        "what": "Running buildings, parking and home sales offices for fees. It uses little capital and grows with the number of properties managed.",
+        "examples": "Mitsui Fudosan's management segment"
+      },
+      {
+        "name": "Hotels, resorts and venues",
+        "what": "Owning or running hotels, clubs and event venues. Income follows tourism and can change within weeks.",
+        "examples": "Tokyo Dome; St. Joe's hotels and clubs in Florida"
+      },
+      {
+        "name": "Fund and asset management",
+        "what": "Managing property for outside investors, often through REITs the group sponsors. It earns fees and provides a buyer for finished buildings.",
+        "examples": "REITs sponsored by the large Japanese groups"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Real estate conglomerate",
+        "meaning": "A group combining leasing, development, sales and services. Stable rent can fund risky building, but outsiders find the mix harder to value."
+      },
+      {
+        "term": "Recycling",
+        "meaning": "Selling finished buildings and putting the money into new ones. It lifts returns on capital without new borrowing."
+      },
+      {
+        "term": "Unrealized gains",
+        "meaning": "The gap between a property's market value and its book cost. In Japan rental property is usually carried at cost, so old city buildings can hide very large gains."
+      },
+      {
+        "term": "NAV discount",
+        "meaning": "How far the share price sits below estimated net asset value. It often reflects doubt that management will ever release the value."
+      },
+      {
+        "term": "Rent reversion",
+        "meaning": "The change in rent when a lease is renewed or relet. Positive reversion means the old rent was below the market."
+      },
+      {
+        "term": "Business income",
+        "meaning": "A Japanese company measure that adds items such as affiliates' profit and gains on certain disposals to operating income, giving a fuller view of recurring activity."
+      },
+      {
+        "term": "Tsubo",
+        "meaning": "A Japanese unit of floor area, about 3.3 square meters. Tokyo office rents are quoted in yen per tsubo per month."
+      },
+      {
+        "term": "Pre-sale",
+        "meaning": "Selling homes before they are finished. It reduces funding needs and shows demand early, but ties the price to today's market."
+      },
+      {
+        "term": "Contracted sales",
+        "meaning": "Value of homes buyers have signed for in a period. Revenue is booked later, at handover, so this leads reported results."
+      },
+      {
+        "term": "Land bank",
+        "meaning": "Land a developer already controls for future projects. A large one gives visibility, and risk if prices fall."
+      },
+      {
+        "term": "Net gearing",
+        "meaning": "Net debt divided by shareholders' equity. It is the usual leverage test in Hong Kong and Singapore."
+      },
+      {
+        "term": "Cross-shareholdings",
+        "meaning": "Stakes Japanese companies hold in each other. Selling them raises cash and answers investors' complaints about idle capital."
+      },
+      {
+        "term": "Underlying profit",
+        "meaning": "Profit without changes in the appraised value of investment property. Hong Kong companies report it because revaluations swing the headline number."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Office rents and vacancy",
+        "how": "When space is scarce, renewals reset rents upward. Because leases expire in stages, a rise in market rents feeds into profit over several years."
+      },
+      {
+        "name": "Timing of property sales",
+        "how": "One large disposal or project handover can move a half-year's profit sharply, so results jump around even when the business is steady."
+      },
+      {
+        "name": "Interest rates",
+        "how": "These groups borrow heavily. Higher rates raise interest costs, cool home buyers and lift the yields that investors demand on buildings."
+      },
+      {
+        "name": "Home prices and affordability",
+        "how": "Rising prices widen margins on land bought earlier. Falling ones can wipe out profit on recent purchases."
+      },
+      {
+        "name": "Construction costs",
+        "how": "Labor and materials set what a new project earns. Rising costs delay supply, which hurts new projects and helps owners of existing buildings."
+      },
+      {
+        "name": "Shareholder returns and governance",
+        "how": "Buybacks, higher payouts and sales of idle assets can close the gap between share price and asset value, even with flat profits."
+      },
+      {
+        "name": "Tourism",
+        "how": "Visitor numbers and room rates drive hotel, mall and resort income, and currency moves influence both."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Rent, property sales and fees. At Mitsui Fudosan, in the year to March 2026, leasing brought ¥937B of revenue, property sales ¥729B, management ¥511B and facility operations such as hotels ¥244B [12]. By profit, sales came first at ¥193B, ahead of leasing at ¥177B [12]. St. Joe's Q3 revenue was 49% real estate and 42% hospitality by our arithmetic [11].",
+      "They change by business line: companies rent offices, retailers rent mall space, households buy homes, and funds and REITs buy finished buildings. Customers are spread widely, so no single tenant matters much. At Mitsui Fudosan, homes for Japanese buyers brought ¥439B of revenue and investor and overseas sales ¥290B [12]. Tourists fill the hotels.",
+      "Land, construction, building operations, staff and interest. For homes and buildings sold, cost of sales is mostly land and construction; Mitsui Fudosan's gross margin is 24.9% [10]. Leasing costs are depreciation, property tax, energy and maintenance. Interest is growing in importance in Japan as policy rates rise, now 1.5% [5].",
+      "Location and scarcity. With central Tokyo vacancy at 1.85% [1], landlords can raise rents on renewal, and Mitsubishi Estate reports positive reversions in Marunouchi [2]. Pricing power over homes is weaker, since buyers compare with existing homes and mortgage costs. In fee businesses, contracts are competitive and margins depend on scale.",
+      "Mainly land and buildings, both held for rent and held as stock for sale. Mitsui Fudosan has ¥10.7T of total assets, including ¥4.7T of net fixed assets, ¥1.5T of completed property for sale and ¥650B under construction [4]. Against that stands heavy long-term borrowing, including ¥2.5T of long-term debt and ¥957B of bonds [4].",
+      "Capital-intensive. Assets at Mitsui Fudosan are nearly four times guided annual revenue [4], and its trailing free cash flow was negative by ¥195B [10]. Management and brokerage are asset-light: at Mitsui Fudosan, the management segment earned ¥81B of business income on ¥511B of revenue [12]. Groups are adding such fees to raise returns."
+    ],
+    "overview": [
+      "We did not find a sourced market size for the whole sub-industry. As a guide, it is 18.5% of Vanguard's global ex-US real estate fund [7]. Japan's listed real estate sector was worth about ¥22.3T at the end of October [8], and the three largest groups guide to about ¥5.9T of combined revenue this fiscal year [4][2][3]. Growth is single-digit.",
+      "By activity: leasing, homes for sale, sales to investors, management fees and hotels. By style: Japanese groups with big office estates, Hong Kong developers with malls and flats, Singapore groups with hotels and homes, and a few others such as Lendlease in Australia. The only sizable US name in the listing we used is St. Joe in Florida [13].",
+      "They cover most of the chain themselves. Suppliers are landowners, governments that auction land, construction companies and lenders. Customers are tenants, home buyers, hotel guests and property funds. Owning the chain lets a group capture the development margin, the rent and the management fee on one building, then sell it and start again.",
+      "Japan's groups began as landlords and home builders, then added funds, logistics, hotels and overseas projects. The current shift is toward returns: Mitsubishi Estate aims for a 10% return on equity from 8.5% in the last fiscal year [2], and Mitsui Fudosan's issued share count fell by about 63 million shares in six months [4]. Hong Kong groups are recovering from a long price fall [6].",
+      "Asia dominates. A 2024 sub-industry listing includes Mitsui Fudosan, Mitsubishi Estate, Sumitomo Realty, Daiwa House, Tokyu Fudosan and Nomura in Japan; Sun Hung Kai, Kerry, New World and Wharf in Hong Kong; and City Developments and UOL in Singapore [13]. Sun Hung Kai earns most of its rent in Hong Kong, HK$17.7B against HK$6.5B on the Mainland [9]."
+    ],
+    "competition": [
+      "The same 2024 listing shows 27 companies worldwide in one diversified fund [13], and there are more small ones. In practice, competition is by city: about half a dozen large groups in central Tokyo, a similar number in Hong Kong and two or three in Singapore. Unlisted owners and railway companies also compete in Japan.",
+      "In Japan, Mitsubishi Estate and Mitsui Fudosan are about level, at 24.2% and 24.0% of the TOPIX real estate index, followed by Sumitomo Realty at 12.2% [8]. In the global ex-US fund the largest names are Mitsubishi Estate at 2.8%, Mitsui Fudosan at 2.6% and Sun Hung Kai at 2.1% [7]. These are stock-market weights, not shares of property.",
+      "Concentrated on the stock market and at district level, fragmented nationally. The top three make up 60% of Japan's listed sector [8]. Each has home ground, as Mitsubishi Estate does in Marunouchi. Housing is more open, with many smaller builders. The GICS group itself is a loose collection of national champions rather than one industry.",
+      "High in prime districts. Assembling land in central Tokyo or Hong Kong can take decades, and redevelopment needs government cooperation and deep funding. Low-cost legacy land is an advantage new entrants cannot copy. Barriers are lower in suburban housing, hotels and management, where capital and staff are enough.",
+      "Meaningful. Large estates let one owner manage tenants, streets and events together, and spread management systems over many buildings. Size also lowers borrowing costs and allows several big projects at once. But developing more homes does not cut land cost, and conglomerates risk carrying weaker units. ROIC of 2.96% at Mitsui Fudosan shows scale alone does not produce high returns [10].",
+      "Prime offices and landmark districts are differentiated; ordinary flats and offices are not. Tenants now pay for well-connected buildings that help recruit staff, one reason Tokyo rents jumped [1]. In housing, brand and after-sales service allow a modest premium. Management services are close to a commodity except at the high end.",
+      "Landlords hold the advantage in Tokyo offices while vacancy stays far below the 5% usually seen as balanced [1]. Home buyers have more say, especially where mortgage costs are rising. Among suppliers, construction companies have gained power: sharply higher building costs are delaying new Tokyo supply [1]. Governments that release land matter most in Hong Kong."
+    ],
+    "drivers": [
+      "Rents, project completions and disposals. Mitsubishi Estate's first-half revenue rose 18.5%, with capital gains of ¥75B, up ¥58B [2]. Mitsui Fudosan's fell 10.2% [4]. The contrast is mostly timing. Over several years, growth comes from new districts opening, rent increases and more fees from managed assets.",
+      "Mix and timing. Leasing-heavy Sumitomo Realty made a 34% operating margin in the first half, against 21% at Mitsubishi Estate and 14% at Mitsui Fudosan, by our arithmetic [3][2][4]. Selling low-cost land lifts margins; construction inflation lowers them. Hotels carry high fixed costs, so occupancy moves profit quickly.",
+      "Construction, land, interest, energy and labor. Building costs are rising sharply enough to delay new offices in Tokyo [1]. Land bought at today's prices is a risk for tomorrow's margins. Sun Hung Kai shows the benefit when interest falls: net finance costs dropped 33% to HK$2.9B in the last fiscal year [9].",
+      "High, since these are large borrowers. Mitsui Fudosan's debt is 9.9 times EBITDA with interest covered 4.5 times [10]. Rates also move home demand and the yields on buildings sold to investors. Japan is raising rates, to 1.5% [5]; the US is too [14]. Long fixed-rate debt delays the effect, though we did not source each company's fixed share.",
+      "Mild inflation helps: more Tokyo leases now include inflation-linked increases [1], and land is a real asset. Japan's consumer prices rose 2.5% in November [5]. GDP and jobs drive office demand, and Japan's labor shortage is pushing firms toward better offices [1]. Commodity prices matter mainly through building materials and energy.",
+      "Cyclical, with a stable base. Leasing and management are steady, while homes, hotels and disposals swing. Japan's redevelopment program gives a slow growth trend, and tourism has helped, but we would not call the group secular growth. Long-run returns confirm it: VNQI returned 1.4% a year over ten years [7], though that covers all listed property outside the US."
+    ],
+    "financials": [
+      "Lumpy, averaging single digits. For the year to March 2027 Mitsui Fudosan forecasts revenue up 3.3% and net income up 2.3% [4]. Sun Hung Kai's underlying profit rose 4.6% [9]. In a single half, operating profit moved from -19.5% at Mitsui Fudosan [4] to +73.9% at Mitsubishi Estate [2]. We would judge growth over three years, not six months.",
+      "Guidance implies operating margins of about 15% at Mitsui Fudosan, 19% at Mitsubishi Estate and 31% at Sumitomo Realty this fiscal year, by our arithmetic [4][2][3]. Mitsui Fudosan's gross margin is 24.9% [10]. For 12 US diversified real estate companies, Damodaran shows a 51.2% gross and 21.5% operating margin [15], but that is a small, different set.",
+      "Below what investors want, and improving. The Japanese sector earns a 9.96% ROE [8]. Mitsubishi Estate reported 8.5% last year, guides to above 9% and targets 10% [2]. Trailing ROIC is 2.96% at Mitsui Fudosan [10]. Damodaran shows 5.27% after tax for US general and diversified real estate companies [16]. Assets held at old cost flatter these ratios.",
+      "High in Japan, low at the strongest Hong Kong name. Debt to equity is 1.46 at Mitsui Fudosan [10] and 1.28 at Mitsubishi Estate [17]. Sun Hung Kai's gearing is 10.7%, with interest covered 8.5 times and HK$67.6B of net debt [9]. St. Joe has $361.7M of debt, 85% of it fixed or swapped [11].",
+      "Weak or negative while groups are building. Mitsui Fudosan's trailing free cash flow was -¥195B, a yield of -4.5% on its market value [10]. Cash comes back through disposals, so the pace of recycling decides what is left for shareholders. Investors should read free cash flow together with net new investment, since development spending is partly inventory.",
+      "Large and continuous, partly recorded as inventory instead of capital spending. Mitsui Fudosan holds ¥2.8T of property for sale, in progress and for development, by our addition [4]. Smaller groups spend in proportion: St. Joe put $67.5M into capital projects in nine months [11]. Projects take years, so spending cannot be cut quickly.",
+      "Mitsubishi Estate traded at 18.8 times forward earnings and 1.73 times book on 4 December [17]; Mitsui Fudosan at 14.5 times and 1.26 times on 6 November [10]. The TOPIX sector stood at 14.1 times and 1.40 times [8]. Global ex-US property as a whole was at 10.0 times and 0.8 times book [7]."
+    ],
+    "risks": [
+      "Rules differ by country: land auctions and housing policy in Hong Kong, foreign-buyer taxes in Singapore, building codes and listed-company governance in Japan. Governance pressure in Japan is a help to shareholders so far, pushing return targets such as Mitsubishi Estate's 10% ROE [2]. We did not find a sourced pending law that would change the industry's economics.",
+      "AI could cut the office jobs that fill these towers, yet current evidence points the other way: labor shortages are pushing Japanese firms into better, central space and some are reversing remote work [1]. Technology mostly helps, through building management and online sales. Older, less efficient buildings are the ones at risk.",
+      "Important. Japan's population is shrinking and aging, which limits housing demand outside big cities and concentrates value in Tokyo. The same shortage of workers raises office demand in good locations [1] and construction costs. Groups respond with senior housing, overseas projects and redevelopment. We regard this as slow but real pressure on suburban assets.",
+      "Shoppers want experiences, which favors large malls and mixed districts over plain retail. Travelers support hotels: Mitsui Fudosan's facility operations profit rose to ¥46B from ¥39B last fiscal year [12]. In Hong Kong, more people rent, with rents at a record while prices remain about 20% below their 2021 peak [6].",
+      "Specialists and global funds. REITs and private equity bid for finished buildings, which lifts disposal gains but also raises entry prices. Logistics and data-center developers compete for land. Shareholders themselves are a new force, pressing for asset sales. We see break-up or partial spin-offs as possible, although none is in our sources.",
+      "China is the main exposure for Hong Kong groups: Sun Hung Kai booked HK$10.1B of Mainland development revenue and HK$6.5B of rent [9]. Overseas projects bring currency and market risk; Mitsui Fudosan's leasing impairments rose to ¥19B, mostly abroad, including Kuala Lumpur [12]. Imported materials and energy also raise building costs.",
+      "For tenants, the substitutes are cheaper districts, flexible offices and remote work. For home buyers, renting or buying an existing home. For investors, REITs offer simpler exposure and higher payouts. The last matters most to the shares, because a conglomerate has to show that combining activities is worth more than owning the parts."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Tokyo leases signed at old rents will reset upward for years if asking rents hold after rising 19.8% [1].",
+        "Selling mature buildings can release gains and pay for buybacks, as Mitsubishi Estate's capital gains show [2].",
+        "Sumitomo Realty targets ¥400B of ordinary profit within five years and a dividend of ¥100 a share, from ¥55 this year [3].",
+        "A lasting Hong Kong housing recovery would help Sun Hung Kai, which has HK$22.8B of local contracted sales still to book [9]."
+      ],
+      "threats": [
+        "Further Bank of Japan increases would raise interest costs and could push property yields up, shrinking disposal gains [5].",
+        "Construction inflation could make new projects unprofitable even with higher rents [1].",
+        "Overseas portfolios may bring more write-downs, following ¥19B of leasing impairments at Mitsui Fudosan [12].",
+        "Hong Kong prices could fall again if mortgage costs rise; they already slipped in October [6]."
+      ],
+      "assessment": "We expect the Japanese leaders to grow profits at mid single-digit rates over the next three to five years, with office rents doing more of the work and property sales somewhat less. Rent resets are the most reliable source because supply is delayed and vacancy is 1.85% [1]. The main risk is the speed of rate rises: at 9.9 times debt to EBITDA [10], Mitsui Fudosan has limited room if financing costs climb faster than rents. Better governance and buybacks give a second source of return that did not exist a decade ago. Hong Kong is a recovery with weaker foundations, though Sun Hung Kai's low gearing [9] lets it wait. Results will stay uneven, and quality of profit will matter more than growth."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Japan is raising rates into a rental boom, and that is the central tension. The Bank of Japan lifted its policy rate to 1.5% on 18 December by seven votes to two, the highest in 31 years, and said it will keep going if the economy allows [5]. Consumer prices rose 2.5% in November, or 2.6% without fresh food [5]. Inflation helps landlords raise rents, and rates raise the cost of owning property.",
+        "The rest of the world is not helping. The Federal Reserve raised its range to 4% to 4.25% on 9 December [14]. Because the Hong Kong dollar is tied to the US dollar, Hong Kong's borrowing costs tend to follow. Home prices there fell 0.59% in October, though they are still up 6.48% this year [6].",
+        "For US readers the yen adds another layer, since it affects translated returns and the appeal of Japanese property to foreign buyers. We did not source a year-end exchange rate. Our reading is that Japan is in the middle of its property cycle, with rents accelerating late, while Hong Kong is early in a recovery. Florida's St. Joe depends more on US housing and leisure demand, and its Q3 revenue slipped to $156.2M from $161.1M [11]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Office demand in Tokyo is the strongest in a generation. Asking rents in existing buildings rose 19.8% in the second half from a year earlier, the biggest rise in 35 years, and rent on new buildings is at its highest since 1992 [1]. Companies are competing for staff, and some are reversing remote work [1]. New supply is late because of building costs, and Osaka expects little new space until about 2030 [1].",
+        "Housing is steadier in Japan and mixed elsewhere. Sun Hung Kai signed HK$38.1B of Hong Kong sales in the year to June [9]. Hong Kong rents have risen for 12 months in a row to a record [6], which supports investors who buy to let. Prices are still about 20% below the 2021 peak [6].",
+        "Longer term, demographics are a brake. Japan's shrinking population concentrates demand in a few cities, so growth depends on taking share with better buildings and on overseas projects. Hotels and resorts give extra growth: St. Joe's Q3 hospitality revenue rose to a record $66.0M from $60.6M [11]. We did not find a sourced long-run forecast for the sub-industry's total market."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "In Porter's terms, the threat of entry in prime districts is very low. Land in central Tokyo and Hong Kong is held for generations, and redevelopment needs scale and patience. Rivalry is moderate between a few large groups, each with its own area. The top three hold 60% of Japan's listed sector by value [8].",
+        "Buyer power is low in Tokyo offices at 1.85% vacancy [1], higher in housing. Supplier power is rising because construction firms are short of labor and can charge more. Substitutes, such as remote work and secondary locations, have lost ground for now. For investors, simpler REITs remain the main alternative.",
+        "The moat is old land at low cost. It gives Mitsubishi Estate and Sumitomo Realty rent streams that no newcomer could build today, and hidden gains to draw on. The weakness is how the moat is used. Returns on capital are low, at 2.96% for Mitsui Fudosan [10], since groups have tended to reinvest in average projects. That is why investors now focus on asset sales and buybacks. We think Sumitomo Realty has the most focused leasing model, with leasing guided to ¥234B of operating income against a ¥330B group target [3]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Corporate governance is the most useful political change. Japanese companies are under pressure to explain low returns, and property groups have responded with targets: 10% ROE at Mitsubishi Estate [2] and annual dividend increases of at least ¥8 a share at Sumitomo Realty [3]. Sumitomo also booked an ¥18.7B increase in gains from selling investment securities [3], a sign that old shareholdings are being unwound.",
+        "Government shapes supply. Hong Kong controls land release, and district redevelopment in Tokyo depends on planning approval. Monetary policy is the policy risk with the most immediate effect, since the Bank of Japan has signaled more increases [5]. Socially, a shortage of workers raises both office demand and building costs [1].",
+        "On technology, AI and remote work are the long-run questions for offices, but current demand favors modern, central buildings. Environmental rules push in the same direction, toward newer and more efficient space. Emerging risks sit abroad: Mitsui Fudosan's leasing impairments rose to ¥19.1B from ¥5.2B in the last fiscal year, mostly overseas [12]. We see that as a warning that skill in Tokyo does not automatically travel."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "The mix explains the margins. Sumitomo Realty made ¥181B of operating income on ¥528B of first-half revenue, about 34% [3]. Mitsubishi Estate made ¥187B on ¥881B, about 21% [2], and Mitsui Fudosan ¥176B on ¥1,215B, about 14% [4]. The percentages are ours. Mitsui Fudosan has larger low-margin lines, including management and construction work [12].",
+        "Capital intensity is high and free cash flow scarce. Mitsui Fudosan's was negative by ¥195B over the past year [10]. Its property sales segment held ¥3.6T of assets and earned ¥193B of business income last year, about 5.4%, against 3.4% for ¥5.2T of leasing assets [12]. Those are our own ratios. Leasing looks poor on this measure, but it also earns appreciation that is not booked until sale.",
+        "Operating leverage is moderate: rents rise on largely fixed costs, so increases flow through well. Financial leverage is the larger amplifier, with debt to equity of 1.46 at Mitsui Fudosan [10] and 1.28 at Mitsubishi Estate [17]. Returns on equity near 8% to 10% rely on it [8][2]. Sun Hung Kai runs far safer at 10.7% gearing [9]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "November was a good reporting season for two of the three leaders. Mitsubishi Estate raised its full-year forecasts to ¥380B of operating profit and ¥245B of net profit, after first-half net profit rose 122% [2]. Sumitomo Realty lifted operating income guidance by ¥10B to ¥330B and net income by ¥7B to ¥230B [3].",
+        "Mitsui Fudosan disappointed on the surface. First-half operating income fell 19.5% to ¥176B, but it kept its ¥410B forecast, which implies about ¥234B in the second half by our arithmetic [4]. Its shares fell 7.2% on the day [10]. We think timing of sales explains most of it, so the target looks reachable, but the reaction shows how little patience there is for misses.",
+        "Consensus figures for the sub-industry were not publicly available, and we did not find revision data. The forward multiples tell part of the story: Mitsubishi Estate trades at 18.8 times forward earnings but 13.5 times trailing [17], so the market expects this year's unusual gains to fade. We would put more weight on leasing income than on headline growth. In Hong Kong, HK$22.8B of sales already signed supports Sun Hung Kai's coming year [9]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Japanese property trades at a clear premium to property elsewhere. Japan's real estate sector was at 14.1 times earnings, 1.40 times book and a 2.33% yield at the end of October [8]. Property outside the US as a whole was at 10.0 times and 0.8 times book [7]. The premium reflects Tokyo's rents and the hidden value in buildings carried at old cost.",
+        "Among the leaders, Mitsubishi Estate is dearest at 1.73 times book and 18.8 times forward earnings [17], against 1.26 times and 14.5 times at Mitsui Fudosan [10]. The dates differ by a month, so the gap is approximate. We think Mitsui Fudosan's discount reflects more housing, more overseas exposure and lower returns, and could close if the second half delivers.",
+        "Income is thin: 2.30% at Mitsui Fudosan and 1.26% at Mitsubishi Estate, although buybacks lift total cash return to 4.2% and 3.9% [10][17]. Free cash flow yield is negative at Mitsui Fudosan [10]. With profits guided to grow only 2% to 3% there [4], today's price assumes that rents keep rising and gains are realized. We did not find sourced net asset value estimates or a ten-year multiple history."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "The shares have cooled after a strong run. Japan's real estate index returned 61.6% over three years, but lost 9.9% over the latest six months and 1.5% over three in the exchange's end-October factsheet, leaving the one-year gain at 8.8% [8]. Mitsubishi Estate was up 8.9% over 52 weeks on 4 December, and below its 200-day average [17]. Mitsui Fudosan was up 0.9% on 6 November [10].",
+        "Compared with global peers, Asia has lagged. Developed Asian real estate was down 7.3% for the year to the end of November, and its diversified group down 5.2%, against a 15.5% gain in North America [18]. The Vanguard fund holding much of this group had lost 7.0% in the nine months to September [7].",
+        "Breadth is narrow, because three companies make up 60% of the Japanese index [8]. Institutions hold about half of Mitsui Fudosan and 57% of Mitsubishi Estate [10][17]. The steadiest buyer is the companies: Mitsui Fudosan spent ¥40B on its own shares in six months [4], and St. Joe $64.9M in nine [11]. We found no short-interest or fund-flow data for the group, so we cannot say how much rate fear is already reflected."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Tokyo office rents surge 20%",
+      "publisher": "Financial News (fnnews), citing Nikkei",
+      "date": "2026-11-10",
+      "url": "https://en.fnnews.com/news/202611101549178659"
+    },
+    {
+      "n": 2,
+      "title": "Mitsubishi Estate Q2 FY2026 earnings summary",
+      "publisher": "Quartr",
+      "date": "2026-11-09",
+      "url": "https://quartr.com/events/mitsubishi-estate-co-ltd-8802-q2-2027_FgGqfg9F"
+    },
+    {
+      "n": 3,
+      "title": "Sumitomo Realty & Development Q2 FY2026 earnings summary",
+      "publisher": "Quartr",
+      "date": "2026-11-10",
+      "url": "https://quartr.com/events/sumitomo-realty-development-co-ltd-8830-q2-2027_FYWxte3E"
+    },
+    {
+      "n": 4,
+      "title": "Mitsui Fudosan consolidated results for the six months ended 30 September 2026",
+      "publisher": "Mitsui Fudosan / Yahoo! Finance Japan",
+      "date": "2026-11-06",
+      "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261106/20261029559639.pdf"
+    },
+    {
+      "n": 5,
+      "title": "Bank of Japan lifts rates to 31-year high of 1.5% as inflation picks up",
+      "publisher": "StockAnalysis",
+      "date": "2026-12-18",
+      "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+    },
+    {
+      "n": 6,
+      "title": "Hong Kong private home prices dip 0.59% in October while rents hit fresh record high",
+      "publisher": "Dimsum Daily",
+      "date": "2026-11-26",
+      "url": "https://www.dimsumdaily.hk/hong-kong-private-home-prices-dip-0-59-in-october-while-rents-hit-fresh-record-high/"
+    },
+    {
+      "n": 7,
+      "title": "Vanguard Global ex-U.S. Real Estate ETF (VNQI) fact sheet, 30 September 2026",
+      "publisher": "Vanguard",
+      "date": "2026-09-30",
+      "url": "https://fund-docs.vanguard.com/FA3358_MX.pdf"
+    },
+    {
+      "n": 8,
+      "title": "TOPIX sector index factsheet: Real Estate, 30 October 2026",
+      "publisher": "Japan Exchange Group",
+      "date": "2026-10-30",
+      "url": "https://www.jpx.co.jp/english/markets/indices/factsheets/files/e_003_1_32_fac2_33sector_Real%20Estate.pdf"
+    },
+    {
+      "n": 9,
+      "title": "Sun Hung Kai Properties results for the year ended 30 June 2026, earnings summary",
+      "publisher": "Quartr",
+      "date": "2026-09",
+      "url": "https://quartr.com/events/sun-hung-kai-properties-limited-16-h2-2026_FY23SoPy"
+    },
+    {
+      "n": 10,
+      "title": "Mitsui Fudosan (TYO:8801) statistics and valuation, 6 November 2026",
+      "publisher": "StockAnalysis",
+      "date": "2026-11-06",
+      "url": "https://stockanalysis.com/quote/tyo/8801/statistics/"
+    },
+    {
+      "n": 11,
+      "title": "The St. Joe Company Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "The St. Joe Company / SEC",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000745308/000110465926119626/joe-ex99d1.htm"
+    },
+    {
+      "n": 12,
+      "title": "Mitsui Fudosan segment data, fiscal year to March 2026",
+      "publisher": "Envalith",
+      "date": "2026",
+      "url": "https://envalith.com/en/companies/8801/segments"
+    },
+    {
+      "n": 13,
+      "title": "Wilmington Real Asset Fund, portfolio of investments by sub-industry, 31 July 2024",
+      "publisher": "Wilmington Trust",
+      "date": "2024-07-31",
+      "url": "https://www.wilmingtontrust.com/content/dam/wtb-web/wtb-migration/landing-pages/wilmingtonfunds/assets/holdings/wilmington_real_asset_fundqtr1_07-31-2024.pdf"
+    },
+    {
+      "n": 14,
+      "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+      "publisher": "Federal Reserve",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 15,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 16,
+      "title": "Return on capital by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+    },
+    {
+      "n": 17,
+      "title": "Mitsubishi Estate (TYO:8802) statistics and valuation, 4 December 2026",
+      "publisher": "StockAnalysis",
+      "date": "2026-12-04",
+      "url": "https://stockanalysis.com/quote/tyo/8802/statistics/"
+    },
+    {
+      "n": 18,
+      "title": "Global Real Estate Outperformed Broader Markets in November, Led by North America",
+      "publisher": "Nareit",
+      "date": "2026-12-08",
+      "url": "https://www.reit.com/news/blog/market-commentary/global-real-estate-outperformed-broader-markets-november-led-north"
+    }
+  ]
+}
