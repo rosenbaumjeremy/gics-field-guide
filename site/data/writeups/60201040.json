@@ -1,0 +1,453 @@
+{
+  "code": "60201040",
+  "added": "2026-12-22",
+  "asOf": "2026-12-18",
+  "summary": "Real estate services earnings are rebounding on commercial deals while housing brokerage stays weak. CBRE's Q3 core EPS rose 28.1% to $2.05 [1], JLL's adjusted EPS rose 50% and it raised its 2026 target [2], and US commercial investment volume jumped 98% to $257.8B, or 18% excluding two entity-level deals [9]. Housing is the opposite: November existing-home sales ran at 3.49 million, down 14.7% from a year earlier [8]. With the Fed raising rates to 4% to 4.25% on 9 December [10], deal volumes are the swing factor, and the group's margins are thin [11].",
+  "metrics": [
+    {
+      "label": "CBRE Q3 2026 core EPS",
+      "value": "$2.05",
+      "context": "Up 28.1% from $1.60; revenue $11,517M, up 12.7%; release of 22 Oct 2026",
+      "source": 1
+    },
+    {
+      "label": "JLL Q3 2026 adjusted diluted EPS",
+      "value": "$6.76",
+      "context": "Up 50% in USD; full-year adjusted EPS target raised to imply 37% growth at the midpoint; 28 Oct 2026",
+      "source": 2
+    },
+    {
+      "label": "US commercial real estate investment volume, Q3 2026",
+      "value": "$257.8B",
+      "context": "Up 98% year on year; up 18% excluding two entity-level deals totaling $104B; CBRE report of 5 Nov 2026",
+      "source": 9
+    },
+    {
+      "label": "US existing-home sales, November 2026 (annual rate)",
+      "value": "3.49M",
+      "context": "Down 6.2% on the month and 14.7% on the year; median price $409,400, down 0.1% year on year; NAR, 9 Dec 2026",
+      "source": 8
+    },
+    {
+      "label": "Operating margin, Real Estate (Operations & Services), US",
+      "value": "4.55%",
+      "context": "54 firms; all-market figure 14.39%; Damodaran, January 2026. This is his industry grouping, not GICS itself",
+      "source": 11
+    },
+    {
+      "label": "After-tax ROIC, Real Estate (Operations & Services), US",
+      "value": "7.50%",
+      "context": "All-market figure 10.08%; the source page carries conflicting dates, so treat as approximate",
+      "source": 12
+    },
+    {
+      "label": "CBRE net leverage",
+      "value": "1.36x",
+      "context": "Net debt $5,295M against trailing core EBITDA of $3,902M at 30 Sep 2026; JLL reports 0.5x",
+      "source": 1
+    },
+    {
+      "label": "Compass Q3 2026 pro forma revenue growth",
+      "value": "11.6%",
+      "context": "Revenue $3.90B including Anywhere; total US residential transactions fell 1.8% in Q3",
+      "source": 5
+    }
+  ],
+  "watch": [
+    "Higher borrowing costs: the Fed raised its target range to 4% to 4.25% on 9 December, and CBRE's own filing says its capital markets and loan servicing lines are sensitive to credit cost and availability [10][17].",
+    "Housing volumes are the weak spot: November existing-home sales fell 14.7% on the year and Compass's chief executive said the market had softened in recent weeks, which matters for Compass, Zillow and eXp (AGNT) [8][5].",
+    "Q4 residential guidance is cautious: Compass guided Q4 revenue to $3.15B to $3.35B and AGNT guided Q4 adjusted EBITDA to between negative $7M and zero [5][7].",
+    "Commercial deal flow must prove it is broad: the 98% jump in Q3 investment volume was 18% without two entity-level deals [9].",
+    "Commission litigation is not fully over: NAR announced a $52.25M settlement of the Tuccori homebuyer class action in April 2026, and it takes effect only if the court approves it [18]."
+  ],
+  "bellwethers": [
+    "CBRE Group",
+    "Jones Lang LaSalle (JLL)",
+    "Cushman & Wakefield",
+    "Colliers",
+    "Zillow Group",
+    "Compass (with Anywhere)",
+    "AGNT (formerly eXp World Holdings)"
+  ],
+  "basics": {
+    "intro": "These companies earn fees for helping other people buy, sell, lease, manage, finance and value property. They do not mainly own it. Customers are landlords, investors, corporate tenants and home buyers and sellers. Revenue comes from commissions on deals, which swing with the market, and from contracts to run buildings, manage projects and service loans, which are steadier. GICS also places home-brokerage firms and property websites here. Companies that own and rent property are in REITs, and those that build property to sell are in Real Estate Development.",
+    "products": [
+      {
+        "name": "Leasing brokerage",
+        "what": "Finding tenants for landlords, or space for companies, and taking a commission on the lease. Fees rise and fall with office, industrial and retail demand.",
+        "examples": "CBRE, JLL, Cushman & Wakefield and Colliers leasing teams"
+      },
+      {
+        "name": "Capital markets and property sales",
+        "what": "Selling buildings for owners and arranging mortgages for buyers, for a percentage of the price. It is the most cyclical line because it depends on deal volume and debt costs.",
+        "examples": "CBRE and JLL capital markets, Colliers capital markets"
+      },
+      {
+        "name": "Facilities and property management",
+        "what": "Running buildings and corporate sites day to day under multi-year contracts, often passing costs through to the client. It is steadier but lower margin.",
+        "examples": "CBRE Building Operations & Experience, JLL Workplace Management"
+      },
+      {
+        "name": "Project management",
+        "what": "Managing construction and fit-out for owners and occupiers, for a fee. Demand follows capital spending, including data center builds.",
+        "examples": "CBRE and JLL project management, Turner & Townsend"
+      },
+      {
+        "name": "Residential brokerage",
+        "what": "Agents who help people buy and sell homes, with the brokerage keeping a share of the commission. Volume depends on housing turnover and mortgage rates.",
+        "examples": "Compass, Anywhere, AGNT (formerly eXp)"
+      },
+      {
+        "name": "Online listings and advertising",
+        "what": "Websites and apps where home hunters search, and where agents and landlords pay for leads and exposure.",
+        "examples": "Zillow's Residential and Rentals businesses"
+      },
+      {
+        "name": "Investment management",
+        "what": "Running property funds for institutions and charging fees on assets, plus performance fees on gains. Recurring fees are steady and performance fees are not.",
+        "examples": "JLL's LaSalle, Colliers Investment Management"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Transactional revenue",
+        "meaning": "Fees earned only when a deal closes, such as sales and leasing commissions. It is highly cyclical and makes earnings swing."
+      },
+      {
+        "term": "Resilient revenue",
+        "meaning": "CBRE's name for steadier income from facilities and project management, property management, loan servicing and recurring fund fees. It moves less with deal volume."
+      },
+      {
+        "term": "Capital markets",
+        "meaning": "The advisory business of arranging property sales and financing. It is the first area to slow when rates rise or lenders pull back."
+      },
+      {
+        "term": "Pass-through costs",
+        "meaning": "Costs a manager pays on a client's behalf and bills back, such as on-site staff. They inflate revenue without adding much profit."
+      },
+      {
+        "term": "Gross transaction value (GTV)",
+        "meaning": "The dollar value of homes sold through a brokerage or franchise network. It is the base on which commission revenue is earned."
+      },
+      {
+        "term": "Franchise model",
+        "meaning": "The brand owner licenses its name to local brokers for fees rather than employing agents. It is lighter on costs but more exposed to agent counts."
+      },
+      {
+        "term": "Agent commission split",
+        "meaning": "The share of each commission paid to the agent, with the brokerage keeping the rest. A higher split lowers the brokerage's margin."
+      },
+      {
+        "term": "Existing-home sales",
+        "meaning": "The annual pace of resale home closings, reported monthly by NAR. It is the main demand gauge for residential brokers."
+      },
+      {
+        "term": "Core EPS / adjusted EPS",
+        "meaning": "Earnings per share after adding back items such as amortization and deal costs. CBRE, JLL and Cushman define them differently, so compare with care."
+      },
+      {
+        "term": "Net leverage",
+        "meaning": "Net debt divided by adjusted EBITDA. Low leverage lets a services firm buy competitors and shares back through downturns."
+      },
+      {
+        "term": "Occupier outsourcing",
+        "meaning": "Corporations hiring a firm to run their real estate and facilities worldwide. Contracts last years and bring recurring fees."
+      },
+      {
+        "term": "Cap rate",
+        "meaning": "A property's net income divided by its price. Rising cap rates mean falling values, which depresses sales volume and fees."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Interest rates and credit availability",
+        "how": "Higher rates raise buyers' costs and widen the gap between what buyers pay and sellers want, so deals and commissions fall. Lower or stable rates reverse it."
+      },
+      {
+        "name": "Transaction volumes",
+        "how": "Commission revenue moves with the number of deals and with prices. Volume can drop sharply while prices barely move, and fixed staff costs make profit fall faster than revenue."
+      },
+      {
+        "name": "Mix of resilient and transactional income",
+        "how": "Firms with more outsourcing, project and loan-servicing income hold up better in slumps. More transactional exposure means bigger swings in both directions."
+      },
+      {
+        "name": "Corporate outsourcing and data center demand",
+        "how": "Large companies consolidating real estate with one provider, and new data center construction, create multi-year facilities and project work."
+      },
+      {
+        "name": "Agent and commission economics",
+        "how": "In residential, the share of commission paid to agents, the number of agents and rules on buyer-agent pay set margins. Litigation and rule changes can shift them."
+      },
+      {
+        "name": "Acquisitions and balance sheet",
+        "how": "The industry consolidates through deals. Low leverage lets leaders buy smaller firms, add services and repurchase shares, which lifts per-share earnings."
+      },
+      {
+        "name": "Technology and AI",
+        "how": "Software and AI can cut the cost of search, valuation and reporting, or replace some intermediary work. Firms that own data and client relationships are better placed."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue is split between deal fees and service contracts. CBRE groups sales, leasing, mortgage origination and development fees as transactional, and facilities, project and property management, loan servicing and recurring fund fees as resilient [17]. In Q3 CBRE's Advisory revenue was $2,441M and Building Operations & Experience $6,856M [1]. Residential firms add commissions (Compass, AGNT) and advertising and mortgage fees (Zillow) [5][7][6].",
+      "Customers are property owners, investors and corporate occupiers, plus home buyers and sellers. CBRE says its 2025 clients included nearly 90% of the Fortune 100 and many large institutional investors [17]. In residential, agents are both the workforce and the customer: AGNT had 87,457 agents and brokers and Compass 85,476 agents at Q3 [7][5]. Zillow reports Residential, Mortgages and Rentals revenue [6].",
+      "People are the main cost. CBRE had more than 155,000 employees at the end of 2025, and about 61% of employee costs (excluding Turner & Townsend) are reimbursed by clients, mainly in facilities [17]. In Advisory, cost of revenue excluding pass-through costs was 59.4% of segment revenue in 2025, up from 57.1% because of higher commission payouts [17]. We read that as the broker share of each deal.",
+      "Pricing power is modest and rests on scale, data and relationships. CBRE says clients value its scale, expertise and data and prefer fewer providers [17]. Commission rates are negotiated deal by deal, and in housing they are under legal and competitive pressure [18]. Facilities contracts are bid competitively, which caps margins. Only a few names have clear pricing power.",
+      "The balance sheets are mostly receivables, goodwill from acquisitions and, in places, investments. Debt is moderate for the leaders: CBRE's net debt was $5,295M and net leverage 1.36x, JLL's net debt $858.7M (0.5x) and Compass's 2.7x [1][2][5]. Cushman & Wakefield said it paid down $800M of debt since 2024 [3]. Colliers had about $2.4B of long-term debt [4].",
+      "Mostly asset-light, though not entirely. These firms rent offices and mostly pay people rather than own buildings. CBRE's 2025 free cash flow was nearly $1.7B on revenue above $40B [17]. Exceptions are co-investments and development, and acquisitions require cash. Zillow held $707M of cash and investments, and AGNT $111.4M with no debt [6][7]."
+    ],
+    "overview": [
+      "We did not find a sourced global market size for real estate services. The largest firm is sizeable: CBRE's 2025 revenue was $40,550M, up from $35,767M [17]. JLL's Q3 2026 revenue was $7,281.2M [2] and Cushman & Wakefield had 2025 revenue of $10.3B [3]. US commercial investment volume was $528.3B for the first nine months of 2026, up 59% (24% excluding two entity-level deals) [9].",
+      "The main segments are commercial advisory (leasing, capital markets), outsourced property and facilities services, project management, investment management, and residential brokerage and listings. In Q3 CBRE's Advisory, Building Operations and Project Management revenues were $2,441M, $6,856M and $2,035M [1]. Colliers splits Commercial Real Estate, Engineering and Investment Management [4].",
+      "These firms sit between property owners, lenders and occupiers. They provide the market access and execution, while landlords, investors and lenders supply the deals and capital. Lenders matter: in Q3 alternative lenders made 48% of non-agency loan closings and banks 26% [9]. In housing, listing sites and agents sit between sellers and buyers, with NAR rules shaping the market [18].",
+      "The industry has shifted from deal commissions toward recurring services and from offices toward logistics and data centers. CBRE says its mix is weighted more to resilient sources, such as outsourcing and project management, than before [17]. In Q3, CBRE's critical infrastructure services revenue rose 80% in local currency [1]. Colliers' Engineering segment grew 32.6% [4].",
+      "Activity centers on large US, European and Asia-Pacific markets. CBRE operates in more than 100 countries, and 43.6% of its 2025 revenue was in foreign currencies [17]. In US capital markets, New York, Los Angeles and Washington D.C. were the top markets in Q3 [9]. Residential brokerage is mostly national: the figures from Compass, Zillow and AGNT relate to US housing [5][6][7]."
+    ],
+    "competition": [
+      "There are a handful of global firms and many local specialists. CBRE describes competitors as ranging from a handful of well-established, globally diversified firms smaller than itself to many local and business-line specialists [17]. The listed global group includes JLL, Cushman & Wakefield and Colliers [2][3][4]. We did not find a count of firms.",
+      "CBRE calls itself the world's largest commercial real estate services firm by 2025 revenue [17]. On revenue, JLL's Q3 was $7,281.2M and Cushman's 2025 total was $10.3B [2][3]. In residential, Compass's Q3 brokerage GTV was $138.9B (pro forma up 7.5%) [5] and AGNT's sales volume $59.3B [7]. We did not find sourced market-share percentages.",
+      "Fragmented overall, concentrated at the top in some lines. CBRE says its position varies by geography, property type and service, and that some rivals are larger locally [17]. Consolidation continues: Compass's Anywhere deal roughly doubled its revenue to $3.90B [5].",
+      "Barriers are moderate. A new brokerage needs agents and local reputation but little capital, so entry is easy in housing and in local commercial markets. Global occupier outsourcing is harder to enter, given the scale and track record clients want. CBRE adds that law changes could invite new entrants [17].",
+      "Scale helps with global clients, data, technology spending and acquisitions. CBRE cites its scale, research and balance sheet as advantages, and clients' preference for fewer providers [17]. We think the benefit is largest in outsourcing and capital markets with institutional clients, and smallest in local agent brokerage, where an agent's personal book matters more.",
+      "Mixed. Leasing and sales brokerage is fairly commoditized, with brokers competing on relationships, data and execution [17]. Facilities management is also contract-driven. Differentiation comes from integrated services, data and brand, and in listings from Zillow's traffic, which averaged 215M monthly unique users in Q3, down 3% [6].",
+      "Clients hold the stronger hand in commissions, and agents in housing. Corporate occupiers can bid contracts out [17]. Agents can move between brokerages, so firms compete on splits and tools: AGNT's agent satisfaction score fell to 67 from 75 [7]. Suppliers such as landlords and lenders matter indirectly because they control deal flow."
+    ],
+    "drivers": [
+      "Revenue growth follows deal volume, prices and contract wins. Q3 JLL leasing advisory grew 27% and capital markets 21% in local currency [2], while CBRE's global leasing rose 6% and property sales 28% [1]. In housing, Zillow's Residential revenue fell 4% on higher mortgage rates [6]. Contracted services, such as JLL's workplace management (up 10%), grow steadily [2].",
+      "Margins depend on mix, commission splits and operating leverage. Damodaran's January 2026 data show Real Estate (Operations & Services) with a 32.21% gross margin and a 4.55% operating margin, against 37.76% and 14.39% for the whole market [11]. CBRE says Advisory costs rose to 59.4% of revenue in 2025 on commission payouts [17].",
+      "The key costs are broker and agent compensation, employee salaries and benefits, technology and, in management businesses, pass-through costs. CBRE says commission expense and professional compensation drove higher cost of revenue in 2025 [17]. Zillow, a media-like business, reports advertising and technology costs but we did not source its split [6].",
+      "Sensitivity is high. Rates affect buyers' financing costs and property values. CBRE's filing says its investment management, development, capital markets and loan servicing lines are sensitive to credit costs and availability [17]. The 30-year mortgage rate hit a multiyear high in October according to NAR's chief economist [8], and the Fed raised its range to 4% to 4.25% on 9 December [10].",
+      "Inflation helps nominal prices and fees but hurts through rates. GDP and employment matter because they drive office and industrial demand and housing turnover; the FOMC described activity as expanding strongly and job gains as matching labor force growth [10]. Commodity prices matter mainly through construction costs for project management, which we did not quantify.",
+      "Cyclical in transactions, defensive in outsourcing. CBRE says its mix is shifting to resilient sources and that seasonality is decreasing as transactions fall as a share of revenue [17]. Housing is the most cyclical: existing-home sales were down 14.7% on the year in November [8]. We think the group as a whole sits between cyclical and defensive."
+    ],
+    "financials": [
+      "Growth is strong now after a weak patch. CBRE's Q3 revenue rose 12.7% and core EPS 28.1% [1], JLL's adjusted EPS 50% [2], Cushman's adjusted EPS 28% [3] and Colliers' adjusted EPS about 20% [4]. Compass's pro forma revenue rose 11.6% [5]. Results swing with deal cycles, so we would not read these as a trend rate.",
+      "Margins are thin versus the market. Damodaran's January 2026 table for Real Estate (Operations & Services), 54 US firms, shows gross margin 32.21%, EBITDA to sales 3.96%, operating margin 4.55% and net margin 1.19%, against 37.76%, 16.56%, 14.39% and 9.74% for all firms [11]. Zillow's adjusted EBITDA margin was 25% and Compass's 7.9% in Q3 [6][5].",
+      "Returns on capital are decent but below the market. Damodaran shows after-tax ROIC of 7.50% against 10.08% for the whole market, though the page's dates conflict [12]. It has no ROE column. We did not find ROE or ROIC for individual brokers and expect them to vary widely with the cycle.",
+      "Leverage varies. Damodaran puts the group's debt at 7.69 times EBITDA with interest cover of 2.25, against 6.52 and 6.90 for all firms, and book debt to capital of 42.99% [14]. The large commercial firms are far lower: CBRE 1.36x and JLL 0.5x net of cash [1][2]. Compass is at 2.7x after buying Anywhere [5].",
+      "Free cash flow is good at the leaders but uneven. CBRE's trailing 12-month free cash flow was $1.8B [1]. Cushman & Wakefield's was $200.2M for the 12 months to September 2026 [3]. Zillow had a $158M net loss in Q3 because of a $165M class-action settlement, while adjusted EBITDA was $182M [6]. AGNT's Q3 net loss was $4.3M [7].",
+      "Capex is low. These are labor businesses, and CBRE's free cash flow of nearly $1.7B on $40.6B of revenue in 2025 shows how little is retained for the asset base [17]. Cash goes to acquisitions, technology and share repurchases instead. We did not find capex figures for the other firms.",
+      "Valuation multiples look odd because earnings are depressed. Damodaran's January 2026 data show forward P/E of 93.59 and trailing 107.34 for Real Estate (Operations & Services), against 27.66 and 57.86 for all firms [13]. Payouts and buybacks are large: CBRE repurchased nearly $1.2B year to date and JLL $551.7M in nine months, plus a planned $500M accelerated repurchase [1][2]."
+    ],
+    "risks": [
+      "Regulation is mainly about housing commissions. NAR announced a $52.25M settlement of the Tuccori homebuyer class action in April 2026 that takes effect only if the court approves it, and it reaffirms earlier practice changes [18]. Zillow also booked a $165M settlement of the Zillow Offers securities class action [6]. Commercial firms face less direct regulation.",
+      "AI could cut some intermediary work. CBRE argues that transactions, development and project management are the best protected, and that building operations are labor intensive and hard for AI to replace [17]. It says AI creates both risks and opportunities, and that critical infrastructure work was about 14% of 2025 core EBITDA [17]. Zillow reports falling traffic, with visits down 5% [6].",
+      "Demographics matter chiefly through housing turnover. We did not find sourced data on household formation, but sales at a 3.49M pace show how many owners are staying put at today's rates [8]. For commercial firms, demographics matter less than corporate hiring and office use.",
+      "Changing behavior includes hybrid work, outsourcing and agent mobility. CBRE says occupiers increasingly prefer to consolidate providers [17]. For housing, the sellers' willingness to cut prices matters: NAR said prices are no longer rising nationwide and sellers may need to lower asking prices [8]. Agent satisfaction at AGNT fell to 67 from 75 [7].",
+      "New models and competitors keep appearing. CBRE lists outsourcing companies, in-house teams, flexible space providers, lenders and consultants as competitors [17]. In housing, Compass has become much larger through the Anywhere acquisition [5], and online platforms such as Zillow keep expanding into mortgages and rentals, which grew 32% and 26% in Q3 [6].",
+      "Geopolitics and supply chains matter through rates and sentiment. The FOMC said uncertainty remains high, partly because of geopolitical developments [10]. Physical supply chains matter little except in project management.",
+      "Substitutes are limited. Companies can run real estate in-house, and CBRE names in-house corporate real estate departments as a competitor [17]. Owners and investors can transact directly or through lenders and investment banks [17]. In housing, for-sale-by-owner and low-fee brokers are alternatives, but we did not find sourced market-share data."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Commercial deal flow is recovering: US investment volume rose 59% in the first nine months of 2026 and CBRE's related outlook forecasts a 16% rise for 2026 [9].",
+        "Outsourcing, project work and critical infrastructure services provide steadier growth, with CBRE's critical infrastructure revenue up 80% in Q3 [1].",
+        "Strong balance sheets allow acquisitions and buybacks, as JLL's 0.5x net leverage and CBRE's near $1.2B of repurchases show [1][2].",
+        "Compass's integration of Anywhere gives it scale and cost savings, with 2026 non-GAAP operating costs guided lower [5]."
+      ],
+      "threats": [
+        "Higher policy and mortgage rates could slow both commercial deals and housing turnover again [10][8].",
+        "Housing volume is weak, with November existing-home sales down 14.7% and Compass noting a recent softening [8][5].",
+        "Commission litigation and rules changes can reshape residential economics [18].",
+        "Thin group margins leave little room for error, and AI could pressure some intermediary work [11][17]."
+      ],
+      "assessment": "Over three to five years we expect real estate services to grow faster than the economy, led by outsourced operations, project work and data-center-related services, while deal-based income stays cyclical [1][17]. The commercial leaders carry little debt and are returning cash, which gives them room to buy smaller rivals [1][2]. Housing is the weak link: volumes are at multiyear lows and commission rules are still settling [8][18]. Rates are the pivot, and the Fed's December increase makes a recovery in deal volumes less certain [10]. We think outcomes diverge: large commercial firms look resilient, residential brokers more fragile."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The cycle is split. Commercial real estate deal activity is recovering strongly, while housing has slowed. CBRE reported US commercial investment volume of $257.8B in Q3, up 98% on the year, or 18% excluding two entity-level deals worth $104B; the year-to-date total was $528.3B, up 59% [9]. NAR reported November existing-home sales at a 3.49M annual rate, down 6.2% on the month and 14.7% on the year [8].",
+        "Policy has turned tighter. On 9 December the FOMC raised its target range by a quarter point to 4% to 4.25% by a 12-0 vote, describing activity as expanding strongly, inflation as elevated and uncertainty as high partly because of geopolitics [10]. NAR's chief economist said fewer buyers signed contracts in October as mortgage rates climbed to a multiyear high [8].",
+        "For services firms, rates matter through transaction volume. CBRE's filing says its capital markets, loan servicing, investment management and development businesses are sensitive to credit cost and availability [17]. In Q3, CBRE's report shows mortgage interest rates of 6.0%, up from 5.8%, and a 6.0% cap rate [9]. Currency matters too: 43.6% of CBRE's 2025 revenue was in foreign currencies [17]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "We did not find a sourced market size for the sector. Demand comes from transactions, occupiers' outsourcing and construction. A related CBRE outlook forecasts commercial investment volume to rise 16% in 2026, and cross-border investment reached $22.1B through Q3, up 30% [9]. Multifamily was the largest property type in Q3 at $112.3B, ahead of industrial at $40.4B and data centers at $34.5B [9].",
+        "Structural demand sits in outsourcing and infrastructure. CBRE says occupiers and investors increasingly want to outsource and consolidate real estate services, and its critical infrastructure services revenue rose 80% in Q3 in local currency [17][1]. Project management grew 2.9% and facilities management 13% in local currency [1].",
+        "Housing demand is cyclical and currently weak. Zillow said higher mortgage rates pressured transaction volume, with its Residential revenue down 4% [6]. Compass said total US residential transactions fell 1.8% in Q3 and that the market softened in recent weeks [5]. NAR's median price was $409,400, down 0.1% on the year [8]. Demographics matter mainly through household moves, which we did not quantify."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "The industry is a mix of global leaders and thousands of local firms. CBRE says it is the largest commercial real estate services firm by 2025 revenue and competes with a handful of global rivals, plus many specialists [17]. Competitors include outsourcing firms, in-house teams, flexible space providers, lenders and consultants [17]. We did not find sourced market-share percentages.",
+        "Porter's five forces show moderate profitability. Rivalry is intense in brokerage. Buyer power is high because occupiers consolidate providers and bid contracts, and agents can switch brokerages, as AGNT's lower agent satisfaction score of 67 shows [17][7]. Supplier power is limited. The threat of new entrants is higher in housing, where setting up a brokerage needs little capital, than in global outsourcing. Substitutes include in-house teams [17].",
+        "Moats are scale, data and relationships. Compass's Anywhere deal roughly doubled its revenue to $3.90B and Compass reported 85,476 agents [5]. Colliers has diversified into Engineering, which grew 32.6% in Q3 and now makes up $497.6M of $1.64B in revenue [4]. We think scale protects the large commercial firms more than it protects residential brokers."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation is the key issue for residential brokers. NAR said in April 2026 that it would pay $52.25M, mostly after June 2028, to resolve the Tuccori homebuyer antitrust class action over buyer-agent commissions, and the release applies only if the court approves [18]. It reaffirms practice changes already made and does not require new ones for NAR members [18].",
+        "Zillow booked a $165M, net of expected insurance recoveries, settlement of the Zillow Offers securities class action, which produced a $158M net loss in Q3 [6]. AGNT reports litigation liability fell from $17.0M at year-end 2025 to $3.3M at 30 September 2026 after $18.0M of payments [7]. Commercial firms face less direct rule-making, though lending rules and tax policy affect deals.",
+        "Technology is a two-sided risk. CBRE believes transactions, development and project management are most protected from AI, and says AI opens opportunities in critical infrastructure, which was about 14% of 2025 core EBITDA [17]. Zillow's visits fell 5% and average monthly unique users 3% in Q3 [6]. Geopolitics add risk: the FOMC said uncertainty remains high partly because of geopolitical developments [10]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "The economics are those of a people business with variable pay. Damodaran's January 2026 data for 54 US real estate operations and services firms show a 32.21% gross margin, 3.96% EBITDA margin, 4.55% operating margin and 1.19% net margin, against 37.76%, 16.56%, 14.39% and 9.74% for all firms [11]. His group includes more than the GICS sub-industry, so we use it as a guide only.",
+        "Operating leverage is high in transactions because broker pay is largely variable but support costs are not. CBRE's Advisory cost of revenue was 59.4% of segment revenue in 2025, up from 57.1%, because of higher commission payouts [17]. Damodaran shows after-tax ROIC of 7.50% for the group against 10.08% for all firms, though the page's dates conflict [12].",
+        "Cash generation is strong at the leaders. CBRE had trailing 12-month free cash flow of $1.8B and net leverage of 1.36x [1], and 2025 free cash flow of nearly $1.7B [17]. JLL had net debt of $858.7M, 0.5x [2]. Damodaran's group shows debt at 7.69 times EBITDA and interest cover of 2.25, against 6.52 and 6.90 for all firms [14]. That is a weaker profile, which we think reflects smaller and more indebted names."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Q3 earnings were strong among commercial firms. CBRE's core EPS rose 28.1% to $2.05 [1], JLL's adjusted EPS rose 50% to $6.76 and its target range was raised to imply 37% growth at the midpoint [2], Cushman's adjusted EPS rose 28% to $0.37 against guidance of 18% to 23% growth for 2026, maintained [3], and Colliers' rose to $1.97 from $1.64 [4].",
+        "Drivers differ. CBRE's property sales grew 28% and leasing 6% in local currency, with facilities management up 13% [1]. JLL's leasing advisory rose 27% and capital markets 21% [2]. Cushman's leasing rose 15%, capital markets 18% and services 5% [3]. Colliers' Commercial Real Estate adjusted EBITDA rose about 9.9% and Engineering 39.4%, but Investment Management fell 3.4% [4].",
+        "Residential is weaker. Zillow's revenue rose 7% to $724M, with adjusted EBITDA of $182M [6]. Compass guided Q4 revenue to $3.15B to $3.35B and adjusted EBITDA to $100M to $130M [5]. AGNT guided Q4 adjusted EBITDA to a loss of up to $7M and full-year revenue to $4.85B to $5.05B [7]. FactSet shows the S&P 500's Q4 growth estimate at 29.1%, and Real Estate net margin at 32.9% against a five-year 35.2% [15]. We did not find group consensus for services alone."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Valuation data for the sub-industry are thin. Damodaran's January 2026 data for 54 US real estate operations and services firms show a forward P/E of 93.59 and trailing P/E of 107.34, against 27.66 and 57.86 for all US firms [13]. The high multiples reflect depressed earnings in some firms, and they are old, so they say little about current prices.",
+        "The sector-fund reading is also mixed. The Real Estate Select Sector SPDR (XLRE) had a forward P/E of 34.84, a price-to-book of 2.75 and a 3.26% distribution yield on 18 December 2026 [16]. XLRE is dominated by REITs, with CBRE at 4.22% in its index's top ten [16]. The S&P 500 forward P/E was 16.9 against a 10-year average of 19.1 [15].",
+        "Our read is that services stocks are priced on recovering earnings rather than on stable cash flows. Real estate analysts' bottom-up price targets implied only 13.2% upside, among the lowest of eleven sectors [15]. We did not find a service-specific valuation range against its history or price-based yields for these companies, so we cannot say how stretched they are."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "We did not find data on short interest, fund flows or breadth for the group. The sector fund gives a partial view: XLRE returned 10.90% year to date and 8.60% over one year to 30 November 2026 on a NAV basis, with net assets of $8,409.8M and an expense ratio of 0.08% [16]. It is mainly REITs, so it is a weak guide for brokers.",
+        "Buybacks are a visible support among the leaders. CBRE repurchased nearly $1.2B of shares year to date, JLL $551.7M in nine months with a $500M accelerated program planned and $2.5B authorized [1][2]. Compass's net leverage was 2.7x [5].",
+        "Our read is that positioning is neutral to cautious. Commercial results are strong and analysts' real estate price targets imply modest upside [15], but residential data are weak [8], rates are rising [10] and Q4 residential guidance is subdued [5][7]. The main swing factors are the Fed, mortgage rates and whether Q3's commercial deal growth is repeated without large entity-level deals [9]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "CBRE Group, Inc. Reports Financial Results for Q3 2026",
+      "publisher": "CBRE, via Business Wire / Finviz",
+      "date": "2026-10-22",
+      "url": "https://finviz.com/news/406278/cbre-group-inc-reports-financial-results-for-q3-2026"
+    },
+    {
+      "n": 2,
+      "title": "JLL Reports Financial Results for Third Quarter 2026 (Form 8-K, Exhibit 99.1)",
+      "publisher": "Jones Lang LaSalle, via SEC",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001037976/000103797626000187/exhibit991thirdquarter2026.htm"
+    },
+    {
+      "n": 3,
+      "title": "Cushman & Wakefield Reports Financial Results for the Third Quarter 2026",
+      "publisher": "Cushman & Wakefield",
+      "date": "2026-11-04",
+      "url": "https://www.cushmanwakefield.com/en/news/2026/11/financial-results-for-third-quarter-2026"
+    },
+    {
+      "n": 4,
+      "title": "Colliers Management's Discussion and Analysis, three and nine months ended 30 September 2026 (Form 6-K)",
+      "publisher": "Colliers International Group, via SEC",
+      "date": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000913353/000117184326007335/exh_991.htm"
+    },
+    {
+      "n": 5,
+      "title": "Compass, Inc. Reports Record Third Quarter 2026 Results",
+      "publisher": "Compass, via PR Newswire / Finviz",
+      "date": "2026-11-05",
+      "url": "https://finviz.com/news/417664/compass-inc-reports-record-third-quarter-2026-results"
+    },
+    {
+      "n": 6,
+      "title": "Zillow Group Reports Third-Quarter 2026 Financial Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Zillow Group, via SEC",
+      "date": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000068/q32026991.htm"
+    },
+    {
+      "n": 7,
+      "title": "AGNT, Inc. Reports Q3 2026 Results",
+      "publisher": "AGNT (formerly eXp World Holdings), via Finviz",
+      "date": "2026-11-05",
+      "url": "https://finviz.com/news/417833/agnt-inc-reports-q3-2026-results"
+    },
+    {
+      "n": 8,
+      "title": "Existing home sales drop 6.2% in November to slowest pace since 2010 as prices slip",
+      "publisher": "StockAnalysis, reporting National Association of Realtors data",
+      "date": "2026-12-09",
+      "url": "https://stockanalysis.com/news/existing-home-sales-fall-november-2026/"
+    },
+    {
+      "n": 9,
+      "title": "Q3 2026 U.S. Capital Markets Report",
+      "publisher": "CBRE Research",
+      "date": "2026-11-05",
+      "url": "https://www.cbre.com/insights/figures/q3-2026-us-capital-markets-report"
+    },
+    {
+      "n": 10,
+      "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+      "publisher": "Federal Reserve Board",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 11,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 12,
+      "title": "Return on capital by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+    },
+    {
+      "n": 13,
+      "title": "PE ratios by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pedata.html"
+    },
+    {
+      "n": 14,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 15,
+      "title": "Earnings Insight, 18 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-18",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf"
+    },
+    {
+      "n": 16,
+      "title": "Real Estate Select Sector SPDR Fund (XLRE)",
+      "publisher": "State Street Investment Management",
+      "date": "2026-12-18",
+      "url": "https://www.ssga.com/us/en/individual/etfs/real-estate-select-sector-spdr-fund-xlre"
+    },
+    {
+      "n": 17,
+      "title": "CBRE 2025 Annual Report, including Form 10-K",
+      "publisher": "CBRE Group",
+      "date": "2026-04",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_dc46814ff4af12a975cfd6c735098d51/cbre/files/CBRE_2025_Annual_Report_%28Final_Links%29.pdf"
+    },
+    {
+      "n": 18,
+      "title": "NAR reaches $52.25M settlement in Tuccori homebuyer class action lawsuit",
+      "publisher": "National Association of Realtors",
+      "date": "2026-04-10",
+      "url": "https://www.nar.realtor/news/real-estate-news/nar-reaches-52-25m-settlement-in-tuccori-homebuyer-class-action-lawsuit"
+    }
+  ]
+}

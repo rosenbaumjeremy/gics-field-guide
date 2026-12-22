@@ -1,0 +1,449 @@
+{
+  "code": "60108010",
+  "added": "2026-12-22",
+  "asOf": "2026-12-18",
+  "summary": "Other Specialized REITs is a mixed group: casino landlords, billboards, records storage and data centers, experiential property and farmland, all earning rent on assets with no REIT sector of their own. The larger names are raising 2026 guidance: VICI to $2.47 to $2.48 AFFO per share [1], Lamar to $8.87 to $8.97 [2], Iron Mountain to $5.94 to $6.00 [3] and EPR to $5.49 to $5.57 [4]. Farmland is the weak corner, with Farmland Partners reporting negative Q3 AFFO [5]. The Fed raised rates to 4% to 4.25% on 9 December [6], which matters for debt-funded landlords.",
+  "metrics": [
+    {
+      "label": "VICI 2026 AFFO per share guidance",
+      "value": "$2.47 to $2.48",
+      "context": "Raised from $2.45 to $2.47; Q3 AFFO per share $0.62, up 4.3%; release of 28 Oct 2026",
+      "source": 1
+    },
+    {
+      "label": "Gaming and Leisure Properties 2026 AFFO per share guidance",
+      "value": "$4.11 to $4.12",
+      "context": "Prior $4.10 to $4.12; Q3 AFFO per share $1.04 vs $0.97; 29 Oct 2026",
+      "source": 7
+    },
+    {
+      "label": "Lamar 2026 diluted AFFO per share guidance",
+      "value": "$8.87 to $8.97",
+      "context": "Q3 AFFO per share $2.41, up 9.5%; net revenue $624.5M, up 6.6%; 5 Nov 2026",
+      "source": 2
+    },
+    {
+      "label": "Iron Mountain 2026 AFFO per share guidance",
+      "value": "$5.94 to $6.00",
+      "context": "Q3 revenue $1,990.6M, up 13.5%; 137 MW of data center capacity leased year to date; 5 Nov 2026",
+      "source": 3
+    },
+    {
+      "label": "EPR Properties 2026 FFOAA per share guidance",
+      "value": "$5.49 to $5.57",
+      "context": "Prior $5.41 to $5.57; net debt to Adjusted EBITDAre 5.0x; 28 Oct 2026",
+      "source": 4
+    },
+    {
+      "label": "US REIT operating margin (all REITs, not this sub-industry)",
+      "value": "26.37%",
+      "context": "Damodaran, 190 US REITs, January 2026; EBITDA to sales 43.79%",
+      "source": 8
+    },
+    {
+      "label": "US REIT debt to EBITDA (all REITs)",
+      "value": "11.35x",
+      "context": "Damodaran, 190 firms, January 2026; interest coverage 2.12",
+      "source": 9
+    },
+    {
+      "label": "XLRE forward (FY1) P/E",
+      "value": "34.84",
+      "context": "Real estate sector fund, not this sub-industry; S&P 500 forward P/E 16.9; 18 Dec 2026",
+      "source": 10
+    }
+  ],
+  "watch": [
+    "Gaming and Leisure Properties reports Pinnacle master lease rent coverage of 1.70, below the 1.8 minimum needed for rent escalation under that lease, so tenant cash flow is a live issue [7].",
+    "Farmland Partners cut 2026 AFFO guidance and posted negative Q3 AFFO after $12.0M of impairments, and Gladstone Land expects a significantly smaller 2026 pistachio crop [5][11].",
+    "Iron Mountain is leasing data center capacity fast (137 MW year to date) while carrying about $18.0B of debt, so growth depends on funding costs staying manageable [3].",
+    "The Fed raised the target range to 4% to 4.25% on 9 December, and these landlords depend on debt that is 5.0x EBITDA at EPR and $17.2B at VICI [6][4][1].",
+    "Outfront expects a double-digit revenue growth year, but its Q3 Adjusted OIBDA grew 5.9% against revenue growth of 9.3%, so margin delivery is the test [12]."
+  ],
+  "bellwethers": [
+    "Iron Mountain",
+    "VICI Properties",
+    "Lamar Advertising",
+    "Gaming and Leisure Properties",
+    "Outfront Media",
+    "EPR Properties",
+    "Safehold",
+    "Gladstone Land"
+  ],
+  "basics": {
+    "intro": "This is the catch-all for REITs whose property does not fit a standard REIT category. They own things like casino resorts rented to operators, billboards and transit advertising, records storage and data centers, theatres and other leisure venues, ground leases under buildings, and farmland. Customers are casino operators, advertisers, businesses, theatre and attraction operators and farmers. Revenue is mostly rent or advertising fees. Timber REITs, data-center-only REITs and cell tower REITs sit in their own sub-industries, so they are excluded.",
+    "products": [
+      {
+        "name": "Gaming and experiential net leases",
+        "what": "The REIT owns casino and resort real estate and leases it to an operator under a long, triple-net lease, so the tenant pays operating costs, taxes and insurance.",
+        "examples": "VICI and Gaming and Leisure Properties"
+      },
+      {
+        "name": "Outdoor advertising",
+        "what": "Owning or leasing the sites for billboards, transit displays and highway logo signs and selling advertising space on them, with a growing share on digital screens.",
+        "examples": "Lamar and Outfront"
+      },
+      {
+        "name": "Records storage and data centers",
+        "what": "Storing physical records for businesses, running related document services, and building and leasing data center capacity.",
+        "examples": "Iron Mountain"
+      },
+      {
+        "name": "Entertainment and leisure property",
+        "what": "Theatres, eat-and-play venues, attractions, ski areas and fitness sites leased to operators.",
+        "examples": "EPR Properties"
+      },
+      {
+        "name": "Ground leases",
+        "what": "Owning the land under a building and renting it to the building owner on a very long lease, with the owner holding the building.",
+        "examples": "Safehold"
+      },
+      {
+        "name": "Farmland",
+        "what": "Owning farms and leasing them to farmers, sometimes with a rent that rises with crop revenue.",
+        "examples": "Gladstone Land and Farmland Partners"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Triple-net lease",
+        "meaning": "A lease where the tenant pays property taxes, insurance and maintenance in addition to rent, leaving the landlord with a steady rent stream and few operating costs."
+      },
+      {
+        "term": "Master lease",
+        "meaning": "One lease covering many properties at once. It ties the landlord to a single tenant's credit, but ensures the tenant cannot keep only its best properties."
+      },
+      {
+        "term": "Rent coverage",
+        "meaning": "The tenant's property-level cash flow divided by its rent. A higher ratio means rent is safer, and some leases tie rent increases to a minimum ratio."
+      },
+      {
+        "term": "AFFO",
+        "meaning": "Adjusted funds from operations: cash earnings after adding back depreciation and adjusting for items like straight-line rent. It is the headline profit measure for REITs, and definitions differ by company."
+      },
+      {
+        "term": "FFOAA",
+        "meaning": "EPR's version of adjusted funds from operations per share, used as its main earnings measure and guidance basis."
+      },
+      {
+        "term": "Escalator",
+        "meaning": "A contractual annual rent increase, fixed or tied to inflation or tenant performance."
+      },
+      {
+        "term": "Participation rent",
+        "meaning": "Extra rent that depends on the tenant's results, as when a farm lease pays a bonus from the crop price."
+      },
+      {
+        "term": "Digital billboard",
+        "meaning": "An electronic display that shows several advertisements in rotation, so one location earns from several advertisers and costs more to build."
+      },
+      {
+        "term": "Net debt to EBITDA",
+        "meaning": "Debt less cash divided by annual operating earnings before depreciation. It shows leverage, and these companies run it high because rent is predictable."
+      },
+      {
+        "term": "Ground lease",
+        "meaning": "A long lease of land only. The landowner receives rent and later gets the building back."
+      },
+      {
+        "term": "Net lease-adjusted leverage",
+        "meaning": "A leverage measure that adds the company's lease obligations to its debt. Iron Mountain uses it because it leases many buildings."
+      },
+      {
+        "term": "Impairment",
+        "meaning": "An accounting write-down when a property is worth less than its book value. It cuts reported profit, though AFFO may add it back."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Tenant health and rent coverage",
+        "how": "When casino, theatre or farm operators earn more, rent is safe and escalators can apply. When coverage falls, landlords may face lease renegotiation and credit-loss charges."
+      },
+      {
+        "name": "Advertising demand",
+        "how": "Billboard revenue follows national and local advertiser budgets, political spending and the shift to digital displays, which carry higher revenue per location."
+      },
+      {
+        "name": "Acquisitions and development funding",
+        "how": "Growth often comes from buying properties or funding tenant builds at yields above the landlord's cost of capital. Share issuance to pay for deals can dilute per-share growth."
+      },
+      {
+        "name": "Interest rates and refinancing",
+        "how": "These landlords borrow heavily, so higher rates raise interest expense and lower the value of long, fixed rent streams."
+      },
+      {
+        "name": "Data and digital demand",
+        "how": "At Iron Mountain, data center leasing and pricing add growth beyond records storage, but need heavy capital spending."
+      },
+      {
+        "name": "Commodity and crop prices",
+        "how": "For farmland owners, crop prices, water and weather set what farmers can pay, especially where rent is tied to harvest results."
+      },
+      {
+        "name": "Consumer spending on leisure",
+        "how": "Casino, theatre and attraction visits support tenant coverage, and so rent safety, though lease terms usually soften the effect on the landlord."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue is rent and fees from very different assets. VICI and Gaming and Leisure Properties collect rent on casino real estate [1][7]. Lamar and Outfront sell advertising: Lamar's 2025 revenue was $1,382.2M static billboard, $631.6M digital, $163.2M transit and $89.2M logo signs [13]. Iron Mountain earns storage rental of $1,149.5M and services of $841.1M in Q3 [3]. Farmland owners earn lease rent [11].",
+      "Customers vary by company. GLPI's tenants include Penn (34 facilities) and Bally's (16) [7], so rent depends on a few operators. Lamar says no single customer exceeded 2% of billboard net revenues, with local advertising about 79% of outdoor net revenues [13]. EPR leases to theatre, attraction and other leisure operators [4]. Farmland Partners and Gladstone Land lease to farmers [5][11].",
+      "Costs differ by model. Net-leased landlords such as VICI and GLPI have few property costs because tenants pay them, so interest and depreciation are the main costs [1][7]. Advertising and storage companies have operating costs: Iron Mountain's Q3 Adjusted EBITDA margin was 37.6% [3]. Across all US REITs, Damodaran shows an operating margin of 26.37% against a gross margin of 58.08% [8].",
+      "Pricing power comes from location and lease terms. Billboards in permitted places are hard to replace because of the Highway Beautification Act and state and local rules [13]. Gaming leases are long and have escalators, but GLPI's Pinnacle lease escalation requires rent coverage of 1.8 and coverage is 1.70 [7]. Farmland pricing follows crops: Gladstone Land's 2026 pistachio base price is $2.50 per pound [11].",
+      "Assets are property, and liabilities are mostly debt. VICI had total debt of $17,217.8M and net debt of $16,947.5M at 30 September 2026 [1]. GLPI had $8,158.1M of debt with a 5.097% average rate and 6.6 years average maturity [7]. Lamar had $3.50B and Outfront $2.5B [2][12]. Gladstone Land had $492.7M [11].",
+      "The group is capital-intensive but the intensity differs. Net-lease landlords spend on acquisitions and tenant development: GLPI plans $800M of 2026 development spending [7] and EPR $675M to $725M of investment [4]. Lamar spent only $45.0M of capex in Q3 [2]. Iron Mountain's data center build is heavier and needs outside capital [3]."
+    ],
+    "overview": [
+      "We did not find a single sourced market size for the whole sub-industry. A third-party list of the GICS sub-industry shows 11 companies, led by Iron Mountain at $30.5B market cap and VICI at $26.3B (undated) [14]. Nareit's separate specialty REIT sector, which uses a different classification, had a $55.45B market cap at 31 Oct 2024 [15].",
+      "The segments are gaming and experiential net lease (VICI, GLPI, EPR), outdoor advertising (Lamar, Outfront), storage and data centers (Iron Mountain), ground leases (Safehold) and farmland (Gladstone Land, Farmland Partners) [14][15]. Safehold's estimated unrealized capital appreciation was $9.9B in Q3 [16]. VICI alone holds 103 experiential assets, including 63 gaming properties [1].",
+      "Position in the value chain: these REITs sit between property users and capital providers. They own the real estate while operators run casinos, theatres or farms, advertisers buy space, and customers store records. Their financing comes from debt markets and equity, which is why interest costs matter [1][7].",
+      "The group has evolved as REITs moved into new asset types. Nareit notes gaming REITs were part of the specialty sector until a separate gaming sector launched in June 2023 [15]. Iron Mountain has moved from records toward data centers, with 137 MW leased year to date [3]. Millrose Properties and Four Corners Property Trust also appear in the third-party list [14].",
+      "Assets are concentrated in the United States and Canada. VICI's portfolio spans the US and Canada [1], Lamar has displays in 45 states and Canada [13], and Farmland Partners owns about 70,000 acres in 11 states [5]. Gladstone Land owns 98,065 acres in 14 states [11]. Iron Mountain operates more widely, though we did not source its country split."
+    ],
+    "competition": [
+      "The sub-industry has about 11 listed members on a third-party list, but each niche has only a few competitors [14]. Lamar names Clear Channel Outdoor and Outfront as outdoor competitors [13]. In gaming real estate, VICI and GLPI are the two large listed landlords in our sources [1][7]. We did not find a complete count of private competitors.",
+      "By market value the leaders on the third-party list are Iron Mountain ($30.5B), VICI ($26.3B), Lamar ($15.6B) and GLPI ($11.1B), with Outfront at $5.81B and EPR at $4.42B (undated) [14]. Nareit reported in 2024 that Iron Mountain was nearly 64% of its specialty sector's market cap [15]. We did not find market shares within each niche.",
+      "Concentrated within niches, fragmented as a group. The sub-industry is a collection of small categories, so there is no single competitive structure. Gaming landlords and large billboard owners are few, while farmland and private storage and advertising operators are many.",
+      "Barriers vary. Billboards face federal, state and local permitting, with all states having billboard control statutes and local removal or zoning limits [13]. Casino real estate depends on gaming licences held by operators. Data centers need large capital and power. We did not find sourced barriers for farmland, where land is widely available at a price.",
+      "Scale lowers cost of capital and helps with deals. GLPI's debt carries BBB- and Ba1 ratings [7], and VICI has $17.2B of debt [1]. Lamar's 360,791 displays give national reach to advertisers [13]. Small farmland REITs have less scale: Farmland Partners and Gladstone Land are far smaller than VICI or Lamar [14].",
+      "Mixed. Net-leased real estate is differentiated by location and tenant, though Lamar says billboards compete with TV, radio, internet and social media for advertising budgets [13]. Farmland output such as pistachios is a commodity with price swings [11]. Records storage is a service that customers can switch, though we did not source switching rates.",
+      "Tenants and customers hold power in several niches. GLPI has Penn and Bally's as major tenants [7], so one tenant's coverage can influence rent. Advertisers hold less power at Lamar, where no single customer exceeded 2% of billboard net revenues [13]. Suppliers such as landowners matter little for REITs that own their sites, though Lamar also leases sites."
+    ],
+    "drivers": [
+      "Revenue growth comes from rent escalators, acquisitions, development and pricing. VICI's Q3 revenue rose 5.8% and GLPI's 9.5% [1][7]. Lamar's net revenue rose 6.6% and Outfront's 9.3% [2][12]. Iron Mountain's rose 13.5%, with services up 16.6% [3]. Farmland revenue is lumpy: Gladstone Land's Q3 rose from $17.8M to $31.5M on a pistachio bonus [11].",
+      "Operating margins depend on lease structure. Net-lease REITs keep most rent as profit, while advertising and storage companies carry operating costs: Lamar's Q3 Adjusted EBITDA of $306.9M was 49% of net revenue by our arithmetic [2], and Iron Mountain's margin was 37.6% [3]. Damodaran's all-REIT EBITDA to sales is 43.79% [8].",
+      "Key costs are interest and depreciation for landlords, and labor, site rent and power for operators. Outfront's Q3 Adjusted OIBDA of $145.3M was 28% of its $511.1M revenue by our arithmetic [12]. We did not find a sourced cost breakdown for the other companies.",
+      "Highly sensitive to interest rates. The group borrows heavily and its rent streams are long-dated, so higher rates raise costs and reduce valuations. The Fed raised its target range to 4% to 4.25% on 9 December [6]. Damodaran shows US REIT debt at 11.35x EBITDA with interest coverage of 2.12 [9]. GLPI's average interest rate is 5.097% [7].",
+      "Inflation helps where rents escalate with prices, though we did not source the escalator terms in these leases. Advertising and leisure tenants depend on GDP and employment: the Fed describes activity as expanding at a strong pace and inflation as elevated [6]. Crop prices and weather drive farmland, as in Gladstone Land's pistachio pricing [11].",
+      "Mixed. Net-leased casino and leisure real estate is defensive, backed by long leases and rent coverage of 1.70 to 2.13 at GLPI [7]. Advertising is cyclical, since Lamar's growth depends on advertiser demand and political spending [2]. Iron Mountain has a secular data-center growth element [3]. Farmland is exposed to weather and crop cycles [11]."
+    ],
+    "financials": [
+      "Growth is mid to high single digits at the larger names. Q3 AFFO per share rose 4.3% at VICI, 7.2% at GLPI (from $0.97 to $1.04), 9.5% at Lamar, 15.9% at Iron Mountain and 8.8% at EPR on FFOAA [1][7][2][3][4]. Outfront's AFFO rose 5.0% [12]. Farmland was weaker: Farmland Partners' AFFO was negative $2.1M [5].",
+      "Margins vary with the model. Damodaran's January 2026 data for 190 US REITs show a 58.08% gross margin, 26.37% operating margin and 13.23% net margin [8]. These are all REITs, not this sub-industry. Iron Mountain's Q3 Adjusted EBITDA margin was 37.6% [3].",
+      "Returns on capital look modest. Damodaran's ROC table shows pre-tax ROC of 3.74% and after-tax ROIC of 3.68% for US REITs, though the page's dates conflict and there is no ROE column [17]. We did not find ROE or ROIC for the individual companies in this sub-industry.",
+      "Leverage is high. EPR's net debt to Adjusted EBITDAre was 5.0x [4]. VICI's net debt was $16,947.5M [1] and Iron Mountain's debt was about $17,972M by our sum of its current and long-term debt [3]. Damodaran shows US REIT debt at 11.35x EBITDA and 63.18% of capital [9].",
+      "Cash generation is steady for landlords. Lamar's Q3 free cash flow was $220.1M on AFFO of $249.3M [2], and VICI's Q3 dividend of $0.46 per share cost about $506.3M [1]. We did not source free cash flow for the others, and AFFO is not the same as free cash flow.",
+      "Capital spending depends on growth plans. GLPI expects $800M of 2026 development spending [7], EPR $675M to $725M of investment [4], and Lamar spent $45.0M of capex in Q3, of which $22.9M was digital billboards [2]. Outfront spent $60.7M in nine months [12].",
+      "Payouts are a large part of returns. GLPI's annualized dividend is $3.28 per share, an 8.6% yield on its period-end price [7]. EPR's is $3.72 annualized [4], Iron Mountain raised its quarterly dividend 15% to $0.993 [3], and VICI paid $0.46, up 2.2% [1]. Valuation multiples in terms of AFFO were not available in our sources."
+    ],
+    "risks": [
+      "Regulation touches several niches. Lamar says new restrictions on digital billboards could materially hurt it, and local governments can impose removal or zoning limits [13]. REIT status requires distributing at least 90% of taxable income, so tax-law change matters [13]. We did not source gaming regulation changes, which affect tenants.",
+      "Technology could change demand in three places: digital advertising versus outdoor, streaming versus theatres, and cloud versus physical records. Lamar lists TV, streaming, internet and social media as competition [13]. Iron Mountain's data center leasing of 137 MW year to date shows an offsetting opportunity [3]. We did not find sourced AI impacts.",
+      "Demographics matter indirectly through visitors, workers and food demand. We did not find sourced demographic data for this group. Local population affects local ad markets, Lamar's local advertising being about 79% of outdoor net revenues [13].",
+      "Consumer behavior hits tenants. GLPI discloses tenant rent coverage from 1.70 to 2.13 [7]. Theatre attendance and leisure spending affect EPR's tenants, though EPR reports its portfolio 99% leased or operated [4].",
+      "New entrants and business models are limited in net lease and farmland but active in deals. VICI has signed a new Highfield lease for Alberta racinos, and its share count rose with the Golden Entertainment transaction [1]. GLPI has a joint venture with Prologis to redevelop the Joliet site into a warehouse park [7]. Solar firms have taken options on Gladstone Land acres [11].",
+      "Geopolitical and supply risks are modest, but climate and weather are real for farmland. Gladstone Land cites a March heat event behind its smaller 2026 pistachio crop [11]. Farmland Partners wrote down California assets by $12.0M [5].",
+      "Substitutes exist in each niche. Advertisers can use digital media [13], theatres compete with streaming, and data center capacity can be rented from other providers. Casino real estate has few direct substitutes, but tenants can face competition from new gaming jurisdictions, which we did not source."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Data center leasing at Iron Mountain (102 MW in Q3) can keep growth above the group as new capacity is delivered [3].",
+        "Digital billboards give Lamar and Outfront more revenue per site, with digital about 33% of Lamar's billboard net revenues [13].",
+        "Funded development and acquisitions can lift AFFO, such as GLPI's $800M of 2026 development spending and VICI's new Alberta lease [7][1].",
+        "Falling or stable interest costs would help earnings and valuations for landlords carrying 5.0x or more net debt to EBITDA [4][6]."
+      ],
+      "threats": [
+        "Rising rates raise refinancing costs for landlords with heavy debt [6][9].",
+        "Tenant stress could reduce rent coverage and trigger credit losses, as seen in the GLPI Pinnacle lease at 1.70 [7].",
+        "Farmland weakness, including Farmland Partners' negative Q3 AFFO and a smaller 2026 pistachio crop at Gladstone Land, shows crop and valuation risk [5][11].",
+        "New restrictions on digital billboards, or advertising shifting to other media, could limit outdoor growth [13]."
+      ],
+      "assessment": "Over the next three to five years we expect this group to keep growing AFFO in the mid to high single digits, with Iron Mountain and Lamar growing faster and the net-lease landlords more steadily [1][7][2][3]. The swing factors are rates, tenant health and funding access. Each niche has a different risk: casino rent coverage, advertiser cycles, data center capital needs and crop and land values. Debt levels leave less room for error than in lighter-leverage sectors [9][4]. The group is hard to treat as one industry, so company-level evidence matters more than sub-industry averages."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "These landlords are tied more to interest rates than to the economy. The Federal Reserve raised its target range by a quarter point to 4% to 4.25% on 9 December 2026 on a 12-0 vote, calling activity strong and inflation elevated [6]. Damodaran's January 2026 data show US REITs with debt at 11.35 times EBITDA and interest coverage of 2.12, so higher rates reach earnings directly [9].",
+        "Companies have kept access to credit. GLPI's debt averages 5.097% and 6.6 years to maturity, with ratings of BBB- from S&P and Fitch and Ba1 from Moody's [7]. VICI had $17.2B of debt at 30 September [1]. Lamar extended its receivables securitization to October 2029 [2]. We did not source December Treasury yields.",
+        "Growth in the economy helps advertisers and leisure tenants. Lamar raised its guidance, and Outfront expects a double-digit revenue growth year [2][12]. Currency matters little because assets are mostly in the US and Canada [1][13]. Farmland depends on weather and crop prices more than on GDP [11]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "We did not find a sourced total-market estimate for the sub-industry, so demand has to be read company by company. Net-lease demand comes from operators needing capital: VICI's new Highfield lease for Alberta racinos carries C$10.7M of initial rent for 20 years [1], and GLPI is funding a $940M Bally's Chicago commitment, of which $640.7M is funded [7].",
+        "Advertising and storage show the strongest growth. Lamar's Q3 net revenue rose 6.6% and its guidance rose [2]. Iron Mountain leased 102 MW of data center capacity in Q3 and 137 MW year to date, and its revenue rose 13.5% [3]. Digital displays were about 33% of Lamar's 2025 billboard net revenue [13].",
+        "Leisure real estate is steady: EPR reports a portfolio that is 99% leased or operated, with 148 theatre properties and $7.2B of experiential investments [4]. Farmland is mixed. Gladstone Land's occupancy rose to 97.7%, but its 2026 pistachio crop is expected to be significantly smaller [11]. Demographics matter little, and we think long-run demand depends on tenant economics more than population."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "The sub-industry has no single structure. A third-party list shows 11 members, with Iron Mountain ($30.5B) and VICI ($26.3B) the largest by undated market cap and Gladstone Land the smallest at $270M [14]. We could not confirm the list against S&P's own constituents, so it should be read as indicative.",
+        "Porter's forces differ by niche. Barriers to entry are high in billboards, where the Highway Beautification Act and state and local rules limit new sites [13], and in capital-heavy data centers. Buyer power is high in net leases, since GLPI's rent depends on Penn and Bally's [7], and low in advertising, where no customer exceeded 2% of Lamar's billboard net revenues [13]. Supplier power is low for owners of their sites.",
+        "Substitutes and rivalry are real in advertising: Lamar competes with Clear Channel Outdoor, Outfront, TV, streaming, social media and others [13]. Moats come from permits, long leases and scale. Lamar has 360,791 displays [13], and VICI has 103 assets with about 66,000 hotel rooms [1]. Farmland has weaker moats, as seen in the sub-scale results of Farmland Partners [5]."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation is niche-specific. Outdoor advertising is controlled by the Highway Beautification Act and by every state, with local removal or zoning powers, and new limits on digital billboards could hurt Lamar [13]. REITs must distribute at least 90% of taxable income, which ties capital allocation to debt and equity markets [13]. We did not source current gaming regulation.",
+        "Technology change matters for advertising and storage. Digital billboards raise revenue per site: Lamar had over 5,900 digital displays and spent $22.9M on digital capex in Q3 [2]. Iron Mountain's data center leasing shows a shift from paper records [3]. Streaming and online media compete with theatres and outdoor ads [13].",
+        "Political and environmental factors show up as land and weather risks. Gladstone Land granted solar options on up to 5,638 acres of California farmland, with annual option payments starting around $331,000 [11]. Its pistachio crop faced a March heat event [11]. Farmland Partners took $12.0M of impairments, mainly on California assets [5]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Economics vary from near-pure rent to operating businesses. Damodaran's 190 US REITs show a 26.37% operating margin, 43.79% EBITDA to sales and a 13.23% net margin, for all REITs [8]. Iron Mountain's Q3 Adjusted EBITDA margin was 37.6% [3], and Lamar's Adjusted EBITDA was about 49% of net revenue by our arithmetic [2].",
+        "Returns on capital are low in the aggregate data: after-tax ROIC of 3.68%, with conflicting page dates [17]. Leverage amplifies results. EPR's net debt to Adjusted EBITDAre was 5.0x [4], VICI's net debt was $16,947.5M [1], and Damodaran shows 63.18% book debt to capital for US REITs [9].",
+        "Operating leverage is high where costs are fixed. A billboard or storage building costs about the same to run whatever its occupancy, so extra revenue falls to profit. Lamar's AFFO rose 10.1% on 6.6% revenue growth [2], and Iron Mountain's AFFO rose 16.6% on 13.5% revenue growth [3]. Lamar's Q3 free cash flow was $220.1M on capex of only $45.0M [2]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Q3 results were strong at the larger companies and guidance rose across the board. VICI lifted 2026 AFFO per share guidance to $2.47 to $2.48 [1]. GLPI moved to $4.11 to $4.12 [7], Lamar to $8.87 to $8.97 [2], Iron Mountain to $5.94 to $6.00 [3] and EPR to $5.49 to $5.57 [4].",
+        "Underlying detail is mixed. Outfront's AFFO rose 5.0% on 9.3% revenue growth, with transit revenue up 20.4% and billboard up 5.9% [12]. Safehold's Q3 net income to common was $28.8M on $118.7M of revenue [16]. Farmland Partners reported a net loss, negative AFFO and lower guidance [5].",
+        "FactSet's 18 December Earnings Insight expects S&P 500 Q4 2026 earnings growth of 29.1% and Real Estate sector net profit margins of 32.9% against a five-year average of 35.2% [18]. We did not find consensus estimates for this sub-industry, so we cannot say whether results beat. Our read is that revisions are positive for guidance, with farmland the exception [5][11]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "We did not find AFFO multiples for these companies, because we did not source their share prices. The best available market gauge is the Real Estate Select Sector SPDR (XLRE), with a forward (FY1) P/E of 34.84 on 18 December 2026 and 33.95 for its index [10]. That covers the whole real estate sector, not this sub-industry.",
+        "The S&P 500's forward P/E was 16.9 against a 10-year average of 19.1 [18], so on this crude yardstick real estate trades at about twice the market multiple [10][18]. P/E is a poor measure for REITs because depreciation depresses earnings, which is why AFFO is used. Damodaran's REIT data do not give a clean comparison.",
+        "Yield is a more useful anchor. GLPI's annualized dividend of $3.28 is an 8.6% yield on its period-end price [7], while XLRE's distribution yield was 3.26% [10]. FactSet shows the bottom-up target for Real Estate implies 13.2% upside, the second-smallest of the sectors [18]. Farmland Partners bought back 1,652,147 shares at $10.32, roughly equal to book equity per share by our arithmetic of $427.2M over 41,978,212 shares [5]."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Real estate has been a modest performer. XLRE returned 10.90% year to date and 8.60% over one year to 30 November 2026 on a NAV basis [10]. It had net assets of $8,409.8M on 18 December, an expense ratio of 0.08% and 29 holdings [10]. The fund is a sector fund, so it is only a partial guide to this group.",
+        "VICI, Iron Mountain and Lamar were not in XLRE's top ten holdings, the smallest of which was Public Storage at 4.28%, so we could not confirm their weights [10]. We did not find short interest, fund flow or breadth data for the group.",
+        "Buybacks and capital moves are visible: Farmland Partners repurchased 1,652,147 shares in Q3 [5], and Iron Mountain raised its dividend 15% [3]. Our read is that positioning looks neutral for the larger names, with rates and tenant health as the main swing factors, while farmland sentiment is weak after the guidance cut [6][7][5]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "VICI Properties Q3 2026 earnings release (Form 8-K, Exhibit 99.1)",
+      "publisher": "VICI Properties, via SEC",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001705696/000170569626000119/viciq32026earningsrelease.htm"
+    },
+    {
+      "n": 2,
+      "title": "Lamar Advertising Company Announces Third Quarter Ended September 30, 2026 Operating Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Lamar Advertising, via SEC",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001090425/000109042526000027/lamr8kexhibit9912026q3.htm"
+    },
+    {
+      "n": 3,
+      "title": "Iron Mountain Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Iron Mountain, via SEC",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001020569/000102056926000081/q32026earningspressrelea.htm"
+    },
+    {
+      "n": 4,
+      "title": "EPR Properties Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "EPR Properties, via SEC",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045450/000104545026000050/ex991-eprx9302026earningsr.htm"
+    },
+    {
+      "n": 5,
+      "title": "Farmland Partners Inc. Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Farmland Partners, via SEC",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001591670/000110465926119628/fpi-ex99d1.htm"
+    },
+    {
+      "n": 6,
+      "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+      "publisher": "Federal Reserve Board",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 7,
+      "title": "Gaming and Leisure Properties Reports Record Third Quarter Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Gaming and Leisure Properties, via SEC",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001575965/000157596526000075/glpi-2026930ex991final.htm"
+    },
+    {
+      "n": 8,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 9,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 10,
+      "title": "Real Estate Select Sector SPDR Fund (XLRE)",
+      "publisher": "State Street Investment Management",
+      "date": "2026-12-18",
+      "url": "https://www.ssga.com/us/en/individual/etfs/real-estate-select-sector-spdr-fund-xlre"
+    },
+    {
+      "n": 11,
+      "title": "Gladstone Land Announces Third Quarter 2026 Results",
+      "publisher": "Gladstone Land, via Valuethemarkets",
+      "date": "2026-11-10",
+      "url": "https://www.valuethemarkets.com/news/press-releases/gladstone-land-announces-third-quarter-2026-results"
+    },
+    {
+      "n": 12,
+      "title": "OUTFRONT Media Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "OUTFRONT Media, via SEC",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001579877/000157987726000047/ex9913q26earningsrelease.htm"
+    },
+    {
+      "n": 13,
+      "title": "Lamar Advertising Company Form 10-K for fiscal year 2025",
+      "publisher": "Lamar Advertising, via SEC",
+      "date": "2026-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090425/000109042526000008/lamr-20251231.htm"
+    },
+    {
+      "n": 14,
+      "title": "GIC Sub-Industry: Other Specialized REITs",
+      "publisher": "Valueray",
+      "date": "2026-12",
+      "url": "https://valueray.com/gicsubindustry/Other_Specialized_REITs"
+    },
+    {
+      "n": 15,
+      "title": "Specialty REITs: Unique and Innovative Investment Strategies",
+      "publisher": "Nareit",
+      "date": "2024-11-07",
+      "url": "https://reit.com/news/articles/specialty-reits-unique-and-innovative-investment-strategies"
+    },
+    {
+      "n": 16,
+      "title": "Safehold Reports Third Quarter 2026 Results",
+      "publisher": "Safehold, via Finviz",
+      "date": "2026-11-03",
+      "url": "https://finviz.com/news/414709/safehold-reports-third-quarter-2026-results"
+    },
+    {
+      "n": 17,
+      "title": "Return on capital by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+    },
+    {
+      "n": 18,
+      "title": "Earnings Insight, 18 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-18",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf"
+    }
+  ]
+}
