@@ -1,0 +1,446 @@
+{
+  "code": "60106020",
+  "added": "2026-12-22",
+  "asOf": "2026-12-18",
+  "summary": "This group holds two different businesses. Rental-house owners are growing slowly: Invitation Homes guides 2026 same-store NOI up 0.7% to 1.7% and AMH 2.3% to 3.3% [1][2]. Manufactured home communities are growing faster, with Sun Communities' housing NOI up 6.9% in Q3 [3]. A new federal law, effective 7 January 2027, bars investors with 350 or more houses from most further purchases, but it forces no sales and allows build-to-rent [4]. Landlords are selling houses and buying back shares [5][6]. The shares have lagged, returning 3.7% (rental houses) and 1.8% (manufactured homes) in 2026 to 30 November [7]. We think regulation now limits growth more than it threatens income.",
+  "metrics": [
+    {
+      "label": "Total return, 2026 to 30 Nov",
+      "value": "+3.74% / +1.84%",
+      "context": "Single family homes / manufactured homes; all equity REITs +14.36%; FTSE Nareit",
+      "source": 7
+    },
+    {
+      "label": "Invitation Homes 2026 Core FFO guidance",
+      "value": "$1.94 to $1.98",
+      "context": "Midpoint raised $0.01 to $1.96; Q3 same-store NOI +1.1%, occupancy 96.4%; release of 28 Oct 2026",
+      "source": 1
+    },
+    {
+      "label": "AMH 2026 Core FFO guidance",
+      "value": "$1.96 to $1.98",
+      "context": "Midpoint raised from $1.95 to $1.97; Q3 same-home NOI +2.5%, occupancy 96.0%",
+      "source": 2
+    },
+    {
+      "label": "Sun Communities MH same-property NOI, Q3 2026",
+      "value": "+6.9%",
+      "context": "RV -1.3%; 2026 MH guidance raised to +6.9% to +7.2%; release of 26 Oct 2026",
+      "source": 3
+    },
+    {
+      "label": "Equity LifeStyle 2026 normalized FFO guidance",
+      "value": "$3.15 to $3.21",
+      "context": "Midpoint unchanged at $3.18; core NOI growth guidance 5.7% to 6.3%; call of 21 Oct 2026",
+      "source": 8
+    },
+    {
+      "label": "US single-family rent growth, October 2026",
+      "value": "+2.4%",
+      "context": "Up from 1.7% a year earlier; pre-2020 average 3.4%; Cotality index",
+      "source": 9
+    },
+    {
+      "label": "Large investors' share of US single-family homes",
+      "value": "1.01%",
+      "context": "Owners of 100 or more homes, June 2026; about 7% of investor-owned rentals; AEI",
+      "source": 10
+    },
+    {
+      "label": "Price to 2026 FFO",
+      "value": "14.87x / 17.04x",
+      "context": "Invitation Homes / AMH at 31 Aug 2026; Sun 17.43x, Equity LifeStyle 19.92x",
+      "source": 11
+    }
+  ],
+  "watch": [
+    "The Treasury's final rules under the ROAD to Housing Act will settle what counts as build-to-rent and other allowed purchases before the ban starts on 7 January 2027 [5][4].",
+    "New-lease rents show whether supply is clearing: they fell 0.2% at Invitation Homes in Q3 and slowed to a 0.1% gain at AMH in October [1][2].",
+    "Property tax bills in Florida, Georgia and Texas decide a large part of cost growth; AMH expects a record-low rise in the mid-1% range for 2026 but warns against assuming a repeat [6].",
+    "January rent increases for manufactured homes are partly set already, with Sun expecting an average 5.4% and Equity LifeStyle assuming 5.1% [3][8].",
+    "Invitation Homes has a new $500M buyback authorization, and how fast it is used depends on house sales and leverage [1][5]."
+  ],
+  "bellwethers": [
+    "Invitation Homes",
+    "American Homes 4 Rent (AMH)",
+    "Sun Communities",
+    "Equity LifeStyle Properties",
+    "UMH Properties"
+  ],
+  "basics": {
+    "intro": "These REITs rent out places to live that are not apartments. One set owns thousands of scattered or newly built houses and leases them to families, usually for one or two years. The other owns manufactured home communities, where residents typically own the home and rent the land beneath it. The second set may surprise readers, because GICS puts it here along with its campgrounds and RV parks. Apartment owners sit in Multi-Family Residential REITs, and companies that build houses for sale are in Homebuilding.",
+    "products": [
+      {
+        "name": "Scattered-site rental houses",
+        "what": "Individual houses in ordinary neighborhoods, bought one at a time or in portfolios. Local crews and central systems handle leasing and repairs.",
+        "examples": "Invitation Homes and AMH houses in Atlanta, Phoenix and Tampa"
+      },
+      {
+        "name": "Build-to-rent communities",
+        "what": "New neighborhoods of houses designed for renting from the start. They are easier to maintain because the homes are new and close together.",
+        "examples": "AMH's in-house development program"
+      },
+      {
+        "name": "Management for other owners",
+        "what": "Running houses for joint ventures and outside investors for a fee, using the same staff and systems without owning the property.",
+        "examples": "Invitation Homes' third-party management business"
+      },
+      {
+        "name": "Manufactured home communities",
+        "what": "Land with streets, utilities and shared facilities where residents place a factory-built home and pay monthly site rent.",
+        "examples": "Sun Communities, Equity LifeStyle, UMH"
+      },
+      {
+        "name": "RV resorts and marinas",
+        "what": "Sites let by the night, season or year to owners of recreational vehicles, plus boat slips. Annual tenants are steady; short stays swing with weather and travel.",
+        "examples": "Equity LifeStyle's Thousand Trails campgrounds; Sun's RV resorts"
+      },
+      {
+        "name": "Home sales and home rentals in communities",
+        "what": "Selling or renting out manufactured homes to fill empty sites, which then bring in lasting rent.",
+        "examples": "UMH's rental homes"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Same-store (same-home, same-property)",
+        "meaning": "Results for properties owned in both periods, which removes the effect of buying and selling. It is the main measure of organic growth."
+      },
+      {
+        "term": "NOI (net operating income)",
+        "meaning": "Rent and related income minus property operating costs, before interest, depreciation and overhead."
+      },
+      {
+        "term": "Core FFO, normalized FFO and AFFO",
+        "meaning": "Cash-style earnings measures used by REITs. Core or normalized FFO strips out one-off items; AFFO also deducts recurring repairs and replacements."
+      },
+      {
+        "term": "New-lease, renewal and blended rent growth",
+        "meaning": "The rent change for incoming tenants, for tenants who stay, and the average of both. New leases follow the market fastest."
+      },
+      {
+        "term": "Turnover",
+        "meaning": "The share of homes whose tenants leave in a period. Each move-out costs money for cleaning, repairs and empty weeks."
+      },
+      {
+        "term": "Bad debt",
+        "meaning": "Rent billed but not collected. It rises when tenants are under financial strain or evictions are slow."
+      },
+      {
+        "term": "Loss to lease",
+        "meaning": "The gap between current rents and market rents. A large gap means built-in growth as leases renew; a small gap means little."
+      },
+      {
+        "term": "Site rent",
+        "meaning": "Monthly rent for the land under a manufactured home. The owner of the community avoids most repair costs because the resident owns the house."
+      },
+      {
+        "term": "Build-to-rent (BTR)",
+        "meaning": "Houses built specifically as rentals. The term now has legal weight, because federal law exempts such purchases from the ban on large investors."
+      },
+      {
+        "term": "Large institutional investor",
+        "meaning": "The legal term in the 2026 housing law for an owner that controls at least 350 single-family homes."
+      },
+      {
+        "term": "Economic disposition yield",
+        "meaning": "The income a house was earning divided by its net sale price. A low yield means the sale raised a lot for little lost income."
+      },
+      {
+        "term": "Accidental landlord",
+        "meaning": "A homeowner who rents out a house because it did not sell. Many of them at once add rental supply without any building."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Cost of owning versus renting",
+        "how": "High mortgage payments keep families renting longer, which supports occupancy and renewals. Cheaper mortgages would release some tenants to buy."
+      },
+      {
+        "name": "Competing supply",
+        "how": "New rental communities, unsold builder homes and accidental landlords all compete for the same family. New-lease rents weaken first."
+      },
+      {
+        "name": "Tenant retention",
+        "how": "Longer stays cut repair costs and empty days. Renewals usually bring steadier rent increases than new leases."
+      },
+      {
+        "name": "Property tax and insurance",
+        "how": "These local costs follow home values and storm losses, and landlords cannot control them. A change can outweigh a year of rent growth."
+      },
+      {
+        "name": "Buying, building and selling houses",
+        "how": "A landlord can sell a house to a family at full market value. When shares trade below that value, selling and buying back stock adds to FFO per share."
+      },
+      {
+        "name": "Filling community sites",
+        "how": "Each new manufactured home placed on an empty site adds rent that often lasts for decades, because moving a home is costly."
+      },
+      {
+        "name": "Housing regulation",
+        "how": "Limits on buying houses, rent control and eviction rules decide how large landlords can grow and how freely they set rent."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Rent on houses or on home sites is nearly all the income. Invitation Homes had Q3 2026 revenue of $731.3M [1] and AMH $498.1M of rent and related property revenue [2]. Sun and Equity LifeStyle add RV sites, home sales, marinas or memberships. Management fees are a small but growing line for Invitation Homes.",
+      "Families and older households. Invitation Homes describes its residents as less transitory than apartment renters, with many first responders, health workers and teachers [12], and they stay more than 41 months on average [5]. New manufactured home residents at Equity LifeStyle average about 65 years of age [8]. No customer is large enough to matter individually.",
+      "Property tax, repairs, insurance, staff and turnover work are the main operating costs, with interest below them. AMH's same-home operating costs were $125.2M in Q3 2026 against $371.1M of core revenue [2]. At Equity LifeStyle, utilities, repairs and payroll are about two-thirds of expenses, and property tax and insurance are most of the rest [8].",
+      "For houses, local supply and what tenants could pay to own instead. Renewals at Invitation Homes rose 4.3% in Q3 while new leases fell 0.2% [1], so power lies with existing tenants' reluctance to move. In manufactured home communities it is stronger, because relocating a home is expensive and few new communities are approved.",
+      "Houses, land and community infrastructure are the assets, held at depreciated cost. Bonds, term loans and mortgages are the liabilities. Invitation Homes had $8.6B of net debt at 30 September 2026 [1], AMH about $5.2B of total debt [2] and Sun $3.8B after selling its British business [3].",
+      "Capital-intensive to grow and moderately so to maintain. Houses need roofs, heating systems and repairs between tenants, which is why Invitation Homes' Q3 AFFO of $0.38 a share sits well below Core FFO of $0.48 [1]. Manufactured home communities need less, since residents usually own and maintain the homes."
+    ],
+    "overview": [
+      "Houses are the larger pool. AEI counts 90.7 million US single-family homes, of which investors of all sizes own 13.1 million, about 14% [10]. The listed group is tiny beside that: two house-rental REITs worth $28.2B and three manufactured home REITs worth $27.9B on 30 November 2026 [7]. Cotality puts current rent growth at 2.4% a year [9].",
+      "Two businesses: rental houses (Invitation Homes, AMH) and land-lease communities (Sun, Equity LifeStyle, UMH). Within the second, manufactured home sites are the steady core, and RV sites are split between annual and short-stay customers. Sun has 100,250 manufactured home sites, 31,990 annual RV sites and 21,280 short-stay sites [3].",
+      "Rental REITs buy from homebuilders, other investors and homeowners, or build for themselves. Contractors, insurers and local tax authorities are the main suppliers of cost. Tenants are the customers, and home buyers are too when a house is sold. In communities, factory home builders supply the houses that fill the sites.",
+      "Large house rental began after the 2008 crisis, when investors bought foreclosed homes. Growth later moved to buying from builders and developing new neighborhoods. In 2026 the direction reversed: Invitation Homes sold 658 wholly owned houses in Q3 and bought 216 [1]. Community owners have narrowed too, with Sun selling its British parks for about $1.03B [3].",
+      "The South and West dominate. Invitation Homes has 16 core markets, mainly in the western US, Florida and the Southeast, each averaging about 5,000 homes [12]. AMH is also concentrated in the Sun Belt. Manufactured home communities cluster where retirees go, and long-term Florida agreements cover about a quarter of Equity LifeStyle's leases [8]."
+    ],
+    "competition": [
+      "There are five listed REITs in the FTSE Nareit data: two in houses and three in manufactured homes [7]. Private firms run several more large portfolios. Beyond them are millions of small landlords: investors with two to nine homes hold about 80% of investor-owned houses [10].",
+      "Invitation Homes leads rental houses, with 85,961 wholly owned homes and 108,760 owned or managed at 30 September 2026 [1]. AMH follows with 60,626 operating homes [2]. In communities, Sun has 452 properties and about 153,520 sites [3]. Even combined, large owners of 100 or more homes hold only 1.01% of US houses [10].",
+      "Extremely fragmented for houses, since large owners hold about 7% of investor-owned rentals [10]. Manufactured home communities are fragmented too, and Equity LifeStyle describes ownership that way while noting that few deals are happening [8]. Only the listed part of the industry is concentrated, and there just two companies matter in each half.",
+      "Anyone can rent out one house, so entry is easy at small scale. Running thousands needs local density, software and cheap capital. From 7 January 2027 federal law adds a new barrier by stopping owners of 350 or more houses from buying existing ones freely [4]. For manufactured home communities, zoning opposition is the main barrier.",
+      "Scale matters in density more than in total size. Invitation Homes averages about 5,000 homes in each core market [12], enough to keep repair crews busy. Size also lowers borrowing costs and spreads technology spending. The benefits show in margins: AMH kept about 66% of same-home core revenue as NOI in Q3 [2], by our calculation.",
+      "Houses are similar within a school district, so rent is set by the neighborhood, with service and online leasing as small advantages. Communities are more distinct, through location, age limits and amenities. In both cases reputation matters more for keeping tenants than for charging higher rent at the start.",
+      "Tenants choosing a new house have the stronger hand at present, as flat new-lease rents show [1][2]. Once settled, they are less likely to move, and site renters least of all. On the supply side, local tax authorities and insurers cannot be bargained with, while homebuilders with unsold stock are offering discounts [5]."
+    ],
+    "drivers": [
+      "Renewal increases, new-lease rents, occupancy and homes added. With occupancy already high, rent does most of the work: blended growth was 3.0% at Invitation Homes and 2.6% at AMH in Q3 2026 [1][2]. Community owners add yearly site increases, such as Equity LifeStyle's 5.6% rate growth in Q3 [8].",
+      "Property tax, repair and turnover costs relative to rent. In Q3 2026 AMH held same-home cost growth to 1.8% on revenue growth of 2.3%, so NOI rose 2.5% [2]. Invitation Homes had costs up 2.5% and revenue up 1.6%, leaving NOI up 1.1% [1].",
+      "Property tax is the largest swing item. Florida and Georgia make up more than half of Invitation Homes' bill [5], and AMH expects full-year growth only in the mid-1% range, a company record low [6]. Insurance, repairs, turnover work and uncollected rent follow. Bad debt at Invitation Homes was 0.8% of revenue in Q3 [1].",
+      "Rates act in two directions. They raise borrowing costs, with Invitation Homes paying 4.95% on notes issued in July [1] and long secured loans for communities quoted at 6.1% to 6.6% [8]. High mortgage rates also keep people renting: leasing was over $1,000 a month cheaper than owning in September, on John Burns figures [5].",
+      "Low to moderate. Unemployment affects bad debt and household formation. Inflation helps rents over time and raises repair and wage costs. Some community leases are tied to consumer prices: about a quarter of Equity LifeStyle's are under rent control or CPI terms [8]. GDP and commodity prices matter mainly through construction costs.",
+      "Defensive, with modest secular support. People need homes in every economy, and occupancy barely moves. Manufactured home communities are among the steadiest property types: same-store NOI growth ran between 4.3% and 6.1% in each of the five quarters to Q1 2026 [13]. Rental houses slowed from 3.9% to 1.2% over the same period as supply rose [13]."
+    ],
+    "financials": [
+      "Slow for houses and faster for communities. In Q3 2026 Core FFO per share rose 2.4% at Invitation Homes [1] and 7.4% at AMH, helped by share buybacks and new homes [2]. Sun's rose about 3% to $2.35 [3], and Equity LifeStyle's normalized FFO grew 4.6% to $0.79 [8].",
+      "Property margins are high. AMH's same-home core NOI margin was about 66% in Q3 2026, by our calculation from its release [2]. After depreciation and overhead, margins fall: Damodaran's January 2026 data for 190 US REITs of all kinds show a gross margin of 58.08% and a pre-tax operating margin of 24.64% [14].",
+      "Accounting returns are low, as for most property. Damodaran shows an after-tax return on invested capital of 3.68% for US REITs [15]. We did not find a sourced return on equity for this group. AMH's new communities start at yields somewhat above 5.3%, and new land deals are assessed at more than 6% [6].",
+      "Moderate and mostly fixed-rate. Net debt to EBITDA was 5.5 times at Invitation Homes, with 90.2% of debt fixed or swapped [1], 5.2 times at AMH [6], 4.3 times at Equity LifeStyle [8] and 3.2 times at Sun after its British sale [3]. Sun's average interest rate is only 3.3% [3].",
+      "Steady, though dividends take much of it. Invitation Homes earned AFFO of $1.23 a share in nine months and declared $0.90 in dividends [1]. AMH kept $47.5M of cash after dividends in Q3 [2]. House sales add more: Invitation Homes raised about $245M net from wholly owned sales and purchases in the quarter [1].",
+      "Growth spending is optional and has been cut back. AMH still plans $650M to $850M of investment in 2026, all through development, with no wholly owned purchases of existing homes [2]. Invitation Homes expects to buy $200M to $300M and sell $900M to $1.0B [1]. Maintenance spending recurs with each move-out.",
+      "Communities have the higher multiples. On 31 August 2026 price to estimated 2026 FFO was 14.87x at Invitation Homes, 17.04x at AMH, 17.43x at Sun, 19.92x at Equity LifeStyle and 17.38x at UMH [11]. Dividend yields on 30 November were 4.22% for house owners and 3.73% for manufactured homes [7]."
+    ],
+    "risks": [
+      "This is the central issue. The 21st Century ROAD to Housing Act became law on 11 July 2026. It bars owners of 350 or more houses from most purchases from 7 January 2027, with civil penalties of up to $1M per violation or three times the purchase price, whichever is greater [4]. It exempts build-to-rent and requires no divestment [4].",
+      "Limited for the property itself. Invitation Homes uses an AI leasing assistant and internal tools, and lists reliance on outside AI vendors as a risk [12]. Factory-built housing could improve: the new law drops the permanent chassis requirement for manufactured homes, which Equity LifeStyle expects to play out over several years [8].",
+      "Favorable in both halves. Millennials in their family years want houses, and Invitation Homes aims its brand at them [12]. For communities, about 10,000 Americans a day turn 65, and Equity LifeStyle says older members of Generation X are joining baby boomers as customers [8]. Lower birth rates are a slow, long-term drag.",
+      "More households rent houses by choice or because buying is out of reach. AMH says about 30% of departing tenants leave to buy, a share that has held since 2022 [6]. Short RV stays have weakened, with Equity LifeStyle's transient rent down 5.8% in Q3 [8], which we read as pandemic-era camping demand fading.",
+      "Builders and homeowners are the new rivals. Management at Invitation Homes points to unsold builder homes and to accidental landlords, especially in South Florida [5]. Purpose-built communities by private developers also compete, though deliveries peaked in 2024 [5]. The law may push more private capital into building rentals, which would raise supply later.",
+      "Low, since homes, tenants and lenders are domestic. Building materials and trade labor are the exposed inputs, though AMH says its construction costs have been flat for two years [6]. Sun's sale of its British parks removes its main foreign exposure [3]. Storms in Florida and Texas are a greater physical risk than geopolitics.",
+      "Buying a home is the main substitute, followed by apartments and houses from small landlords. AMH estimates that home prices would have to fall roughly 30% to close the affordability gap with renting [6]. For site residents, a conventional small house or a retirement apartment is the alternative, usually at higher cost."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Rental supply should ease: single-family starts are forecast to fall 7% this year and 5% next year [5].",
+        "Selling houses at about $460,000 while the shares imply about $280,000 a home lets Invitation Homes shrink its share count cheaply [5].",
+        "The law protects build-to-rent, which favors AMH's in-house development [4][2].",
+        "An aging population supports demand for manufactured home communities, where new residents average about 65 [8]."
+      ],
+      "threats": [
+        "Tighter final rules or state laws could narrow the exceptions that landlords rely on to grow [4][5].",
+        "New-lease rents could stay near zero if builders and homeowners keep renting out unsold houses [5][2].",
+        "Property tax and insurance may rebound after an unusually favorable 2026 [6].",
+        "Lower mortgage rates would help some tenants buy, though Fed policy is currently moving the other way [16]."
+      ],
+      "assessment": "Over three to five years we expect manufactured home communities to keep growing NOI faster than rental houses, because their residents rarely move and few new sites are built [3][8]. Rental houses should improve from a low base as deliveries fall [5]. The new law changes how landlords grow more than what they earn. Existing portfolios are safe from forced sale, and buying from ordinary homeowners largely ends [4]. We think that turns Invitation Homes into a company that sells houses slowly and buys back shares, and AMH into a developer of rental neighborhoods. Both can raise FFO per share by low to middle single digits without help from rents. A larger gain needs new-lease rents to recover."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The macro picture helps occupancy and hurts valuation. On 9 December 2026 the Fed lifted its target range to 4% to 4.25%, saying inflation remains elevated and activity is expanding strongly, with little change in unemployment [16]. Steady jobs keep rent collection healthy. Expensive mortgages keep families renting, and John Burns data quoted by Invitation Homes put leasing at more than $1,000 a month below the cost of owning in September [5].",
+        "Higher yields also raise debt costs and make dividend-paying shares less attractive. Lenders quote 6.1% to 6.6% on ten-year secured loans for communities [8], while Invitation Homes borrowed unsecured at 4.95% in July [1]. Refinancing pressure is spread out: 90.2% of Invitation Homes' debt is fixed or swapped [1], and Equity LifeStyle has no secured debt maturing until 2028 [8].",
+        "In cycle terms rental houses are near the bottom of a supply-led slowdown. AMH believes single-family rental supply peaked in late 2025 [6]. Rent growth has strengthened for eight months in a row, though 2.4% is still below the 3.4% average of the years before 2020 [9]. Fiscal policy matters less than housing policy, which changed sharply this year."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "The addressable market is huge and barely touched by large firms. Investors of all sizes own 13.1 million of 90.7 million US houses, and those with 100 or more homes hold 1.01% of the total, slightly less than a year earlier [10]. Industry growth therefore comes from households choosing to rent, and until now from large owners taking share.",
+        "Affordability is the main force. AMH says prices would need to fall roughly 30% to close the gap between owning and renting, and that the share of tenants leaving to buy has held near 30% since 2022 [6]. Demand is not very sensitive to the economy, with occupancy of 96.4% at Invitation Homes and 96.0% at AMH in Q3 [1][2]. Cotality finds stronger rent growth at the top of the market, 3.2%, than at the bottom, 1.1% [9].",
+        "Manufactured home communities have a demographic story. About 10,000 people a day reach 65, and new residents at Equity LifeStyle average around that age [8]. Sites are nearly full: Sun reports 98.2% occupancy across manufactured home and annual RV sites [3]. Short RV stays are the weak spot. We see long-run demand as sound for both businesses, and growth as limited by permitted supply and regulation."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces are kinder to community owners than to house landlords. Rivalry for new house tenants is high, since AEI finds small owners of two to nine homes hold about 80% of investor-owned houses [10]. The threat of new entrants is high for a single house and low for a manufactured home community, where zoning is the obstacle. The main threat of substitutes is home ownership, which is weak while mortgages are costly. Buyer power is meaningful at the start of a lease and small at renewal. Supplier power rests with tax authorities and insurers.",
+        "The moats differ. House landlords have local density: Invitation Homes averages about 5,000 homes in each core market [12]. That lowers repair and leasing costs, but does not let it charge much above the neighborhood rate. Community owners have captive residents, because moving a home is costly. New residents at Equity LifeStyle pay about 12% more than those they replace [8].",
+        "The new law may strengthen incumbents. Large owners keep what they have, and can still buy from one another [4]. AMH expects portfolio sales by smaller competitors to take a year or more [6]. Since smaller institutions can no longer grow by buying ordinary houses, we expect gradual consolidation among the largest."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation dominates. The 21st Century ROAD to Housing Act became law on 11 July 2026 without the president's signature. From 7 January 2027 any investor controlling at least 350 houses is barred from buying more, outside a list of 11 exceptions that includes build-to-rent, renovate-to-rent and purchases from other large investors [4]. An earlier Senate version would have forced sales within seven years, and that was dropped [4]. The ban is due to lapse after 15 years [4].",
+        "Detail still matters. The Treasury published proposed rules in October with a 30-day comment period, and Invitation Homes says it can mostly operate within them while seeking changes to some wording [5]. AMH says its attention now also covers state and local rules [6]. Rent control is the parallel issue for communities, covering part of the quarter of Equity LifeStyle's leases that are capped or tied to inflation [8].",
+        "The same law helps manufactured housing by removing the permanent chassis requirement, which could make factory-built homes cheaper and easier to place [8]. Technology is a modest aid through automated leasing and maintenance [12]. Climate is the emerging risk: Invitation Homes says extreme weather has significantly raised insurance premiums [12], though Equity LifeStyle sees the insurance market softening now [8]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Both businesses turn a large share of rent into property profit. AMH's same-home NOI was $246.0M on core revenue of $371.1M in Q3 2026, a margin of about 66% [2]. Operating leverage is limited, because few costs are truly fixed, so NOI tends to grow a little more or less than revenue. Nareit shows the split over time: manufactured home same-store NOI grew 5.6% in Q1 2026 and rental houses 1.2% [13].",
+        "Returns on new money are thin. AMH's new neighborhoods start at yields a little above 5.3% [6], close to the rates in the bond market. That explains the turn toward selling. AMH's Q3 sales were at an income yield around 4% [6], and buying back shares or building at higher yields adds to earnings per share. Damodaran's 3.68% after-tax return on invested capital for all US REITs shows how little property earns on accounting measures [15].",
+        "Cash flow is dependable. Invitation Homes' AFFO of $0.38 a share in Q3 covered a $0.30 dividend [1]. Leverage of 3.2 to 5.5 times EBITDA is moderate for real estate [3][8][6][1]. The weak points are maintenance of aging houses and RV income, which fell 1.3% at Sun on a same-property NOI basis [3]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Estimates have been creeping up on lower costs and buybacks. AMH raised its 2026 Core FFO midpoint to $1.97 from $1.95, for growth of about 5.3%, as it cut expected cost growth to 1.6% from 2.0% [2]. Invitation Homes added a cent to $1.96, with revenue growth guidance unchanged at 1.9% [1]. Sun raised manufactured home NOI growth to between 6.9% and 7.2% but lowered RV to between zero and 0.8% [3]. Equity LifeStyle held its $3.18 midpoint [8].",
+        "For 2027 the starting points differ. AMH says rent increases already signed add growth in the low 1% range, less than the mid-1% range it carried into 2026 [6]. That suggests another slow year for rental houses unless new-lease rents recover. Community owners already have increases of 5.1% to 5.4% in view for much of their base [8][3].",
+        "Consensus estimates for the sub-industry were not publicly available in the sources we opened. Our view is that the market may be too focused on rent and not enough on capital allocation: Invitation Homes has bought back 6% of its shares since December 2025 [5], and AMH nearly 4% of its shares and units [6]. That alone supports per-share growth in 2027, partly offset by income lost on sold houses."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "House landlords look cheap against the houses they own. Invitation Homes says its share price values its homes at about $280,000 each, while it has been selling them at about $460,000 on average [5]. Sold homes are not a random sample and sales carry costs, so the true gap is smaller. Even so, a gap that wide explains nearly $1B of buybacks at an average of $26.78 [1], or about 13.7 times the 2026 Core FFO midpoint by our arithmetic.",
+        "On cash earnings, 31 August prices put Invitation Homes at 14.87x and AMH at 17.04x 2026 FFO, with Sun at 17.43x and Equity LifeStyle at 19.92x [11]. The S&P 500 trades at 16.9 times forward earnings [17]. So the houses trade below the market and the communities at or above it, which fits their growth rates. Office and hotel REITs are lower still, near 10 times [11].",
+        "Dividend yields of 4.22% for house owners and 3.73% for manufactured homes compare with 3.73% for all equity REITs [7]. We read house prices as assuming little rent recovery and a lasting political discount. Communities are priced for steady growth of 5% or so, which recent results support, leaving less room for disappointment. A sourced ten-year multiple history was not available to us."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "The group has been left behind. Single-family rental REITs returned 3.74% in 2026 to 30 November and manufactured homes 1.84%, against 14.36% for all equity REITs [7]. Rental houses also lost 10.24% in 2025 [7]. November was better: gains of 3.79% and 5.28% beat the index's 1.18% [7]. One month is not a trend, but it came after the law's terms were known and proposed rules had been published.",
+        "Short sellers show little conviction. On the 30 November settlement date, short positions equaled 2.60 days of trading in Invitation Homes, 3.77 in Sun and 4.34 in AMH, with Equity LifeStyle highest at 6.45 [18]. The figure for the whole real estate sector was 4.34 [18].",
+        "The companies themselves are the most visible buyers. Invitation Homes spent about $250M on its shares in Q3 and approved a further $500M [1]. AMH spent $75M [2], and Sun $293.3M in the quarter at an average of $119.24 [3]. We did not find fund-flow data for this sub-industry. Together the two halves are worth about $56B, or 3.7% of equity REIT value by our arithmetic [7], so they carry modest weight in broad property funds."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Invitation Homes Reports Third Quarter 2026 Results",
+      "publisher": "Invitation Homes via Morningstar / Business Wire",
+      "date": "2026-10-28",
+      "url": "https://www.morningstar.com/news/business-wire/20261028304341/invitation-homes-reports-third-quarter-2026-results"
+    },
+    {
+      "n": 2,
+      "title": "American Homes 4 Rent third quarter 2026 results (8-K exhibit 99.1)",
+      "publisher": "American Homes 4 Rent (SEC filing)",
+      "date": "2026-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001562401/000156240126000055/amh0930268kexhibit991.htm"
+    },
+    {
+      "n": 3,
+      "title": "Sun Communities reports results for the third quarter of 2026 (8-K exhibit 99.1)",
+      "publisher": "Sun Communities (SEC filing)",
+      "date": "2026-10-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000912593/000091259326000272/exhibit991pressreleaseands.htm"
+    },
+    {
+      "n": 4,
+      "title": "21st Century ROAD to Housing Act: What Institutional Investors Need to Know",
+      "publisher": "Holland & Knight",
+      "date": "2026-08",
+      "url": "https://www.hklaw.com/en/insights/publications/2026/08/21st-century-road-to-housing-act"
+    },
+    {
+      "n": 5,
+      "title": "Invitation Homes Q3 2026 earnings call transcript",
+      "publisher": "The Motley Fool",
+      "date": "2026-10-29",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/invitation-homes-invh-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "n": 6,
+      "title": "American Homes 4 Rent Q3 2026 earnings call transcript",
+      "publisher": "The Motley Fool",
+      "date": "2026-11-05",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/am-homes-4-rent-amh-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "n": 7,
+      "title": "Investment Performance by Property Sector and Subsector, 30 November 2026",
+      "publisher": "Nareit / FTSE Russell",
+      "date": "2026-11-30",
+      "url": "https://www.reit.com/sites/default/files/returns/prop.pdf"
+    },
+    {
+      "n": 8,
+      "title": "Equity LifeStyle Properties Q3 2026 earnings call transcript",
+      "publisher": "The Motley Fool",
+      "date": "2026-10-21",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/21/els-els-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "n": 9,
+      "title": "US single-family rent prices up 2.4% in October 2026",
+      "publisher": "Cotality",
+      "date": "2026-12-17",
+      "url": "https://www.cotality.com/press-releases/us-single-family-rent-october-2026"
+    },
+    {
+      "n": 10,
+      "title": "Investor Ownership of Single-Family Housing: June 2026 Update",
+      "publisher": "American Enterprise Institute",
+      "date": "2026",
+      "url": "https://www.aei.org/research-products/report/investor-ownership-of-single-family-housing-june-2026-update/"
+    },
+    {
+      "n": 11,
+      "title": "REITWatch, September 2026 (data as of 31 August 2026)",
+      "publisher": "Nareit",
+      "date": "2026-09",
+      "url": "https://www.reit.com/sites/default/files/reitwatch/RW2609.pdf"
+    },
+    {
+      "n": 12,
+      "title": "Invitation Homes Form 10-K for the year ended 31 December 2025",
+      "publisher": "Invitation Homes (SEC filing)",
+      "date": "2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687229/000168722926000016/invh-20251231.htm"
+    },
+    {
+      "n": 13,
+      "title": "REIT Industry Tracker, Q1 2026",
+      "publisher": "Nareit",
+      "date": "2026-05",
+      "url": "https://www.reit.com/sites/default/files/2026-05/T_Tracker2026Q1.pdf"
+    },
+    {
+      "n": 14,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 15,
+      "title": "Return on capital by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+    },
+    {
+      "n": 16,
+      "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 17,
+      "title": "FactSet Earnings Insight, 18 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-18",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf"
+    },
+    {
+      "n": 18,
+      "title": "Real Estate sector short interest (settlement date 30 November 2026)",
+      "publisher": "FinzData",
+      "date": "2026-11-30",
+      "url": "https://data.finzdata.com/short-interest/sector/real-estate"
+    }
+  ]
+}

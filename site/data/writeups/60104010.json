@@ -1,0 +1,444 @@
+{
+  "code": "60104010",
+  "added": "2026-12-22",
+  "asOf": "2026-12-18",
+  "summary": "Leasing has turned for the best office buildings, while financing costs are rising against them. US vacancy fell for a fifth straight quarter to 18.2%, and prime vacancy is 11.9% [1]. BXP, SL Green and Cousins all raised 2026 FFO guidance [2][3][4]. The gains are uneven: Kilroy was only 76.9% occupied [5]. BXP says higher interest costs, refinancing and asset sales will moderate 2027 growth [2], and the Fed raised rates again in December [6]. Office REITs returned 5.3% in 2026 to 30 November, against 14.4% for all equity REITs [7]. We think the low multiples reflect debt costs more than leasing.",
+  "metrics": [
+    {
+      "label": "US office vacancy, Q3 2026",
+      "value": "18.2%",
+      "context": "Down 60 bps on the year, fifth straight quarterly fall; prime vacancy 11.9%; CBRE",
+      "source": 1
+    },
+    {
+      "label": "US office space under construction",
+      "value": "20.1M sq ft",
+      "context": "84% below the Q2 2020 peak; 2026 completions on track for the lowest since 1990",
+      "source": 1
+    },
+    {
+      "label": "Office REIT total return, 2026 to 30 Nov",
+      "value": "+5.34%",
+      "context": "All equity REITs +14.36%; office lost 13.99% in 2025; FTSE Nareit, 14 constituents",
+      "source": 7
+    },
+    {
+      "label": "Office REIT equity market value",
+      "value": "$41.6B",
+      "context": "Dividend yield 4.53% vs 3.73% for all equity REITs; 30 Nov 2026",
+      "source": 7
+    },
+    {
+      "label": "BXP 2026 FFO guidance",
+      "value": "$7.06 to $7.08",
+      "context": "Midpoint raised $0.05; about 3.2% growth; in-service occupancy 89.4%; call of 28 Oct 2026",
+      "source": 2
+    },
+    {
+      "label": "SL Green Manhattan same-store occupancy",
+      "value": "95.0%",
+      "context": "Includes leases signed but not commenced; 92.9% at end-2025; 30 Sep 2026",
+      "source": 3
+    },
+    {
+      "label": "BXP price to 2026 FFO",
+      "value": "9.71x",
+      "context": "Share price $67.99 on 31 Aug 2026 against the FactSet mean estimate; Vornado 15.44x, Highwoods 8.60x",
+      "source": 8
+    },
+    {
+      "label": "CMBS office delinquency rate",
+      "value": "11.87%",
+      "context": "Down 46 bps in November 2026 but the worst of the main property types; Trepp",
+      "source": 9
+    }
+  ],
+  "watch": [
+    "BXP's 2027 guidance is still to come: management expects FFO to rise but named higher interest costs, refinancing and about $0.08 a share of dilution from completed sales as drags [2].",
+    "The $2.3B GM Building mortgage ($1.4B at BXP's share) carries a 3.6% rate and matures in June 2027, so its refinancing will show how much cheap debt is worth losing [2].",
+    "Fed officials' median projection has the policy rate at 4.6% at the end of 2027, above 4.1% at the end of 2026 [10].",
+    "Large asset sales would test private values: BXP is working on Times Square Tower, and Vornado has two assets in advanced talks that it expects to raise over $1B each [2][11].",
+    "Whether demand from AI companies lasts matters most in San Francisco, where Vornado says AI and tech make up 60% of a record 8.4 million square feet of tenant demand [11]."
+  ],
+  "bellwethers": [
+    "BXP",
+    "Vornado Realty Trust",
+    "SL Green Realty",
+    "Cousins Properties",
+    "Highwoods Properties",
+    "Kilroy Realty",
+    "Douglas Emmett",
+    "COPT Defense Properties"
+  ],
+  "basics": {
+    "intro": "Office REITs own office buildings and rent space to companies, law firms, banks and government agencies on leases that often run five to fifteen years. They earn rent plus recoveries of some building costs, and sometimes development or management fees. As REITs they pay out most taxable income as dividends. Many also own some shops, apartments or labs. REITs that own mainly medical offices or life science buildings sit in Health Care REITs, and office brokers and managers sit in Real Estate Services.",
+    "products": [
+      {
+        "name": "Gateway-city towers",
+        "what": "Large, high-rent buildings in the central districts of the biggest cities, let to finance, law and technology tenants.",
+        "examples": "BXP's General Motors Building in New York and Salesforce Tower in San Francisco; SL Green in Manhattan"
+      },
+      {
+        "name": "Sun Belt offices",
+        "what": "Modern buildings in faster-growing southern cities, usually with lower rents and lower building costs than gateway towers.",
+        "examples": "Cousins in Atlanta, Austin and Charlotte; Highwoods in Raleigh and Nashville"
+      },
+      {
+        "name": "West Coast offices and studios",
+        "what": "Buildings let mainly to technology, media and entertainment tenants, so demand follows those industries closely.",
+        "examples": "Kilroy, Douglas Emmett and Hudson Pacific"
+      },
+      {
+        "name": "Defense and government offices",
+        "what": "Secure buildings near military and intelligence sites, let to agencies and their contractors. Tenants rarely move.",
+        "examples": "COPT Defense Properties"
+      },
+      {
+        "name": "Development and redevelopment",
+        "what": "Building new towers or rebuilding old ones, ideally with a large tenant signed first, to earn a higher yield than buying finished buildings.",
+        "examples": "BXP's 343 Madison Avenue; Vornado's Penn District and 350 Park Avenue"
+      },
+      {
+        "name": "Joint ventures and lending",
+        "what": "Sharing ownership with pension funds or other investors, or lending against other owners' buildings, which spreads risk and earns fees or interest.",
+        "examples": "SL Green's Opportunistic Debt Fund"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Class A, trophy and prime",
+        "meaning": "Labels for the best buildings by age, location and amenities. The gap between these and older buildings is the central fact of today's market."
+      },
+      {
+        "term": "Occupied versus leased",
+        "meaning": "Occupied space has a tenant paying rent or in place; leased space also counts signed leases that have not started. The gap shows income still to come."
+      },
+      {
+        "term": "Mark-to-market (leasing spread)",
+        "meaning": "The change in rent when a new lease replaces an old one on the same space. It can be quoted on a cash basis or on a GAAP basis that averages rent over the lease."
+      },
+      {
+        "term": "Tenant improvements (TIs)",
+        "meaning": "Money the landlord pays to fit out space for a tenant. It is a large cash cost that headline rents hide."
+      },
+      {
+        "term": "Free rent",
+        "meaning": "Months at the start of a lease when the tenant pays nothing. Occupancy rises before cash income does."
+      },
+      {
+        "term": "Net effective rent",
+        "meaning": "Rent after subtracting free rent, improvements and commissions, averaged over the lease. It is the best single measure of what a lease really earns."
+      },
+      {
+        "term": "NOI (net operating income)",
+        "meaning": "Property revenue minus property operating costs, before interest, depreciation and corporate overhead."
+      },
+      {
+        "term": "FFO",
+        "meaning": "Funds from operations: net income with real estate depreciation added back and property sale gains removed. It is the REIT counterpart to earnings per share, but it ignores leasing costs."
+      },
+      {
+        "term": "Cap rate",
+        "meaning": "First-year NOI divided by price. A higher cap rate means a lower price for the same income."
+      },
+      {
+        "term": "Weighted average lease term",
+        "meaning": "The average years left on leases. Long terms protect income in a downturn but delay the benefit when rents rise."
+      },
+      {
+        "term": "Sublease space",
+        "meaning": "Space a tenant no longer needs and offers to others. It competes with the landlord's own vacant floors."
+      },
+      {
+        "term": "CMBS",
+        "meaning": "Commercial mortgage-backed securities: property loans packaged into bonds. Their delinquency rate is a public gauge of distress in office lending."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Office jobs and attendance",
+        "how": "Companies lease space for the people they expect at desks. Hiring and firmer attendance rules raise demand; layoffs and remote work cut it, usually as leases expire."
+      },
+      {
+        "name": "Flight to quality",
+        "how": "Tenants moving to newer buildings lift rents and occupancy at the top of the market and leave older buildings empty, so ownership mix drives results."
+      },
+      {
+        "name": "New supply",
+        "how": "When little is being built, tenants wanting modern space have few choices and landlords regain pricing power. The effect lasts years because towers take so long to build."
+      },
+      {
+        "name": "Lease roll",
+        "how": "Each expiry resets rent to market and may mean downtime, fit-out costs and commissions. Heavy expiry years are risky in weak markets and valuable in strong ones."
+      },
+      {
+        "name": "Interest rates",
+        "how": "Rates set refinancing costs and the yield buyers demand. Leverage is high, so a small rise in borrowing cost takes a visible share of FFO."
+      },
+      {
+        "name": "Leasing capital",
+        "how": "Improvements and commissions are paid up front. Strong leasing can therefore reduce cash flow this year while raising income later."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Rent under multi-year leases is the main revenue, with recoveries of operating costs and taxes, parking, and fees from joint ventures and development on top. BXP's 179 properties include 157 offices, 14 retail properties, 7 residential properties and one hotel, so offices dominate even in a mixed portfolio [12].",
+      "Customers are businesses and public bodies. BXP leases mainly to government contractors and law firms in Washington, to technology, media and law firms on the West Coast, and to financial, legal and professional firms in New York [12]. Recent demand has leaned on AI and technology companies in San Francisco [11].",
+      "Property taxes, utilities, cleaning, security and repairs are the operating costs, and interest is the largest cost below them. Leasing adds heavy capital outlays: SL Green's Q3 2026 Manhattan leases averaged $85.20 a square foot of tenant improvements and 8.2 months of free rent [3].",
+      "Building quality and local vacancy decide pricing power. BXP says premier buildings in its four downtown markets have 8% vacancy and command asking rents more than 60% above other buildings, while the broader market is 13% vacant [2]. Owners of older buildings have little power, because tenants have many alternatives.",
+      "The assets are buildings, land and development projects carried at depreciated cost. Liabilities are unsecured bonds, bank loans and property mortgages. SL Green had $4.27B of debt at 30 September 2026, including $2.22B of mortgages and other loans and $1.15B of term loans [3]. Joint venture debt sits partly off the balance sheet.",
+      "It is very capital-intensive. BXP has 3.5 million square feet in its pipeline at a cost to it of about $2.9B [2], and even stable buildings absorb money at each lease renewal. Highwoods expects normal leasing capital spending of $110M to $120M a year [13]."
+    ],
+    "overview": [
+      "The listed group is small: 14 office REITs were worth $41.6B on 30 November 2026, about 2.7% of all equity REITs by our arithmetic [7]. The underlying market is far larger. CBRE counted 244 million square feet leased in the past 12 months and expects $91.1B of office investment sales in 2026, up 10% [1].",
+      "The clearest split is by quality: CBRE puts prime vacancy at 11.9% against 18.2% overall [1]. Investors also separate New York owners (SL Green, Vornado), diversified gateway owners (BXP), Sun Belt owners (Cousins, Highwoods), West Coast owners (Kilroy, Douglas Emmett, Hudson Pacific) and defense specialists such as COPT.",
+      "Office owners sit between suppliers of land, construction and capital and the companies that occupy space. Brokers, architects and contractors take a cut of each lease. Lenders matter unusually much: bonds, banks and the CMBS market fund the buildings, and 11.87% of CMBS office loans were delinquent in November 2026 [9].",
+      "Remote and hybrid work cut demand after 2020 and split the market. New building nearly stopped, with the pipeline now 84% below its 2020 peak [1]. Owners responded by selling weaker assets: BXP is targeting about $1.9B of sales by 2028 to cut leverage and fund development [2].",
+      "The listed companies are almost entirely in US cities. BXP operates in Boston, Los Angeles, New York, San Francisco, Seattle and Washington [12], SL Green in Manhattan, and Cousins and Highwoods across the South. Results differ sharply by city: BXP called West Los Angeles its one market without a demand recovery [2]."
+    ],
+    "competition": [
+      "Fourteen listed office REITs are in the FTSE Nareit index [7], and eight or so are widely followed. They compete with a much larger set of private owners, including pension funds, private equity, families and companies that own their buildings. In any one submarket, a handful of similar towers form the real competition.",
+      "BXP is among the largest US specialists, with about 52.6 million square feet at the end of 2025 [12]. Vornado and SL Green lead in Manhattan, and Cousins and Highwoods in the Sun Belt. National market shares were not available in the sources we opened, and no owner holds a large share.",
+      "Ownership is fragmented nationally and more concentrated at the top of each city's market. BXP says premier space is only about 14% of downtown space in its markets and about 8% of buildings [2]. That small pool gives the owners of the best towers local influence that national figures hide.",
+      "Capital, land and permits are the barriers, and today cost is the highest. Cousins puts a new Dallas tower at $900 to $1,000 a square foot [4], and Highwoods says rents in Nashville and Charlotte are about 20% too low to justify building [5]. Lenders want large pre-leases before funding.",
+      "Scale helps with borrowing costs, tenant relationships, building services and the ability to carry a multi-year project. It does little for the rent on an individual floor. The strongest benefit is local: an owner with several towers nearby, such as Vornado around Penn Station, can move growing tenants between them and share amenities.",
+      "Older offices are close to commodities, competing on price and free rent. New, well-located towers are differentiated enough to set their own terms: BXP expects its lowest rent at 343 Madison to be $190 a square foot [2], against a national average asking rent of $37.95 [1].",
+      "Tenants hold the power in most buildings, because more than 18% of US space is empty [1] and fit-out allowances remain large. In prime space it is shifting to landlords. SL Green's replacement leases in Q3 were signed 13.6% above the prior rent [3], while Douglas Emmett's in Los Angeles were 9.2% lower [5]."
+    ],
+    "drivers": [
+      "Occupancy, rent on new leases and completed developments drive revenue, less any income sold. Occupancy matters most now. BXP expects about 90% by year-end and possibly above 91% in 2027 [2], and Highwoods targets roughly 88.5% by the end of 2027 [13]. Signed leases take months to become paid rent.",
+      "Buildings carry mostly fixed costs, so margins follow occupancy. Cousins grew same-property revenue 5.5% and costs 2.0% in Q3 2026, which lifted cash NOI 7.4% [4]. The reverse happens when large tenants leave, as at Kilroy, where occupancy fell to 76.9% from 81.0% in a year [5].",
+      "Property taxes, utilities, wages for building staff and insurance are the main operating variables, and many leases pass increases to tenants. Interest is the variable that moves earnings most today. SL Green said higher rates cost it $0.25 a share against its earlier 2026 guidance [3].",
+      "Sensitivity is high. Debt taken out at low rates must be replaced: BXP issued ten-year bonds at 6.05% in August [2], and SL Green's venture refinanced 245 Park Avenue at a 6.52% fixed rate [3]. Higher yields also raise the cap rates buyers want, lowering asset values.",
+      "Employment in office-using industries matters most, and GDP works through hiring. Inflation helps slowly, because leases reset only at expiry, though many include annual steps. It also raises building costs, which protects existing towers from new competition. Commodity prices matter mainly through energy and construction materials.",
+      "Cyclical, with a structural reset on top. Long leases delay the cycle rather than remove it, and remote work reduced the space needed per worker. Best-in-class buildings now behave like a recovery story: US net absorption has been positive for ten straight quarters [1]. We would not call the group a secular grower."
+    ],
+    "financials": [
+      "Growth is modest and depends on the owner. BXP guides 2026 FFO growth of about 3.2% [2], and Cousins' midpoint implies 4.6% [4]. For all listed office REITs, NOI fell to $1.95B in Q1 2026 from $2.11B a year earlier, which we think partly reflects building sales, since same-store NOI rose 1.1% [14].",
+      "Damodaran's January 2026 data for 190 US REITs of all types show a gross margin of 58.08% and a pre-tax operating margin of 24.64% [15]. Office-only margins are not split out there. Depreciation lowers operating margin heavily, which is why the industry reports NOI and FFO.",
+      "Accounting returns are low. Damodaran shows an after-tax return on invested capital of 3.68% for all US REITs, against 10.08% for the whole market [16]. We did not find a sourced return on equity for office REITs. New projects look better: BXP expects a yield of about 8% at 343 Madison [2].",
+      "Leverage is the group's weak point. Debt to EBITDA was 7.9x at Vornado [11] and 6.1x at Highwoods [13] in Q3 2026. SL Green carries $4.27B of debt before its share of joint venture borrowing [3]. Definitions vary between companies, so each is best compared with its own history.",
+      "FFO overstates free cash flow, because fit-outs, commissions and free rent are left out. Highwoods shows the gap: Q3 GAAP rent on new leases rose 29% but cash rent only 4%, and same-property cash NOI grew 0.2% against 4.1% on a GAAP basis [13].",
+      "Requirements are heavy and lumpy. Highwoods had spent more than $140M on leasing capital in 2026 by the third quarter [13]. Development needs more: BXP still has about $750M of equity to fund on its $2.9B pipeline, with three office projects 70% pre-leased [2].",
+      "Multiples are among the lowest in real estate. On 31 August 2026, price to estimated 2026 FFO was 9.71x at BXP, 10.32x at SL Green, 9.80x at Cousins and 8.60x at Highwoods, with Vornado higher at 15.44x [8]. The group's dividend yield was 4.53% on 30 November [7]."
+    ],
+    "risks": [
+      "Building energy rules are the most direct. BXP's 10-K refers to building performance standards in New York and Boston, which can require spending on older towers [12]. City property taxes and zoning also matter. REIT status itself depends on tax rules on income and payouts, so a change there would affect every company.",
+      "AI cuts both ways. BXP credits AI investment for strong leasing by AI firms and their advisers [2]. Its own 10-K warns that workforce reductions caused by artificial intelligence could lower demand and rents [12]. We think the leasing benefit is visible now, while the job effect is uncertain and would come later.",
+      "The effect is indirect. Slower growth in the working-age population limits office hiring, and moves between regions shift demand. Cousins cites renewed momentum in migration to the Sun Belt, with companies opening southern hubs from the Northeast and West Coast [4]. Demographics matter less than attendance habits.",
+      "Here the change is in how staff work. Hybrid schedules cut the space per employee, and BXP lists a lasting shift from in-person work as a risk [12]. Attendance has improved enough to lift leasing: 63.8 million square feet in Q3 2026 was the most since late 2024 [1].",
+      "Flexible-space operators offer short commitments and compete for smaller tenants. Large tenants are also becoming partners: Citadel owns 60% of Vornado's 350 Park Avenue project [11]. New supply is not a near-term threat, with completions on track for the lowest year since 1990 [1].",
+      "Exposure is limited because buildings and tenants are domestic. Construction materials and equipment can be delayed or become dearer. The larger channel is financial: the Fed said geopolitical developments add to uncertainty [6], and BXP says AI investment is absorbing equity that might have gone into property [2].",
+      "Working from home is the main substitute, followed by coworking and using existing space more densely. Older offices also face conversion to housing. One industry newsletter, citing Cushman & Wakefield, reports about 42.5 million square feet demolished or converted, which removes weak competitors rather than hurting the best buildings [5]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Almost no new supply: Cousins says meaningful Sun Belt deliveries are unlikely before 2030 [4].",
+        "Signed leases turning into paid rent should lift occupancy and cash flow in 2027 and 2028 at BXP and Highwoods [2][13].",
+        "Pre-leased towers with yields of about 8% to 9%, such as 343 Madison and 350 Park Avenue, could add to earnings late in the decade [2][11]."
+      ],
+      "threats": [
+        "Refinancing low-cost debt at rates near or above 6% takes back part of the leasing gains [2][3].",
+        "AI could reduce white-collar headcount and with it the space tenants need [12].",
+        "Weak markets may not recover: Douglas Emmett's Los Angeles offices were 76.7% occupied and new rents were below old ones [5].",
+        "An 11.87% CMBS office delinquency rate keeps lenders cautious and forces sales that set low prices [9]."
+      ],
+      "assessment": "Over three to five years we expect the gap between good and ordinary buildings to stay wide. The best owners have rising occupancy, higher rents and little new competition, and pre-leased projects give them visible growth from 2028 [2][11][1]. The cost side is just as visible. Debt raised at 3% to 4% is being replaced at 6% or more [2][3], and Fed projections do not show relief in 2027 [10]. Our read is that leasing gains and interest costs roughly offset each other through 2027, with cash flow improving after that as free rent ends. The outcome depends on two things nobody controls: long-term yields, and whether AI adds more office tenants than it removes."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The economy is helping tenants and hurting balance sheets. On 9 December 2026 the Fed raised its target range by a quarter point to 4% to 4.25%, describing activity as expanding at a strong pace and inflation as elevated [6]. Officials' median projections show 2026 growth of 2.9%, unemployment of 4.1% and core inflation of 3.3%, with the policy rate rising to 4.6% by the end of 2027 [10]. That combination supports leasing decisions while keeping debt expensive.",
+        "Office REITs feel rates quickly because they have large maturities. BXP sold ten-year bonds at 6.05% in August ahead of repaying a $1B bond, and said a new ten-year issue could cost close to 6.4% [2]. SL Green raised its 2026 guidance only after absorbing a $0.25 a share hit from higher rates [3]. BXP also warned that higher rates will probably reprice assets and may weigh on sales volumes [2].",
+        "In cycle terms, office looks early in a recovery. National vacancy has fallen for five quarters, but only from a very high level [1]. Fiscal and currency effects are minor, apart from federal leasing in Washington."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Demand is recovering from a structural loss. CBRE counts 63.8 million square feet leased in Q3 2026, up 4% on the year, and expects 2026 to surpass the 2022 record [1]. Net absorption, the change in occupied space, was 4.9 million square feet in the quarter and 29.2 million over four quarters [1]. Average asking rent rose 3.1%, the fastest since 2016 [1].",
+        "Technology is the swing tenant. BXP links strong leasing to AI investment, which brings in AI companies and the lawyers and advisers who serve them, and says technology is about 62% of 8.6 million square feet of active demand in San Francisco [2]. In New York it counts 59 tenants looking for 100,000 square feet or more against 26 available blocks in the better buildings [2].",
+        "We see the long-run addressable market as flat in total and growing at the top. Tenants are taking better space in smaller amounts per worker. Demand is cyclical, since companies can stop expanding within a quarter, but long leases mean the effect on rent takes years. Demographics play a small part, mainly through migration to southern cities, which Cousins says has regained momentum [4]."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces give a mixed picture. Rivalry is intense in ordinary buildings, where 18.2% national vacancy keeps free rent and fit-out money high, and mild in prime space, where Midtown Manhattan vacancy is just 1.9% [1]. The threat of new entrants is the lowest in decades, because construction is 84% below its 2020 peak and rents rarely justify new towers [1][5]. Buyer power is strong for large tenants, who can demand allowances. Supplier power is highest among lenders. The threat of substitutes, mainly home working and flexible space, is higher than in any other property type.",
+        "Ownership is fragmented across the country and concentrated at the top of a few cities. BXP says premier buildings are about 8% of buildings in its downtown markets, with vacancy of 8% against 13% for all offices [2]. That scarcity is the moat, and it belongs to locations and buildings more than to companies.",
+        "Pricing power can be read from lease spreads. Vornado's Q3 Manhattan leases were 25.9% above the old rent in cash terms [11], and Cousins' were 19.8% higher [4]. Highwoods managed 4% [13], and Douglas Emmett's rents fell 9.2% [5]. The same industry is showing a boom and a slump at once."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Local government matters more than federal policy. Property taxes, zoning, energy rules and tax breaks for converting offices to housing are set by cities. BXP's 10-K points to building performance standards in New York and Boston and says its energy work has helped it comply [12]. Older towers whose owners cannot afford upgrades are likely to lose tenants, which again favors well-funded landlords.",
+        "Technology is the largest open question. In the near term AI is filling space: Vornado says AI and technology account for 60% of record demand in San Francisco [11]. Over a longer period it could cut the number of office workers, and BXP now lists AI-related workforce reductions among its risk factors [12]. Both can be true, because leasing by AI companies is concentrated in two or three cities while any job losses would be spread widely.",
+        "Credit stress is the main emerging risk. The CMBS office delinquency rate fell 46 basis points in November to 11.87%, but new problem loans kept appearing in Manhattan and Chicago [9]. Distress has a positive side for strong REITs, since it removes undercapitalized competitors, who cannot fund fit-outs, and creates chances to buy."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "The property-level economics are improving. SL Green's Manhattan same-store cash NOI rose 5.0% in Q3 2026 excluding lease termination income [3], Vornado's New York office cash NOI rose 8.7% [11] and Cousins' portfolio 7.4% [4]. Costs are largely fixed, so each extra point of occupancy falls mostly to profit. For all listed office REITs, same-store NOI growth had turned positive by Q1 2026 at 1.1%, after falling through 2025 [14].",
+        "Company-level returns are weaker, because capital spending and interest take much of the gain. SL Green gave 8.2 months of free rent and $85.20 a square foot of improvements on Q3 leases with an average starting rent of $105.75 [3]. That is roughly a year and a half of rent spent up front, by our arithmetic. Damodaran's all-REIT figures show the general pattern of high EBITDA margins, at 43.79%, and an after-tax return on invested capital of only 3.68% [15][16].",
+        "Leverage magnifies both directions. Vornado is at 7.9 times debt to EBITDA and expects to be under 7 times by late 2027 or early 2028 [11]. Highwoods has already moved from 6.7 to 6.1 times this year [13]. Free cash flow should improve as rent-free periods end, provided leasing volumes return to normal."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "The third quarter brought upgrades. BXP reported FFO of $1.89 a share, $0.08 above its guidance midpoint, and lifted 2026 guidance to $7.06 to $7.08 [2]. Cousins raised its midpoint by $0.02 to $2.97 [4], and Highwoods moved to $3.51 to $3.70 [13]. SL Green went to $6.50 to $6.70 from $5.60 to $5.90, but $1.10 of that came from selling a stake in a hospitality venture, so the underlying figure was cut [3]. Vornado's comparable FFO of $0.65 beat consensus by $0.02 [11].",
+        "The outlook for 2027 is cooler. BXP expects growth, moderated by interest, refinancing and sale dilution, with acceleration by 2028 [2]. Vornado called its current quarterly level a reasonable run rate through 2027, with higher rates possibly costing about $0.10 a share, and expects significant growth from 2028 [11].",
+        "Full consensus estimates for the sub-industry were not publicly available in the sources we opened. Our view is that attention on occupancy may leave investors too hopeful about 2027 FFO and not hopeful enough about 2028, when leases signed now are paying and projects open. For context, FactSet puts the Real Estate sector's Q4 net margin at 32.9%, below its five-year average of 35.2% [17]."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Office REITs trade at low multiples of cash earnings. On 31 August 2026, the latest full table we could open, price to 2026 FFO was 8.60x at Highwoods, 9.71x at BXP, 9.80x at Cousins, 10.19x at Kilroy, 10.32x at SL Green, 12.93x at COPT and 15.44x at Vornado [8]. The sector has since slipped: its 2026 return fell from 11.89% at the end of August to 5.34% at the end of November [8][7]. The S&P 500 traded at 16.9 times forward earnings in mid-December, though FFO and earnings are not the same measure [17].",
+        "FFO flatters offices because it ignores fit-out costs, so part of the discount is deserved. Private-market evidence is mixed. BXP sold two Washington buildings at cap rates of 8% and 9.9%, and cites a Midtown stake priced at a 7.3% initial cap rate [2]. It says its own shares imply a high 7% cap rate, and prefers development at about 9% to buybacks [2].",
+        "The dividend yield of 4.53% compares with 3.73% for all equity REITs [7]. We read current prices as assuming little lasting growth. That looks cautious for prime New York and San Francisco buildings and fair for older or West Los Angeles assets. We did not find a sourced ten-year multiple history for the group."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Investors remain wary. Office REITs returned 5.34% in 2026 to 30 November, behind the 14.36% of all equity REITs, after losing 13.99% in 2025 [7]. November was weak too, at minus 1.44% while the broad index rose 1.18% [7]. Momentum has therefore faded even as leasing improved, which suggests interest rates are leading the share prices.",
+        "Short sellers are active. At the 30 November settlement date it would have taken 15.95 days of average trading to cover short positions in Douglas Emmett, 14.61 in SL Green, 11.46 in Highwoods and 10.39 in BXP, against 4.34 for the whole real estate sector [18]. The simple average for eight office names was about 10.7 days, by our calculation. High days to cover can feed sharp rallies when news is good.",
+        "The group is a small target for sector money: its $41.6B of equity value is about 2.7% of all equity REITs, by our arithmetic [7], so broad real estate inflows help it little. We did not find office-specific fund flows. Companies are acting as sellers of buildings rather than buyers of their own shares: BXP has raised $1.37B in net sale proceeds since its investor conference [2], and Vornado has yet to decide on buybacks [11]. Breadth is narrow, with New York and Sun Belt owners ahead of Los Angeles."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "U.S. Office Figures Q3 2026",
+      "publisher": "CBRE",
+      "date": "2026",
+      "url": "https://www.cbre.com/insights/figures/q3-2026-us-office-market-report"
+    },
+    {
+      "n": 2,
+      "title": "BXP Q3 2026 earnings call transcript",
+      "publisher": "The Motley Fool",
+      "date": "2026-10-28",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/bxp-bxp-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "n": 3,
+      "title": "SL Green Realty Corp. third quarter 2026 results (8-K exhibit)",
+      "publisher": "SL Green Realty (SEC filing)",
+      "date": "2026-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001040971/000162828026066842/a26q3earningsrelease.htm"
+    },
+    {
+      "n": 4,
+      "title": "Cousins Properties Q3 2026 earnings call transcript",
+      "publisher": "Investing.com",
+      "date": "2026",
+      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-cousins-properties-tops-q3-2026-eps-forecasts-93CH-4989615"
+    },
+    {
+      "n": 5,
+      "title": "Office REITs Q3 2026: The Best Towers Are Filling Up",
+      "publisher": "Curated Commercial",
+      "date": "2026-11",
+      "url": "https://curatedcommercial.substack.com/p/office-reits-q3-2026-bxp-vornado-sl-green-kilroy"
+    },
+    {
+      "n": 6,
+      "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 7,
+      "title": "Investment Performance by Property Sector and Subsector, 30 November 2026",
+      "publisher": "Nareit / FTSE Russell",
+      "date": "2026-11-30",
+      "url": "https://www.reit.com/sites/default/files/returns/prop.pdf"
+    },
+    {
+      "n": 8,
+      "title": "REITWatch, September 2026 (data as of 31 August 2026)",
+      "publisher": "Nareit",
+      "date": "2026-09",
+      "url": "https://www.reit.com/sites/default/files/reitwatch/RW2609.pdf"
+    },
+    {
+      "n": 9,
+      "title": "CMBS Delinquency Rate Falls 14 bps to 7.73% in November",
+      "publisher": "Yahoo Finance (Trepp data)",
+      "date": "2026-12",
+      "url": "https://finance.yahoo.com/real-estate/articles/cmbs-delinquency-rate-falls-14-172245123.html"
+    },
+    {
+      "n": 10,
+      "title": "Summary of Economic Projections, 9 December 2026",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf"
+    },
+    {
+      "n": 11,
+      "title": "Vornado Q3 2026 earnings call transcript",
+      "publisher": "Investing.com",
+      "date": "2026-11",
+      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-vornado-beats-on-ffo-in-q3-2026-as-leasing-momentum-builds-93CH-4995953"
+    },
+    {
+      "n": 12,
+      "title": "BXP, Inc. Form 10-K for the year ended 31 December 2025",
+      "publisher": "BXP (SEC filing)",
+      "date": "2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000103754026000006/bxp-20251231.htm"
+    },
+    {
+      "n": 13,
+      "title": "What Highwoods Properties said on its Q3 earnings call",
+      "publisher": "MarketBeat",
+      "date": "2026-10-28",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-what-highwoods-properties-hiw-said-on-its-q3-earnings-call-2026-10-28/"
+    },
+    {
+      "n": 14,
+      "title": "REIT Industry Tracker, Q1 2026",
+      "publisher": "Nareit",
+      "date": "2026-05",
+      "url": "https://www.reit.com/sites/default/files/2026-05/T_Tracker2026Q1.pdf"
+    },
+    {
+      "n": 15,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 16,
+      "title": "Return on capital by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+    },
+    {
+      "n": 17,
+      "title": "FactSet Earnings Insight, 18 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-18",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf"
+    },
+    {
+      "n": 18,
+      "title": "Real Estate sector short interest (settlement date 30 November 2026)",
+      "publisher": "FinzData",
+      "date": "2026-11-30",
+      "url": "https://data.finzdata.com/short-interest/sector/real-estate"
+    }
+  ]
+}

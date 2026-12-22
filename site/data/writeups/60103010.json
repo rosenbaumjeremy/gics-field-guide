@@ -1,0 +1,448 @@
+{
+  "code": "60103010",
+  "added": "2026-12-22",
+  "asOf": "2026-12-18",
+  "summary": "Hotel REITs are the surprise winners of 2026, with a total return of 55.7% to 30 November against 14.4% for all equity REITs [1]. The cause is demand. CoStar and Tourism Economics now expect US RevPAR to grow 5.9% this year [2], and Host, Park, Pebblebrook and Apple Hospitality all raised guidance [3][4][5][6]. New supply is scarce [7]. The same forecasters see RevPAR growth slowing to 2.7% in 2027 [2], and the discount to asset value that existed in January had closed by the end of July [8]. We think the easy part of the recovery is priced in.",
+  "metrics": [
+    {
+      "label": "Hotel REIT total return, 2026 to 30 Nov",
+      "value": "+55.67%",
+      "context": "All equity REITs +14.36%; lodging lost 5.14% in 2025; FTSE Nareit, 12 constituents",
+      "source": 1
+    },
+    {
+      "label": "US RevPAR growth forecast, 2026 / 2027",
+      "value": "+5.9% / +2.7%",
+      "context": "2026 raised from +4.4%; occupancy 63.6% in 2026 and 64.1% in 2027; CoStar and Tourism Economics",
+      "source": 2
+    },
+    {
+      "label": "Host comparable hotel RevPAR, Q3 2026",
+      "value": "$219.50, +8.8%",
+      "context": "Rate +5.7%, occupancy +2.1 points; full-year growth guidance 6.75%",
+      "source": 3
+    },
+    {
+      "label": "Host 2026 Adjusted FFO guidance",
+      "value": "$2.21 per share",
+      "context": "Raised from a $2.16 midpoint; Q3 was $0.39 against $0.35; release of 4 Nov 2026",
+      "source": 3
+    },
+    {
+      "label": "Host comparable hotel EBITDA margin, Q3 2026",
+      "value": "25.2%",
+      "context": "Up 90 bps; year to date 30.2%, up 70 bps",
+      "source": 3
+    },
+    {
+      "label": "Host price to 2026 FFO",
+      "value": "10.13x",
+      "context": "Share price $21.93 on 31 Aug 2026; Ryman 13.85x, Park 7.92x; the sector has rallied since",
+      "source": 9
+    },
+    {
+      "label": "Hotel REIT equity market value",
+      "value": "$47.4B",
+      "context": "Dividend yield 3.51% vs 3.73% for all equity REITs; 30 Nov 2026",
+      "source": 1
+    },
+    {
+      "label": "Pebblebrook 2026 hotel EBITDA growth guidance",
+      "value": "+12.9% to +14.1%",
+      "context": "Same-property; RevPAR growth guidance +7.6% to +8.0%; call of 30 Oct 2026",
+      "source": 5
+    }
+  ],
+  "watch": [
+    "First 2027 guidance arrives with fourth-quarter results; Host says it expects a growth year and has group revenue pace up 6% [7].",
+    "Comparisons get harder: the World Cup added about 70 basis points to Host's 2026 RevPAR growth and will not repeat [7].",
+    "Pebblebrook's booking pace is negative for the first quarter of 2027 but up 8% or more for the rest of the year, so early results may look soft [5].",
+    "A fall in share prices linked to AI would hit wealthy travelers' spending, which CoStar and Tourism Economics name as a risk to their forecast [2].",
+    "Deal-making is reviving: Ryman closed the $1.59B Grande Lakes Orlando purchase in September and Host bought two hotels in October [10][3]."
+  ],
+  "bellwethers": [
+    "Host Hotels & Resorts",
+    "Ryman Hospitality Properties",
+    "Apple Hospitality REIT",
+    "Park Hotels & Resorts",
+    "Pebblebrook Hotel Trust",
+    "Sunstone Hotel Investors",
+    "DiamondRock Hospitality",
+    "Xenia Hotels & Resorts"
+  ],
+  "basics": {
+    "intro": "Hotel and resort REITs own hotel buildings but do not run them. Tax rules make them hire outside managers, and most hotels carry a brand such as Marriott, Hilton or Hyatt, whose owner is paid a fee. The REIT keeps what is left after wages, fees and other costs. Because guests stay for a night or two, income moves daily with travel demand. The brand companies themselves sit in Hotels, Resorts & Cruise Lines, and casino landlords sit in other REIT groups.",
+    "products": [
+      {
+        "name": "Luxury and upper-upscale hotels",
+        "what": "Large full-service hotels with restaurants, meeting rooms and high room rates, mostly in big cities. They earn more per room and cost more to run.",
+        "examples": "Host's Marriott, Ritz-Carlton and Hyatt hotels"
+      },
+      {
+        "name": "Resorts",
+        "what": "Leisure hotels in places people travel to for holidays, with extra income from food, spa and golf.",
+        "examples": "Park's Hilton Hawaiian Village; Host's 1 Hotel and Four Seasons properties"
+      },
+      {
+        "name": "Group and convention hotels",
+        "what": "Very large hotels built around meeting space. Events are booked years ahead, which makes income easier to forecast.",
+        "examples": "Ryman's Gaylord hotels"
+      },
+      {
+        "name": "Select-service hotels",
+        "what": "Smaller hotels with few restaurants and lean staffing. Rates are lower but margins are often better and results steadier.",
+        "examples": "Apple Hospitality's Hampton, Courtyard and Hilton Garden Inn hotels"
+      },
+      {
+        "name": "Urban lifestyle hotels",
+        "what": "Independent or lightly branded city hotels sold on design and location. They pay lower brand fees and depend on the health of a few cities.",
+        "examples": "Pebblebrook in San Francisco, Los Angeles, Boston and San Diego"
+      }
+    ],
+    "terms": [
+      {
+        "term": "ADR (average daily rate)",
+        "meaning": "Average price paid per occupied room. Growth from rate is more profitable than growth from occupancy, because it adds little cost."
+      },
+      {
+        "term": "Occupancy",
+        "meaning": "The share of available rooms sold. Higher occupancy brings extra cleaning, wages and supplies along with extra revenue."
+      },
+      {
+        "term": "RevPAR",
+        "meaning": "Revenue per available room: ADR multiplied by occupancy. It is the industry's main measure of growth."
+      },
+      {
+        "term": "Total RevPAR",
+        "meaning": "RevPAR plus food, drink, spa, parking and other income, divided by available rooms. It suits resorts and convention hotels better than RevPAR."
+      },
+      {
+        "term": "Hotel EBITDA margin",
+        "meaning": "Hotel profit before interest, tax and depreciation as a share of revenue. It shows how well a hotel turns sales into profit."
+      },
+      {
+        "term": "Flow-through",
+        "meaning": "The share of each extra dollar of revenue that reaches hotel profit. High flow-through shows good cost control."
+      },
+      {
+        "term": "Transient, group and contract",
+        "meaning": "The three types of demand: individual travelers, block bookings for events, and long-running deals such as airline crews."
+      },
+      {
+        "term": "Pace",
+        "meaning": "Revenue already booked for a future period compared with the same point a year earlier. It is the best early signal for group hotels."
+      },
+      {
+        "term": "Taxable REIT subsidiary (TRS)",
+        "meaning": "A taxed company owned by the REIT that leases the hotels and hires the managers, which lets the REIT earn hotel profit within the tax rules."
+      },
+      {
+        "term": "Management and franchise fees",
+        "meaning": "Payments to the operator and the brand, mostly set as a share of revenue. They are due even when profit falls."
+      },
+      {
+        "term": "PIP (property improvement plan)",
+        "meaning": "Renovation work the brand requires to keep its name on the hotel. It is a recurring demand on the owner's cash."
+      },
+      {
+        "term": "RevPAR index",
+        "meaning": "A hotel's RevPAR compared with its direct competitors. Above 100 means it is winning more than its fair share."
+      },
+      {
+        "term": "OTA (online travel agency)",
+        "meaning": "Booking sites that bring guests for a commission. Direct bookings through the brand are cheaper for the owner."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Travel demand",
+        "how": "Leisure, business and event travel fill rooms. Prices reset every night, so a change in demand reaches revenue at once."
+      },
+      {
+        "name": "Rate versus occupancy",
+        "how": "A rise in room rate falls mostly to profit, while a rise in occupancy brings costs. The mix decides margins."
+      },
+      {
+        "name": "Hotel supply",
+        "how": "New hotels nearby take guests and limit rate growth. Little construction gives existing owners pricing power for several years."
+      },
+      {
+        "name": "Wages and other costs",
+        "how": "Labor is the largest cost. If RevPAR grows more slowly than wages, margins shrink even in an up year."
+      },
+      {
+        "name": "Renovation cycles",
+        "how": "Rebuilding a hotel removes rooms from sale for months, then lifts rates and market share after it reopens."
+      },
+      {
+        "name": "Buying and selling hotels",
+        "how": "Selling weak hotels and buying better ones changes growth and value. The price paid, as a multiple of EBITDA, decides whether it helps."
+      },
+      {
+        "name": "Interest rates and travel confidence",
+        "how": "Rates affect borrowing and property values, and confidence affects bookings. Share prices often move on both before results do."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Room sales are the main income, followed by food and beverage, and then spa, golf, parking and resort fees. Host's Q3 2026 figures show the mix: RevPAR was $219.50, but total RevPAR, which includes everything else, was $348.19 [3]. Select-service owners such as Apple Hospitality depend almost wholly on rooms.",
+      "Guests are the customers, in three groups. In Q3 2026 Host earned $528M of room revenue from transient guests, $251M from groups and $48M from contract business [3]. Because stays are short, no single guest matters, but large companies, event planners and booking sites have influence over price.",
+      "Labor comes first: Host says wages are about 50% of comparable hotel operating expenses [7]. Then come food costs, utilities, repairs, property tax, insurance and fees. Apple Hospitality pays managers roughly 2.5% to 3.5% of revenue at most hotels [11], with franchise fees on top. Interest and renovation spending sit below hotel profit.",
+      "Scarcity of rooms on the nights people want them. Hotels reprice daily, so owners in full markets can raise rates at once and lose that power equally fast. Location, renovation quality and few new competitors help. Host's average rate rose 5.7% in Q3 2026 while occupancy also rose 2.1 points [3].",
+      "The main assets are hotels, land and furnishings. The main liabilities are unsecured bonds, bank loans and mortgages. Host had $5.1B of debt at an average 4.8% [3], and Apple Hospitality about $1.5B at about 4.7% at the end of 2025 [11]. Some hotels stand on leased land, which adds fixed rent.",
+      "Capital-intensive, more so than most real estate, because rooms wear out and brands demand upgrades. Chilton puts ongoing needs at about 4% to 5% of revenue [8]. Host plans $550M to $600M in 2026, including redevelopment [3]. The brand companies are the asset-light side of the same industry."
+    ],
+    "overview": [
+      "The hotel association AHLA expects hotel guests in the US to spend nearly $805B in 2026, up 1.7% [12]. The listed owners are small beside that: 12 lodging REITs were worth $47.4B on 30 November [1]. CoStar and Tourism Economics forecast 2026 demand growth of 2.4% [2].",
+      "By type: diversified luxury and upper-upscale owners (Host, Park, Sunstone, DiamondRock, Xenia), convention specialists (Ryman), urban and resort lifestyle owners (Pebblebrook), and select-service owners (Apple Hospitality). By guest, the split is leisure, business and group. Results in 2026 have favored resorts and recovering cities such as San Francisco [5].",
+      "The REIT supplies the building and carries the profit or loss. Upstream are brands, managers, builders, lenders and staff. Downstream are guests, corporate travel buyers, event planners and booking sites. Chilton notes that brands take a base fee of roughly 3% to 4% of revenue while owners bear the hotel's expenses [8].",
+      "Hotel companies separated ownership from operation, leaving REITs with buildings and brands with fees. The pandemic then emptied hotels, and cities recovered slowly: gross operating profit per room is still about 90% of its 2019 level [12]. Owners have been selling weaker hotels. Park has disposed of 56 since its program began, for about $3.1B [4].",
+      "Portfolios are overwhelmingly American, in large cities, Florida, Hawaii and California. Host lists 72 US hotels and five abroad [3]. Concentration is a real feature: Florida and Hawaii provided over 39% of Park's 2025 revenue [13]. Apple Hospitality is the most spread out, with 217 hotels in 37 states and Washington [11]."
+    ],
+    "competition": [
+      "Twelve lodging REITs are in the FTSE Nareit index [1]. They compete with private equity, sovereign funds, families and local owners for hotels, and with every nearby hotel for guests. In a given city the relevant rivals are a handful of hotels of the same quality.",
+      "Host is the largest listed owner by our reading, with about 41,800 rooms [3]. Apple Hospitality has 29,583 smaller-hotel rooms [11], Park about 23,000 [13], and Ryman leads in convention hotels. Shares of the national room stock were not available in the sources we opened, but each would be small.",
+      "Ownership is highly fragmented, while branding is concentrated in a few companies. Substantially all of Apple Hospitality's hotels carry Marriott or Hilton brands [11], and a majority of Park's use Hilton's [13]. So the REITs are many small owners facing a few large brand partners.",
+      "Building is slow and expensive. Host says a new upper-upscale hotel needs at least 24 months of construction, that costs and labor are tight partly because of data center building, and that the pipeline under construction is 31% below pre-pandemic levels [7]. Beachfront and city-center sites are scarcer still. Buying an existing hotel is easier.",
+      "Moderate. Large owners get cheaper debt, better data and stronger terms with managers. Host can negotiate renovation programs across dozens of hotels with Marriott and Hyatt [7]. But most costs arise hotel by hotel, so size helps less than market choice. Pebblebrook compares costs across its operators line by line to find savings [5].",
+      "Differentiation varies. A Maui resort or a Gaylord convention hotel has few substitutes. A roadside select-service hotel competes with similar ones on price, brand points and reviews. Even good hotels sell a perishable product, since an unsold room night is lost, which pushes everyone to discount when demand falls.",
+      "Brands and labor have the stronger hand. Brands collect fees on revenue whether or not the owner profits [8], and unionized staff can strike, as some of Park's hotels saw in 2024 [13]. Guests have choice but little individual power. Direct booking helps owners: brand websites reached 40% of Apple Hospitality's room nights [6]."
+    ],
+    "drivers": [
+      "Room rate, occupancy and spending on other services, plus hotels bought less hotels sold. In 2026 rate is doing most of the work: forecasters expect ADR to rise 3.8% and demand 2.4% [2]. For individual owners, renovated hotels and recovering cities add more. San Francisco RevPAR at Pebblebrook rose 14.5% in Q3 [5].",
+      "The gap between RevPAR growth and cost growth. Pebblebrook's Q3 expenses rose 4% on revenue growth of nearly 7%, lifting hotel margin by 2.05 points to 28.8% [5]. When RevPAR is flat and wages rise, margins fall. Growth from rate helps more than growth from occupancy.",
+      "Wages, benefits, utilities, insurance, property taxes and brand fees. Host expects wage rates to rise about 5% in 2026 [7]. Apple Hospitality named utilities, up 7.1%, and repairs, up 6.5%, as its main pressures in Q3, while property taxes and insurance were favorable [6].",
+      "Moderate and mostly through debt and values. Host has low leverage of 2.3 times and is well protected [7]. Park, at just under 6 times, faces about $30M a year of extra interest from refinancing [4]. Daily pricing gives hotels some defense against inflation-driven rate rises that long-lease landlords lack.",
+      "Hotels are among the most sensitive property types to GDP, business confidence and jobs. Inflation can be passed on nightly when demand is firm, yet Chilton calculates that RevPAR adjusted for inflation peaked in 2018 [8]. Low unemployment lifts both travel and wage bills. Oil prices matter through airfares, driving costs and utilities.",
+      "Strongly cyclical. There are no leases to cushion a fall, and costs do not drop as fast as revenue. The current year shows the upside of that: a 5.9% rise in national RevPAR [2] became same-property hotel EBITDA growth guidance of 12.9% to 14.1% at Pebblebrook [5]. The same gearing works in reverse."
+    ],
+    "financials": [
+      "Growth swings widely with the cycle. Host's Adjusted FFO per share rose 11.4% in Q3 2026 and 8.3% in the first nine months [3], while Pebblebrook's rose 23.5% in Q3 [5]. A year earlier was dull: Apple Hospitality's comparable RevPAR fell 1.6% in 2025 [11].",
+      "Hotels have thinner margins than other property. Comparable hotel EBITDA margin in Q3 2026 was 25.2% at Host [3], 25.7% at Park [4] and 28.8% at Pebblebrook [5]. Host's GAAP operating margin was 9.0% [3]. Damodaran's average for all US REITs is an EBITDA margin of 43.79% [14].",
+      "Low through the cycle. Damodaran's January 2026 data give an after-tax return on invested capital of 3.68% for all US REITs and 10.08% for the whole market [15]. A hotel-only figure was not in the sources we opened. Host's October purchases, at cap rates of 7.9% and 8.2%, show what new money earns today [7].",
+      "It ranges from conservative to stretched. Adjusted leverage is 2.3 times EBITDA at Host [7], and Apple Hospitality expects to be below 3 times at year-end [6]. Pebblebrook is at 5.1 times, down from 5.9 [5], and Park just under 6.0 [4]. Low debt matters because income can fall quickly.",
+      "Good in strong years, once renovation is paid for. Pebblebrook generated $55.6M of free cash flow in Q3 2026, up more than 24%, and $143M in nine months, up 45% [5]. Host is investing heavily, with $392M of capital spending in the first nine months against $1,415M of Adjusted EBITDAre [3].",
+      "High and hard to postpone. Host forecasts $550M to $600M for 2026 [3] and is about halfway through a roughly $2B program across 34 Marriott-managed hotels [7]. Park plans $270M to $280M in 2026, falling to $175M to $185M in 2027 [4]. Apple Hospitality planned $80M to $90M [11].",
+      "Multiples are low because income is volatile. At 31 August 2026 prices, estimated 2026 FFO was valued at 10.13x at Host, 13.85x at Ryman, 9.99x at Apple Hospitality, 10.49x at Pebblebrook and 7.92x at Park [9]. The sector has rallied since. The dividend yield was 3.51% on 30 November [1]."
+    ],
+    "risks": [
+      "Rules touch hotels through labor law, local minimum wages, hotel taxes, short-term rental limits and REIT tax rules on how hotels must be leased and managed. Hotels are a favored tax source, generating $85.1B in 2025 [12]. Federal shutdowns also matter by stopping government travel, and forecasters flagged one as a risk this winter [2].",
+      "AI is a tool so far more than a threat. Pebblebrook uses it to compare operating costs across hotels and improve staff scheduling [5]. Apple Hospitality and Park both warn of AI-assisted cyber-attacks [11][13]. In our view the bigger question is whether AI travel assistants take bookings from brand websites and raise distribution costs.",
+      "Broadly helpful but slow. Retiring, wealthier households travel more and younger adults spend on experiences, which supports resorts. Staffing is the harder side, since hotels employ about 2.2 million people directly [12] and compete for lower-paid workers. We found no sourced estimate of the demographic effect on REIT income.",
+      "Travelers are splitting by income. Chilton found luxury room rates rising about 6% against about 2% for select service [8], and Host credits affluent guests for growth in food, golf and spa spending [7]. Short trips that mix work and leisure help weekdays. We think some business trips lost to video calls will not return.",
+      "Short-term rentals and serviced apartments compete with hotels, as Apple Hospitality's 10-K states [11], and Park names peer-to-peer home rentals [13]. Brands keep launching new labels that can compete with their own franchisees. New buildings are a small threat now, with construction well below its pre-pandemic level [7].",
+      "International visits to the US are still below pre-pandemic levels [12], and Pebblebrook lists the Middle East conflict, policy changes and geopolitical instability among its risks [5]. Storms are a physical risk: hurricanes took nearly 2.8 points off Park's Hawaii RevPAR growth in Q3 [4]. Supply chains matter for renovation costs.",
+      "Home rentals for leisure, video meetings for business travel, and cruises for resort holidays. Park says cheaper hotels and home rentals gain share in downturns [13]. Large meetings are hard to replace, which is why group-focused owners are seen as steadier: Host's group revenue pace for 2027 is up 6% [7]."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Supply stays tight: Pebblebrook expects new building to be significantly constrained through the rest of the decade [5].",
+        "City recovery is unfinished, with Pebblebrook's San Francisco profit still about $25M below its pre-pandemic level [5].",
+        "Renovated hotels should add income, such as Park's Royal Palm in Miami, targeted to earn about $28M by 2028 from about $3M in 2026 [4].",
+        "Owners with low debt can buy while others sell; Apple Hospitality expects to be meaningfully more acquisitive [6]."
+      ],
+      "threats": [
+        "A recession or a fall in share prices would cut travel by wealthy guests, and there are no leases to soften the drop [2].",
+        "RevPAR growth is forecast to slow to 2.7% in 2027, below Host's 2026 wage growth of about 5% [2][7].",
+        "Brand fees and required renovations absorb much of the benefit of growth before it reaches the owner [8].",
+        "Storms and insurance costs weigh on coastal resorts, as Park's Hawaii results showed [4]."
+      ],
+      "assessment": "We expect three to five years of moderate growth with at least one setback. Tight supply is the strongest argument for owners, and it should hold through the decade because building takes years and costs are high [7][5]. Demand is the uncertain half. This year's growth came from wealthy travelers, events and recovering cities, and forecasters already expect RevPAR growth to halve in 2027 [2]. History is a caution: Chilton shows inflation-adjusted RevPAR below its 2018 peak and brands earning far better growth than owners [8]. Our read is that owners with low debt and recently renovated hotels are best placed, because they can spend when others cannot. Highly leveraged owners have more upside in good years and much more to lose."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "Strong growth is the main reason hotels are doing well. The Fed described activity on 9 December 2026 as expanding at a strong pace, with inflation still elevated, and raised its target range to 4% to 4.25% [16]. Hotels reprice every night, so they capture both real demand and inflation faster than any other property type. US RevPAR rose 11% in September, the largest monthly gain since February 2023, and 9.1% in October [2].",
+        "Rates are a smaller worry than for other REITs but not a trivial one. Park repaid a $1.275B mortgage on Hilton Hawaiian Village in September with new borrowing and puts the drag from refinancing at about $30M a year [4]. Host's average debt cost is 4.8% [3], so new borrowing is unlikely to be much cheaper.",
+        "The cycle looks mature in leisure and early in business and city travel. Host's occupancy is still about seven points below its pre-pandemic level [7]. A strong dollar and slow visa or border processes would hurt foreign visits, which remain below 2019 [12]. CoStar and Tourism Economics name an AI-led fall in share prices and a government shutdown as the main risks [2]."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "The market is large and grows slowly over time. AHLA expects guest spending of nearly $805B in 2026, up 1.7% [12]. We read that as covering more than room revenue. For rooms alone, CoStar and Tourism Economics forecast 2.4% more demand and 3.8% higher rates this year, for RevPAR growth of 5.9% [2]. In February the same data firm's forecast was just 0.6% [8], which shows how quickly the outlook can change.",
+        "Three things lifted 2026. The World Cup added about 70 basis points to Host's full-year RevPAR growth [7]. Wealthier guests kept spending, supported by share prices. Business and group travel improved in cities that had lagged, with Host's transient room revenue up 11.5% in Q3 [3]. For 2027 forecasters expect a further rise in occupancy to 64.1% but only 1.8% rate growth [2].",
+        "Demand is elastic for leisure guests and less so for events and essential business trips. Demographics help gently. The long-run record is modest: Chilton estimates that RevPAR after inflation in 2025 was back to about its 2014 level [8]. We therefore treat this year's growth as cyclical recovery plus one-off events, with a slower trend underneath."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces mostly work against hotel owners over a full cycle. Rivalry is high, since rooms are perishable and prices are visible to everyone online. The threat of new entrants is unusually low today: Host says the construction pipeline is 31% below pre-pandemic levels [7]. The threat of substitutes comes from home rentals and video meetings [13]. Buyer power is limited for guests and greater for large event planners and booking sites. Supplier power is high, because brands take fees from revenue and labor is about half of operating costs [8][7].",
+        "Ownership is fragmented, and brands are concentrated. Apple Hospitality uses 16 separate managers across 217 hotels, almost all under Marriott or Hilton names [11]. That gives the REIT some leverage over managers and little over the brands. Moving 13 hotels from Marriott management to outside managers raised their RevPAR nearly 10% and margins by 2.6 points in Q3 [6].",
+        "Moats belong to particular hotels. Beachfront land in Hawaii, large convention campuses and central city sites cannot be copied cheaply. Ryman paid $1.59B for Grande Lakes Orlando [10], which suggests how highly such sites are valued. Ordinary hotels have no lasting protection, and their pricing power vanishes when a rival opens."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Policy reaches hotels through labor, tax and travel rules. Unions are strong in several big cities, and Park reports strikes at some hotels during 2024 contract talks [13]. Cities rely on hotel taxes, part of the $85.1B the industry paid in 2025 [12]. Limits on short-term rentals help hotels, while visa rules, trade disputes and conflict reduce foreign visits. REIT law requires outside managers, which protects tax status but adds a layer of cost [11].",
+        "Technology affects costs first. Pebblebrook says AI analysis of operating data and better scheduling have helped keep full-time staff roughly flat despite higher occupancy [5]. Distribution is the larger battle. Apple Hospitality cut the share of bookings from online agencies by one percentage point, and brand sites reached 40% of its room nights [6]. AI booking tools could either strengthen brands further or create a new middleman.",
+        "Climate is the clearest emerging risk. Hurricanes cost Park nearly 2.8 points of Hawaii RevPAR growth in one quarter [4], and it warns that some losses may be uninsurable [13]. For now insurance costs are easing: Host expects lower property premiums to help in 2027 [7]. One severe season could reverse that."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Hotels have low margins and high operating leverage. In Q3 2026 Host turned comparable RevPAR growth of 8.8% into a 0.9 point rise in hotel EBITDA margin, to 25.2% [3]. Pebblebrook kept 58 cents of each extra revenue dollar and lifted hotel EBITDA 15.1% on RevPAR growth of 8.3% [5]. Apple Hospitality reported 63 cents and 2.1 points of margin gain [6]. Such rates only occur when room rates, rather than occupancy, lead growth.",
+        "Costs keep rising underneath. Host expects about 5% higher wage rates this year [7], and Park's expenses rose 5% in Q3 [4]. As a rough guide we think hotel owners need RevPAR growth of 3% or more to hold margins, which makes the 2.7% forecast for 2027 [2] a thin cushion.",
+        "Capital needs cut into cash. Host's planned 2026 spending of $550M to $600M is close to a third of its guided Adjusted EBITDAre of $1,865M [3]. Returns on capital are therefore ordinary over time, and Damodaran's all-REIT figure is 3.68% after tax [15]. Chilton contrasts Host's roughly 2.6% yearly growth in cash earnings since 2017 with more than 18% growth in Hilton's earnings per share [8]."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Upgrades were broad in the third quarter. Host raised 2026 RevPAR growth to 6.75% from 5.0% and Adjusted FFO to $2.21 a share from $2.16 [3]. Park went to $2.00 to $2.05, about $0.08 higher at the midpoint [4]. Pebblebrook now guides $1.88 to $1.92 against $1.58 last year, helped by $12.7M of insurance proceeds that will not repeat [5]. Xenia lifted RevPAR growth to 7.75% to 8.25%, and Ryman added $7M to its EBITDAre midpoint [10].",
+        "The next steps are smaller. Pebblebrook expects fourth-quarter RevPAR growth of 4% to 6%, after 8.3% in the third [5], while Host still expects high single digits [7]. For 2027 the companies point to group pace: up about 6% at both Host and Park [7][4]. Apple Hospitality puts the World Cup comparison at only about 15 basis points of RevPAR [6].",
+        "Published consensus for 2027 was not available in the sources we opened. The national forecast is 2.7% RevPAR growth [2]. We think large REITs can beat that, because their cities and resorts are recovering and renovations are finishing. We also think investors should expect earnings growth to fall to single digits, since margins gain little when RevPAR and wages grow at similar rates."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "The discount has largely gone. Chilton, using Green Street data, says lodging REITs traded more than 20% below net asset value at the start of 2026 and at about a 1% premium by the end of July, a level the group has rarely held for long [8]. The sector's 2026 return then rose further, from 36.60% at the end of August to 55.67% at the end of November [9][1].",
+        "On earnings the shares still look inexpensive against other property. At 31 August prices Host was on 10.13x estimated 2026 FFO, Sunstone 11.59x, DiamondRock 10.27x and Park 7.92x [9]. The sector has returned about 14% since then, by our arithmetic, so multiples are now higher [9][1]. The S&P 500 is on 16.9 times forward earnings [17], although hotel FFO ignores heavy renovation spending and so overstates true cash profit.",
+        "Private deals give useful markers. Host paid 10.2 and 11.2 times EBITDA for two good hotels, or cap rates near 8% [7]. Pebblebrook and Park sold weaker hotels at 17.4 times and above 16 times, because those hotels earned so little [5][4]. Pebblebrook puts its own asset value at $23.50 to $27.50 a share [5]. We read today's prices as assuming that growth continues beyond 2027, which leaves less protection than a year ago. We did not find a sourced ten-year multiple average."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Momentum has been far stronger than in the office, residential or broad REIT groups. Lodging REITs returned 55.67% in 2026 to 30 November, against 14.36% for all equity REITs, after losing 5.14% in 2025 [1]. The pace has cooled, with a gain of only 0.31% in November against 1.18% for the index [1]. Pebblebrook reached a 52-week high around its results [10].",
+        "Doubters remain. At the 30 November settlement date, short positions equaled 10.16 days of trading in Pebblebrook, 9.33 in Park and 6.07 in Host, compared with 4.34 for the real estate sector [18]. Hedging of convertible bonds may explain part of Pebblebrook's figure, since it has $350M of convertible notes due in December [5]. DiamondRock, at 2.87 days, shows little sign of bearish bets [18].",
+        "Index money plays a small role. Lodging REITs were about 2.6% of Vanguard's large real estate fund VNQ at mid-year, according to Chilton [8], so many property investors owned few of them as they rose. We did not find lodging-specific fund flows. Company behavior has shifted with prices: Pebblebrook still bought about 1.2 million shares in Q3 at $18.12 [5], while Apple Hospitality now prefers buying hotels to buying its own stock [6]."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Investment Performance by Property Sector and Subsector, 30 November 2026",
+      "publisher": "Nareit / FTSE Russell",
+      "date": "2026-11-30",
+      "url": "https://www.reit.com/sites/default/files/returns/prop.pdf"
+    },
+    {
+      "n": 2,
+      "title": "CoStar, Tourism Economics 'significantly' raise US hotel performance outlook",
+      "publisher": "Hotel Dive",
+      "date": "2026-11",
+      "url": "https://www.hoteldive.com/news/costar-tourism-economics-upgrade-2026-hotel-performance-outlook/875559/"
+    },
+    {
+      "n": 3,
+      "title": "Host Hotels & Resorts reports results for the third quarter of 2026 (8-K exhibit 99.1)",
+      "publisher": "Host Hotels & Resorts (SEC filing)",
+      "date": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001070750/000107075026000152/hst-ex991.htm"
+    },
+    {
+      "n": 4,
+      "title": "Park Hotels & Resorts Q3 2026 earnings call transcript",
+      "publisher": "The Motley Fool",
+      "date": "2026-11-05",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/park-hotels-resorts-pk-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "n": 5,
+      "title": "Pebblebrook Hotel Trust Q3 2026 earnings call transcript",
+      "publisher": "The Motley Fool",
+      "date": "2026-10-30",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/30/pebblebrook-hotel-trust-peb-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "n": 6,
+      "title": "Apple Hospitality REIT Q3 2026 earnings call summary",
+      "publisher": "Yahoo Finance",
+      "date": "2026-11",
+      "url": "https://finance.yahoo.com/real-estate/articles/apple-hospitality-reit-inc-q3-133000798.html"
+    },
+    {
+      "n": 7,
+      "title": "Host Hotels & Resorts Q3 2026 earnings call transcript",
+      "publisher": "Benzinga",
+      "date": "2026-11-05",
+      "url": "https://www.benzinga.com/news/26/11/62932361/host-hotels-resorts-q3-2026-earnings-call-transcript"
+    },
+    {
+      "n": 8,
+      "title": "Lodging REITs: Cheap Enough to Bounce, Not Own",
+      "publisher": "Chilton REIT",
+      "date": "2026-08-01",
+      "url": "https://chiltonreit.com/2026/08/01/lodging-reits-cheap-enough-to-bounce-not-own-august-2026/"
+    },
+    {
+      "n": 9,
+      "title": "REITWatch, September 2026 (data as of 31 August 2026)",
+      "publisher": "Nareit",
+      "date": "2026-09",
+      "url": "https://www.reit.com/sites/default/files/reitwatch/RW2609.pdf"
+    },
+    {
+      "n": 10,
+      "title": "Hotel REITs Ryman and Xenia Top Forecasts, Lift Guidance",
+      "publisher": "Skift Daily Lodging Report",
+      "date": "2026-11-03",
+      "url": "https://dlr.skift.com/2026/11/03/hotel-reits-ryman-and-xenia-top-forecasts-lift-guidance-sonesta-adds-boyds-casinos/"
+    },
+    {
+      "n": 11,
+      "title": "Apple Hospitality REIT Form 10-K for the year ended 31 December 2025",
+      "publisher": "Apple Hospitality REIT",
+      "date": "2026-02",
+      "url": "https://s2.q4cdn.com/357237921/files/doc_financials/2025/ar/APLE-10K-12312025-ARS.pdf"
+    },
+    {
+      "n": 12,
+      "title": "AHLA: Hotel guest spending to reach $805B in 2026",
+      "publisher": "Hotel Management",
+      "date": "2026",
+      "url": "https://www.hotelmanagement.net/data-trends/ahla-hotel-guest-spending-reach-805b-2026"
+    },
+    {
+      "n": 13,
+      "title": "Park Hotels & Resorts Form 10-K for the year ended 31 December 2025",
+      "publisher": "Park Hotels & Resorts",
+      "date": "2026-02",
+      "url": "https://www.pkhotelsandresorts.com/~/media/Files/P/Park-Hotels/reports-and-presentations/10k-q4-2025.pdf"
+    },
+    {
+      "n": 14,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 15,
+      "title": "Return on capital by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html"
+    },
+    {
+      "n": 16,
+      "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 17,
+      "title": "FactSet Earnings Insight, 18 December 2026",
+      "publisher": "FactSet",
+      "date": "2026-12-18",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf"
+    },
+    {
+      "n": 18,
+      "title": "Real Estate sector short interest (settlement date 30 November 2026)",
+      "publisher": "FinzData",
+      "date": "2026-11-30",
+      "url": "https://data.finzdata.com/short-interest/sector/real-estate"
+    }
+  ]
+}
