@@ -1,0 +1,416 @@
+{
+ "code": "60201020",
+ "added": "2026-12-23",
+ "asOf": "2026-12-17",
+ "summary": "Real estate operating companies are property owners and developers outside the REIT wrapper. This group's listed members we checked are mostly European landlords such as Vonovia, Aroundtown, Swiss Prime Site and Sagax, plus US developer Howard Hughes. The year turned on rates: the Fed raised to 4% to 4.25% on 9 December [1] and the ECB to 2.75% on 17 December [2], and Aberdeen says European property's yield spread over Bunds has narrowed to about 160 bps [3]. Operations are steady: Aroundtown's like-for-like rent growth is 2.6% [9] and Swiss Prime Site's vacancy is 3.7% [11]. But funding costs are rising and Vonovia expects the lower end of profit guidance [10].",
+ "metrics": [
+  {
+   "label": "Fed funds target range",
+   "value": "4% to 4.25%",
+   "context": "Raised 25 bps on 9 Dec 2026, vote 12-0",
+   "source": 1
+  },
+  {
+   "label": "ECB deposit facility rate",
+   "value": "2.75%",
+   "context": "Raised 25 bps on 17 Dec 2026; euro-area inflation 3.7% in November",
+   "source": 2
+  },
+  {
+   "label": "European property yield spread over Bunds",
+   "value": "about 160 bps",
+   "context": "Down from about 220 bps in three months; investors typically want about 2%; Aberdeen, Q4 2026",
+   "source": 3
+  },
+  {
+   "label": "Aroundtown loan-to-value",
+   "value": "45%",
+   "context": "41% at Dec 2025; FFO I EUR 215m in 9M 2026 vs EUR 221m; 30 Sep 2026",
+   "source": 9
+  },
+  {
+   "label": "Vonovia adjusted EBITDA, nine months 2026",
+   "value": "EUR 2.187 billion",
+   "context": "Up 3.3%; full year seen in the lower half of EUR 2.95-3.05 billion",
+   "source": 10
+  },
+  {
+   "label": "Swiss Prime Site average interest rate",
+   "value": "0.83%",
+   "context": "LTV 39.9%, vacancy 3.7%; 30 Jun 2026",
+   "source": 11
+  },
+  {
+   "label": "Howard Hughes land sales, nine months 2026",
+   "value": "$404.2 million",
+   "context": "Down from $445.2 million; mortgages, notes and loans $5.70 billion at 30 Sep 2026",
+   "source": 13
+  },
+  {
+   "label": "Damodaran price to book, Real Estate (Operations & Services)",
+   "value": "3.06x",
+   "context": "US data, 54 firms, ROE 3.30%; Development 0.99x; January 2026",
+   "source": 7
+  }
+ ],
+ "watch": [
+  "The ECB meets on 4 February 2027 after three hikes in 2026 and says it is not pre-committing to a path, so another rise would push up funding costs for leveraged European landlords [2].",
+  "Aberdeen forecasts European all-property returns of 3.2% in year one with capital values down 2.3%, so a further slide in values would hit loan-to-value ratios such as Aroundtown's 45% [3][9].",
+  "Vonovia expects adjusted EBITDA in the lower half and adjusted EBT at the lower end of its 2026 ranges, and the 2027 guidance details will show how much rate pressure is passed into earnings [10].",
+  "Aroundtown will revalue its full portfolio with year-end results, having skipped a third-quarter revaluation, which will show whether book values follow higher yields [9].",
+  "Howard Hughes is shifting its communities business to an asset-light model of asset sales and joint ventures, and land sales fell in the first nine months [13]."
+ ],
+ "bellwethers": [
+  "Vonovia",
+  "Aroundtown",
+  "Swiss Prime Site",
+  "Sagax",
+  "Howard Hughes Holdings",
+  "LEG Immobilien",
+  "TAG Immobilien"
+ ],
+ "basics": {
+  "intro": "Real estate operating companies own, run and sometimes develop property but are not REITs, so they pay ordinary corporate tax and can retain and reinvest profits. Customers are tenants such as households, offices and warehouse users, and in some cases home buyers. They earn rent, service and sometimes land or home sale income. GICS places a company here when it does not fit the diversified or development sub-industries; neighbouring groups cover diversified activities, development and services. This brief covers the owners and operators we could verify.",
+  "products": [
+   {
+    "name": "Residential landlords",
+    "what": "Own large portfolios of rented homes and earn rent, plus fees from services such as caretaking and energy supply. Income is steady but regulated in many countries.",
+    "examples": "Vonovia, LEG Immobilien, TAG Immobilien"
+   },
+   {
+    "name": "Commercial landlords",
+    "what": "Own offices, retail and mixed-use buildings and lease them to businesses, often on indexed multi-year leases.",
+    "examples": "Aroundtown, Swiss Prime Site"
+   },
+   {
+    "name": "Logistics and light industrial",
+    "what": "Own warehouses and light industrial units in many small lots, earning rent from many tenants and growing by acquisition.",
+    "examples": "Sagax"
+   },
+   {
+    "name": "Land and community developers",
+    "what": "Sell serviced lots to builders, develop mixed-use districts and keep some of the income-producing buildings.",
+    "examples": "Howard Hughes Holdings master planned communities"
+   },
+   {
+    "name": "Adjacent services",
+    "what": "Some groups add property management, development margins or, in one case, an insurance business.",
+    "examples": "Vonovia value-add segment, Howard Hughes Vantage insurance"
+   }
+  ],
+  "terms": [
+   {
+    "term": "REIT",
+    "meaning": "A property company that pays most of its income out and is usually exempt from corporate tax. Companies in this group are not structured this way."
+   },
+   {
+    "term": "FFO I",
+    "meaning": "Funds from operations before property sales: recurring rental profit after interest and tax, ignoring valuation changes. Used by Aroundtown and Swiss Prime Site."
+   },
+   {
+    "term": "Adjusted EBITDA",
+    "meaning": "Operating profit before depreciation, interest and tax, cleaned of one-off items. Vonovia's main profit yardstick."
+   },
+   {
+    "term": "Loan to value (LTV)",
+    "meaning": "Net debt divided by property value. A higher figure leaves less room for values to fall before lenders worry."
+   },
+   {
+    "term": "Like-for-like rental growth",
+    "meaning": "Rent growth on properties held in both periods, excluding buying, selling and building."
+   },
+   {
+    "term": "EPRA NTA",
+    "meaning": "A standard measure of net asset value that adjusts book equity for deferred tax and similar items; the benchmark for comparing share price to asset value."
+   },
+   {
+    "term": "Discount to NAV",
+    "meaning": "How far a share price sits below net asset value per share. A wide discount says investors doubt the stated property values or fear funding costs."
+   },
+   {
+    "term": "Net initial yield",
+    "meaning": "First-year net rent divided by property value. Values fall when this yield rises, so it moves with bond yields."
+   },
+   {
+    "term": "Vacancy rate",
+    "meaning": "Share of space or rent not let. It matters because costs stay while rent stops."
+   },
+   {
+    "term": "Master planned community",
+    "meaning": "A large area of land a developer plans, services and sells in lots over many years, as at Summerlin."
+   },
+   {
+    "term": "Unencumbered assets",
+    "meaning": "Property not pledged to a lender, which can be used to raise new debt."
+   },
+   {
+    "term": "Asset-light",
+    "meaning": "A model where a company earns fees and shares of profit through joint ventures instead of owning and funding every building."
+   }
+  ],
+  "drivers": [
+   {
+    "name": "Interest rates and bond yields",
+    "how": "Higher yields raise interest bills as debt is refinanced and push property yields up, which lowers asset values and lifts loan to value."
+   },
+   {
+    "name": "Rent growth and indexation",
+    "how": "Rents rise through lease indexation, market resets or regulation. Growth above cost inflation widens margins."
+   },
+   {
+    "name": "Occupancy",
+    "how": "Vacancy cuts rent while costs stay, so small changes in occupancy move profit more than revenue."
+   },
+   {
+    "name": "Property valuations",
+    "how": "Revaluation gains and losses flow through reported profit and net asset value even though no cash moves."
+   },
+   {
+    "name": "Disposals and funding access",
+    "how": "Sales of property repay debt and fund buybacks or growth; closed transaction markets slow deleveraging."
+   },
+   {
+    "name": "Land and home sales",
+    "how": "For developers, lumpy land and lot sales set earnings from year to year."
+   }
+  ]
+ },
+ "fundamentals": {
+  "business": [
+   "Rent is the core revenue line: Aroundtown reported net rental income of EUR 884 million in the first nine months of 2026 [9], and Sagax rental income of SEK 2,719 million in January to June [12]. Some groups add services (Vonovia's value-add segment earned EUR 197.2 million of adjusted EBITDA in nine months [10]) and land or lot sales (Howard Hughes sold $404.2 million of land in nine months [13]).",
+   "Customers are households, office and retail tenants and logistics users on leases of different lengths, plus builders buying lots. Residential demand is steady and broad. Commercial tenants are more sensitive to the economy. Developers also depend on home buyers and on builders' appetite for land [13].",
+   "The main costs are interest, maintenance, property operating costs, and for developers construction and land preparation. Interest is the swing item: Aroundtown attributes the fall in nine-month FFO I to higher financing costs [9], while Swiss Prime Site's average rate is only 0.83% [11].",
+   "Pricing power comes from location, scarcity and lease structure. Indexed leases and market resets let landlords lift rents with inflation, as Aroundtown's 2.6% like-for-like growth shows [9]. Regulation can cap this: Vonovia expects organic rent growth of about 3.8%, trimmed from 4% [10]. We read this as pricing power that depends on law as much as on markets.",
+   "The big assets are investment properties, land and development projects, and the big liabilities are bonds and bank debt. Aroundtown held a EUR 17.3 billion portfolio against 45% LTV and EUR 2.2 billion of cash [9]. Howard Hughes carried $5.70 billion of mortgages and notes against $2.87 billion of cash [13].",
+   "The model is capital-intensive: assets are bought and built with long-dated debt and equity. Damodaran's US data shows capital spending is small against assets for operators (1.25% of assets for Operations & Services) but that net property, plant and equipment is 51.77% of assets for developers versus 14.03% for services firms [6], reflecting how each group records property."
+  ],
+  "overview": [
+   "We found no reliable global market size for non-REIT property operators; sources describe only individual companies or regional indices. As a guide to scale, Aroundtown's portfolio alone is EUR 17.3 billion [9] and Vonovia's EPRA net tangible assets are EUR 39.3 billion [10]. Damodaran's US sample counts 54 Operations & Services firms and 14 developers [7].",
+   "The main segments are residential rental, commercial (office, retail and mixed use), logistics and industrial, and development of land and communities. Aroundtown is moving towards living and away from offices [9]. Sagax is a logistics and light industrial owner with 1,065 properties and 5.48 million square metres [12]. Howard Hughes mixes community land sales with operating assets [13].",
+   "These companies sit between capital providers and tenants: they buy land, build or buy buildings, and rent them to users, financed by banks and bond investors. Suppliers are builders, lenders and service contractors. Customers are households, firms and home builders. Funding costs therefore sit upstream of almost everything they do [3].",
+   "The industry has moved from an era of low rates and rising values to one of higher funding costs. European listed property traded at a 26.8% discount to NAV in late 2025, which EPRA says is rare by history [14]. Aberdeen sees all-in debt costs back above 5%, above the 2023 peak [3]. Cycles in transactions drive how the sector evolves.",
+   "Evidence in this brief is concentrated in Europe (Germany, Sweden, Switzerland) and the US [9][10][11][12][13]. We did not find data to say where the global weight of non-REIT operators lies; we did not verify GICS membership of individual names against the index files, and we think Asian conglomerates mostly sit in neighbouring sub-industries. Damodaran's figures are for US-listed firms only [7]."
+  ],
+  "competition": [
+   "The number of listed competitors is large: Damodaran's US sample alone has 54 operators and services firms, 14 developers and 12 diversified firms [7]. In Europe, the names we verified include Vonovia, Aroundtown, Swiss Prime Site and Sagax [9][10][11][12], with LEG and TAG discussed in German commentary [15].",
+   "Market leadership is local, not global. Vonovia is the largest of the German residential names we looked at by net tangible assets, at EUR 39.3 billion [10], against Aroundtown's EUR 9.1 billion EPRA NTA [9]. We could not find market-share figures in a cited source, so we do not give any.",
+   "The industry is fragmented at the property level and moderately consolidated in each local market. Sagax owns 1,065 buildings [12], and no single group owns a large share of a continental market. Our read is that city or country concentration matters more than global share.",
+   "Barriers to entry are access to capital, sites and management skill, not technology. A new entrant needs a low funding cost, which has become harder: all-in debt costs are above 5% in Europe [3]. Incumbents with unencumbered assets, like Aroundtown at 70% of rent [9], have funding advantages.",
+   "Economies of scale show up in funding cost, procurement and property management platforms. Swiss Prime Site pays an average interest rate of 0.83% [11] while Aroundtown pays 2.6% [9], though the difference reflects currency and history as much as size.",
+   "Property is a differentiated product, since location and quality set rent, but rented homes in a given city are close to commoditized. Rents compete with local alternatives, and the main differentiators are location, building quality, services and cost of capital [3].",
+   "Tenants hold bargaining power when vacancy is high and landlords when it is low. Aberdeen reports European vacancy falling in all sectors in Q2 and office rents growing 3.6% a year, the fastest in over a decade [3]. Lenders and bondholders hold the most power over leveraged groups [3]."
+  ],
+  "drivers": [
+   "Revenue growth comes from rent indexation, re-letting at market rents, acquisitions and development. Aroundtown's like-for-like rental growth was 2.6% while net rental income was flat on disposals [9], and Swiss Prime Site's rent rose 2.2% as sales held it back [11]. Developers' revenue follows land and home sales [13].",
+   "Operating margins depend on rent against property costs, occupancy and overhead. Damodaran's US data shows a wide spread: pre-tax operating margin was 2.85% for Operations & Services firms, 21.53% for developers and 21.45% for diversified firms [5]. Operators with mixed activities will sit in between.",
+   "Key costs are interest, maintenance, energy, taxes and wages. For leveraged landlords interest is the largest controllable item. Aroundtown's average cost of debt is 2.6% [9], below the 5% plus cost of new debt that Aberdeen reports, so refinancing will lift costs [3].",
+   "Rates matter a great deal. Higher rates raise interest expense and property yields, cutting values. Aberdeen says the all-property spread over Bunds has narrowed to about 160 bps [3], and both the Fed and ECB raised rates in December [1][2]. Damodaran shows US operators' interest coverage at only 2.25 times [6].",
+   "Inflation helps through indexed rents but hurts through costs and rates. The ECB now sees headline inflation of 3.1% in both 2026 and 2027 [2]. Unemployment and GDP matter through tenant demand: ECB staff see growth of 1.1% in 2026 and 1.4% in 2027 [2]. Commodity and energy prices matter mainly through inflation and rate responses.",
+   "The industry is cyclical on values and credit, but residential rent is defensive. Aberdeen calls residential normalising rather than reversing [3], while capital values are forecast down 2.3% in the first year [3]. We read this as defensive cash flow riding on a cyclical valuation."
+  ],
+  "financials": [
+   "Growth is modest and uneven. Aroundtown's FFO I fell from EUR 221 million to EUR 215 million in nine months [9], Vonovia's adjusted EPS fell to EUR 1.32 from EUR 1.45 [10], while Swiss Prime Site's FFO I per share rose 2.4% [11]. EPRA's consensus European earnings growth was 3.6% at January 2026 [14].",
+   "Margins vary with the model. Damodaran's US data shows gross margins of 32.21% for Operations & Services and 35.27% for Development, with pre-tax operating margins of 2.85% and 21.53% [5]. Net margins were 1.19% and 7.01% [5]. These are US-listed samples and include service businesses, not pure landlords.",
+   "Returns are low. Damodaran's US data shows ROE of 3.30% and ROIC of 5.94% for Operations & Services, 5.06% and 7.04% for Development, and 10.77% and 5.19% for diversified firms [7]. Low returns reflect asset values at market prices and high leverage costs.",
+   "Leverage is high. Damodaran shows debt to EBITDA of 7.69 for Operations & Services and 7.24 for Development, with interest coverage of 2.25 and 4.10 [6]. Among bellwethers, Aroundtown's LTV is 45% [9] and Swiss Prime Site's is 39.9% [11]. Vonovia reported no LTV in the source we opened [10].",
+   "Free cash flow is mixed and often small after maintenance and debt service. We found no standard free cash flow yield for the group. Payout is discretionary, since these companies are not required to distribute income as REITs are. Howard Hughes' release did not state a free cash flow figure [13].",
+   "Capital spending is low for operators and heavy for developers. Damodaran shows capital spending at 1.25% of assets for Operations & Services and 0.25% for Development in the US data [6], while Vonovia cut its investment volume to about EUR 1.3 billion [10]. Development outlays sit in inventory, not capex.",
+   "Multiples are wide. On Damodaran's US data, price to book was 3.06 for Operations & Services and 0.99 for Development [7], and EV/EBITDA (positive-EBITDA firms) was 21.95 and 10.23 [8]. European landlords trade differently: EPRA reported a 26.8% discount to NAV in late 2025 [14]."
+  ],
+  "risks": [
+   "Regulation is the largest policy risk for landlords: rent caps, energy-efficiency rules and tax changes. Vonovia's organic rent growth guidance was cut to about 3.8% [10]. We could not find a sourced list of pending rules, so we flag the exposure without sizing it.",
+   "AI and technology matter through offices and logistics demand, through building operations and through data centres, where sector performance is volatile: Nareit's data shows data centres fell 4.9% in November [4]. We found no source quantifying AI's effect on this group, so this is a judgment.",
+   "Demographics and household formation shape residential demand. We found no demographic data tied to these companies in sources we opened. Aberdeen describes residential rent growth as normalising [3], and we read that as demand holding up where supply is tight.",
+   "Changing behavior, such as hybrid work, matters for offices. Aberdeen reports office rents growing 3.6% a year, the fastest in over a decade [3], so recent evidence is better than feared. Aroundtown describes an increased position in its living segment [9].",
+   "New competitors include private capital, funds and listed REITs with cheaper funding. We found no sourced data on market share changes. Operators with a tax disadvantage versus REITs and wide NAV discounts [14][15] may find it harder to raise equity.",
+   "Geopolitical risk acts through energy and inflation. The ECB points to an energy shock that began in March and has proved more persistent than expected [2], and DJE warns that a prolonged Middle East conflict could push inflation and rates higher [15]. Supply chains affect development costs.",
+   "Substitutes for owned property include REIT vehicles, private funds and owner-occupation. These groups' main substitute risk is capital: the discount to NAV shows investors prefer other vehicles [14]. Tenants' own choices to buy or relocate matter less in the evidence we found."
+  ],
+  "horizon": {
+   "opportunities": [
+    "Rents are rising in European offices at 3.6% a year and residential growth is normalising, supporting income if costs stay in check [3].",
+    "A 26.8% sector discount to NAV in late 2025 leaves room for rerating if rates stabilize, and for disposals at or above book [14].",
+    "Asset-light models, such as Howard Hughes' plan for joint ventures and asset sales, can lower capital needs [13]."
+   ],
+   "threats": [
+    "Further rate rises: the Fed and ECB both raised in December and ECB staff see inflation at 3.1% in 2027 [1][2].",
+    "A narrow spread over Bunds of about 160 bps leaves little cushion if values must reprice [3].",
+    "Refinancing from sub-3% legacy debt to above-5% new debt will lift interest costs [3][9]."
+   ],
+   "assessment": "Our read is that the next three to five years hinge on whether bond yields stop rising. Operations are sound: occupancy is high, like-for-like rent growth is positive and indexed leases protect income [3][9][11]. The weak point is the balance sheet. Legacy low-cost debt is being replaced by debt costing above 5% [3], and LTVs such as Aroundtown's 45% leave less room [9]. If yields plateau, rent growth can lift earnings and discounts to NAV may narrow [14]. If they climb, further value declines and dilutive asset sales are likely. We do not see a single outcome."
+  }
+ },
+ "sections": [
+  {
+   "id": "macro",
+   "paragraphs": [
+    "Both major central banks tightened in December. The Fed raised its target range by a quarter point to 4% to 4.25% on 9 December, on a 12-0 vote, saying inflation remains elevated [1]. The ECB raised its deposit rate to 2.75% on 17 December, its third increase of 2026, citing an energy shock that began in March [2]. ECB staff now see headline inflation of 3.1% in both 2026 and 2027 and GDP growth of 1.1% and 1.4% [2].",
+    "For property owners this matters through funding and valuation. Aberdeen reports the German Bund yield up about 50 bps in a quarter, all-in debt costs above 5% and the spread of property yields over Bunds down to about 160 bps from 220 bps, below the roughly 2% investors typically require [3]. Nareit puts the US ten-year Treasury yield at 4.93% on 30 November, down from 5.27% at end-September [4].",
+    "We think the cycle is late and rate-driven rather than recessionary: rents and occupancy are holding, but financing is the pressure point. Currency effects are not covered in the sources we opened."
+   ]
+  },
+  {
+   "id": "demand",
+   "paragraphs": [
+    "We could not find a sourced global market size for non-REIT property operators, so structural demand is best read through rents. Aberdeen reports European rental growth above 2% overall, office rents rising 3.6% a year, retail about 3%, prime industrial 1.7%, and residential growth normalising rather than reversing [3]. Transaction volumes rose 7.2% on the year but remain about 20% below the long-run average [3].",
+    "Company data fit this. Aroundtown's like-for-like rental growth was 2.6% [9], Swiss Prime Site's rental income rose 2.2% with vacancy at 3.7% [11], and Sagax's rental income rose 4% in the first half to SEK 2,719 million [12]. Vonovia trimmed its organic rent growth outlook to about 3.8% from 4% [10].",
+    "Demand is mostly structural and local: people need homes, firms need space and logistics follows trade. It is moderately cyclical for commercial space. Demographic effects are not quantified in the sources we opened. Aberdeen's longer-run view is cautious on timing, with a five-year all-property return forecast of 7.4% but weaker returns in year one [3]."
+   ]
+  },
+  {
+   "id": "structure",
+   "paragraphs": [
+    "Rivalry is local and fragmented. Damodaran's US sample alone has 54 operators and services firms and 14 developers [7], and Sagax owns 1,065 properties [12]. Threat of new entrants is moderate: sites and capital are the barriers, and funding has become dearer, with debt costs above 5% [3]. Incumbents with unencumbered assets, such as Aroundtown with 70% of rent, hold an advantage [9].",
+    "Buyer power belongs to tenants where vacancy is high and to landlords where it is low; vacancy fell across European sectors in Q2 [3]. Supplier power sits with lenders, builders and energy suppliers, and lenders matter most. Substitutes are other ways to hold property, such as REITs and private funds. European listed property traded at a 26.8% discount to NAV in late 2025 [14], which we read as evidence that capital prefers other vehicles.",
+    "Pricing power is real but conditional. Indexed leases and market resets help, while regulation limits some residential rents [10]. Moats are location, scale in funding, such as Swiss Prime Site's 0.83% average rate [11], and management platforms. We could not verify market shares from a cited source."
+   ]
+  },
+  {
+   "id": "environment",
+   "paragraphs": [
+    "Policy factors dominate. Political and legal rules on rents, energy efficiency and tax shape residential returns, and Vonovia's trimmed rent growth outlook shows the sensitivity [10]. Monetary policy is also political: both central banks have tightened and the Fed's statement says it expects the move to support a return to 2% inflation [1][2].",
+    "Economic and geopolitical factors enter through energy. The ECB attributes its December hike to an energy shock that began in March and has proved more persistent than expected [2], and DJE warns a prolonged Middle East conflict could push inflation and rates higher [15]. Technology matters at the edges: data centre property, within broader real estate indexes, fell 4.9% in November amid AI-related volatility [4].",
+    "Structural-environment factors, such as climate rules and energy efficiency, are not quantified in the sources we opened, so we flag them as an exposure without sizing it. Unlike REITs, these companies pay corporate tax and can retain profit, and the discount to NAV shows how cautiously investors value them [14]. Emerging risks include a longer period of higher rates and weaker access to bond markets."
+   ]
+  },
+  {
+   "id": "economics",
+   "paragraphs": [
+    "Industry economics vary by model. Damodaran's US January 2026 data show pre-tax operating margins of 2.85% for Operations & Services firms, 21.53% for developers and 21.45% for diversified firms [5], with ROIC of 5.94%, 7.04% and 5.19% and ROE of 3.30%, 5.06% and 10.77% [7]. These are US samples, and they include service firms, so they are a rough guide only.",
+    "Leverage is the key. Debt to EBITDA is 7.69 for Operations & Services and 7.24 for Development, with interest coverage of 2.25 and 4.10 [6]. Aroundtown reports LTV of 45% [9], Swiss Prime Site 39.9% [11]. Operating leverage is high: a few points of vacancy or a rate rise can swing profit because most costs are fixed.",
+    "Capital intensity is high but spending is lumpy. Damodaran shows capital spending at 1.25% of assets for services firms [6]; developers hold property in inventory, so Howard Hughes' $404.2 million of land sales in nine months set its cycle [13]. Free cash flow is not reported on a standard basis; we found no sourced figure and do not estimate one."
+   ]
+  },
+  {
+   "id": "earnings",
+   "paragraphs": [
+    "Reported results are mixed. Vonovia's nine-month adjusted EBITDA rose 3.3% to EUR 2.187 billion, but adjusted EPS fell to EUR 1.32 from EUR 1.45, and it expects adjusted EBITDA in the lower half and adjusted EBT at the lower end of its guidance [10]. Aroundtown's FFO I slipped to EUR 215 million from EUR 221 million on financing costs, though it narrowed full-year guidance upward to EUR 285 million to EUR 305 million [9].",
+    "Swiss Prime Site's FFO I rose 2.4% to CHF 2.15 per share in the first half, and it guides to the upper end of CHF 4.25 to CHF 4.30 for the year [11]. Sagax's first-half profit from property management was SEK 2,151 million against SEK 2,162 million [12]. Howard Hughes swung to a $1.1 million net loss in the third quarter from a $119.5 million profit, as lower land sales, a $19.4 million joint venture loss and a $105.4 million loss on selling utility-district receivables weighed on results [13].",
+    "We did not find a consensus estimate for this group, and EPRA's January figure of 3.6% European EPS growth predates the 2026 rate rises [14]. Our view is that earnings are flat to slightly down for leveraged names as refinancing lifts interest, with rent growth the offset. Where we may differ from the market is that the cost increase is gradual and predictable [3][9]."
+   ]
+  },
+  {
+   "id": "valuation",
+   "paragraphs": [
+    "Valuation depends on the lens. European listed property traded at a 26.8% discount to NAV in late 2025, a level seen in only 12% of months since 1989, and at 15.3 times trailing EPRA earnings against a 10-year average of 19.3 [14]. In April, DJE put Vonovia at a 53.4% discount, LEG at 57.4% and TAG at 37%; these are months old and rates have risen since [15].",
+    "Damodaran's US data, as of January 2026, give a very different picture: price to book of 3.06 for Operations & Services firms and 0.99 for developers [7], and EV/EBITDA for firms with positive EBITDA of 21.95 and 10.23 [8]. That sample is US-only, includes service companies, and is not comparable with European asset-based landlords.",
+    "We could not find a free-cash-flow yield for the group or current price data for individual shares. Our view is that deep discounts price in further value declines: Aberdeen forecasts capital values down 2.3% in year one [3]. If property yields rise further, stated NAVs, such as Vonovia's EUR 46.31 per share of EPRA NTA [10], would be at risk."
+   ]
+  },
+  {
+   "id": "positioning",
+   "paragraphs": [
+    "We could not retrieve ETF flows, short interest or institutional positioning for this specific sub-industry. The best available gauge is regional listed real estate performance from Nareit, which includes REITs. The FTSE EPRA Nareit Developed Extended index returned 6.9% in 2026 to end-November, led by North America at 15.5%, while Developed Europe was down 6.5% and Developed Asia down 7.3% [4].",
+    "That divergence matters because most of the operators we verified are European. It suggests that listed European property has lagged on rate fears, consistent with the wide NAV discounts [14][15]. Nareit also notes global real estate beat broader equities in November as long yields stabilized [4]. The Nareit commentary has an internal inconsistency on Europe's November move, so we use only the year-to-date figure.",
+    "Momentum is therefore weak but not collapsing. Damodaran's data shows institutional holdings of 37.33% for US Operations & Services firms and 25.28% for developers [6], suggesting less institutional ownership in developers. We would watch ECB communication and Bund yields as the main driver of flows."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "Federal Reserve press release, 9 December 2026",
+   "publisher": "Board of Governors of the Federal Reserve System",
+   "date": "2026-12-09",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "n": 2,
+   "title": "ECB raises rates by 0.25% to 2.75%, staff lift inflation forecasts",
+   "publisher": "StockAnalysis (summary of ECB 17 Dec 2026 decision)",
+   "date": "2026-12-17",
+   "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
+  },
+  {
+   "n": 3,
+   "title": "European Real Estate Market Outlook Q4 2026",
+   "publisher": "Aberdeen Investments",
+   "date": "2026-11",
+   "url": "https://www.aberdeeninvestments.com/en-th/institutional/insights-and-research/european-real-estate-market-outlook-q4-2026"
+  },
+  {
+   "n": 4,
+   "title": "Global real estate outperformed broader markets in November",
+   "publisher": "Nareit (REIT.com)",
+   "date": "2026-12-08",
+   "url": "https://www.reit.com/news/blog/market-commentary/global-real-estate-outperformed-broader-markets-november-led-north"
+  },
+  {
+   "n": 5,
+   "title": "Margins by Sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+  },
+  {
+   "n": 6,
+   "title": "Debt and fundamentals by sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+  },
+  {
+   "n": 7,
+   "title": "Price to book and ROE/ROIC by sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pbvdata.html"
+  },
+  {
+   "n": 8,
+   "title": "EV/EBITDA multiples by sector (US)",
+   "publisher": "Aswath Damodaran, NYU Stern",
+   "date": "2026-01",
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+  },
+  {
+   "n": 9,
+   "title": "Aroundtown SA announces 9M 2026 results",
+   "publisher": "Aroundtown SA (via Ariva)",
+   "date": "2026-11-25",
+   "url": "https://www.ariva.de/news/aroundtown-sa-announces-9m-2026-results-with-increased-12219500"
+  },
+  {
+   "n": 10,
+   "title": "Vonovia posts 3.3% rise in 9-month adjusted EBITDA",
+   "publisher": "RTTNews",
+   "date": "2026-11-04",
+   "url": "https://www.rttnews.com/3709208/vonovia-posts-3-3-rise-in-9-month-adjusted-ebitda.aspx"
+  },
+  {
+   "n": 11,
+   "title": "1H26: Swiss Prime Site delivers a strong operating result and sustained growth",
+   "publisher": "Swiss Prime Site AG",
+   "date": "2026-08-20",
+   "url": "https://sps.swiss/en/group/media/media-releases/overview/media-release-detail/1h26-swiss-prime-site-delivers-a-strong-operating-result-and-sustained-growth-ffo-i-of-chf-215-per-share-24"
+  },
+  {
+   "n": 12,
+   "title": "Sagax interim report January-June 2026",
+   "publisher": "AB Sagax (via MFN)",
+   "date": "2026-07-13",
+   "url": "https://mfn.se/a/sagax/interim-report-january-june-2026.iframe"
+  },
+  {
+   "n": 13,
+   "title": "Howard Hughes Holdings Inc. Reports Third Quarter 2026 Results",
+   "publisher": "Howard Hughes Holdings Inc. (via Finviz)",
+   "date": "2026-11-05",
+   "url": "https://finviz.com/news/417567/howard-hughes-holdings-inc-reports-third-quarter-2026-results"
+  },
+  {
+   "n": 14,
+   "title": "2026: the year of normalisation for European listed real estate",
+   "publisher": "EPRA",
+   "date": "2026-01-30",
+   "url": "https://www.epra.com/newsroom/articles/2026-year-normalisation-european-listed-real-estate"
+  },
+  {
+   "n": 15,
+   "title": "Immobilienaktien: Einstiegschance oder neues Inflationsrisiko?",
+   "publisher": "DJE Kapital AG",
+   "date": "2026-04-13",
+   "url": "https://www.dje.de/en/markets/immobilienaktien-einstiegschance-oder-neues-inflationsrisiko/"
+  }
+ ]
+}

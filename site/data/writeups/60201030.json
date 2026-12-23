@@ -1,0 +1,464 @@
+{
+  "code": "60201030",
+  "added": "2026-12-23",
+  "asOf": "2026-12-22",
+  "summary": "Real estate development is a boom-and-bust group split by region. China is still contracting: development investment fell 22.1% in January to November and new-home sales by value fell 14.3% [1], while Vanke posted an 8.99 billion yuan quarterly loss and is extending bonds again [2]. Hong Kong and Dubai developers are posting strong profits [3][4]. In the US, Forestar guides lower lot deliveries as the Fed raised rates to 4% to 4.25% and mortgages sit above 7% [5][6][7]. We think earnings are strong only where sales are being booked, and the whole group depends on buyers' financing costs.",
+  "metrics": [
+    {
+      "label": "China property development investment, Jan-Nov 2026",
+      "value": "-22.1% y/y",
+      "context": "6,076.1 billion yuan; new residential sales value -14.3%; NBS, 17 Dec 2026",
+      "source": 1
+    },
+    {
+      "label": "China new-home prices, 70 cities, Nov 2026",
+      "value": "-2.5% y/y",
+      "context": "-0.16% m/m; tier-1 cities +0.4% y/y; released 15 Dec 2026",
+      "source": 11
+    },
+    {
+      "label": "Emaar group revenue backlog",
+      "value": "AED 158.8 billion",
+      "context": "+6% y/y at 30 Sep 2026; nine-month net profit before tax AED 19.8 billion, +18%",
+      "source": 4
+    },
+    {
+      "label": "Forestar fiscal 2026 lots sold",
+      "value": "13,545",
+      "context": "Revenue $1,635.1M; fiscal 2027 guidance 12,000 to 13,000 lots; year to 30 Sep 2026",
+      "source": 12
+    },
+    {
+      "label": "Howard Hughes MPC earnings before tax, Q3 2026",
+      "value": "$89.5M",
+      "context": "Down from $205.0M a year earlier, which included a 231-acre bulk sale; residential land $1,321K per acre",
+      "source": 13
+    },
+    {
+      "label": "Damodaran pre-tax operating margin, US real estate development",
+      "value": "21.53%",
+      "context": "14 firms; gross margin 35.27%; January 2026 data",
+      "source": 14
+    },
+    {
+      "label": "Damodaran return on capital, US real estate development",
+      "value": "7.04%",
+      "context": "Sales to invested capital 0.35; 14 firms; January 2026 data",
+      "source": 15
+    },
+    {
+      "label": "Damodaran EV/EBITDA, US real estate development",
+      "value": "10.23x",
+      "context": "Firms with positive EBITDA; 12.16x across all 14 firms; January 2026 data",
+      "source": 16
+    }
+  ],
+  "watch": [
+    "Whether China's property slide ends: sales, starts and funding were all still down by double digits through November, and Vanke is again asking bondholders to extend a 1.2 billion yuan bond due 15 December [1][2].",
+    "US land demand: Forestar warned the next year or longer may be rougher as mortgage rates around 7.2% squeeze affordability, and guides to fewer lots in fiscal 2027 [5][7].",
+    "Federal Reserve path: the 9 December rate rise to 4% to 4.25% matters for floating-rate developer debt, such as Howard Hughes's roughly $1.67 billion of variable-rate loans at the end of March [6][8].",
+    "Hong Kong's second-half launches: Henderson plans eight new projects for sale and CK Asset's development margin has been thin, so pricing discipline on new launches is worth watching [3][9].",
+    "Dubai's pace of new sales: Emaar's backlog is large, but it described a measured pace of sales in 2026, so sales rather than reported profit will show whether demand is holding [10]."
+  ],
+  "bellwethers": [
+    "Howard Hughes Holdings",
+    "Forestar Group",
+    "CK Asset Holdings",
+    "Henderson Land Development",
+    "Dream Unlimited"
+  ],
+  "basics": {
+    "intro": "Real estate developers buy or hold land, get it approved and serviced, and then sell the result: finished lots, buildings, apartments or whole communities. They earn money mainly when they sell, not from rent. Customers are home builders, households, investors and other property owners. GICS leaves out home builders, which sit in Consumer Discretionary, and rent collectors, which sit in Real Estate Operating Companies. In practice this group mixes land developers like Forestar, master-planned community owners like Howard Hughes, and Hong Kong and Gulf developers [17].",
+    "products": [
+      {
+        "name": "Finished lot sales",
+        "what": "Developers buy raw land, add roads, water and utilities, and sell ready-to-build lots to home builders.",
+        "examples": "Forestar, which sells mostly to D.R. Horton"
+      },
+      {
+        "name": "Master-planned communities",
+        "what": "A developer plans a whole town over many years and sells land parcels to builders in phases, often keeping the commercial areas.",
+        "examples": "Howard Hughes in Summerlin, Bridgeland and The Woodlands Hills"
+      },
+      {
+        "name": "Residential presales",
+        "what": "Apartments are sold before or during construction, so buyers pay deposits and instalments and the developer recognizes revenue on handover.",
+        "examples": "Emaar Development in Dubai, Godrej Properties in India, Hong Kong developers"
+      },
+      {
+        "name": "Condominiums and mixed-use projects",
+        "what": "Developers build towers or mixed-use schemes and sell the units, sometimes keeping shops or offices to rent.",
+        "examples": "Howard Hughes condo pipeline, Henderson Land and CK Asset projects"
+      },
+      {
+        "name": "Land bank and entitlement",
+        "what": "Owning land with permission to build is itself an asset, and developers earn a return by getting approvals and waiting for the right market.",
+        "examples": "Emaar's land bank, Howard Hughes's Summerlin and Teravalis land"
+      }
+    ],
+    "terms": [
+      {
+        "term": "Presales (contracted sales)",
+        "meaning": "Sales signed before the project is complete. They show demand early, but revenue is booked later, so contracted sales and reported revenue can diverge."
+      },
+      {
+        "term": "Revenue backlog",
+        "meaning": "Sales already contracted but not yet recognized as revenue. It shows how much future revenue is locked in."
+      },
+      {
+        "term": "Land bank",
+        "meaning": "Land the developer already owns or controls for future projects. A big one gives supply but ties up cash and carries risk if land values fall."
+      },
+      {
+        "term": "Entitlement",
+        "meaning": "Government permission to build on land. Getting it lifts land value and can take years."
+      },
+      {
+        "term": "Lot",
+        "meaning": "A parcel prepared for one house. Land developers count lots sold and average price per lot."
+      },
+      {
+        "term": "Acre price",
+        "meaning": "Price per acre of land sold in a master-planned community. It shows pricing power, though sales vary with parcel size and use."
+      },
+      {
+        "term": "Bulk sale",
+        "meaning": "A large one-off land sale to a single buyer. It can make a quarter look far better or worse than the trend."
+      },
+      {
+        "term": "Completion and handover",
+        "meaning": "The point when a buyer gets the keys. For presold property many developers book revenue then, so a profit can arrive years after the cash."
+      },
+      {
+        "term": "Net debt to capital",
+        "meaning": "Net borrowings divided by debt plus equity. It shows how stretched a developer is, which matters because projects are financed with loans."
+      },
+      {
+        "term": "Joint venture",
+        "meaning": "A project shared with a partner, which spreads capital and risk but gives up some profit."
+      },
+      {
+        "term": "Off-plan",
+        "meaning": "Property sold from plans before it is built, common in Dubai and India."
+      },
+      {
+        "term": "Asset-light",
+        "meaning": "A model where the developer uses partners' money and sells projects rather than holding them, trading control for lower capital needs."
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Mortgage rates and affordability",
+        "how": "Buyers' monthly payments set what they can pay. When rates rise, sales slow and prices soften, and builders buy fewer lots, so land developers' volumes fall."
+      },
+      {
+        "name": "Sales timing",
+        "how": "Revenue is booked when land is sold or buildings handed over, so results jump around. One large bulk sale or a delayed handover can swing a quarter."
+      },
+      {
+        "name": "Land cost against selling price",
+        "how": "Margins depend on what the developer paid for land and how much it sells for. Land bought at the top of a cycle can squeeze or erase profit."
+      },
+      {
+        "name": "Construction cost and approvals",
+        "how": "Higher material and labor costs or slow permits raise project costs and delay cash coming in, which pushes up interest paid."
+      },
+      {
+        "name": "Financing and leverage",
+        "how": "Developers borrow against land and projects, so higher rates and tighter credit raise costs, and weak sales can leave them unable to refinance."
+      },
+      {
+        "name": "Local policy and demand",
+        "how": "Rules on buying, taxes, lending and land supply can change demand abruptly, as China's property curbs and Hong Kong's easing show."
+      }
+    ]
+  },
+  "fundamentals": {
+    "business": [
+      "Revenue comes mostly from selling property: lots to builders, land parcels, apartments and condos. At Howard Hughes, master-planned community land sales were $99.6 million in Q1 2026 [8]. Forestar's fiscal 2026 revenue was $1,635.1 million from 13,545 lots [12]. Some developers also hold rental assets or, in Howard Hughes's case, an insurer, which adds recurring income.",
+      "Customers vary by model. Forestar sold 85.9% of its fiscal 2026 lots to D.R. Horton, its parent, and the rest to other builders [12]. Emaar and Godrej sell to households and investors, often off plan [10][18]. Concentration in one customer is a risk, and it also gives a visible sales pipeline.",
+      "The main costs are land, site work and construction, plus interest during the build. Forestar's fiscal 2026 gross margin was 19.7% after cost of sales, down from 21.9% [12]. Interest and overhead come after that, so changes in land or financing costs flow quickly into profit. We did not find a sourced split of cost lines for the group.",
+      "Pricing power comes from location, scarcity and timing. Howard Hughes's residential land sold at $1,321K an acre in Q3 2026 against $786K a year earlier, helped by the scarcity of Summerlin land [13]. Commodity-like finished lots have less power: Forestar's average lot price fell to $108,300 from $115,700 in Q4 [12].",
+      "The main assets are land, work in progress and, for some, rental buildings; liabilities are construction loans, bonds and customer deposits. Howard Hughes's loans were $5.79 billion at 31 March 2026, including about $1.67 billion of variable-rate debt [8]. Damodaran's US group has market debt to capital of 50.2% [19].",
+      "The business is capital-intensive: land and construction must be funded before any sale. Damodaran's US group generated just $0.35 of sales per dollar of invested capital [15]. Asset-light moves, such as Howard Hughes's plan to sell and use joint ventures, aim to cut that burden [13]."
+    ],
+    "overview": [
+      "No single figure covers global development. A global market size for the group was not available in the sources we opened, so we size only the pieces we sourced: China developers' investment was 6,076.1 billion yuan in January to November 2026, down 22.1% [1]. Emaar's backlog is AED 158.8 billion [4]. Global growth rates for the group were likewise not available.",
+      "The main segments are land and lot developers, master-planned communities, residential developers selling apartments and mixed-use or commercial developers. Forestar and Howard Hughes represent the first two in the US [12][8]. Emaar, Godrej and Hong Kong's CK Asset and Henderson represent apartment developers [10][18][9][3].",
+      "Developers sit between land owners, governments that grant permits, contractors and lenders upstream, and home builders, households and investors downstream. Forestar makes lots for builders, so it depends on builders' demand [5]. Emaar awarded 23 main works contracts worth AED 13.5 billion in nine months, showing the contractor link [10].",
+      "The group has moved from owning and holding toward selling and recycling capital. Howard Hughes said on 5 November 2026 it will become an asset-light development and asset management platform, selling or partnering properties and redeploying cash into Vantage, its insurer [13]. China's developers, by contrast, have shrunk as sales and starts fell [1].",
+      "Geography matters. China's development investment fell 22.1% and new starts fell 24.8% in January to November 2026 [1]. Hong Kong developers sold strongly in the first half, with Henderson's Hong Kong development revenue up 212% and CK Asset's property sales nearly tripling [3][9]. Emaar, DLF and Godrej are large listed developers in Dubai and India [4][18][20]."
+    ],
+    "competition": [
+      "The group is global and fragmented, with many local developers and no sourced count. In the one fund list we opened, only a handful of developers appear under the Real Estate Development heading, including Forestar, Howard Hughes, CK Asset and Henderson Land [17]. That is a sample, not a census; the count of significant competitors was not publicly available.",
+      "Leaders are regional. In Dubai, Emaar had AED 158.8 billion of backlog [4]. In India, Godrej booked Rs 8,008 crore in Q2 FY27 [18]. In US lots, Forestar sold 13,545 in fiscal 2026 [12]. We did not find sourced global market shares, so we do not rank them.",
+      "It is fragmented globally, because property markets are local and rules, land and buyers differ by city. China had many large private developers before its downturn and now has distressed ones such as Vanke, which got bond extensions [2]. Regionally, a few names can dominate: Forestar sells mostly to its parent [12].",
+      "Barriers to entry are land, permits, capital and local relationships. Emaar's land bank of about 285 million sq ft and AED 200 billion masterplan are hard to copy [10]. Howard Hughes's Summerlin land is similarly scarce [13]. At the same time, small developers can enter projects with partners, so barriers rise with project size.",
+      "Economies of scale exist in land buying, procurement, financing costs and marketing. Forestar's net debt to capital was 6.7% with $1.3 billion of liquidity at 30 September 2026, which we think reflects its parent's backing [12]. Scale also lets big developers keep launching while weaker ones stop, as Vanke's distress shows [2].",
+      "Mostly differentiated by location rather than commodity-like, though finished lots are closer to commodities. Howard Hughes's price per acre rose 68% in a year on prime land, while Forestar's lot price fell [13][12]. Master plans, brands and amenities allow Emaar and Howard Hughes to differentiate; a plain lot mostly competes on price and delivery time.",
+      "Bargaining power is mixed. Governments hold the land and permit levers; large builders hold power over lot suppliers, as Forestar's 85.9% reliance on D.R. Horton shows [12]. In Dubai and India, buyers pay in instalments, so developers have power until handover [10][18]. Lenders hold power over stressed developers, as in China [2]."
+    ],
+    "drivers": [
+      "Revenue growth follows sales volumes and prices, then handover timing. Forestar's lots sold rose 2% in Q4 but revenue fell 13% on lower prices [12]. China's new-home sales value fell 14.3% in January to November [1]. In Dubai, Emaar Development's revenue rose 26% in nine months from earlier sales [10].",
+      "Operating margins depend on land cost against selling price, plus how much construction has been completed. Damodaran's US group had a pre-tax operating margin of 21.53% [14]. CK Asset's development contribution margin fell from 24% to 3.5% as low-margin Hong Kong completions swelled revenue [9].",
+      "Key cost variables are land, labor and materials, and interest. Forestar's gross margin fell from 21.9% to 19.7% in fiscal 2026 [12]. Howard Hughes's variable-rate mortgages cost 6.82% at 31 March 2026 [8]. We did not find a sourced commodity breakdown.",
+      "Highly sensitive to rates, both for buyers and borrowers. The Fed raised its range to 4% to 4.25% on 9 December 2026 and 30-year mortgages averaged 7.15% on 17 December [6][7]. Forestar said higher mortgage rates squeezed affordability [5]. Damodaran's US group had interest coverage of only 4.10 [19].",
+      "Inflation raises construction costs and can raise nominal prices, but the Fed called inflation elevated in December 2026 and tightened [6]. Employment matters because job security affects home buying; the Fed said the unemployment rate has changed little [6]. In China, falling prices show how a property slump can weigh on GDP and credit [1][11].",
+      "The group is cyclical: it follows credit and housing demand. Howard Hughes's Q3 MPC earnings fell from $205.0 million to $89.5 million after a bulk sale a year earlier [13]. There are secular pockets, such as Dubai and India, but Emaar's own sales slowed to a measured pace in 2026 [10]. We think the group is highly cyclical overall."
+    ],
+    "financials": [
+      "Growth is uneven and regional. Emaar's nine-month revenue rose 13% and net profit before tax rose 18% [4]. Forestar's fiscal 2026 revenue was $1,635.1 million against $1,662.4 million, with 2027 guidance lower at $1.4 to $1.5 billion [12]. Vanke posted an 8.99 billion yuan quarterly loss [2].",
+      "Damodaran's January 2026 US data for 14 real estate development firms show a gross margin of 35.27%, a pre-tax operating margin of 21.53% and a net margin of 7.01% [14]. The gap between the two profit margins is interest and tax. Forestar's own fiscal 2026 pre-tax margin was 11.7% [12].",
+      "Returns are low on a US industry basis: return on capital was 7.04%, with sales to invested capital of 0.35 [15], and return on equity was 5.06% with price to book of 0.99 [21]. Those are 14-firm averages and can be noisy. Forestar's price to book is 0.51 as of 22 December 2026 [22].",
+      "Leverage is high. Damodaran's market debt to capital is 50.2%, market debt to equity is 100.8% and interest coverage is 4.10 [19]. Howard Hughes's debt to equity was 1.40 as of 22 December 2026 and it reported being out of compliance with some property-level covenants at 31 March [23][8]. Forestar is the low-debt end at 6.7% net debt to capital [12].",
+      "Free cash flow is lumpy because cash goes into land and construction before sales. Godrej said it expects free cash flow positivity in H2 FY27, which implies the first half did not deliver it [18]. DLF reported a net cash position of about Rs 15,100 crore [20]. A sector free cash flow yield was not available in the sources we opened.",
+      "Capex needs are high and mostly land purchases and construction. Forestar's investment plan was held at $1.3 billion for fiscal 2027 [5]. Emaar Development has a 285 million sq ft land bank and over AED 13.5 billion of main works contracts awarded [10]. Damodaran's low 0.35 sales per dollar of capital reflects the heavy base [15].",
+      "Damodaran's US EV/EBITDA for the group was 10.23x for firms with positive EBITDA and 12.16x across all 14 firms in January 2026 [16]. Forestar traded at 8.61x forward earnings and Howard Hughes at 33.25x forward earnings on 22 December 2026 [22][23]. The spread shows how different the two business models are."
+    ],
+    "risks": [
+      "Regulation is the biggest risk where governments steer property. China's curbs and developer funding rules drove its downturn, and developers' funds fell 22.5% [1]. Zoning, tax and lending rules in the US and Hong Kong also move demand. CK Asset linked Hong Kong's first-half sales recovery to low mortgage rates and better sentiment [9][3].",
+      "Technology disruption is limited in the near term. Digital sales and construction tools may help cost and marketing, but we did not find sourced evidence that AI is changing development economics. The main digital exposure is indirect: Howard Hughes is moving capital into insurance rather than technology [13].",
+      "Demographics shape long-run housing demand. Buyers' ability to pay matters more near term: mortgage rates were 7.15% in mid December and Forestar called affordability a squeeze [7][5]. China's household formation is not covered by our sources, so we do not size it. Dubai and India rely on population and income growth that we did not quantify.",
+      "Consumer behavior is shifting toward renting, second-hand homes and presold-with-payment-plan offers. China's second-hand transactions rose 11.7% while new-home sales fell [1]. Off-plan buyers in Dubai use instalments and bank financing partnerships [10]. Weak confidence in developers' ability to deliver also hurts presales.",
+      "New entrants are limited by land and capital, but new models include asset-light platforms and partnerships. Howard Hughes is pivoting that way [13]. Forestar is adding third-party builder customers, 14% of lots, the highest share since 2018, to reduce reliance on D.R. Horton [5]. Outside competitors can still enter via joint ventures.",
+      "Geopolitical and supply-chain risk includes construction costs, labor and regional conflict. Emaar cited geopolitical dynamics for a measured pace of sales, and the Fed noted elevated uncertainty tied partly to geopolitical events [10][6]. Chinese developer credit strains also spread: Zhuhai Huafa's strains rattled China's credit markets [2].",
+      "Substitutes include renting, buying existing homes and investing in listed property or land elsewhere. In China, second-hand transactions rose while new-home sales fell [1]. For lot developers, builders can buy land themselves or from competing developers. We did not find sourced data on how large these substitutes are in each market."
+    ],
+    "horizon": {
+      "opportunities": [
+        "Hong Kong and Dubai have strong sales and backlogs now, with Emaar's backlog at AED 158.8 billion and Henderson's underlying profit up 66% [4][3].",
+        "India's developers are still booking strongly, with Godrej at Rs 8,008 crore in Q2 FY27 and a large H2 launch pipeline [18].",
+        "Asset-light models and joint ventures can raise returns on capital: Howard Hughes plans this shift [13].",
+        "If mortgage rates fall from about 7.15%, land and home demand in the US could recover from a low base [7]."
+      ],
+      "threats": [
+        "China's property slump could persist, with sales, starts and funding still falling by double digits [1].",
+        "High US rates may keep affordability tight and cut lot volumes, as Forestar's fiscal 2027 guidance implies [5][6].",
+        "High leverage, with market debt to capital of about 50% in the US group, leaves developers exposed to refinancing stress [19][2].",
+        "Lumpy bulk and handover timing can make reported earnings misleading [13][9]."
+      ],
+      "assessment": "We think the next three to five years will keep this group split by region. Hong Kong, Dubai and India have order books and pricing that support earnings, but those same markets depend on financing costs and policy, so sales can turn quickly, as Emaar's measured pace shows [4][10]. The US lot business looks set for a softer fiscal 2027 unless mortgage rates ease [5][7]. China is the swing factor: until sales and starts stop falling, credit stress at developers like Vanke can continue [1][2]. Returns are low on Damodaran's US data, at 7.04% on capital, so we think value will come from selling projects and recycling capital, not from holding land [15]."
+    }
+  },
+  "sections": [
+    {
+      "id": "macro",
+      "paragraphs": [
+        "The cycle looks late and policy is tightening in the US, but it differs by region. The FOMC raised the federal funds range to 4% to 4.25% on 9 December 2026 by 12-0, saying inflation remains elevated [6]. Freddie Mac's 30-year mortgage rate averaged 7.15% on 17 December, down from 7.23% a week earlier but above 7% [7]. For developers that sell lots and land to builders, that cuts affordability and the volume builders will commit to.",
+        "Forestar said higher mortgage rates squeezed affordability and that the next year or longer may be a rougher environment [5]. Howard Hughes carried variable-rate mortgages at 6.82% on 31 March 2026, so rate increases also raise its financing costs [8]. In China the cycle is a deep downturn rather than a late-cycle slowdown: new-home prices were down 2.5% year on year in November [11]. We read rates as a headwind for US land developers, while currency effects on non-US developers are not covered by our sources."
+      ]
+    },
+    {
+      "id": "demand",
+      "paragraphs": [
+        "Structural demand rests on population growth, urbanization and the need to replace old stock, but the sources we opened show demand varies sharply by region. A global addressable market size for development was not available in the sources we opened. In China, residential floor space sold fell 15.0% in January to November and sales value fell 14.3%, with second-hand transactions up 11.7% [1].",
+        "Dubai and India look stronger. Emaar Development reported AED 26.2 billion of sales in nine months and a backlog of AED 119.8 billion, though it described a measured pace [10]. Godrej booked Rs 8,008 crore in Q2 FY27, its seventh straight quarter above Rs 7,000 crore, while DLF's bookings were about Rs 3,800 crore in a quarter [18][20]. Demand is elastic to financing cost and cyclical, with long-term support from demographics that vary by market. We think the weakest link is affordability in the US and confidence in China."
+      ]
+    },
+    {
+      "id": "structure",
+      "paragraphs": [
+        "Porter's five forces show a fragmented, local industry. Rivalry is intense inside each city but muted across markets. Buyer power is high in weak markets, as China's price declines show [11]. Supplier power is held by land owners, governments and contractors; Emaar awarded 23 main works contracts worth AED 13.5 billion in nine months [10]. The threat of substitutes, such as second-hand homes, is real: China's second-hand transactions rose 11.7% while new-home sales fell [1].",
+        "The threat of new entrants is limited by land, permits and capital. Emaar's land bank is about 285 million sq ft [10]. Pricing power comes from scarce land. Howard Hughes's residential land sold at $1,321K an acre in Q3 against $786K a year earlier [13]. Forestar has little pricing power with its main customer: D.R. Horton took 85.9% of lots in fiscal 2026 [12]. The sources we opened give no global share numbers, so we do not rank leaders."
+      ]
+    },
+    {
+      "id": "environment",
+      "paragraphs": [
+        "Regulation is the main outside force. In China, property rules and credit conditions drove a funding drop of 22.5% in January to November, with domestic loans down 34.6% [1]. Vanke has relied on bond extensions, with a 1.2 billion yuan bond due 15 December proposed for a three-year extension [2]. Politically, governments in Hong Kong and Dubai have supported demand: CK Asset said Hong Kong's residential market continued to stabilise in the first half of 2026 with low mortgage rates and better sentiment [9].",
+        "Technology is a smaller factor. We did not find sourced evidence of AI changing development economics. Emaar Development noted a financing tie-up with ADCB for off-plan buyers [10]. Environmental and planning rules matter through approvals and costs, and our sources did not quantify them. Emerging risks are geopolitical: Emaar cited geopolitical dynamics for its measured sales pace and the Fed cited elevated uncertainty [10][6]."
+      ]
+    },
+    {
+      "id": "economics",
+      "paragraphs": [
+        "Development is lumpy and capital-heavy. Damodaran's US data for 14 firms in January 2026 give a 35.27% gross margin, 21.53% pre-tax operating margin and 7.01% net margin [14]. Return on capital was only 7.04% on 0.35 of sales per dollar of invested capital [15], and return on equity was 5.06% [21]. High margins on completed sales are offset by capital sitting in land.",
+        "Company data show the spread. Forestar's fiscal 2026 gross margin was 19.7% and pre-tax margin 11.7% [12]. Emaar Development reported a 52% EBITDA margin and a 49% net margin in nine months [10]. CK Asset's development margin fell to 3.5% from 24% [9]. Operating leverage is high: fixed land and interest costs mean volume changes move profit sharply. Free cash flow is irregular; Godrej expects free cash flow positivity in H2 FY27 [18]. We did not find an industry free cash flow yield."
+      ]
+    },
+    {
+      "id": "earnings",
+      "paragraphs": [
+        "Earnings are strong where sales were booked in prior periods and weak where volumes are falling. Emaar's nine-month net profit before tax rose 18% [4] and Henderson's underlying profit rose 66% in the first half [3]. CK Asset's underlying profit rose 5% to HK$6.6 billion [9]. Godrej's Q2 net profit was Rs 154 crore, though total income rose 38% [18].",
+        "Guidance points to a softer US lot business: Forestar expects 12,000 to 13,000 lots and $1.4 to $1.5 billion of revenue in fiscal 2027, against 13,545 lots and $1,635.1 million in fiscal 2026 [12]. Howard Hughes did not give numeric guidance, and Q3 included a $105.4 million GAAP loss on the sale of utility district receivables [13]. Consensus estimate data for this group were not publicly available in the sources we opened. Our view is that earnings quality varies, because sale timing and one-offs dominate."
+      ]
+    },
+    {
+      "id": "valuation",
+      "paragraphs": [
+        "Valuation is mixed. Damodaran's US group had an EV/EBITDA of 10.23x for positive-EBITDA firms and 12.16x for all 14, with price to book at 0.99 [16][21]. Those are January 2026 snapshots rather than a ten-year history, which we did not find.",
+        "At 22 December 2026, Forestar traded at 0.51 times book and 8.61 times forward earnings, with a 52-week price change of -22.69% [22]. Howard Hughes traded at 1.08 times book, 6.33 times EV/EBITDA and 33.25 times forward earnings, down 6.26% over 52 weeks [23]. We read Forestar as priced for a trough in lot volumes and Howard Hughes as priced for a transition to a different model. Cash flow yields were not found, so we do not compute implied growth."
+      ]
+    },
+    {
+      "id": "positioning",
+      "paragraphs": [
+        "Positioning looks cautious in the US names we opened. As of 22 December 2026, short interest was 14.20% of float at Howard Hughes and 5.73% at Forestar [23][22]. Forestar's shares are down 22.69% over 52 weeks and Howard Hughes's down 6.26% [22][23]. Market caps are $4.36 billion and $995 million, small relative to the large property groups in Asia and the Gulf [23][22].",
+        "We did not find sector ETF flows, relative strength or breadth data for Real Estate Development as a group, and a clean index for it is hard to define because the constituents are spread across countries. The only classification evidence we opened is a fund list showing Forestar, Howard Hughes, CK Asset and Henderson Land under the heading in July 2024 [17]. Emaar, DLF, Godrej and Vanke are discussed here as peers; we did not verify their GICS sub-industry."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Investment in Real Estate Development from January to November 2026",
+      "publisher": "National Bureau of Statistics of China",
+      "date": "2026-12-17",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966111.html"
+    },
+    {
+      "n": 2,
+      "title": "Vanke seeks another bond extension (Bloomberg report, 26 Nov 2026)",
+      "publisher": "The Edge Malaysia",
+      "date": "2026-11-27",
+      "url": "https://theedgemalaysia.com/node/827379"
+    },
+    {
+      "n": 3,
+      "title": "Henderson Land underlying net profit soars 66 pc to $5.07bn",
+      "publisher": "The Standard (Hong Kong)",
+      "date": "2026-08-20",
+      "url": "https://www.thestandard.com.hk/finance/article/340524/Henderson-Land-underlying-net-profit-soars-66-pc-to-507-bn"
+    },
+    {
+      "n": 4,
+      "title": "Emaar's net profit before tax increased by 18% to AED 19.8 billion in the first nine months of 2026",
+      "publisher": "Emaar Properties",
+      "date": "2026-11-05",
+      "url": "https://www.emaar.com/en/press-release-listing/emaars-net-profit-before-tax-increased-by-18-to-aed-19-8-billion-us-5-4-billion-in-the-first-nine-months-of-2026-revenue-backlog-stands-at-aed-158-8-billion-us-43-2-billion"
+    },
+    {
+      "n": 5,
+      "title": "Forestar (FOR) Q4 FY2026 results and management commentary",
+      "publisher": "Earnings Whispers",
+      "date": "2026-11",
+      "url": "https://www.earningswhispers.com/article/FOR/r880"
+    },
+    {
+      "n": 6,
+      "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+      "publisher": "Federal Reserve",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "n": 7,
+      "title": "Mortgage Rates Hold at 7.21% in Freddie Mac Survey, 10 December 2026 (page also lists the 17 December survey)",
+      "publisher": "The Mortgage Reports",
+      "date": "2026-12-10",
+      "url": "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-10-2026"
+    },
+    {
+      "n": 8,
+      "title": "Howard Hughes Holdings Inc. Form 10-Q for the quarter ended 31 March 2026",
+      "publisher": "SEC EDGAR",
+      "date": "2026-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001981792/000162828026032144/hhh-20260331.htm"
+    },
+    {
+      "n": 9,
+      "title": "CK Asset nearly triples property sales to US$2.8B as development profit falls 57%",
+      "publisher": "Mingtiandi",
+      "date": "2026-08-14",
+      "url": "https://www.mingtiandi.com/real-estate/finance/ck-asset-nearly-triples-property-sales-to-2-8b-as-development-profit-falls-57/"
+    },
+    {
+      "n": 10,
+      "title": "Emaar Development's revenue rises 26% to AED 22.2 billion in the first nine months of 2026",
+      "publisher": "Emaar Development",
+      "date": "2026-11-05",
+      "url": "https://www.emaar.com/en/press-release-listing/emaar-developments-revenue-rises-26-to-aed-22-2-billion-us-6-billion-net-profit-increases-by-24-to-aed-10-8-billion-us-2-9-billion-in-the-first-nine-months-of-2026"
+    },
+    {
+      "n": 11,
+      "title": "China home prices fall again in November as top cities post first annual rise since 2023",
+      "publisher": "Mingtiandi, citing NBS",
+      "date": "2026-12-15",
+      "url": "https://www.mingtiandi.com/real-estate/research-policy/china-home-prices-fall-again-in-november-as-top-cities-post-first-annual-rise-since-2023/"
+    },
+    {
+      "n": 12,
+      "title": "Forestar Group Form 8-K, Exhibit 99.1: fourth quarter and fiscal 2026 results",
+      "publisher": "SEC EDGAR",
+      "date": "2026-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001406587/000162828026068139/a9302026exhibit991.htm"
+    },
+    {
+      "n": 13,
+      "title": "Howard Hughes (HHH) Q3 2026: Revenue Beats but a $105M Accounting Loss Stings",
+      "publisher": "247WallSt",
+      "date": "2026-11-05",
+      "url": "https://247wallst.com/cards/howard-hughes-q3-2026-earnings-hhh-01m6psncn36qmhdca6hvtzdrf3"
+    },
+    {
+      "n": 14,
+      "title": "Margins by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html"
+    },
+    {
+      "n": 15,
+      "title": "Margin and return on capital by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/adamodar/New_Home_Page/datafile/mgnroc.html"
+    },
+    {
+      "n": 16,
+      "title": "Enterprise value multiples by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html"
+    },
+    {
+      "n": 17,
+      "title": "Wilmington Real Asset Fund, portfolio of investments by sub-industry, 31 July 2024",
+      "publisher": "Wilmington Trust",
+      "date": "2024-07-31",
+      "url": "https://www.wilmingtontrust.com/content/dam/wtb-web/wtb-migration/landing-pages/wilmingtonfunds/assets/holdings/wilmington_real_asset_fundqtr1_07-31-2024.pdf"
+    },
+    {
+      "n": 18,
+      "title": "Godrej Properties: Q2 FY27 Booking Value Surges to Rs 8,008 Cr",
+      "publisher": "Investywise",
+      "date": "2026-10",
+      "url": "https://www.investywise.com/godrej-properties-q2-fy27-financial-and-operational-highlights/"
+    },
+    {
+      "n": 19,
+      "title": "Debt fundamentals by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html"
+    },
+    {
+      "n": 20,
+      "title": "DLF: Q2 FY27 Bookings Reach Rs 3,800 Crore; Net Cash Rs 15,100 Crore (secondary summary; quarter dating unclear)",
+      "publisher": "Investywise (citing BSE filing)",
+      "date": "2026-10-22",
+      "url": "https://www.investywise.com/?p=122089"
+    },
+    {
+      "n": 21,
+      "title": "Price to book and ROE by sector (US), January 2026",
+      "publisher": "Aswath Damodaran, NYU Stern",
+      "date": "2026-01",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/pbvdata.html"
+    },
+    {
+      "n": 22,
+      "title": "Forestar Group (FOR) statistics and valuation, 22 December 2026",
+      "publisher": "StockAnalysis",
+      "date": "2026-12-22",
+      "url": "https://stockanalysis.com/stocks/for/statistics/"
+    },
+    {
+      "n": 23,
+      "title": "Howard Hughes Holdings (HHH) statistics and valuation, 22 December 2026",
+      "publisher": "StockAnalysis",
+      "date": "2026-12-22",
+      "url": "https://stockanalysis.com/stocks/hhh/statistics/"
+    }
+  ]
+}
